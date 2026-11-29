@@ -26,7 +26,7 @@ Ebből jut el a legtisztább válaszig: *nem csinálnék semmi mást.*
 
 ## Amit a pénz meg tud venni, és amit nem
 
-A pénz sok mindent megvesz. Időt, kényelmet, biztonságot, gyógyítást, utat a messzi unokákhoz. Ezt nem kell szégyellni, és nem kell lenézni sem.
+Pénzen sok mindent meg lehet venni: szabadidőt, mert nem kell többé dolgozni a megélhetésért; kényelmet; anyagi biztonságot; jobb orvosi ellátást; vagy egy utazást, hogy meglátogasd a messze élő unokáidat. Ezt nem kell szégyellni, és nem kell lenézni sem.
 
 A szeretetet viszont nem veszi meg. Megveheti a *viselkedést*, ami szeretetnek látszik: a figyelmet, a dicséretet, a nevetést a vicceidre. De ez bérmunka. Addig tart, amíg fizetsz érte.
 
