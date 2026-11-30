@@ -115,6 +115,16 @@ Itt érdemes egy lépést tovább menni Domi gondolatánál, mert ebben a témá
 
 > Tedd meg, amit itt és most képes vagy megtenni.
 
+## Elég, hogy vagy
+
+Domi így sűrítette egy mondatba: *a rossz szándékú ember számára a jó szándékú ember léte bőségesen elég arra, hogy gyűlölje.*
+
+Ez pontosan így van. A jó szándékú embernek nem kell szólnia, ítélkeznie vagy leleplezni bárkit. Elég, hogy van. A léte azonban csak a szikra, a puskapor a másikban van. A gyűlölet abból az igazságból fakad, amit a rossz szándékú ember magáról nem akar látni. Ezért nem te tehetsz róla, és ezért nem is tudod megszüntetni azzal, hogy kisebbre húzod magad.
+
+Elég ugyan, de nem szükségszerű. Ugyanaz a tükör, amelyik az egyikben gyűlöletet kelt, a másikban szégyent vagy ráismerést. Zakeus, a vámszedő nem meggyűlölte Jézust, hanem lejött a fáról, és visszaadta, amit elvett. Ugyanaz a fény, más válasz. Nem a rossz szándékú ember végleges természetéről van tehát szó, hanem arról, mit választ abban a pillanatban.
+
+> A jó léte elég ahhoz, hogy a rossz szándék meggyűlölje – és elég ahhoz is, hogy a rossz szándék ráismerjen önmagára.
+
 ## Röviden
 
 A rossz szándékú ember nem a jó szándékú embert gyűlöli, hanem azt, amit a jelenlétében magáról meglát. A tiszta ember tükör: azt mutatja, hogy lehetett volna másként is. Aki bántott valakit, és nem vallja be, annak a sértettet egyre gonoszabbnak kell látnia, hogy a saját tettét elviselje – ezért nő a gyűlölet a kárral együtt. Az uralomra épített ego nem tűri, ami kívül esik rajta, a szelíd pedig éppen ilyen. A válasz nem a harc és nem a megfutamodás, hanem a határ, a következetes tisztesség és az, hogy ne engedd, hogy a gyűlöletük téged is gyűlölni tanítson.
