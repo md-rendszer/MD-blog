@@ -104,6 +104,33 @@ Itt érdemes egy lépést tovább menni Domi gondolatánál, mert ebben a témá
 
 **Vigyázz az ÁLDOZAT-állapotra.** Az a gondolat, hogy „azért üldöznek, mert jó vagyok”, egyszerre lehet igaz és veszélyes. Ha identitássá válik, akkor minden kudarcod magyarázata a mások gonoszsága lesz, és megszűnik a [visszamérés](https://mdmegvalositorendszer.hu/fogalomtar/). Mérd magad mindig a tegnapi önmagadhoz, ne a támadóidhoz.
 
+## Amikor a támadás befelé fordul
+
+Van egy kérdés, amelyet ennél a témánál nem szabad megkerülni. Mi van azzal, aki nem másokat bánt, hanem önmagát? Aki szabotálja a saját életét, megsebzi a saját testét, vagy már az is megfordult a fejében, hogy nem akar tovább élni?
+
+Ezt egyértelműen ki kell mondani: **ez nem a rossz szándék jele.** Ilyen gondolatok és késztetések jó szándékú, tiszta szívű embereknél is előfordulnak, sőt sokszor épp náluk. Azoknál, akik sokat cipelnek, mindenkire figyelnek, csak magukra nem, nehezen kérnek segítséget, és a saját hibáikat ezerszer keményebben mérik, mint bárki másét. Nem jellemhiba, hanem szenvedés. És a szenvedés gyógyítható.
+
+**Hogyan működik?** Gyakran pontosan úgy, ahogy ez az írás eddig leírta, csak belül. Aki sokáig bántás, megvetés vagy üldözés célpontja volt, az előbb-utóbb átveheti a támadói hangját. Már nem kell, hogy más mondja neki: *„rossz vagy, nem érdemled meg”* – mondja ő magának. És ugyanaz az ördögi kör indul be, mint a bántónál, csak most mindkét szerepben ugyanaz az ember áll:
+
+1. *„Rossz vagyok.”*
+2. *„Aki rossz, az megérdemli a fájdalmat.”*
+3. A fájdalom után még rosszabbul érzem magam, ezt pedig bizonyítéknak veszem, hogy tényleg rossz vagyok.
+4. És a kör újraindul, mindig egy kicsit mélyebbről.
+
+Ez a [GÖDÖR](https://mdmegvalositorendszer.hu/fogalomtar/) legmélye. Onnan nézve úgy tűnik, nincs kiút, és soha nem is lesz jobb. Ez az érzés valódi, de amit mond, az nem igaz. Ez a GÖDÖR hangja, nem a te hangod.
+
+**Hol a kiút?**
+
+- **Ismerd fel: ez a hang nem te vagy.** A [LÁMPA-elv](https://mdmegvalositorendszer.hu/fogalomtar/) szerint az állapotot megvilágítjuk, nem ítélkezünk felette. Nem azt kell mondanod magadnak, hogy „rossz vagyok, mert ezt gondolom”, hanem azt, hogy „most egy nagyon sötét állapotban vagyok”. Az állapot elmúlik. Te maradsz.
+- **A [LÉTALAP](https://mdmegvalositorendszer.hu/fogalomtar/)od ép.** Amit veled tettek, és amit te tettél magaddal, az a felhőzet. Mögötte a méltóságod nem sérült meg, és nem is sérülhet meg. Nem kell kiérdemelned, hogy élj.
+- **Szólj valakinek – még ma.** Ez a legfontosabb lépés, és egyben a legnehezebb, mert a GÖDÖR hangja azt súgja, hogy terhet raksz másra, vagy hogy úgysem értenék meg. Ez sem igaz. Mondd el egy embernek, akiben bízol, a háziorvosodnak, egy pszichológusnak vagy pszichiáternek. Ezek az állapotok kezelhetők, és rengeteg ember jött már ki belőlük.
+- **Ha most nincs kinek szólnod,** Magyarországon a Lelki Elsősegély Telefonszolgálat éjjel-nappal, ingyenesen hívható a **116-123**-as számon. A fiatalokat a **116-111**-es szám várja. **Ha közvetlen veszélyben vagy, vagy valaki más az, hívd a 112-t.**
+- **Ne egyedül akard megoldani.** A GÖDÖR legnagyobb hazugsága, hogy egyedül kell kimászni belőle. Egy kéz kell, amely lenyúl érted. Nem gyengeség megfogni.
+
+> Tedd meg, amit itt és most képes vagy megtenni. Néha ez csak annyi, hogy felhívsz valakit.
+
+Ha pedig te vagy az, aki egy szerettedben látja ennek a jeleit: ne várj, kérdezz rá nyíltan, figyelj ítélet nélkül, és segíts neki eljutni a szakemberhez. A kérdés nem ad ötletet senkinek, de megnyithatja az utat a segítség felé.
+
 ## Mit tehetsz, ha célponttá váltál?
 
 1. **Ne harcolj az elismerésért.** Annak, aki a saját tettét igazolja a gyűlöletével, nem érvekre van szüksége. Minél jobban bizonygatod az igazadat, annál inkább fenyegetésnek érzi. Az igaz idővel kiderül, ehhez nem kell kiabálni.
@@ -127,7 +154,7 @@ Elég ugyan, de nem szükségszerű. Ugyanaz a tükör, amelyik az egyikben gyű
 
 ## Röviden
 
-A rossz szándékú ember nem a jó szándékú embert gyűlöli, hanem azt, amit a jelenlétében magáról meglát. A tiszta ember tükör: azt mutatja, hogy lehetett volna másként is. Aki bántott valakit, és nem vallja be, annak a sértettet egyre gonoszabbnak kell látnia, hogy a saját tettét elviselje – ezért nő a gyűlölet a kárral együtt. Az uralomra épített ego nem tűri, ami kívül esik rajta, a szelíd pedig éppen ilyen. A válasz nem a harc és nem a megfutamodás, hanem a határ, a következetes tisztesség és az, hogy ne engedd, hogy a gyűlöletük téged is gyűlölni tanítson.
+A rossz szándékú ember nem a jó szándékú embert gyűlöli, hanem azt, amit a jelenlétében magáról meglát. A tiszta ember tükör: azt mutatja, hogy lehetett volna másként is. Aki bántott valakit, és nem vallja be, annak a sértettet egyre gonoszabbnak kell látnia, hogy a saját tettét elviselje – ezért nő a gyűlölet a kárral együtt. Az uralomra épített ego nem tűri, ami kívül esik rajta, a szelíd pedig éppen ilyen. A válasz nem a harc és nem a megfutamodás, hanem a határ, a következetes tisztesség és az, hogy ne engedd, hogy a gyűlöletük téged is gyűlölni tanítson – se mást, se önmagadat. Ha a támadás már befelé fordult, az nem a te rosszaságod jele, hanem a szenvedésé, és ebből van kiút: szólj valakinek, vagy hívd a 116-123-at.
 
 > A méltóság nem tökéletesség, hanem következetesség.
 
