@@ -4473,5 +4473,560 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv-400x225.avif 400w, /images/2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv-768x432.avif 768w, /images/2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv.avif 1024w"
+  },
+  "/images/2026/ce-as-face-daca-as-fi-putred-de-bogat-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ce-as-face-daca-as-fi-putred-de-bogat-400x225.avif 400w, /images/2026/ce-as-face-daca-as-fi-putred-de-bogat-768x432.avif 768w, /images/2026/ce-as-face-daca-as-fi-putred-de-bogat.avif 1024w"
+  },
+  "/images/2026/ce-as-face-daca-as-fi-putred-de-bogat-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ce-as-face-daca-as-fi-putred-de-bogat-400x225.avif 400w, /images/2026/ce-as-face-daca-as-fi-putred-de-bogat-768x432.avif 768w, /images/2026/ce-as-face-daca-as-fi-putred-de-bogat.avif 1024w"
+  },
+  "/images/2026/ce-as-face-daca-as-fi-putred-de-bogat.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ce-as-face-daca-as-fi-putred-de-bogat-400x225.avif 400w, /images/2026/ce-as-face-daca-as-fi-putred-de-bogat-768x432.avif 768w, /images/2026/ce-as-face-daca-as-fi-putred-de-bogat.avif 1024w"
+  },
+  "/images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md-400x225.avif 400w, /images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md-768x432.avif 768w, /images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md.avif 1024w"
+  },
+  "/images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md-400x225.avif 400w, /images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md-768x432.avif 768w, /images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md.avif 1024w"
+  },
+  "/images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md-400x225.avif 400w, /images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md-768x432.avif 768w, /images/2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md.avif 1024w"
+  },
+  "/images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia-400x225.avif 400w, /images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia-768x432.avif 768w, /images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia.avif 1024w"
+  },
+  "/images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia-400x225.avif 400w, /images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia-768x432.avif 768w, /images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia.avif 1024w"
+  },
+  "/images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia-400x225.avif 400w, /images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia-768x432.avif 768w, /images/2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia.avif 1024w"
+  },
+  "/images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus-400x225.avif 400w, /images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus-768x432.avif 768w, /images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus.avif 1024w"
+  },
+  "/images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus-400x225.avif 400w, /images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus-768x432.avif 768w, /images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus.avif 1024w"
+  },
+  "/images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus-400x225.avif 400w, /images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus-768x432.avif 768w, /images/2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus.avif 1024w"
+  },
+  "/images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md-400x225.avif 400w, /images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md-768x432.avif 768w, /images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md.avif 1024w"
+  },
+  "/images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md-400x225.avif 400w, /images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md-768x432.avif 768w, /images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md.avif 1024w"
+  },
+  "/images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md-400x225.avif 400w, /images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md-768x432.avif 768w, /images/2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md.avif 1024w"
+  },
+  "/images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii-400x225.avif 400w, /images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii-768x432.avif 768w, /images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii.avif 1024w"
+  },
+  "/images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii-400x225.avif 400w, /images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii-768x432.avif 768w, /images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii.avif 1024w"
+  },
+  "/images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii-400x225.avif 400w, /images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii-768x432.avif 768w, /images/2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii.avif 1024w"
+  },
+  "/images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii-400x225.avif 400w, /images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii-768x432.avif 768w, /images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii.avif 1024w"
+  },
+  "/images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii-400x225.avif 400w, /images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii-768x432.avif 768w, /images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii.avif 1024w"
+  },
+  "/images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii-400x225.avif 400w, /images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii-768x432.avif 768w, /images/2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii.avif 1024w"
+  },
+  "/images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip-400x225.avif 400w, /images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip-768x432.avif 768w, /images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip.avif 1024w"
+  },
+  "/images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip-400x225.avif 400w, /images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip-768x432.avif 768w, /images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip.avif 1024w"
+  },
+  "/images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip-400x225.avif 400w, /images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip-768x432.avif 768w, /images/2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip.avif 1024w"
+  },
+  "/images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor-400x225.avif 400w, /images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor-768x432.avif 768w, /images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor.avif 1024w"
+  },
+  "/images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor-400x225.avif 400w, /images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor-768x432.avif 768w, /images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor.avif 1024w"
+  },
+  "/images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor-400x225.avif 400w, /images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor-768x432.avif 768w, /images/2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor.avif 1024w"
+  },
+  "/images/2026/dont-let-the-water-in-ten-precautions-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/dont-let-the-water-in-ten-precautions-400x225.avif 400w, /images/2026/dont-let-the-water-in-ten-precautions-768x432.avif 768w, /images/2026/dont-let-the-water-in-ten-precautions.avif 1024w"
+  },
+  "/images/2026/dont-let-the-water-in-ten-precautions-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/dont-let-the-water-in-ten-precautions-400x225.avif 400w, /images/2026/dont-let-the-water-in-ten-precautions-768x432.avif 768w, /images/2026/dont-let-the-water-in-ten-precautions.avif 1024w"
+  },
+  "/images/2026/dont-let-the-water-in-ten-precautions.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/dont-let-the-water-in-ten-precautions-400x225.avif 400w, /images/2026/dont-let-the-water-in-ten-precautions-768x432.avif 768w, /images/2026/dont-let-the-water-in-ten-precautions.avif 1024w"
+  },
+  "/images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria-400x225.avif 400w, /images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria-768x432.avif 768w, /images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria.avif 1024w"
+  },
+  "/images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria-400x225.avif 400w, /images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria-768x432.avif 768w, /images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria.avif 1024w"
+  },
+  "/images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria-400x225.avif 400w, /images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria-768x432.avif 768w, /images/2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria.avif 1024w"
+  },
+  "/images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha-400x225.avif 400w, /images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha-768x432.avif 768w, /images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha.avif 1024w"
+  },
+  "/images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha-400x225.avif 400w, /images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha-768x432.avif 768w, /images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha.avif 1024w"
+  },
+  "/images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha-400x225.avif 400w, /images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha-768x432.avif 768w, /images/2026/navrat-vydedeneho-syna-co-rozdeluje-pycha.avif 1024w"
+  },
+  "/images/2026/nevpust-dnu-vodu-desat-opatreni-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nevpust-dnu-vodu-desat-opatreni-400x225.avif 400w, /images/2026/nevpust-dnu-vodu-desat-opatreni-768x432.avif 768w, /images/2026/nevpust-dnu-vodu-desat-opatreni.avif 1024w"
+  },
+  "/images/2026/nevpust-dnu-vodu-desat-opatreni-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nevpust-dnu-vodu-desat-opatreni-400x225.avif 400w, /images/2026/nevpust-dnu-vodu-desat-opatreni-768x432.avif 768w, /images/2026/nevpust-dnu-vodu-desat-opatreni.avif 1024w"
+  },
+  "/images/2026/nevpust-dnu-vodu-desat-opatreni.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nevpust-dnu-vodu-desat-opatreni-400x225.avif 400w, /images/2026/nevpust-dnu-vodu-desat-opatreni-768x432.avif 768w, /images/2026/nevpust-dnu-vodu-desat-opatreni.avif 1024w"
+  },
+  "/images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie-400x225.avif 400w, /images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie-768x432.avif 768w, /images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie.avif 1024w"
+  },
+  "/images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie-400x225.avif 400w, /images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie-768x432.avif 768w, /images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie.avif 1024w"
+  },
+  "/images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie-400x225.avif 400w, /images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie-768x432.avif 768w, /images/2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie.avif 1024w"
+  },
+  "/images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo-400x225.avif 400w, /images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo-768x432.avif 768w, /images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo.avif 1024w"
+  },
+  "/images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo-400x225.avif 400w, /images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo-768x432.avif 768w, /images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo.avif 1024w"
+  },
+  "/images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo-400x225.avif 400w, /images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo-768x432.avif 768w, /images/2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo.avif 1024w"
+  },
+  "/images/2026/paying-the-debt-forgive-us-our-trespasses-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/paying-the-debt-forgive-us-our-trespasses-400x225.avif 400w, /images/2026/paying-the-debt-forgive-us-our-trespasses-768x432.avif 768w, /images/2026/paying-the-debt-forgive-us-our-trespasses.avif 1024w"
+  },
+  "/images/2026/paying-the-debt-forgive-us-our-trespasses-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/paying-the-debt-forgive-us-our-trespasses-400x225.avif 400w, /images/2026/paying-the-debt-forgive-us-our-trespasses-768x432.avif 768w, /images/2026/paying-the-debt-forgive-us-our-trespasses.avif 1024w"
+  },
+  "/images/2026/paying-the-debt-forgive-us-our-trespasses.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/paying-the-debt-forgive-us-our-trespasses-400x225.avif 400w, /images/2026/paying-the-debt-forgive-us-our-trespasses-768x432.avif 768w, /images/2026/paying-the-debt-forgive-us-our-trespasses.avif 1024w"
+  },
+  "/images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre-400x225.avif 400w, /images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre-768x432.avif 768w, /images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre.avif 1024w"
+  },
+  "/images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre-400x225.avif 400w, /images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre-768x432.avif 768w, /images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre.avif 1024w"
+  },
+  "/images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre-400x225.avif 400w, /images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre-768x432.avif 768w, /images/2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre.avif 1024w"
+  },
+  "/images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho-400x225.avif 400w, /images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho-768x432.avif 768w, /images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho.avif 1024w"
+  },
+  "/images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho-400x225.avif 400w, /images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho-768x432.avif 768w, /images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho.avif 1024w"
+  },
+  "/images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho-400x225.avif 400w, /images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho-768x432.avif 768w, /images/2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho.avif 1024w"
+  },
+  "/images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe-400x225.avif 400w, /images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe-768x432.avif 768w, /images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe.avif 1024w"
+  },
+  "/images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe-400x225.avif 400w, /images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe-768x432.avif 768w, /images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe.avif 1024w"
+  },
+  "/images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe-400x225.avif 400w, /images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe-768x432.avif 768w, /images/2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe.avif 1024w"
+  },
+  "/images/2026/splatenie-dlhu-odpust-nam-nase-viny-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/splatenie-dlhu-odpust-nam-nase-viny-400x225.avif 400w, /images/2026/splatenie-dlhu-odpust-nam-nase-viny-768x432.avif 768w, /images/2026/splatenie-dlhu-odpust-nam-nase-viny.avif 1024w"
+  },
+  "/images/2026/splatenie-dlhu-odpust-nam-nase-viny-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/splatenie-dlhu-odpust-nam-nase-viny-400x225.avif 400w, /images/2026/splatenie-dlhu-odpust-nam-nase-viny-768x432.avif 768w, /images/2026/splatenie-dlhu-odpust-nam-nase-viny.avif 1024w"
+  },
+  "/images/2026/splatenie-dlhu-odpust-nam-nase-viny.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/splatenie-dlhu-odpust-nam-nase-viny-400x225.avif 400w, /images/2026/splatenie-dlhu-odpust-nam-nase-viny-768x432.avif 768w, /images/2026/splatenie-dlhu-odpust-nam-nase-viny.avif 1024w"
+  },
+  "/images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor-400x225.avif 400w, /images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor-768x432.avif 768w, /images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor.avif 1024w"
+  },
+  "/images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor-400x225.avif 400w, /images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor-768x432.avif 768w, /images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor.avif 1024w"
+  },
+  "/images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor-400x225.avif 400w, /images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor-768x432.avif 768w, /images/2026/spravne-pravdive-poriadok-to-co-je-a-nazor.avif 1024w"
+  },
+  "/images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe-400x225.avif 400w, /images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe-768x432.avif 768w, /images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe.avif 1024w"
+  },
+  "/images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe-400x225.avif 400w, /images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe-768x432.avif 768w, /images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe.avif 1024w"
+  },
+  "/images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe-400x225.avif 400w, /images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe-768x432.avif 768w, /images/2026/svest-o-ja-samosvest-paznja-i-nacelo-lampe.avif 1024w"
+  },
+  "/images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy-400x225.avif 400w, /images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy-768x432.avif 768w, /images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy.avif 1024w"
+  },
+  "/images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy-400x225.avif 400w, /images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy-768x432.avif 768w, /images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy.avif 1024w"
+  },
+  "/images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy-400x225.avif 400w, /images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy-768x432.avif 768w, /images/2026/svidomist-ya-samosvidomist-uvaha-i-pryntsyp-lampy.avif 1024w"
+  },
+  "/images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy-400x225.avif 400w, /images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy-768x432.avif 768w, /images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy.avif 1024w"
+  },
+  "/images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy-400x225.avif 400w, /images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy-768x432.avif 768w, /images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy.avif 1024w"
+  },
+  "/images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy-400x225.avif 400w, /images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy-768x432.avif 768w, /images/2026/svidomost-ja-samosvidomost-uvaha-i-pryntsip-lampy.avif 1024w"
+  },
+  "/images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke-400x225.avif 400w, /images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke-768x432.avif 768w, /images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke.avif 1024w"
+  },
+  "/images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke-400x225.avif 400w, /images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke-768x432.avif 768w, /images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke.avif 1024w"
+  },
+  "/images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke-400x225.avif 400w, /images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke-768x432.avif 768w, /images/2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke.avif 1024w"
+  },
+  "/images/2026/the-disowned-sons-homecoming-what-pride-divides-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-disowned-sons-homecoming-what-pride-divides-400x225.avif 400w, /images/2026/the-disowned-sons-homecoming-what-pride-divides-768x432.avif 768w, /images/2026/the-disowned-sons-homecoming-what-pride-divides.avif 1024w"
+  },
+  "/images/2026/the-disowned-sons-homecoming-what-pride-divides-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-disowned-sons-homecoming-what-pride-divides-400x225.avif 400w, /images/2026/the-disowned-sons-homecoming-what-pride-divides-768x432.avif 768w, /images/2026/the-disowned-sons-homecoming-what-pride-divides.avif 1024w"
+  },
+  "/images/2026/the-disowned-sons-homecoming-what-pride-divides.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-disowned-sons-homecoming-what-pride-divides-400x225.avif 400w, /images/2026/the-disowned-sons-homecoming-what-pride-divides-768x432.avif 768w, /images/2026/the-disowned-sons-homecoming-what-pride-divides.avif 1024w"
+  },
+  "/images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle-400x225.avif 400w, /images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle-768x432.avif 768w, /images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle.avif 1024w"
+  },
+  "/images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle-400x225.avif 400w, /images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle-768x432.avif 768w, /images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle.avif 1024w"
+  },
+  "/images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle-400x225.avif 400w, /images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle-768x432.avif 768w, /images/2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle.avif 1024w"
+  },
+  "/images/2026/the-right-the-true-the-order-what-is-and-opinion-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-right-the-true-the-order-what-is-and-opinion-400x225.avif 400w, /images/2026/the-right-the-true-the-order-what-is-and-opinion-768x432.avif 768w, /images/2026/the-right-the-true-the-order-what-is-and-opinion.avif 1024w"
+  },
+  "/images/2026/the-right-the-true-the-order-what-is-and-opinion-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-right-the-true-the-order-what-is-and-opinion-400x225.avif 400w, /images/2026/the-right-the-true-the-order-what-is-and-opinion-768x432.avif 768w, /images/2026/the-right-the-true-the-order-what-is-and-opinion.avif 1024w"
+  },
+  "/images/2026/the-right-the-true-the-order-what-is-and-opinion.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-right-the-true-the-order-what-is-and-opinion-400x225.avif 400w, /images/2026/the-right-the-true-the-order-what-is-and-opinion-768x432.avif 768w, /images/2026/the-right-the-true-the-order-what-is-and-opinion.avif 1024w"
+  },
+  "/images/2026/the-toll-collectors-of-our-ever-present-misery-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-toll-collectors-of-our-ever-present-misery-400x225.avif 400w, /images/2026/the-toll-collectors-of-our-ever-present-misery-768x432.avif 768w, /images/2026/the-toll-collectors-of-our-ever-present-misery.avif 1024w"
+  },
+  "/images/2026/the-toll-collectors-of-our-ever-present-misery-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-toll-collectors-of-our-ever-present-misery-400x225.avif 400w, /images/2026/the-toll-collectors-of-our-ever-present-misery-768x432.avif 768w, /images/2026/the-toll-collectors-of-our-ever-present-misery.avif 1024w"
+  },
+  "/images/2026/the-toll-collectors-of-our-ever-present-misery.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-toll-collectors-of-our-ever-present-misery-400x225.avif 400w, /images/2026/the-toll-collectors-of-our-ever-present-misery-768x432.avif 768w, /images/2026/the-toll-collectors-of-our-ever-present-misery.avif 1024w"
+  },
+  "/images/2026/vamesii-mizeriei-noastre-dintotdeauna-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/vamesii-mizeriei-noastre-dintotdeauna-400x225.avif 400w, /images/2026/vamesii-mizeriei-noastre-dintotdeauna-768x432.avif 768w, /images/2026/vamesii-mizeriei-noastre-dintotdeauna.avif 1024w"
+  },
+  "/images/2026/vamesii-mizeriei-noastre-dintotdeauna-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/vamesii-mizeriei-noastre-dintotdeauna-400x225.avif 400w, /images/2026/vamesii-mizeriei-noastre-dintotdeauna-768x432.avif 768w, /images/2026/vamesii-mizeriei-noastre-dintotdeauna.avif 1024w"
+  },
+  "/images/2026/vamesii-mizeriei-noastre-dintotdeauna.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/vamesii-mizeriei-noastre-dintotdeauna-400x225.avif 400w, /images/2026/vamesii-mizeriei-noastre-dintotdeauna-768x432.avif 768w, /images/2026/vamesii-mizeriei-noastre-dintotdeauna.avif 1024w"
+  },
+  "/images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy-400x225.avif 400w, /images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy-768x432.avif 768w, /images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy.avif 1024w"
+  },
+  "/images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy-400x225.avif 400w, /images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy-768x432.avif 768w, /images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy.avif 1024w"
+  },
+  "/images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy-400x225.avif 400w, /images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy-768x432.avif 768w, /images/2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy.avif 1024w"
+  },
+  "/images/2026/vybercovia-myta-z-nasej-vecnej-biedy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/vybercovia-myta-z-nasej-vecnej-biedy-400x225.avif 400w, /images/2026/vybercovia-myta-z-nasej-vecnej-biedy-768x432.avif 768w, /images/2026/vybercovia-myta-z-nasej-vecnej-biedy.avif 1024w"
+  },
+  "/images/2026/vybercovia-myta-z-nasej-vecnej-biedy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/vybercovia-myta-z-nasej-vecnej-biedy-400x225.avif 400w, /images/2026/vybercovia-myta-z-nasej-vecnej-biedy-768x432.avif 768w, /images/2026/vybercovia-myta-z-nasej-vecnej-biedy.avif 1024w"
+  },
+  "/images/2026/vybercovia-myta-z-nasej-vecnej-biedy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/vybercovia-myta-z-nasej-vecnej-biedy-400x225.avif 400w, /images/2026/vybercovia-myta-z-nasej-vecnej-biedy-768x432.avif 768w, /images/2026/vybercovia-myta-z-nasej-vecnej-biedy.avif 1024w"
+  },
+  "/images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate-400x225.avif 400w, /images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate-768x432.avif 768w, /images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate.avif 1024w"
+  },
+  "/images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate-400x225.avif 400w, /images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate-768x432.avif 768w, /images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate.avif 1024w"
+  },
+  "/images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate-400x225.avif 400w, /images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate-768x432.avif 768w, /images/2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate.avif 1024w"
+  },
+  "/images/2026/what-would-i-do-if-i-were-filthy-rich-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-would-i-do-if-i-were-filthy-rich-400x225.avif 400w, /images/2026/what-would-i-do-if-i-were-filthy-rich-768x432.avif 768w, /images/2026/what-would-i-do-if-i-were-filthy-rich.avif 1024w"
+  },
+  "/images/2026/what-would-i-do-if-i-were-filthy-rich-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-would-i-do-if-i-were-filthy-rich-400x225.avif 400w, /images/2026/what-would-i-do-if-i-were-filthy-rich-768x432.avif 768w, /images/2026/what-would-i-do-if-i-were-filthy-rich.avif 1024w"
+  },
+  "/images/2026/what-would-i-do-if-i-were-filthy-rich.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-would-i-do-if-i-were-filthy-rich-400x225.avif 400w, /images/2026/what-would-i-do-if-i-were-filthy-rich-768x432.avif 768w, /images/2026/what-would-i-do-if-i-were-filthy-rich.avif 1024w"
+  },
+  "/images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one-400x225.avif 400w, /images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one-768x432.avif 768w, /images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one.avif 1024w"
+  },
+  "/images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one-400x225.avif 400w, /images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one-768x432.avif 768w, /images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one.avif 1024w"
+  },
+  "/images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one-400x225.avif 400w, /images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one-768x432.avif 768w, /images/2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one.avif 1024w"
+  },
+  "/images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other-400x225.avif 400w, /images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other-768x432.avif 768w, /images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other.avif 1024w"
+  },
+  "/images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other-400x225.avif 400w, /images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other-768x432.avif 768w, /images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other.avif 1024w"
+  },
+  "/images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other-400x225.avif 400w, /images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other-768x432.avif 768w, /images/2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other.avif 1024w"
+  },
+  "/images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-400x225.avif 400w, /images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-768x432.avif 768w, /images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke.avif 1024w"
+  },
+  "/images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-400x225.avif 400w, /images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-768x432.avif 768w, /images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke.avif 1024w"
+  },
+  "/images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-400x225.avif 400w, /images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-768x432.avif 768w, /images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke.avif 1024w"
   }
 }

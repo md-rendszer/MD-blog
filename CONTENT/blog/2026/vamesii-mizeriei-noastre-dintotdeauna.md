@@ -3,7 +3,7 @@ title: Vameșii „mizeriei” noastre dintotdeauna…(?)…
 date: 2026-11-30 11:32:00
 lang: ro
 eredeti: a-mindenkori-nyomorusagunk-vamszedoi
-image: 2026/a-mindenkori-nyomorusagunk-vamszedoi.avif
+image: 2026/vamesii-mizeriei-noastre-dintotdeauna.avif
 image_alt: "Barieră cu dungi pe un drum cețos, lângă ea o gheretă cu o siluetă întunecată, în spate lumină aurie de zori. Inscripția: Frica nu e monedă de plată"
 lead: "Când viitorul e nesigur, se înmulțesc cei care trăiesc din frica noastră: mai întâi ne sperie, apoi ne vând leacul. Acest articol arată cum funcționează vama fricii, cum îl recunoști pe vameș și cum poți trece de barieră fără să plătești."
 kerdes: "Care a fost ultimul lucru pe care l-ai cumpărat, l-ai distribuit sau l-ai crezut din frică – și cine a câștigat din asta?"

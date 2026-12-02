@@ -3,7 +3,7 @@ title: What may come to light about you – the essence of the MD Programme and 
 date: 2026-11-28 06:01:00
 lang: en
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
-image: 2026/ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege.avif
+image: 2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate.avif
 image_alt: "Burgundy lettering in a double gold frame on off-white: What may come to light about you. Below: 15 months, two legs, one certificate."
 lead: "What do 15 months of practice in the MD Megvalósító Rendszer – Rebirth and Restoration Programme give you, and what does the MD Certificate attest? From this article you will learn what may come to light about you by the end of the road, how you can see your own progress in numbers, and why learning is free for as long as you like."
 kerdes: "If you looked back on today 15 months from now, what is the one ability you would most like to discover had always been in you?"

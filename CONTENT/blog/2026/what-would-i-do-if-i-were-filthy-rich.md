@@ -3,7 +3,7 @@ title: What would I do if I were filthy rich…(?)…
 date: 2026-11-29 13:01:00
 lang: en
 eredeti: mit-csinalnek-ha-kogazdag-lennek
-image: 2026/mit-csinalnek-ha-kogazdag-lennek.avif
+image: 2026/what-would-i-do-if-i-were-filthy-rich.avif
 image_alt: "A single shining golden heart on a dark background, scattered gold coins fading outwards. Caption: What would I do if I were filthy rich…(?)… – The same as today."
 lead: "If you became filthy rich overnight, you would be surrounded by people out for gain. But what would you do differently? This article is about why true love cannot be bought with money, how to recognise the pretended kind, and why the best test is that wealth would change nothing."
 kerdes: "If from tomorrow you lacked for nothing, what would you carry on doing just the same – and what would you stop at once?"

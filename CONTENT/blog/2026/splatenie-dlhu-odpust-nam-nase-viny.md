@@ -3,7 +3,7 @@ title: Splatenie dlhu – Odpusť nám naše viny
 date: 2026-11-22 09:03:00
 lang: sk
 eredeti: az-adossag-megfizetese-bocsasd-meg-vetkeinket
-image: 2026/az-adossag-megfizetese-bocsasd-meg-vetkeinket.avif
+image: 2026/splatenie-dlhu-odpust-nam-nase-viny.avif
 image_alt: "Dva dlžné úpisy: veľký na 10 000 talentov s pečiatkou ODPUSTENÉ; vedľa malý, ktorý ešte čaká na teba. Nápis: Nie sedem ráz, ale sedemdesiatsedem ráz."
 lead: "Človeku odpustia dlh na celý život – a on ešte v ten deň chytí pod krk toho, kto mu dlhuje málo. Ježišovo podobenstvo o odpustení si teraz môžeš pozrieť aj v krátkom kreslenom filme pre deti. Tento článok ukazuje, čo ti dnes hovorí, ak ti niekto dlhuje: peniaze, ospravedlnenie alebo nevyslovené dobré slovo."
 kerdes: "Čí dlh ešte v sebe nosíš – a čo si ty dostal zadarmo, čo by si mohol podať ďalej?"

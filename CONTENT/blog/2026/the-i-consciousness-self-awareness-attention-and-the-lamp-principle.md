@@ -3,7 +3,7 @@ title: The "I" consciousness, self-awareness, attention and the Lamp principle�
 date: 2026-12-02 07:31:00
 lang: en
 eredeti: az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv
-image: 2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv.avif
+image: 2026/the-i-consciousness-self-awareness-attention-and-the-lamp-principle.avif
 image_alt: "One golden light on a dark background, three lanterns of different coloured glass beneath it. Caption: One light – many lamps"
 lead: "When you wake up there is a moment when you simply ARE – and only afterwards do you remember who you are. This article looks at what happens in that split-second transition, what the practice of attention actually strengthens, and whether the light of your Lamp is really yours."
 kerdes: "This morning, after waking, how long were you simply \"I am\" – and what was the first thought with which you became \"somebody\" again?"

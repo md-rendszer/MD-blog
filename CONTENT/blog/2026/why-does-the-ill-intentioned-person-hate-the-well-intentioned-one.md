@@ -3,7 +3,7 @@ title: Why does the ill-intentioned person hate the well-intentioned one…(?)�
 date: 2026-11-30 07:46:00
 lang: en
 eredeti: miert-gyuloli-a-rossz-szandeku-ember-a-jo-szandekut
-image: 2026/miert-gyuloli-a-rossz-szandeku-ember-a-jo-szandekut.avif
+image: 2026/why-does-the-ill-intentioned-person-hate-the-well-intentioned-one.avif
 image_alt: "Golden lamplight on a dark background; on the left a dark, hunched figure whose shadow stretches away from the light. Caption: Light does not attack – it only reveals"
 lead: "Perhaps you have experienced it too: you did nothing wrong, yet someone singled you out, and the more harm they did you, the more they hated you. This article shows what goes on inside the other person at such times, why hatred grows along with the harm, and what you can do without becoming like them."
 kerdes: "Has there been someone in your life whom you began to avoid or hurt precisely because their presence reminded you of something in yourself you did not want to see?"

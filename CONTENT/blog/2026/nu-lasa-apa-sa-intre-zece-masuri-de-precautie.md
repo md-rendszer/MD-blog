@@ -3,7 +3,7 @@ title: Nu lăsa apa să intre! – Zece măsuri de precauție ca influențele ne
 date: 2026-11-22 03:47:00
 lang: ro
 eredeti: ne-engedd-be-a-vizet-tiz-ovintezkedes
-image: 2026/ne-engedd-be-a-vizet-tiz-ovintezkedes.avif
+image: 2026/nu-lasa-apa-sa-intre-zece-masuri-de-precautie.avif
 image_alt: "Corp de corabie vișiniu cu pânze aurii, în lumină aurie, valuri în jur – apa rămâne afară, corabia înaintează"
 lead: "O mare întreagă de apă nu scufundă o corabie cât timp nu intră în ea. Zece măsuri de precauție, în ordinea importanței, cântărite de la unu la zece – ca zgomotul lumii să rămână afară, iar tu să poți înainta."
 kerdes: "Care e spărtura din corabia ta prin care se strecoară de obicei cea mai multă apă – și ce poți face în seara asta ca s-o îngustezi puțin?"

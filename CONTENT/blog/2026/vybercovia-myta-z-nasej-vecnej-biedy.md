@@ -3,7 +3,7 @@ title: Výbercovia mýta z našej večnej „biedy“…(?)…
 date: 2026-11-30 11:33:00
 lang: sk
 eredeti: a-mindenkori-nyomorusagunk-vamszedoi
-image: 2026/a-mindenkori-nyomorusagunk-vamszedoi.avif
+image: 2026/vybercovia-myta-z-nasej-vecnej-biedy.avif
 image_alt: "Pruhovaná závora na hmlistej ceste, pri nej búdka s tmavou postavou, za ňou zlaté svitanie. Nápis: Strach nie je platidlo"
 lead: "Keď je budúcnosť neistá, množia sa tí, ktorí žijú z nášho strachu: najprv strašia, potom nám predajú liek. Tento článok ukazuje, ako funguje mýto strachu, ako spoznáš výbercu mýta a ako prejdeš závorou bez toho, aby si zaplatil."
 kerdes: "Čo bola posledná vec, ktorú si zo strachu kúpil, zdieľal alebo uveril – a kto na tom zarobil?"

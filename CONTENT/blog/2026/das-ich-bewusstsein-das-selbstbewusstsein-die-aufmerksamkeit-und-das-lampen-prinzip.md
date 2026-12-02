@@ -3,7 +3,7 @@ title: Das Ich-Bewusstsein, das Selbstbewusstsein, die Aufmerksamkeit und das La
 date: 2026-12-02 07:32:00
 lang: de
 eredeti: az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv
-image: 2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv.avif
+image: 2026/das-ich-bewusstsein-das-selbstbewusstsein-die-aufmerksamkeit-und-das-lampen-prinzip.avif
 image_alt: "Ein goldenes Licht vor dunklem Hintergrund, darunter drei Laternen mit verschiedenfarbigem Glas. Aufschrift: Ein Licht – viele Lampen"
 lead: "Beim Aufwachen gibt es einen Augenblick, in dem du einfach BIST – und erst danach fällt dir ein, wer du bist. Dieser Beitrag untersucht, was in diesem blitzschnellen Übergang geschieht, was das Üben der Aufmerksamkeit wirklich stärkt und ob das Licht deiner Lampe tatsächlich dir gehört."
 kerdes: "Wie lange warst du heute Morgen nach dem Aufwachen einfach nur „ich bin“ – und mit welchem ersten Gedanken bist du wieder „jemand“ geworden?"

@@ -3,7 +3,7 @@ title: The right, the true, the ORDER, WHAT IS and opinion…(?)…
 date: 2026-11-25 19:46:00
 lang: en
 eredeti: a-helyes-az-igaz-a-rend-a-van-es-a-velemeny
-image: 2026/a-helyes-az-igaz-a-rend-a-van-es-a-velemeny.avif
+image: 2026/the-right-the-true-the-order-what-is-and-opinion.avif
 image_alt: "A single golden circle of light on a dark background, faint scattered dots around it, a few golden lines heading to the centre. Caption: Many opinions – ONE WHAT IS"
 lead: "Whatever we say about the truth, in our mouths it becomes merely opinion. Yet there is a way beyond opinion: alignment, and what comes after it, regular and persistent practice. This article shows what the masters who went before us said about what a person can attain, and why consistency is the key."
 kerdes: "Which of your convictions would you dare to admit tonight, sitting in silence, might be only an opinion?"

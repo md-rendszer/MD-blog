@@ -3,7 +3,7 @@ title: Nevpusť dnu vodu! – Desať opatrení, aby sa negatívne vplyvy sveta n
 date: 2026-11-22 03:48:00
 lang: sk
 eredeti: ne-engedd-be-a-vizet-tiz-ovintezkedes
-image: 2026/ne-engedd-be-a-vizet-tiz-ovintezkedes.avif
+image: 2026/nevpust-dnu-vodu-desat-opatreni.avif
 image_alt: "Bordový trup lode so zlatými plachtami v zlatom svetle, okolo vlny – voda zostáva vonku, loď sa plaví ďalej"
 lead: "Celé more vody nepotopí loď, kým sa do nej nedostane. Desať opatrení podľa dôležitosti, ohodnotených od jedna do desať – aby hluk sveta zostal vonku a ty si sa mohol plaviť ďalej."
 kerdes: "Ktorá je tá škára na tvojej lodi, cez ktorú zvyčajne presakuje najviac vody – a čo môžeš urobiť dnes večer, aby bola o niečo užšia?"

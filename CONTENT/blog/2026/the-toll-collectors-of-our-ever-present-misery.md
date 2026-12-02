@@ -3,7 +3,7 @@ title: The toll collectors of our ever-present "misery"…(?)…
 date: 2026-11-30 11:31:00
 lang: en
 eredeti: a-mindenkori-nyomorusagunk-vamszedoi
-image: 2026/a-mindenkori-nyomorusagunk-vamszedoi.avif
+image: 2026/the-toll-collectors-of-our-ever-present-misery.avif
 image_alt: "A striped barrier on a misty road, a booth with a dark figure beside it, golden dawn light behind. Caption: Fear is not a currency"
 lead: "When the future is uncertain, those who live off our fear multiply: first they frighten us, then they sell us the cure. This article shows how the toll of fear works, how to recognise the toll collector, and how to pass the barrier without paying."
 kerdes: "What was the last thing you bought, shared or believed out of fear – and who did well out of it?"

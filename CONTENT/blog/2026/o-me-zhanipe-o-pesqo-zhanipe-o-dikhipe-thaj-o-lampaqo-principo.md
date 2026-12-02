@@ -3,7 +3,7 @@ title: O „me“-žanipe, o pesqo-žanipe, o dikhipe thaj o Lampaqo principo…
 date: 2026-12-02 07:40:00
 lang: rom
 eredeti: az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv
-image: 2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv.avif
+image: 2026/o-me-zhanipe-o-pesqo-zhanipe-o-dikhipe-thaj-o-lampaqo-principo.avif
 image_alt: "Jekh somnakuni dud pe kalo fundo, telal la trin felinara aver-aver rangenca. Lekhipe: Jekh dud – but lampe"
 lead: "Kana uštes, si jekh cikno vaxt kana numa SAN – thaj numa palal leste anes tuke gođi ko san. Kado lil rodel so kerel pes ande kado sigo nakhipe, so zuralol čačes o dikhipe thaj či si tiri e dud la Lampaqi."
 kerdes: "Adjes detehara, pala kodo kaj uštilan, keci vaxt sanas numa „me sim“ – thaj savo sas o angluno gindo savesa palem kerdilan „varekon“?"

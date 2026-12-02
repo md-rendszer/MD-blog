@@ -3,7 +3,7 @@ title: Ce aș face dacă aș fi putred de bogat…(?)…
 date: 2026-11-29 13:02:00
 lang: ro
 eredeti: mit-csinalnek-ha-kogazdag-lennek
-image: 2026/mit-csinalnek-ha-kogazdag-lennek.avif
+image: 2026/ce-as-face-daca-as-fi-putred-de-bogat.avif
 image_alt: "O singură inimă aurie strălucitoare pe fundal întunecat, cu monede de aur risipite în jur, tot mai palide. Inscripția: Ce aș face dacă aș fi putred de bogat…(?)… – Același lucru ca azi."
 lead: "Dacă peste noapte ai deveni putred de bogat, te-ar înconjura profitorii. Dar ce ai face altfel? Acest articol vorbește despre de ce iubirea adevărată nu se poate cumpăra cu bani, cum o recunoști pe cea prefăcută și de ce cea mai bună probă este ca bogăția să nu schimbe nimic."
 kerdes: "Dacă de mâine nu ți-ar lipsi nimic, ce ai continua să faci la fel – și ce ai înceta imediat?"

@@ -3,7 +3,7 @@ title: Conștiința eului, conștiința de sine, atenția și principiul Lămpii
 date: 2026-12-02 07:33:00
 lang: ro
 eredeti: az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv
-image: 2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv.avif
+image: 2026/constiinta-eului-constiinta-de-sine-atentia-si-principiul-lampii.avif
 image_alt: "O singură lumină aurie pe fundal întunecat, dedesubt trei felinare cu sticlă de culori diferite. Inscripția: O lumină – multe lămpi"
 lead: "La trezire există o clipă în care doar EȘTI – și abia apoi îți amintești cine ești. Acest articol cercetează ce se întâmplă în acea trecere cât o fulgerare, ce întărește de fapt exersarea atenției și dacă lumina Lămpii tale este cu adevărat a ta."
 kerdes: "Azi-dimineață, după trezire, cât timp ai fost doar „sunt” – și care a fost primul gând cu care ai devenit din nou „cineva”?"

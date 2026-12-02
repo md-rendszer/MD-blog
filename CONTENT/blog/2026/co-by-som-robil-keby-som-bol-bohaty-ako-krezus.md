@@ -3,7 +3,7 @@ title: Čo by som robil, keby som bol bohatý ako Krézus…(?)…
 date: 2026-11-29 13:03:00
 lang: sk
 eredeti: mit-csinalnek-ha-kogazdag-lennek
-image: 2026/mit-csinalnek-ha-kogazdag-lennek.avif
+image: 2026/co-by-som-robil-keby-som-bol-bohaty-ako-krezus.avif
 image_alt: "Jediné žiariace zlaté srdce na tmavom pozadí, okolo neho rozsypané zlaté mince, ktoré smerom von blednú. Nápis: Čo by som robil, keby som bol bohatý…(?)… – To isté ako dnes."
 lead: "Keby si zo dňa na deň zbohatol ako Krézus, obklopili by ťa prospechári. Ale čo by si robil inak? Tento článok hovorí o tom, prečo sa skutočná láska nedá kúpiť za peniaze, ako spoznáš hranú lásku a prečo je najlepšou skúškou, keby bohatstvo nič nezmenilo."
 kerdes: "Keby ti od zajtra nič nechýbalo, čo by si robil ďalej rovnako – a s čím by si hneď prestal?"

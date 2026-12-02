@@ -3,7 +3,7 @@ title: Words that hold, words that scatter – let's talk to each other, not abo
 date: 2026-11-22 10:31:00
 lang: en
 eredeti: megtarto-szo-szetszoro-szo-beszeljunk-egymassal-ne-egymasrol
-image: 2026/megtarto-szo-szetszoro-szo-beszeljunk-egymassal-ne-egymasrol.avif
+image: 2026/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other.avif
 image_alt: "Figures holding hands in a circle around a softly glowing globe; at the edge a few figures break away and scatter. Caption: Let's talk to each other, not about each other."
 lead: "An \"innocent\" joke, a dismissive wave, a \"you know what they're like\" – scattering speech always starts small. In history it has never turned out well, and it cannot. This article shows how words scatter, and how we can speak in a way that holds us – humanity – together."
 kerdes: "Which group do you most easily say a sweeping sentence about – and whom among them do you know personally, for whom that sentence is not true?"

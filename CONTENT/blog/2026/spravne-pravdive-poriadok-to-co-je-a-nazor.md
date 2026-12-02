@@ -3,7 +3,7 @@ title: Správne, pravdivé, PORIADOK, TO, ČO JE, a názor…(?)…
 date: 2026-11-25 19:48:00
 lang: sk
 eredeti: a-helyes-az-igaz-a-rend-a-van-es-a-velemeny
-image: 2026/a-helyes-az-igaz-a-rend-a-van-es-a-velemeny.avif
+image: 2026/spravne-pravdive-poriadok-to-co-je-a-nazor.avif
 image_alt: "Jediný zlatý kruh svetla na tmavom pozadí, okolo rozptýlené bledé body, niekoľko zlatých čiar smeruje do stredu. Nápis: Veľa názorov – JEDNO, ČO JE"
 lead: "Čokoľvek povieme o pravde, v našich ústach sa z toho stane iba názor. Predsa však existuje cesta za názorom: zosúladenie a to, čo príde po ňom, pravidelné a vytrvalé cvičenie. Tento článok ukazuje, čo povedali majstri, ktorí išli pred nami, o tom, čo môže človek dosiahnuť, a prečo je kľúčom dôslednosť."
 kerdes: "Ktoré zo svojich presvedčení by si sa dnes večer, keď budeš sedieť v tichu, odvážil priznať, že je možno iba názor?"

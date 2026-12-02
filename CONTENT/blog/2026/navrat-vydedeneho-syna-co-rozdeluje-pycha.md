@@ -3,7 +3,7 @@ title: Návrat vydedeného syna – čo rozdeľuje pýcha
 date: 2026-11-22 09:33:00
 lang: sk
 eredeti: a-kitagadott-fiu-hazaterese-amit-a-buszkeseg-szetvalaszt
-image: 2026/a-kitagadott-fiu-hazaterese-amit-a-buszkeseg-szetvalaszt.avif
+image: 2026/navrat-vydedeneho-syna-co-rozdeluje-pycha.avif
 image_alt: "Ošúchaný klobúk na starom kufri, za ním rady agáve a biely kostolík medzi kopcami. Nápis: Nezachránil majetok. Zachránil rodinu."
 lead: "Otec vyženie syna, pretože mu odporoval. O dvanásť rokov sa syn vráti – nie ako dedič, ale ako nádenník pod cudzím menom. Tento článok cez dojímavý príbeh ukazuje, čo môžeš urobiť, ak pýcha – tvoja alebo toho druhého – už roky drží v tvojej rodine zatvorené dvere."
 kerdes: "Kto je ten, s kým ťa pýcha – tvoja alebo jeho – zaviedla priďaleko, a aký by bol prvý, celkom malý krok k nemu?"

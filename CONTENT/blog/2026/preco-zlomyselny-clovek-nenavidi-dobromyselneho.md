@@ -3,7 +3,7 @@ title: Prečo zlomyseľný človek nenávidí dobromyseľného…(?)…
 date: 2026-11-30 07:48:00
 lang: sk
 eredeti: miert-gyuloli-a-rossz-szandeku-ember-a-jo-szandekut
-image: 2026/miert-gyuloli-a-rossz-szandeku-ember-a-jo-szandekut.avif
+image: 2026/preco-zlomyselny-clovek-nenavidi-dobromyselneho.avif
 image_alt: "Zlaté svetlo lampy na tmavom pozadí; vľavo tmavá zhrbená postava, ktorej tieň sa ťahá preč od svetla. Nápis: Svetlo neútočí – iba ukazuje"
 lead: "Možno si to zažil aj ty: neurobil si nič zlé, a predsa si si niekto vybral práve teba, a čím viac ti ublížil, tým viac ťa nenávidel. Tento článok ukazuje, čo sa v takej chvíli deje vo vnútri druhého človeka, prečo nenávisť rastie spolu so škodou a čo môžeš urobiť bez toho, aby si sa stal takým istým."
 kerdes: "Bol v tvojom živote niekto, komu si sa začal vyhýbať alebo ubližovať práve preto, že ti jeho prítomnosť pripomínala niečo, čo si v sebe nechcel vidieť?"

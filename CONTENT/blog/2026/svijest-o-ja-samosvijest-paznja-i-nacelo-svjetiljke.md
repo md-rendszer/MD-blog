@@ -3,7 +3,7 @@ title: Svijest o „ja”, samosvijest, pažnja i načelo Svjetiljke…(?)…
 date: 2026-12-02 07:38:00
 lang: hr
 eredeti: az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv
-image: 2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv.avif
+image: 2026/svijest-o-ja-samosvijest-paznja-i-nacelo-svjetiljke.avif
 image_alt: "Jedno zlatno svjetlo na tamnoj pozadini, ispod njega tri fenjera sa staklom različitih boja. Natpis: Jedno svjetlo – mnogo svjetiljki"
 lead: "Pri buđenju postoji trenutak kada samo JESI – i tek tada se sjetiš tko si. Ovaj tekst istražuje što se događa u tom prijelazu dugom tek jedan bljesak, što vježbanje pažnje zapravo jača i je li svjetlo tvoje Svjetiljke doista tvoje."
 kerdes: "Koliko si dugo jutros, nakon buđenja, bio samo „jesam” – i koja je bila prva misao s kojom si ponovno postao „netko”?"

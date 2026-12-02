@@ -3,7 +3,7 @@ title: Paying the debt – Forgive us our trespasses
 date: 2026-11-22 09:01:00
 lang: en
 eredeti: az-adossag-megfizetese-bocsasd-meg-vetkeinket
-image: 2026/az-adossag-megfizetese-bocsasd-meg-vetkeinket.avif
+image: 2026/paying-the-debt-forgive-us-our-trespasses.avif
 image_alt: "Two IOUs: a large one for 10,000 talents stamped FORGIVEN; beside it a small one still waiting for you. Caption: Not seven times, but seventy times seven."
 lead: "A man has a lifelong debt cancelled – and that very day he seizes by the throat someone who owes him a little. Jesus' parable about forgiveness can now also be watched as a short cartoon made for children. This article shows what it says to you today if someone owes you: money, an apology, or a kind word left unsaid."
 kerdes: "Whose debt are you still carrying inside you – and what have you received for free that you could pass on?"

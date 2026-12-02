@@ -3,7 +3,7 @@ title: The disowned son's homecoming – what pride divides
 date: 2026-11-22 09:31:00
 lang: en
 eredeti: a-kitagadott-fiu-hazaterese-amit-a-buszkeseg-szetvalaszt
-image: 2026/a-kitagadott-fiu-hazaterese-amit-a-buszkeseg-szetvalaszt.avif
+image: 2026/the-disowned-sons-homecoming-what-pride-divides.avif
 image_alt: "A worn hat on an old suitcase, rows of agave and a small white church among hills behind. Caption: He did not save the estate. He saved the family."
 lead: "A father drives his son away because the son contradicted him. Twelve years later the son returns – not as heir, but as a day labourer under a false name. Through a moving story, this article shows what you can do if pride – yours or the other person's – has kept a door in your family closed for years."
 kerdes: "Who is the person with whom pride – yours or theirs – has taken you too far apart, and what would be the first, very small step towards them?"

@@ -3,7 +3,7 @@ title: Čo sa o tebe môže ukázať – podstata Programu MD a Certifikátu MD
 date: 2026-11-28 06:03:00
 lang: sk
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
-image: 2026/ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege.avif
+image: 2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md.avif
 image_alt: "Na krémovom podklade v dvojitom zlatom ráme bordový nápis: Čo sa o tebe môže ukázať. Pod ním: 15 mesiacov, dve nohy, jeden certifikát."
 lead: "Čo ti dá 15 mesiacov cvičenia v MD Megvalósító Rendszer – Programe znovuzrodenia a obnovy a čo potvrdzuje Certifikát MD? Z tohto článku sa dozvieš, čo sa o tebe môže ukázať na konci cesty, ako uvidíš svoj pokrok aj v číslach a prečo je učenie bezplatné, nech trvá, ako dlho chce."
 kerdes: "Keby si sa o 15 mesiacov pozrel späť na dnešný deň, aká je tá jedna schopnosť, o ktorej by si najviac chcel, aby sa ukázalo, že v tebe bola vždy?"

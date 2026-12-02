@@ -3,7 +3,7 @@ title: Don't let the water in! – Ten precautions to keep the world's negative 
 date: 2026-11-22 03:46:00
 lang: en
 eredeti: ne-engedd-be-a-vizet-tiz-ovintezkedes
-image: 2026/ne-engedd-be-a-vizet-tiz-ovintezkedes.avif
+image: 2026/dont-let-the-water-in-ten-precautions.avif
 image_alt: "A burgundy hull with golden sails in golden light, waves around it – the water stays outside, the ship sails on"
 lead: "A whole sea of water cannot sink a ship unless it gets inside. Ten precautions, in order of importance, weighted from one to ten – so that the world's noise stays outside and you can keep sailing."
 kerdes: "Which is the gap in your ship through which the most water usually seeps in – and what can you do tonight to make it a little narrower?"

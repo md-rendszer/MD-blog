@@ -3,7 +3,7 @@ title: Ce poate ieși la iveală despre tine – esența Programului MD și a Ce
 date: 2026-11-28 06:02:00
 lang: ro
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
-image: 2026/ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege.avif
+image: 2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md.avif
 image_alt: "Pe fond alb-crem, în ramă aurie dublă, inscripție vișinie: Ce poate ieși la iveală despre tine. Dedesubt: 15 luni, două picioare, un certificat."
 lead: "Ce îți dau 15 luni de exercițiu în MD Megvalósító Rendszer – Programul de Renaștere și Restaurare și ce atestă Certificatul MD? Din acest articol afli ce poate ieși la iveală despre tine până la capătul drumului, cum îți vezi progresul și în cifre și de ce învățarea e gratuită oricât de mult timp."
 kerdes: "Dacă peste 15 luni ai privi înapoi la ziua de azi, care e acea capacitate despre care ai vrea cel mai mult să afli că a fost dintotdeauna în tine?"

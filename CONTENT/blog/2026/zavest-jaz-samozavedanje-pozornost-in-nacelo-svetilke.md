@@ -3,7 +3,7 @@ title: Zavest „jaz“, samozavedanje, pozornost in načelo Svetilke…(?)…
 date: 2026-12-02 07:39:00
 lang: sl
 eredeti: az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv
-image: 2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv.avif
+image: 2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke.avif
 image_alt: "Ena zlata luč na temnem ozadju, pod njo tri laterne s steklom različnih barv. Napis: Ena luč – veliko svetilk"
 lead: "Ob prebujanju je trenutek, ko samo SI – in šele nato se spomniš, kdo si. Ta zapis raziskuje, kaj se zgodi v tem prehodu, dolgem kot blisk, kaj vadba pozornosti v resnici krepi in ali je luč tvoje Svetilke res tvoja."
 kerdes: "Kako dolgo si bil danes zjutraj po prebujenju samo „sem“ – in katera je bila prva misel, s katero si spet postal „nekdo“?"

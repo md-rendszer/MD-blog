@@ -3,7 +3,7 @@ title: Cuvântul care ține, cuvântul care împrăștie – să vorbim unii cu 
 date: 2026-11-22 10:32:00
 lang: ro
 eredeti: megtarto-szo-szetszoro-szo-beszeljunk-egymassal-ne-egymasrol
-image: 2026/megtarto-szo-szetszoro-szo-beszeljunk-egymassal-ne-egymasrol.avif
+image: 2026/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii.avif
 image_alt: "Siluete ținându-se de mână în cerc, în jurul unui glob care strălucește slab; la margine câteva siluete se rup și se risipesc. Inscripția: Să vorbim unii cu alții, nu unii despre alții."
 lead: "O glumă „nevinovată”, un gest de lehamite, un „știi tu cum sunt ăia” – vorbirea care împrăștie începe mereu de la mic. În istorie nu s-a sfârșit niciodată cu bine și nici nu se poate. Acest articol arată cum împrăștie cuvântul și cum putem vorbi astfel încât să ne țină laolaltă pe noi, omenirea."
 kerdes: "Despre care grup spui cel mai ușor o frază generalizatoare – și pe cine cunoști personal dintre ei, pentru care fraza aceea nu e adevărată?"

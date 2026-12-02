@@ -3,7 +3,7 @@ title: Ceea ce e corect, adevărul, ORDINEA, CEEA CE ESTE și opinia…(?)…
 date: 2026-11-25 19:47:00
 lang: ro
 eredeti: a-helyes-az-igaz-a-rend-a-van-es-a-velemeny
-image: 2026/a-helyes-az-igaz-a-rend-a-van-es-a-velemeny.avif
+image: 2026/ceea-ce-e-corect-adevarul-ordinea-ceea-ce-este-si-opinia.avif
 image_alt: "Un singur cerc de lumină aurie pe fundal întunecat, în jur puncte palide risipite, câteva linii aurii spre centru. Inscripția: Multe opinii – UN SINGUR CE ESTE"
 lead: "Orice am spune despre adevăr, în gura noastră devine doar opinie. Și totuși există un drum dincolo de opinie: alinierea și, ce vine după ea, exercițiul regulat și perseverent. Acest articol arată ce au spus maeștrii dinaintea noastră despre ce poate atinge omul și de ce consecvența e cheia."
 kerdes: "Care dintre convingerile tale ai îndrăzni să recunoști în seara asta, stând în liniște, că poate e doar o opinie?"

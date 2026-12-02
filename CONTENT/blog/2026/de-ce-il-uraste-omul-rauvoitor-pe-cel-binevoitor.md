@@ -3,7 +3,7 @@ title: De ce îl urăște omul răuvoitor pe cel binevoitor…(?)…
 date: 2026-11-30 07:47:00
 lang: ro
 eredeti: miert-gyuloli-a-rossz-szandeku-ember-a-jo-szandekut
-image: 2026/miert-gyuloli-a-rossz-szandeku-ember-a-jo-szandekut.avif
+image: 2026/de-ce-il-uraste-omul-rauvoitor-pe-cel-binevoitor.avif
 image_alt: "Lumină aurie de lampă pe fundal întunecat; în stânga o siluetă gârbovită, cu umbra întinsă departe de lumină. Inscripția: Lumina nu atacă – doar arată"
 lead: "Poate ai trăit și tu asta: n-ai făcut nimic rău, și totuși cineva te-a ales tocmai pe tine, iar cu cât ți-a făcut mai mult rău, cu atât te-a urât mai tare. Acest articol arată ce se petrece în celălalt om în asemenea clipe, de ce crește ura odată cu răul făcut și ce poți face fără să devii tu însuți la fel."
 kerdes: "A existat în viața ta cineva pe care ai început să-l eviți sau să-l rănești tocmai pentru că prezența lui îți amintea de ceva ce nu voiai să vezi în tine?"

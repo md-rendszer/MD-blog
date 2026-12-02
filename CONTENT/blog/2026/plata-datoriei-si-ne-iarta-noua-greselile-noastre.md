@@ -3,7 +3,7 @@ title: Plata datoriei – Și ne iartă nouă greșelile noastre
 date: 2026-11-22 09:02:00
 lang: ro
 eredeti: az-adossag-megfizetese-bocsasd-meg-vetkeinket
-image: 2026/az-adossag-megfizetese-bocsasd-meg-vetkeinket.avif
+image: 2026/plata-datoriei-si-ne-iarta-noua-greselile-noastre.avif
 image_alt: "Două înscrisuri de datorie: unul mare, de 10.000 de talanți, cu ștampila IERTAT; alături unul mic, care încă te așteaptă. Inscripția: Nu de șapte ori, ci de șaptezeci de ori câte șapte."
 lead: "Unui om i se iartă o datorie pe viață – și el, chiar în aceeași zi, îl apucă de gât pe cel care îi datorează puțin. Pilda lui Isus despre iertare poate fi văzută acum și într-un scurt desen animat făcut pentru copii. Acest articol arată ce îți spune ție astăzi, dacă cineva îți datorează: bani, o cerere de iertare sau o vorbă bună rămasă nespusă."
 kerdes: "Datoria cui o porți încă în tine – și ce ai primit tu în dar, pe care ai putea să-l dai mai departe?"

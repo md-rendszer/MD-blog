@@ -3,7 +3,7 @@ title: Întoarcerea fiului dezmoștenit – ce desparte mândria
 date: 2026-11-22 09:32:00
 lang: ro
 eredeti: a-kitagadott-fiu-hazaterese-amit-a-buszkeseg-szetvalaszt
-image: 2026/a-kitagadott-fiu-hazaterese-amit-a-buszkeseg-szetvalaszt.avif
+image: 2026/intoarcerea-fiului-dezmostenit-ce-desparte-mandria.avif
 image_alt: "O pălărie roasă pe o valiză veche, în spate șiruri de agave și o bisericuță albă printre dealuri. Inscripția: N-a salvat moșia. A salvat familia."
 lead: "Un tată își alungă fiul pentru că acesta l-a contrazis. Peste doisprezece ani fiul se întoarce – nu ca moștenitor, ci ca zilier, sub nume fals. Printr-o poveste emoționantă, acest articol arată ce poți face dacă mândria – a ta sau a celuilalt – ține de ani de zile închisă o ușă în familia ta."
 kerdes: "Cine e omul de care mândria – a ta sau a lui – te-a dus prea departe, și care ar fi primul pas, foarte mic, spre el?"

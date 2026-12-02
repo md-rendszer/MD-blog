@@ -3,7 +3,7 @@ title: Slovo, ktoré drží, slovo, ktoré rozptyľuje – hovorme spolu, nie o 
 date: 2026-11-22 10:33:00
 lang: sk
 eredeti: megtarto-szo-szetszoro-szo-beszeljunk-egymassal-ne-egymasrol
-image: 2026/megtarto-szo-szetszoro-szo-beszeljunk-egymassal-ne-egymasrol.avif
+image: 2026/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe.avif
 image_alt: "Postavy držiace sa za ruky v kruhu okolo slabo žiariacej zemegule; na okraji sa niekoľko postáv odtrhne a rozptýli. Nápis: Hovorme spolu, nie o sebe navzájom."
 lead: "„Nevinný“ vtip, mávnutie rukou, „veď vieš, akí sú“ – reč, ktorá rozptyľuje, sa vždy začína v malom. V dejinách sa nikdy neskončila dobre a ani nemôže. Tento článok ukazuje, ako slovo rozptyľuje a ako môžeme hovoriť tak, aby nás, ľudstvo, držalo pokope."
 kerdes: "O ktorej skupine najľahšie povieš zovšeobecňujúcu vetu – a koho z nich poznáš osobne, na koho tá veta neplatí?"

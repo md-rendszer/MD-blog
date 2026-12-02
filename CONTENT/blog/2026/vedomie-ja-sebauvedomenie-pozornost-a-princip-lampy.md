@@ -3,7 +3,7 @@ title: Vedomie „ja“, sebauvedomenie, pozornosť a princíp Lampy…(?)…
 date: 2026-12-02 07:34:00
 lang: sk
 eredeti: az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv
-image: 2026/az-en-tudat-az-on-tudat-a-figyelem-es-a-lampa-elv.avif
+image: 2026/vedomie-ja-sebauvedomenie-pozornost-a-princip-lampy.avif
 image_alt: "Jedno zlaté svetlo na tmavom pozadí, pod ním tri lampáše s rôznofarebným sklom. Nápis: Jedno svetlo – veľa lámp"
 lead: "Pri prebúdzaní je chvíľa, keď si iba JESTVUJEŠ – a až potom si spomenieš, kto si. Tento článok skúma, čo sa deje v tom bleskovom prechode, čo cvičenie pozornosti naozaj posilňuje a či svetlo tvojej Lampy je skutočne tvoje."
 kerdes: "Ako dlho si dnes ráno po prebudení bol iba „som“ – a aká bola prvá myšlienka, s ktorou si sa znova stal „niekým“?"
