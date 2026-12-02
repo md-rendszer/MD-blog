@@ -5073,5 +5073,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/ty-si-ten-dolezity-400x225.avif 400w, /images/2026/ty-si-ten-dolezity-768x432.avif 768w, /images/2026/ty-si-ten-dolezity.avif 1024w"
+  },
+  "/images/2026/is-it-a-great-sin-to-want-to-be-happy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/is-it-a-great-sin-to-want-to-be-happy-400x225.avif 400w, /images/2026/is-it-a-great-sin-to-want-to-be-happy-768x432.avif 768w, /images/2026/is-it-a-great-sin-to-want-to-be-happy.avif 1024w"
+  },
+  "/images/2026/is-it-a-great-sin-to-want-to-be-happy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/is-it-a-great-sin-to-want-to-be-happy-400x225.avif 400w, /images/2026/is-it-a-great-sin-to-want-to-be-happy-768x432.avif 768w, /images/2026/is-it-a-great-sin-to-want-to-be-happy.avif 1024w"
+  },
+  "/images/2026/is-it-a-great-sin-to-want-to-be-happy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/is-it-a-great-sin-to-want-to-be-happy-400x225.avif 400w, /images/2026/is-it-a-great-sin-to-want-to-be-happy-768x432.avif 768w, /images/2026/is-it-a-great-sin-to-want-to-be-happy.avif 1024w"
+  },
+  "/images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit-400x225.avif 400w, /images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit-768x432.avif 768w, /images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit.avif 1024w"
+  },
+  "/images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit-400x225.avif 400w, /images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit-768x432.avif 768w, /images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit.avif 1024w"
+  },
+  "/images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit-400x225.avif 400w, /images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit-768x432.avif 768w, /images/2026/e-un-mare-pacat-sa-vreau-sa-fiu-fericit.avif 1024w"
+  },
+  "/images/2026/je-velky-hriech-chciet-byt-stastny-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/je-velky-hriech-chciet-byt-stastny-400x225.avif 400w, /images/2026/je-velky-hriech-chciet-byt-stastny-768x432.avif 768w, /images/2026/je-velky-hriech-chciet-byt-stastny.avif 1024w"
+  },
+  "/images/2026/je-velky-hriech-chciet-byt-stastny-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/je-velky-hriech-chciet-byt-stastny-400x225.avif 400w, /images/2026/je-velky-hriech-chciet-byt-stastny-768x432.avif 768w, /images/2026/je-velky-hriech-chciet-byt-stastny.avif 1024w"
+  },
+  "/images/2026/je-velky-hriech-chciet-byt-stastny.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/je-velky-hriech-chciet-byt-stastny-400x225.avif 400w, /images/2026/je-velky-hriech-chciet-byt-stastny-768x432.avif 768w, /images/2026/je-velky-hriech-chciet-byt-stastny.avif 1024w"
   }
 }
