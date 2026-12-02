@@ -5028,5 +5028,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-400x225.avif 400w, /images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke-768x432.avif 768w, /images/2026/zavest-jaz-samozavedanje-pozornost-in-nacelo-svetilke.avif 1024w"
+  },
+  "/images/2026/you-are-what-matters-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/you-are-what-matters-400x225.avif 400w, /images/2026/you-are-what-matters-768x432.avif 768w, /images/2026/you-are-what-matters.avif 1024w"
+  },
+  "/images/2026/you-are-what-matters-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/you-are-what-matters-400x225.avif 400w, /images/2026/you-are-what-matters-768x432.avif 768w, /images/2026/you-are-what-matters.avif 1024w"
+  },
+  "/images/2026/you-are-what-matters.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/you-are-what-matters-400x225.avif 400w, /images/2026/you-are-what-matters-768x432.avif 768w, /images/2026/you-are-what-matters.avif 1024w"
+  },
+  "/images/2026/tu-esti-cel-important-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/tu-esti-cel-important-400x225.avif 400w, /images/2026/tu-esti-cel-important-768x432.avif 768w, /images/2026/tu-esti-cel-important.avif 1024w"
+  },
+  "/images/2026/tu-esti-cel-important-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/tu-esti-cel-important-400x225.avif 400w, /images/2026/tu-esti-cel-important-768x432.avif 768w, /images/2026/tu-esti-cel-important.avif 1024w"
+  },
+  "/images/2026/tu-esti-cel-important.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/tu-esti-cel-important-400x225.avif 400w, /images/2026/tu-esti-cel-important-768x432.avif 768w, /images/2026/tu-esti-cel-important.avif 1024w"
+  },
+  "/images/2026/ty-si-ten-dolezity-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ty-si-ten-dolezity-400x225.avif 400w, /images/2026/ty-si-ten-dolezity-768x432.avif 768w, /images/2026/ty-si-ten-dolezity.avif 1024w"
+  },
+  "/images/2026/ty-si-ten-dolezity-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ty-si-ten-dolezity-400x225.avif 400w, /images/2026/ty-si-ten-dolezity-768x432.avif 768w, /images/2026/ty-si-ten-dolezity.avif 1024w"
+  },
+  "/images/2026/ty-si-ten-dolezity.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ty-si-ten-dolezity-400x225.avif 400w, /images/2026/ty-si-ten-dolezity-768x432.avif 768w, /images/2026/ty-si-ten-dolezity.avif 1024w"
   }
 }
