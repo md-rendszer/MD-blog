@@ -5388,5 +5388,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/preco-sa-bojime-vlastnej-sily-400x225.avif 400w, /images/2026/preco-sa-bojime-vlastnej-sily-768x432.avif 768w, /images/2026/preco-sa-bojime-vlastnej-sily.avif 1024w"
+  },
+  "/images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own-400x225.avif 400w, /images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own-768x432.avif 768w, /images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own.avif 1024w"
+  },
+  "/images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own-400x225.avif 400w, /images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own-768x432.avif 768w, /images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own.avif 1024w"
+  },
+  "/images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own-400x225.avif 400w, /images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own-768x432.avif 768w, /images/2026/why-do-we-always-push-other-peoples-carts-and-never-move-our-own.avif 1024w"
+  },
+  "/images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam-400x225.avif 400w, /images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam-768x432.avif 768w, /images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam.avif 1024w"
+  },
+  "/images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam-400x225.avif 400w, /images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam-768x432.avif 768w, /images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam.avif 1024w"
+  },
+  "/images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam-400x225.avif 400w, /images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam-768x432.avif 768w, /images/2026/de-ce-impingem-mereu-carul-altuia-iar-pe-al-nostru-nici-nu-l-miscam.avif 1024w"
+  },
+  "/images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme-400x225.avif 400w, /images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme-768x432.avif 768w, /images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme.avif 1024w"
+  },
+  "/images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme-400x225.avif 400w, /images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme-768x432.avif 768w, /images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme.avif 1024w"
+  },
+  "/images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme-400x225.avif 400w, /images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme-768x432.avif 768w, /images/2026/preco-vzdy-tlacime-cudzi-voz-a-ten-svoj-ani-nepohneme.avif 1024w"
   }
 }
