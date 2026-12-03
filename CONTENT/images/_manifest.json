@@ -5298,5 +5298,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/kde-je-dusa-na-svojom-mieste-400x225.avif 400w, /images/2026/kde-je-dusa-na-svojom-mieste-768x432.avif 768w, /images/2026/kde-je-dusa-na-svojom-mieste.avif 1024w"
+  },
+  "/images/2026/what-is-our-own-business-and-what-is-not-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-is-our-own-business-and-what-is-not-400x225.avif 400w, /images/2026/what-is-our-own-business-and-what-is-not-768x432.avif 768w, /images/2026/what-is-our-own-business-and-what-is-not.avif 1024w"
+  },
+  "/images/2026/what-is-our-own-business-and-what-is-not-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-is-our-own-business-and-what-is-not-400x225.avif 400w, /images/2026/what-is-our-own-business-and-what-is-not-768x432.avif 768w, /images/2026/what-is-our-own-business-and-what-is-not.avif 1024w"
+  },
+  "/images/2026/what-is-our-own-business-and-what-is-not.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-is-our-own-business-and-what-is-not-400x225.avif 400w, /images/2026/what-is-our-own-business-and-what-is-not-768x432.avif 768w, /images/2026/what-is-our-own-business-and-what-is-not.avif 1024w"
+  },
+  "/images/2026/ce-este-treaba-noastra-si-ce-nu-este-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ce-este-treaba-noastra-si-ce-nu-este-400x225.avif 400w, /images/2026/ce-este-treaba-noastra-si-ce-nu-este-768x432.avif 768w, /images/2026/ce-este-treaba-noastra-si-ce-nu-este.avif 1024w"
+  },
+  "/images/2026/ce-este-treaba-noastra-si-ce-nu-este-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ce-este-treaba-noastra-si-ce-nu-este-400x225.avif 400w, /images/2026/ce-este-treaba-noastra-si-ce-nu-este-768x432.avif 768w, /images/2026/ce-este-treaba-noastra-si-ce-nu-este.avif 1024w"
+  },
+  "/images/2026/ce-este-treaba-noastra-si-ce-nu-este.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ce-este-treaba-noastra-si-ce-nu-este-400x225.avif 400w, /images/2026/ce-este-treaba-noastra-si-ce-nu-este-768x432.avif 768w, /images/2026/ce-este-treaba-noastra-si-ce-nu-este.avif 1024w"
+  },
+  "/images/2026/co-je-nasa-vlastna-vec-a-co-nie-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-je-nasa-vlastna-vec-a-co-nie-400x225.avif 400w, /images/2026/co-je-nasa-vlastna-vec-a-co-nie-768x432.avif 768w, /images/2026/co-je-nasa-vlastna-vec-a-co-nie.avif 1024w"
+  },
+  "/images/2026/co-je-nasa-vlastna-vec-a-co-nie-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-je-nasa-vlastna-vec-a-co-nie-400x225.avif 400w, /images/2026/co-je-nasa-vlastna-vec-a-co-nie-768x432.avif 768w, /images/2026/co-je-nasa-vlastna-vec-a-co-nie.avif 1024w"
+  },
+  "/images/2026/co-je-nasa-vlastna-vec-a-co-nie.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-je-nasa-vlastna-vec-a-co-nie-400x225.avif 400w, /images/2026/co-je-nasa-vlastna-vec-a-co-nie-768x432.avif 768w, /images/2026/co-je-nasa-vlastna-vec-a-co-nie.avif 1024w"
   }
 }
