@@ -5253,5 +5253,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/co-stratis-ak-sa-vydas-na-cestu-nic-z-toho-co-si-400x225.avif 400w, /images/2026/co-stratis-ak-sa-vydas-na-cestu-nic-z-toho-co-si-768x432.avif 768w, /images/2026/co-stratis-ak-sa-vydas-na-cestu-nic-z-toho-co-si.avif 1024w"
+  },
+  "/images/2026/where-the-soul-is-in-its-place-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/where-the-soul-is-in-its-place-400x225.avif 400w, /images/2026/where-the-soul-is-in-its-place-768x432.avif 768w, /images/2026/where-the-soul-is-in-its-place.avif 1024w"
+  },
+  "/images/2026/where-the-soul-is-in-its-place-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/where-the-soul-is-in-its-place-400x225.avif 400w, /images/2026/where-the-soul-is-in-its-place-768x432.avif 768w, /images/2026/where-the-soul-is-in-its-place.avif 1024w"
+  },
+  "/images/2026/where-the-soul-is-in-its-place.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/where-the-soul-is-in-its-place-400x225.avif 400w, /images/2026/where-the-soul-is-in-its-place-768x432.avif 768w, /images/2026/where-the-soul-is-in-its-place.avif 1024w"
+  },
+  "/images/2026/unde-sufletul-e-la-locul-lui-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/unde-sufletul-e-la-locul-lui-400x225.avif 400w, /images/2026/unde-sufletul-e-la-locul-lui-768x432.avif 768w, /images/2026/unde-sufletul-e-la-locul-lui.avif 1024w"
+  },
+  "/images/2026/unde-sufletul-e-la-locul-lui-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/unde-sufletul-e-la-locul-lui-400x225.avif 400w, /images/2026/unde-sufletul-e-la-locul-lui-768x432.avif 768w, /images/2026/unde-sufletul-e-la-locul-lui.avif 1024w"
+  },
+  "/images/2026/unde-sufletul-e-la-locul-lui.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/unde-sufletul-e-la-locul-lui-400x225.avif 400w, /images/2026/unde-sufletul-e-la-locul-lui-768x432.avif 768w, /images/2026/unde-sufletul-e-la-locul-lui.avif 1024w"
+  },
+  "/images/2026/kde-je-dusa-na-svojom-mieste-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/kde-je-dusa-na-svojom-mieste-400x225.avif 400w, /images/2026/kde-je-dusa-na-svojom-mieste-768x432.avif 768w, /images/2026/kde-je-dusa-na-svojom-mieste.avif 1024w"
+  },
+  "/images/2026/kde-je-dusa-na-svojom-mieste-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/kde-je-dusa-na-svojom-mieste-400x225.avif 400w, /images/2026/kde-je-dusa-na-svojom-mieste-768x432.avif 768w, /images/2026/kde-je-dusa-na-svojom-mieste.avif 1024w"
+  },
+  "/images/2026/kde-je-dusa-na-svojom-mieste.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/kde-je-dusa-na-svojom-mieste-400x225.avif 400w, /images/2026/kde-je-dusa-na-svojom-mieste-768x432.avif 768w, /images/2026/kde-je-dusa-na-svojom-mieste.avif 1024w"
   }
 }
