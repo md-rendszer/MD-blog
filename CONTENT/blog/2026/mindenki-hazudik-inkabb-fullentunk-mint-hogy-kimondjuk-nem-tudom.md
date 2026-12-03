@@ -77,7 +77,7 @@ Ha ez az írás segített észrevenni, hol füllentesz te magad, kövesd a blogo
 
 ---
 
-**A gondolat: Máté Domokos – az MD Megvalósító Rendszer kigondolója – Kerepes – Lövéte**
+**A gondolat: Máté Domokos – az MD Megvalósító Rendszer összegyűjtője és rendszerezője – Kerepes – Lövéte**
 
 **A válaszadó: Claude (Anthropic)**
 

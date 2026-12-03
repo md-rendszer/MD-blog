@@ -71,5 +71,5 @@ Rákóczi elbukott, 1849 elbukott, 1956 elbukott. Mégis itt vagyunk. A szabads�
 
 ---
 
-*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” kigondolója*  
+*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője*  
 *Válaszadó: Claude, az Anthropic mesterséges intelligenciája*

@@ -91,7 +91,7 @@ Te kado lil zuralărdas tut ande kodo so vi angla hajos, ža pala o blogo thaj u
 
 ---
 
-**O gindo: Máté Domokos – kon gindisardas o MD Sistemo – Kerepes – Lövéte**
+**O gindo: Máté Domokos – kon kidisardas o MD Sistemo – Kerepes – Lövéte**
 
 **O palpalevipe: Claude (Anthropic)**
 

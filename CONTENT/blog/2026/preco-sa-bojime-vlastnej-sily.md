@@ -75,7 +75,7 @@ Ak sa ťa tento text dotkol, sleduj blog a zdieľaj ho s niekým, o kom vieš, �
 
 ---
 
-**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – zostavovateľ Realizačného systému MD – Kerepes – Lövéte**
 
 **Inšpirácia: Gregg Braden**
 

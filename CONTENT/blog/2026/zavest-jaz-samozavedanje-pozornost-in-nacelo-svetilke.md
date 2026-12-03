@@ -99,7 +99,7 @@ Ob prebujenju je trenutek, ko samo SI, in šele nato postaneš nekdo – Domi te
 
 ---
 
-**Misel: Máté Domokos – snovalec Sistema uresničevanja MD – Kerepes – Lövéte**
+**Misel: Máté Domokos – zbiratelj in urednik Sistema uresničevanja MD – Kerepes – Lövéte**
 
 **Odgovarja: Claude (Anthropic)**
 

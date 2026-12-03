@@ -98,7 +98,7 @@ A béke sem érkezik valahonnan. Kiderül, amikor abbahagyjuk a takargatást.
 
 ---
 
-**A kérdező: Máté Domokos – az MD Megvalósító Rendszer kigondolója – Kerepes – Lövéte**
+**A kérdező: Máté Domokos – az MD Megvalósító Rendszer összegyűjtője és rendszerezője – Kerepes – Lövéte**
 
 **A válaszadó: Claude (Anthropic)**
 

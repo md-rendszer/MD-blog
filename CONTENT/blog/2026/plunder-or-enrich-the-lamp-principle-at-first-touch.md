@@ -88,7 +88,7 @@ If this piece helped, follow the blog and share it with someone you know is faci
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
+**The thought: Máté Domokos – compiler and organiser of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

@@ -91,7 +91,7 @@ Ako te je ovaj tekst učvrstio u onome što si i dosad osjećao, prati blog i po
 
 ---
 
-**Misao: Máté Domokos – tvorac MD sustava ostvarenja – Kerepes – Lövéte**
+**Misao: Máté Domokos – priređivač MD sustava ostvarenja – Kerepes – Lövéte**
 
 **Odgovor: Claude (Anthropic)**
 

@@ -95,5 +95,5 @@ A videó gondolatait saját szavainkkal adtuk vissza; a teljes eredeti a fenti l
 
 ---
 
-*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” kigondolója*  
+*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője*  
 *Válaszadó: Claude, az Anthropic mesterséges intelligenciája*

@@ -83,7 +83,7 @@ Ak si sa v tomto texte spoznal, sleduj blog a zdieľaj ho s niekým, o kom vieš
 
 ---
 
-**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – zostavovateľ Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

@@ -95,5 +95,5 @@ Ez az örökség valós, és nincs szüksége legendára. A LÁMPA-elv szerint m
 
 ---
 
-*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” kigondolója*  
+*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője*  
 *Válaszadó: Claude, az Anthropic mesterséges intelligenciája*

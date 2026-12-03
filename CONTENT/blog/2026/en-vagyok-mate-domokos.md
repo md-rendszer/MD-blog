@@ -7,7 +7,7 @@ lead: "1983 óta keresem a választ azokra a kérdésekre, amelyeket a Biblia ol
 kerdes: "Melyik könyv vagy tanítás indította el a te keresésedet?"
 kinek: "tudni szeretnéd, ki az a Máté Domokos, aki ezeket írja"
 tema: domi-utja
-kereses: "Máté Domokos bemutatkozás; ki Máté Domokos; MD szerzője"
+kereses: "Máté Domokos bemutatkozás; ki Máté Domokos; MD összegyűjtője"
 ---
 
 és a szellemi fejlődés útján 1983 óta járok, a Biblia tanulmányozásával kezdtem, és mert

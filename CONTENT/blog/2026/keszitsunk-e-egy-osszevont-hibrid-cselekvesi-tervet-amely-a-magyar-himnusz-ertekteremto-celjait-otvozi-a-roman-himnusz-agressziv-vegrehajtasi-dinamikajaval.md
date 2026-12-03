@@ -32,4 +32,4 @@ Ez nem harci terv, és nem arról szól, hogy legyőzzünk valakit. Arról szól
 - **Fegyelem, nem görcs.** Napi 15–30 perc elég. A méltóság nem tökéletesség, hanem következetesség.
 - **Fohász és tett együtt.** Kérd, amit kérsz – és tedd meg, amit itt és most képes vagy megtenni.
 
-*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” kigondolója*
+*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője*

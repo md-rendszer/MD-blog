@@ -123,5 +123,5 @@ A térkép és az idővonal vázlatos ábra, nem méretarányos; a határvonal c
 
 ---
 
-*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” kigondolója*  
+*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője*  
 *Válaszadó: Claude, az Anthropic mesterséges intelligenciája*

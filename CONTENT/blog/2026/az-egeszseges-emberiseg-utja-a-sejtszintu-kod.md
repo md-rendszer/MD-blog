@@ -12,7 +12,7 @@ kereses: "sejtek együttműködése; egészség megelőzés; test bölcsessége"
 
 **PÁRBESZÉD**
 
-- **Kérdező:** Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” megalkotója
+- **Kérdező:** Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője
 - **Válaszadó:** Google AI Asszisztens
 
 ---

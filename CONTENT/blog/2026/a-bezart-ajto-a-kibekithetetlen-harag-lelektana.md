@@ -66,5 +66,5 @@ A kulcs nem a te kezedben van. Ami a te kezedben van, az a saját magatartásod:
 
 ---
 
-*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” kigondolója*  
+*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője*  
 *Válaszadó: Claude, az Anthropic mesterséges intelligenciája*

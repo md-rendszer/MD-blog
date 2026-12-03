@@ -126,7 +126,7 @@ Dacă acest articol ți-a vorbit, urmărește blogul și împărtășește-l cu 
 
 ---
 
-**Întrebarea: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
+**Întrebarea: Máté Domokos – cel care a adunat și a rânduit Sistemul de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

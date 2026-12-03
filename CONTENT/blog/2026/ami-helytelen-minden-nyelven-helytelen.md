@@ -104,7 +104,7 @@ Aki ez utóbbi mellett kiáll, az nem ellenség. Az a legjobb barátja minden em
 
 ---
 
-**A kérdező: Máté Domokos – az MD Megvalósító Rendszer kigondolója – Kerepes – Lövéte**
+**A kérdező: Máté Domokos – az MD Megvalósító Rendszer összegyűjtője és rendszerezője – Kerepes – Lövéte**
 
 **A válaszadó: Claude (Anthropic)**
 

@@ -44,7 +44,7 @@ Ennyire egyszerű. Nem könnyű – de egyszerű. És ez jó hír mindenkinek, a
 
 ---
 
-**A kérdező: Máté Domokos – az MD Megvalósító Rendszer kigondolója – Kerepes – Lövéte**
+**A kérdező: Máté Domokos – az MD Megvalósító Rendszer összegyűjtője és rendszerezője – Kerepes – Lövéte**
 
 **A válaszadó: Claude (Anthropic)**
 

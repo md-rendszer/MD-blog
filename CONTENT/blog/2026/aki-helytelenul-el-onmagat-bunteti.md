@@ -99,7 +99,7 @@ Nem kell senkinek megbüntetnie téged. És nem kell senkinek felmentenie sem. E
 
 ---
 
-**A kérdező: Máté Domokos – az MD Megvalósító Rendszer kigondolója – Kerepes – Lövéte**
+**A kérdező: Máté Domokos – az MD Megvalósító Rendszer összegyűjtője és rendszerezője – Kerepes – Lövéte**
 
 **A válaszadó: Claude (Anthropic)**
 

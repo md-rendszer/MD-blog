@@ -83,7 +83,7 @@ If you recognised yourself in this piece, follow the blog and share it with some
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
+**The thought: Máté Domokos – compiler and organiser of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

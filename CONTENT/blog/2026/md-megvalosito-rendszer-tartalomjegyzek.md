@@ -14,7 +14,7 @@ kereses: "MD hét kötet; Ébredés Önismeret Igazodás; MD sorozat"
 
 A teljes hétkötetes sorozat végleges szerkezeti térképe
 
-Szerző és megalkotó: Máté Domokos  
+Összegyűjtötte és rendszerezte: Máté Domokos  
 Munkaváltozat: 2026. július 25.
 
 **A sorozat egységes útja**

@@ -79,7 +79,7 @@ De aceea sarcina nu e să renunți și mai mult. Ci să faci loc: îngrijește-�
 
 ## Nu vorbește de sus
 
-Poate te surprinde că autorul Sistemului de Realizare MD scrie public despre faptul că e obosit, că îl doare și că nu găsește bucurie în ceea ce ESTE. Mulți s-ar aștepta ca cine creează un sistem să fi trecut deja de toate acestea.
+Poate te surprinde că cel care a adunat și a rânduit Sistemul de Realizare MD scrie public despre faptul că e obosit, că îl doare și că nu găsește bucurie în ceea ce ESTE. Mulți s-ar aștepta ca cine îi însoțește pe alții pe acest drum să fi trecut deja de toate acestea.
 
 Domi n-a trecut de ele și nici nu pretinde asta. Nu se consideră cu nimic mai mult decât oricine altcineva. Propriile stări de suferință îl găsesc la fel ca pe fiecare om: oboseala, durerea, zilele cenușii. Nu vorbește de la țintă, ci de pe drum; nu de sus, ci stând lângă tine.
 
@@ -107,7 +107,7 @@ Dacă textul te-a ajutat, urmărește blogul și împărtășește-l cu cineva d
 
 ---
 
-**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
+**Gândul: Máté Domokos – cel care a adunat și a rânduit Sistemul de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

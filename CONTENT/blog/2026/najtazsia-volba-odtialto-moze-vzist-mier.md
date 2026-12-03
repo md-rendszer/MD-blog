@@ -83,7 +83,7 @@ Ak ťa tento článok utvrdil v tom, že mier sa začína tebou, sleduj blog a z
 
 ---
 
-**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – zostavovateľ Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

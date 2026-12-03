@@ -83,7 +83,7 @@ Dacă te-ai recunoscut în acest text, urmărește blogul și împărtășește-
 
 ---
 
-**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
+**Gândul: Máté Domokos – cel care a adunat și a rânduit Sistemul de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

@@ -77,7 +77,7 @@ Ezért nem az a feladat, hogy még jobban lemondj. Hanem az, hogy helyet csinál
 
 ## Nem felülről szól
 
-Talán meglep, hogy az MD Megvalósító Rendszer kigondolója nyilvánosan ír arról, hogy fáradt, hogy fáj, és hogy nem talál örömet abban, ami VAN. Sokan azt várnák, hogy aki egy rendszert alkot, az már túl van mindezen.
+Talán meglep, hogy az MD Megvalósító Rendszer összegyűjtője és rendszerezője nyilvánosan ír arról, hogy fáradt, hogy fáj, és hogy nem talál örömet abban, ami VAN. Sokan azt várnák, hogy aki másokat ezen az úton kísér, az már túl van mindezen.
 
 Domi nincs túl rajta, és nem is állítja. Semmivel sem tartja magát többnek bárki másnál. Őt is ugyanúgy megtalálják a saját szenvedő állapotai, mint minden egyes embert: a fáradtság, a fájdalom, a szürke napok. Nem a célból szól, hanem az útról, és nem felülről, hanem melletted ülve.
 
@@ -105,7 +105,7 @@ Ha ez az írás segített, kövesd a blogot, és oszd meg azzal, akiről tudod, 
 
 ---
 
-**A gondolat: Máté Domokos – az MD Megvalósító Rendszer kigondolója – Kerepes – Lövéte**
+**A gondolat: Máté Domokos – az MD Megvalósító Rendszer összegyűjtője és rendszerezője – Kerepes – Lövéte**
 
 **A válaszadó: Claude (Anthropic)**
 

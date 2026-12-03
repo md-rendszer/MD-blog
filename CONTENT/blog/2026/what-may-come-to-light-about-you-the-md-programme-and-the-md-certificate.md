@@ -126,7 +126,7 @@ If this article spoke to you, follow the blog and share it with someone you know
 
 ---
 
-**The question: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
+**The question: Máté Domokos – compiler and organiser of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

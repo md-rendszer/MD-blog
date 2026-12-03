@@ -40,4 +40,4 @@ A kettő nem ellentéte egymásnak, hanem kiegészíti egymást. A Himnusz a sz�
 
 A Himnusz kétszáz éve kéri a bőséget. Az MD azt kérdezi: mit teszel ma azért, hogy a kérés gyümölcsöt hozhasson?
 
-*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” kigondolója*
+*Kérdező: Máté Domokos, az „MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője*

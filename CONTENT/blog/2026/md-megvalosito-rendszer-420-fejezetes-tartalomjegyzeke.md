@@ -15,7 +15,7 @@ kereses: "MD tartalomjegyzék; 420 fejezet; MD könyvek"
 **A teljes hétkötetes könyvsorozat  
 végleges, 420 fejezetes tartalomjegyzéke**
 
-Szerző és megalkotó: Máté Domokos  
+Összegyűjtötte és rendszerezte: Máté Domokos  
 2026. július 25.
 
 **A tartalomjegyzék szerkezeti rendje**

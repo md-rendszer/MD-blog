@@ -83,7 +83,7 @@ Wenn dich dieser Beitrag darin bestärkt hat, dass der Frieden bei dir beginnt, 
 
 ---
 
-**Der Gedanke: Máté Domokos – Begründer des MD-Verwirklichungssystems – Kerepes – Lövéte**
+**Der Gedanke: Máté Domokos – Zusammensteller des MD-Verwirklichungssystems – Kerepes – Lövéte**
 
 **Die Antwort: Claude (Anthropic)**
 

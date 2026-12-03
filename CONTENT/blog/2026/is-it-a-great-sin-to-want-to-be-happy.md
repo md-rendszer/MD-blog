@@ -79,7 +79,7 @@ So the task is not to renounce even more. It is to make room: care for your body
 
 ## Not speaking from above
 
-It may surprise you that the creator of the MD Implementation System writes publicly about being tired, about being in pain, and about finding no joy in what IS. Many would expect that whoever creates a system is already beyond all this.
+It may surprise you that the compiler and organiser of the MD Implementation System writes publicly about being tired, about being in pain, and about finding no joy in what IS. Many would expect that whoever guides others on this road is already beyond all this.
 
 Domi is not beyond it, and does not claim to be. He considers himself in no way more than anyone else. His own suffering states find him just as they find every single person: tiredness, pain, grey days. He does not speak from the goal, but from the road; not from above, but sitting beside you.
 
@@ -107,7 +107,7 @@ If this piece helped, follow the blog and share it with someone you know has gro
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
+**The thought: Máté Domokos – compiler and organiser of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

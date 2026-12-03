@@ -115,7 +115,7 @@ Príbeh filmu sme prerozprávali vlastnými slovami; celý originál je dostupn�
 
 ---
 
-**Pýta sa: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
+**Pýta sa: Máté Domokos – zostavovateľ Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

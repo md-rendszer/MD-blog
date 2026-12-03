@@ -83,7 +83,7 @@ Te kado lil zuraredas tut ando kodo, kaj i pača astarel tusa, dikh o blogo thaj
 
 ---
 
-**O gindo: Máté Domokos – kon gindisardas o MD Sistemo – Kerepes – Lövéte**
+**O gindo: Máté Domokos – kon kidisardas o MD Sistemo – Kerepes – Lövéte**
 
 **O palpalevipe: Claude (Anthropic)**
 

@@ -648,7 +648,7 @@ A kérdés az, hogy amikor eltelik, ugyanott állsz-e majd, ahol ma…
 **Rendeltetett Méltóság Hordozó**
 
 **Máté Domokos**  
-*az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program alapítója és szerzője*
+*az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program összegyűjtője és rendszerezője*
 
 ---
 
