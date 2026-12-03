@@ -5,18 +5,18 @@ lang: en
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
 image: 2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate.avif
 image_alt: "Burgundy lettering in a double gold frame on off-white: What may come to light about you. Below: 15 months, two legs, one certificate."
-lead: "What do 15 months of practice in the MD Megvalósító Rendszer – Rebirth and Restoration Programme give you, and what does the MD Certificate attest? From this article you will learn what may come to light about you by the end of the road, how you can see your own progress in numbers, and why learning is free for as long as you like."
+lead: "What do 15 months of practice in the MD Implementation System – Rebirth and Restoration Programme give you, and what does the MD Certificate attest? From this article you will learn what may come to light about you by the end of the road, how you can see your own progress in numbers, and why learning is free for as long as you like."
 kerdes: "If you looked back on today 15 months from now, what is the one ability you would most like to discover had always been in you?"
 kinek: "you feel there is more in you than your everyday life shows, and you would like a path on which you can progress at your own pace, measurably"
 tema: md-megvalosito-rendszer
-kereses: "free self-knowledge programme; how to change my life; MD Megvalósító Rendszer"
+kereses: "free self-knowledge programme; how to change my life; MD Implementation System; MD Megvalósító Rendszer"
 ---
 
 It is morning. You have not even got up yet, but your head is already racing: tasks, debts, a sentence from yesterday that won't leave you in peace. You get up, and the day carries you off. In the evening you lie down tired, and you don't quite know where you have been all day.
 
 If this sounds familiar, you are not alone. And you are not to blame either. It simply has not yet come to light how much there is in you.
 
-This article sums up what the **MD Megvalósító Rendszer – Rebirth and Restoration Programme** offers you, and what the certificate you can receive at the end of the 15-month road means.
+This article sums up what the **MD Implementation System – Rebirth and Restoration Programme** offers you, and what the certificate you can receive at the end of the 15-month road means.
 
 ## What is the MD Programme?
 
@@ -106,7 +106,7 @@ In MD, money may only be paid for service that has actually been performed and c
 
 You don't have to decide anything today. You don't have to promise anything. One step is enough: have a look at the Programme's website and fill in the **Initial State Assessment**. It is not a verdict — it is a starting point. The place from which, looking back, you will see how far you have come.
 
-[The MD Megvalósító Rendszer website](https://mdmegvalositorendszer.hu/)
+[The MD Implementation System website](https://mdmegvalositorendszer.hu/)
 
 What you are looking for is not far away, and it is not later.
 
@@ -126,7 +126,7 @@ If this article spoke to you, follow the blog and share it with someone you know
 
 ---
 
-**The question: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The question: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

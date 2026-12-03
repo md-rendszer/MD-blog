@@ -12,7 +12,7 @@ tema: md-megvalosito-rendszer
 kereses: "afraid of change; will I lose myself if I change; self-knowledge and fear"
 ---
 
-**A thought from Máté Domokos:** To those who believe they could lose anything of themselves! Anyone who follows the MD Megvalósító Rendszer – Rebirth and Restoration Programme loses nothing, I repeat, nothing of their true self. Everything simply becomes evident – visible, knowable, understandable – and everything falls into its place. In this way the scope of "knowing that one knows" grows, their ever greater self-knowledge, their knowledge about themselves, becomes usable for them, and they come ever more fully into the True Knowledge of Themselves!
+**A thought from Máté Domokos:** To those who believe they could lose anything of themselves! Anyone who follows the MD Implementation System – Rebirth and Restoration Programme loses nothing, I repeat, nothing of their true self. Everything simply becomes evident – visible, knowable, understandable – and everything falls into its place. In this way the scope of "knowing that one knows" grows, their ever greater self-knowledge, their knowledge about themselves, becomes usable for them, and they come ever more fully into the True Knowledge of Themselves!
 
 **Claude (Anthropic)'s answer:**
 
@@ -88,7 +88,7 @@ That is all right too. You do not have to conquer the fear in order to set out. 
 
 If something seems foreign, stop and look at it. If something brings recognition, go on. That is all. You decide the rhythm.
 
-The gate of the MD Megvalósító Rendszer – Rebirth and Restoration Programme is open, and learning is free. We ourselves are continually developing, so we welcome every remark: what is good, and also what is less so.
+The gate of the MD Implementation System – Rebirth and Restoration Programme is open, and learning is free. We ourselves are continually developing, so we welcome every remark: what is good, and also what is less so.
 
 ## In short
 
@@ -98,7 +98,7 @@ If this piece helped you, follow the blog and share it with someone you know lon
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

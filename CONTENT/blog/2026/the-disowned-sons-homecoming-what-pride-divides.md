@@ -130,7 +130,7 @@ We have retold the story in our own words; the full original is available at the
 
 ---
 
-**The question: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The question: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

@@ -56,7 +56,7 @@ Din afară cele două arată la fel. Dinăuntru sunt foarte diferite. După prim
 
 ## Ce ți-a fost încredințat
 
-Unul dintre gândurile de bază ale MD Megvalósító Rendszer – Programul de Renaștere și Restaurare e sfera de competență: fiecăruia i-a fost încredințat ceva ce nimeni altcineva nu poate face în locul lui. Sănătatea ta, cuvântul tău, relațiile tale, creșterea ta. Acesta e carul tău. Dacă nu-l împingi tu, nu-l împinge nimeni.
+Unul dintre gândurile de bază ale Sistemului de Realizare MD – Programului de Renaștere și Restaurare e sfera de competență: fiecăruia i-a fost încredințat ceva ce nimeni altcineva nu poate face în locul lui. Sănătatea ta, cuvântul tău, relațiile tale, creșterea ta. Acesta e carul tău. Dacă nu-l împingi tu, nu-l împinge nimeni.
 
 Nu e o povară, ci demnitate. Faptul că ai un car al tău înseamnă că ceea ce faci contează. [ORDINEA](https://mdmegvalositorendszer.hu/fogalomtar/) nu funcționează așa încât altcineva să-ți facă partea. Ce se aliniază la ea dăinuie. Ce stă fără stăpân se destramă – încet, în tăcere, dar sigur.
 
@@ -83,7 +83,7 @@ Dacă te-ai recunoscut în acest text, urmărește blogul și împărtășește-
 
 ---
 
-**Gândul: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

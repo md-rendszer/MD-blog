@@ -51,7 +51,7 @@ In each of them the same pattern: the ability is there, it is just hidden under 
 
 ## Strength is not domination
 
-Here we need to put it most clearly. The MD Megvalósító Rendszer – Rebirth and Restoration Programme does not invite you to gain power over others. The strength we are talking about here does not belong to the voice in your head that seeks comfort and recognition, the [INSTINCTIVE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/). That voice either makes you look small or makes you boast. Neither is true.
+Here we need to put it most clearly. The MD Implementation System – Rebirth and Restoration Programme does not invite you to gain power over others. The strength we are talking about here does not belong to the voice in your head that seeks comfort and recognition, the [INSTINCTIVE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/). That voice either makes you look small or makes you boast. Neither is true.
 
 Real strength comes from [alignment](https://mdmegvalositorendszer.hu/fogalomtar/). When you align with the [ORDER](https://mdmegvalositorendszer.hu/fogalomtar/) that creates and sustains life, you do not have to carry everything. The strength is not yours the way an object is. It works through you. You are a channel, not an owner.
 
@@ -75,7 +75,7 @@ If this piece touched you, follow the blog and share it with someone you know ha
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **Inspiration: Gregg Braden**
 

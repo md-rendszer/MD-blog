@@ -56,7 +56,7 @@ From the outside the two look the same. From the inside they are very different.
 
 ## What has been entrusted to you
 
-One of the basic ideas of the MD Megvalósító Rendszer – Rebirth and Restoration Programme is the scope of authority: something has been entrusted to everyone that no one else can do in their place. Your own health, your own word, your own relationships, your own growth. This is your cart. If you do not push it, nobody will.
+One of the basic ideas of the MD Implementation System – Rebirth and Restoration Programme is the scope of authority: something has been entrusted to everyone that no one else can do in their place. Your own health, your own word, your own relationships, your own growth. This is your cart. If you do not push it, nobody will.
 
 This is not a burden, but dignity. Having a cart of your own means that what you do matters. The [ORDER](https://mdmegvalositorendszer.hu/fogalomtar/) does not work in such a way that someone else will do your part. Whatever aligns with it endures. Whatever stands neglected falls apart – slowly, quietly, but surely.
 
@@ -83,7 +83,7 @@ If you recognised yourself in this piece, follow the blog and share it with some
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

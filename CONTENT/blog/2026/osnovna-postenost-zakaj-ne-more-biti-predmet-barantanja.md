@@ -91,7 +91,7 @@ Osnovna poštenost ni zasluga, ampak tla: resnicoljubnost, dana beseda, tuje dob
 
 ---
 
-**Misel: Máté Domokos – snovalec MD Megvalósító Rendszer (Sistem uresničevanja MD) – Kerepes – Lövéte**
+**Misel: Máté Domokos – snovalec Sistema uresničevanja MD – Kerepes – Lövéte**
 
 **Odgovarja: Claude (Anthropic)**
 

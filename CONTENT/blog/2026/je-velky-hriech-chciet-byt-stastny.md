@@ -79,7 +79,7 @@ Preto úlohou nie je vzdať sa ešte viac. Ale urobiť miesto: staraj sa o svoje
 
 ## Nehovorí zhora
 
-Možno ťa prekvapí, že autor MD Megvalósító Rendszer (Realizačný systém MD) verejne píše o tom, že je unavený, že ho bolí a že nenachádza radosť v tom, čo JE. Mnohí by čakali, že kto vytvára systém, má to všetko už za sebou.
+Možno ťa prekvapí, že autor Realizačného systému MD verejne píše o tom, že je unavený, že ho bolí a že nenachádza radosť v tom, čo JE. Mnohí by čakali, že kto vytvára systém, má to všetko už za sebou.
 
 Domi to za sebou nemá a ani to netvrdí. V ničom sa nepovažuje za viac ako ktokoľvek iný. Aj jeho nachádzajú jeho vlastné stavy utrpenia rovnako ako každého človeka: únava, bolesť, sivé dni. Nehovorí z cieľa, ale z cesty; nie zhora, ale sediac vedľa teba.
 
@@ -107,7 +107,7 @@ Ak ti tento text pomohol, sleduj blog a zdieľaj ho s tým, o kom vieš, že v p
 
 ---
 
-**Myšlienka: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

@@ -26,7 +26,7 @@ Ak to nevieme ostro, robíme naraz dve chyby. Berieme na seba, čo nie je naše,
 
 ## Meradlo: pôsobnosť
 
-MD Megvalósító Rendszer – Program znovuzrodenia a obnovy dáva jednoduché meradlo. [Zásada pôsobnosti a prednosti konania](https://matedomokos.hu/blog/a-hataskor-es-a-cselekvesi-elsobbseg-alapelve/) (po maďarsky) kladie tri otázky:
+Realizačný systém MD – Program znovuzrodenia a obnovy dáva jednoduché meradlo. [Zásada pôsobnosti a prednosti konania](https://matedomokos.hu/blog/a-hataskor-es-a-cselekvesi-elsobbseg-alapelve/) (po maďarsky) kladie tri otázky:
 
 1. **Čo naozaj závisí teraz odo mňa?**
 2. **Aký je ďalší konkrétny krok?**
@@ -127,7 +127,7 @@ Ak ti tento text pomohol vidieť jasnejšie, sleduj blog a zdieľaj ho s niekým
 
 ---
 
-**Myšlienka: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

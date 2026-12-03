@@ -116,7 +116,7 @@ Ak ti tento článok pomohol trochu posilniť vlastnú loď, zdieľaj ho s tým,
 
 ---
 
-**Pýta sa: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Pýta sa: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

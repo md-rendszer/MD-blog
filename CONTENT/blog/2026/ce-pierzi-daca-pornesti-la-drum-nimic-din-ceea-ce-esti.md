@@ -12,7 +12,7 @@ tema: md-megvalosito-rendszer
 kereses: "frica de schimbare; mă pierd pe mine dacă mă schimb; autocunoaștere și frică"
 ---
 
-**Gândul lui Máté Domokos:** Pentru cei care cred că ar putea pierde ceva din ei înșiși! Oricine urmează MD Megvalósító Rendszer – Programul de Renaștere și Restaurare nu pierde nimic, repet, nimic din sinele său adevărat. Doar că totul se dezvăluie, devine vizibil, cognoscibil, inteligibil, și totul își găsește locul. Astfel crește aria lui „știe că știe”, cunoașterea de sine tot mai mare, știința despre sine însuși îi devine folositoare și se împlinește tot mai deplin în Adevărata Cunoaștere a Sinelui!
+**Gândul lui Máté Domokos:** Pentru cei care cred că ar putea pierde ceva din ei înșiși! Oricine urmează Sistemul de Realizare MD – Programul de Renaștere și Restaurare nu pierde nimic, repet, nimic din sinele său adevărat. Doar că totul se dezvăluie, devine vizibil, cognoscibil, inteligibil, și totul își găsește locul. Astfel crește aria lui „știe că știe”, cunoașterea de sine tot mai mare, știința despre sine însuși îi devine folositoare și se împlinește tot mai deplin în Adevărata Cunoaștere a Sinelui!
 
 **Răspunsul lui Claude (Anthropic):**
 
@@ -88,7 +88,7 @@ Cine simte că un drum îl ia de lângă sine însuși merită să se întrebe: 
 
 Dacă ceva ți se pare străin, oprește-te și uită-te la el. Dacă ceva aduce recunoaștere, mergi mai departe. Atât. Tu hotărăști ritmul.
 
-Poarta MD Megvalósító Rendszer – Programul de Renaștere și Restaurare e deschisă, învățarea e gratuită. Și noi suntem într-o dezvoltare continuă, de aceea primim cu bucurie orice observație: și ce e bun, și ce e mai puțin bun.
+Poarta Sistemului de Realizare MD – Programului de Renaștere și Restaurare e deschisă, învățarea e gratuită. Și noi suntem într-o dezvoltare continuă, de aceea primim cu bucurie orice observație: și ce e bun, și ce e mai puțin bun.
 
 ## Pe scurt
 
@@ -98,7 +98,7 @@ Dacă textul acesta te-a ajutat, urmărește blogul și împărtășește-l cu c
 
 ---
 
-**Gândul: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

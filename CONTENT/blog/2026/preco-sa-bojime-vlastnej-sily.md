@@ -51,7 +51,7 @@ Vo všetkých je ten istý vzor: schopnosť tu je, len je skrytá pod mericou.
 
 ## Sila nie je nadvláda
 
-Tu treba hovoriť najjasnejšie. MD Megvalósító Rendszer – Program znovuzrodenia a obnovy ťa nevolá k tomu, aby si získal moc nad inými. Sila, o ktorej je tu reč, nepatrí hlasu v tvojej hlave, ktorý hľadá pohodlie a uznanie, [INŠTINKTÍVNEMU SEBAUVEDOMENIU](https://mdmegvalositorendszer.hu/fogalomtar/). Ten hlas ťa buď ukazuje malým, alebo sa vystatuje. Ani jedno nie je pravda.
+Tu treba hovoriť najjasnejšie. Realizačný systém MD – Program znovuzrodenia a obnovy ťa nevolá k tomu, aby si získal moc nad inými. Sila, o ktorej je tu reč, nepatrí hlasu v tvojej hlave, ktorý hľadá pohodlie a uznanie, [INŠTINKTÍVNEMU SEBAUVEDOMENIU](https://mdmegvalositorendszer.hu/fogalomtar/). Ten hlas ťa buď ukazuje malým, alebo sa vystatuje. Ani jedno nie je pravda.
 
 Skutočná sila pochádza zo [zladenia](https://mdmegvalositorendszer.hu/fogalomtar/). Keď sa zlaďuješ s [PORIADKOM](https://mdmegvalositorendszer.hu/fogalomtar/), ktorý život vytvára a udržiava, nemusíš všetko vláčiť ty. Sila nie je tvoja tak, ako je tvoj nejaký predmet. Pôsobí cez teba. Ty si kanál, nie vlastník.
 
@@ -75,7 +75,7 @@ Ak sa ťa tento text dotkol, sleduj blog a zdieľaj ho s niekým, o kom vieš, �
 
 ---
 
-**Myšlienka: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Inšpirácia: Gregg Braden**
 

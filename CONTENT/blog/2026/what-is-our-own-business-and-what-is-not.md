@@ -26,7 +26,7 @@ If we do not know this sharply, we make two mistakes at once. We take on what is
 
 ## The measure: the scope of authority
 
-The MD Megvalósító Rendszer – Rebirth and Restoration Programme gives a simple measure. The [principle of scope of authority and priority of action](https://matedomokos.hu/blog/a-hataskor-es-a-cselekvesi-elsobbseg-alapelve/) (in Hungarian) asks three questions:
+The MD Implementation System – Rebirth and Restoration Programme gives a simple measure. The [principle of scope of authority and priority of action](https://matedomokos.hu/blog/a-hataskor-es-a-cselekvesi-elsobbseg-alapelve/) (in Hungarian) asks three questions:
 
 1. **What really depends on me right now?**
 2. **What is the next concrete step?**
@@ -127,7 +127,7 @@ If this piece helped you see more clearly, follow the blog and share it with som
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

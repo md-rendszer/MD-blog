@@ -99,7 +99,7 @@ Te kado lil žutisardas tut te dikhes xanci maj žužes, dikh o blogo thaj ulav 
 
 ---
 
-**O gindo: Máté Domokos – kon gindisardas o MD Megvalósító Rendszer (MD Sistemo) – Kerepes – Lövéte**
+**O gindo: Máté Domokos – kon gindisardas o MD Sistemo – Kerepes – Lövéte**
 
 **O palpalevipe: Claude (Anthropic)**
 

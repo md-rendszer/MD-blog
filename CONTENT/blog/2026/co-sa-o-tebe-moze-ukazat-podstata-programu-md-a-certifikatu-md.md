@@ -5,18 +5,18 @@ lang: sk
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
 image: 2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md.avif
 image_alt: "Na krémovom podklade v dvojitom zlatom ráme bordový nápis: Čo sa o tebe môže ukázať. Pod ním: 15 mesiacov, dve nohy, jeden certifikát."
-lead: "Čo ti dá 15 mesiacov cvičenia v MD Megvalósító Rendszer – Programe znovuzrodenia a obnovy a čo potvrdzuje Certifikát MD? Z tohto článku sa dozvieš, čo sa o tebe môže ukázať na konci cesty, ako uvidíš svoj pokrok aj v číslach a prečo je učenie bezplatné, nech trvá, ako dlho chce."
+lead: "Čo ti dá 15 mesiacov cvičenia v Realizačnom systéme MD – Programe znovuzrodenia a obnovy a čo potvrdzuje Certifikát MD? Z tohto článku sa dozvieš, čo sa o tebe môže ukázať na konci cesty, ako uvidíš svoj pokrok aj v číslach a prečo je učenie bezplatné, nech trvá, ako dlho chce."
 kerdes: "Keby si sa o 15 mesiacov pozrel späť na dnešný deň, aká je tá jedna schopnosť, o ktorej by si najviac chcel, aby sa ukázalo, že v tebe bola vždy?"
 kinek: "cítiš, že je v tebe viac, než ukazujú tvoje všedné dni, a chcel by si cestu, po ktorej môžeš napredovať svojím tempom a merateľne"
 tema: md-megvalosito-rendszer
-kereses: "bezplatný program sebapoznania; ako zmeniť svoj život; MD Megvalósító Rendszer"
+kereses: "bezplatný program sebapoznania; ako zmeniť svoj život; Realizačný systém MD; MD Megvalósító Rendszer"
 ---
 
 Je ráno. Ešte si ani nevstal, ale hlava už uháňa: povinnosti, dlhy, včerajšia veta, ktorá ti nedá pokoj. Vstaneš a deň ťa unesie. Večer si unavený ľahneš a nevieš presne, kde si bol celý deň.
 
 Ak ti to znie povedome, nie si sám. A ani nie si na vine. Len sa ešte neukázalo, čo všetko je v tebe.
 
-Tento článok zhŕňa, čo ti ponúka **MD Megvalósító Rendszer – Program znovuzrodenia a obnovy** a čo znamená certifikát, ktorý môžeš dostať na konci 15-mesačnej cesty.
+Tento článok zhŕňa, čo ti ponúka **Realizačný systém MD – Program znovuzrodenia a obnovy** a čo znamená certifikát, ktorý môžeš dostať na konci 15-mesačnej cesty.
 
 ## Čo je Program MD?
 
@@ -106,7 +106,7 @@ V MD môžu peniaze patriť iba za skutočne vykonanú, merateľnú službu. Nik
 
 Dnes nemusíš nič rozhodnúť. Nemusíš nič sľúbiť. Stačí jeden krok: pozri sa na stránku Programu a vyplň **Zhodnotenie počiatočného stavu**. Nie je to rozsudok — je to východiskový bod. Miesto, odkiaľ pri pohľade späť uvidíš, ako ďaleko si sa posunul.
 
-[Stránka MD Megvalósító Rendszer](https://mdmegvalositorendszer.hu/)
+[Stránka Realizačného systému MD](https://mdmegvalositorendszer.hu/)
 
 Čo hľadáš, nie je ďaleko a nebude to až neskôr.
 
@@ -126,7 +126,7 @@ Ak ťa tento článok oslovil, sleduj blog a zdieľaj ho s tým, o kom vieš, ž
 
 ---
 
-**Pýta sa: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Pýta sa: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

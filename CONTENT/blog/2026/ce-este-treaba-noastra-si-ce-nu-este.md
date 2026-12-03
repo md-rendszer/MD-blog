@@ -26,7 +26,7 @@ Dacă nu știm asta limpede, facem două greșeli deodată. Luăm asupra noastr�
 
 ## Măsura: sfera de competență
 
-MD Megvalósító Rendszer – Programul de Renaștere și Restaurare dă o măsură simplă. [Principiul sferei de competență și al priorității acțiunii](https://matedomokos.hu/blog/a-hataskor-es-a-cselekvesi-elsobbseg-alapelve/) (în limba maghiară) pune trei întrebări:
+Sistemul de Realizare MD – Programul de Renaștere și Restaurare dă o măsură simplă. [Principiul sferei de competență și al priorității acțiunii](https://matedomokos.hu/blog/a-hataskor-es-a-cselekvesi-elsobbseg-alapelve/) (în limba maghiară) pune trei întrebări:
 
 1. **Ce depinde cu adevărat de mine acum?**
 2. **Care e următorul pas concret?**
@@ -127,7 +127,7 @@ Dacă textul acesta te-a ajutat să vezi mai limpede, urmărește blogul și îm
 
 ---
 
-**Gândul: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

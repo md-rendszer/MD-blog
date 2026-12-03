@@ -12,7 +12,7 @@ tema: md-megvalosito-rendszer
 kereses: "strach zo zmeny; stratím sám seba, ak sa zmením; sebapoznanie a strach"
 ---
 
-**Myšlienka Máté Domokosa:** Tým, ktorí si myslia, že môžu zo seba čokoľvek stratiť! Ktokoľvek, kto nasleduje MD Megvalósító Rendszer – Program znovuzrodenia a obnovy, nestratí nič, opakujem, nič zo svojho pravého ja. Iba všetko vyjde najavo, stane sa viditeľným, poznateľným, zrozumiteľným a všetko sa dostane na svoje miesto. Tým sa rozširuje pôsobnosť toho „vie, že vie“, jeho čoraz väčšie sebapoznanie, vedomosti o sebe samom sa mu stávajú použiteľnými a čoraz viac sa napĺňa v Pravom Poznaní Seba Samého!
+**Myšlienka Máté Domokosa:** Tým, ktorí si myslia, že môžu zo seba čokoľvek stratiť! Ktokoľvek, kto nasleduje Realizačný systém MD – Program znovuzrodenia a obnovy, nestratí nič, opakujem, nič zo svojho pravého ja. Iba všetko vyjde najavo, stane sa viditeľným, poznateľným, zrozumiteľným a všetko sa dostane na svoje miesto. Tým sa rozširuje pôsobnosť toho „vie, že vie“, jeho čoraz väčšie sebapoznanie, vedomosti o sebe samom sa mu stávajú použiteľnými a čoraz viac sa napĺňa v Pravom Poznaní Seba Samého!
 
 **Odpoveď Clauda (Anthropic):**
 
@@ -88,7 +88,7 @@ Aj to je v poriadku. Strach nemusíš poraziť, aby si sa vydal na cestu. Stač�
 
 Ak sa ti niečo zdá cudzie, zastav sa a pozri sa na to. Ak niečo prinesie rozpoznanie, choď ďalej. To je všetko. Rytmus určuješ ty.
 
-Brána MD Megvalósító Rendszer – Programu znovuzrodenia a obnovy je otvorená, učenie je bezplatné. Aj my sami sa neustále rozvíjame, preto s radosťou prijímame každú pripomienku: aj tú, čo je dobrá, aj tú, čo je menej dobrá.
+Brána Realizačného systému MD – Programu znovuzrodenia a obnovy je otvorená, učenie je bezplatné. Aj my sami sa neustále rozvíjame, preto s radosťou prijímame každú pripomienku: aj tú, čo je dobrá, aj tú, čo je menej dobrá.
 
 ## Stručne
 
@@ -98,7 +98,7 @@ Ak ti tento text pomohol, sleduj blog a zdieľaj ho s niekým, o kom vieš, že 
 
 ---
 
-**Myšlienka: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

@@ -113,7 +113,7 @@ Ak s týmto článkom súhlasíš, sleduj blog a zdieľaj ho s tými, o ktorých
 
 ---
 
-**Pýta sa: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Pýta sa: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

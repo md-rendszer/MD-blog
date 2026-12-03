@@ -84,7 +84,7 @@ What is more, with every new harm the fear grows too: if the truth ever comes ou
 
 ## In the language of MD: DOMINATION does not tolerate what lies outside it
 
-The MD Megvalósító Rendszer distinguishes two states of self-awareness. [INSTINCTIVE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/) lives from domination: everything must be subordinated to it, it must control everything, and every person is either a tool or a threat. [PURE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/) aligns with the [ORDER](https://mdmegvalositorendszer.hu/fogalomtar/) and has no need to dominate.
+The MD Implementation System distinguishes two states of self-awareness. [INSTINCTIVE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/) lives from domination: everything must be subordinated to it, it must control everything, and every person is either a tool or a threat. [PURE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/) aligns with the [ORDER](https://mdmegvalositorendszer.hu/fogalomtar/) and has no need to dominate.
 
 > The gentle are not weak. They simply have no need to dominate.
 
@@ -164,7 +164,7 @@ If this article helped you understand something that had been a painful mystery 
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

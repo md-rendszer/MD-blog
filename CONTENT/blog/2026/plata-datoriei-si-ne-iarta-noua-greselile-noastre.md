@@ -115,7 +115,7 @@ Am redat povestea filmului cu propriile noastre cuvinte; originalul complet e di
 
 ---
 
-**Întrebarea: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Întrebarea: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

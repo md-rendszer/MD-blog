@@ -130,7 +130,7 @@ Príbeh sme prerozprávali vlastnými slovami; celý originál je dostupný na o
 
 ---
 
-**Pýta sa: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Pýta sa: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

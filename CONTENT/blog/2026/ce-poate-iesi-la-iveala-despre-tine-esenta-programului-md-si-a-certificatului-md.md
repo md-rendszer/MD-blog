@@ -5,18 +5,18 @@ lang: ro
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
 image: 2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md.avif
 image_alt: "Pe fond alb-crem, în ramă aurie dublă, inscripție vișinie: Ce poate ieși la iveală despre tine. Dedesubt: 15 luni, două picioare, un certificat."
-lead: "Ce îți dau 15 luni de exercițiu în MD Megvalósító Rendszer – Programul de Renaștere și Restaurare și ce atestă Certificatul MD? Din acest articol afli ce poate ieși la iveală despre tine până la capătul drumului, cum îți vezi progresul și în cifre și de ce învățarea e gratuită oricât de mult timp."
+lead: "Ce îți dau 15 luni de exercițiu în Sistemul de Realizare MD – Programul de Renaștere și Restaurare și ce atestă Certificatul MD? Din acest articol afli ce poate ieși la iveală despre tine până la capătul drumului, cum îți vezi progresul și în cifre și de ce învățarea e gratuită oricât de mult timp."
 kerdes: "Dacă peste 15 luni ai privi înapoi la ziua de azi, care e acea capacitate despre care ai vrea cel mai mult să afli că a fost dintotdeauna în tine?"
 kinek: "simți că în tine e mai mult decât arată zilele tale obișnuite și ți-ai dori un drum pe care să înaintezi în ritmul tău, în mod măsurabil"
 tema: md-megvalosito-rendszer
-kereses: "program gratuit de cunoaștere de sine; cum să-mi schimb viața; MD Megvalósító Rendszer"
+kereses: "program gratuit de cunoaștere de sine; cum să-mi schimb viața; Sistemul de Realizare MD; MD Megvalósító Rendszer"
 ---
 
 E dimineață. Încă nici nu te-ai ridicat, dar mintea ta deja aleargă: treburi, datorii, o frază de ieri care nu-ți dă pace. Te ridici, și ziua te ia pe sus. Seara te culci obosit și nu știi exact unde ai fost toată ziua.
 
 Dacă îți sună cunoscut, nu ești singur. Și nici nu ești de vină. Doar că încă n-a ieșit la iveală tot ce e în tine.
 
-Acest articol rezumă ce îți oferă **MD Megvalósító Rendszer – Programul de Renaștere și Restaurare** și ce înseamnă certificatul pe care îl poți primi la capătul drumului de 15 luni.
+Acest articol rezumă ce îți oferă **Sistemul de Realizare MD – Programul de Renaștere și Restaurare** și ce înseamnă certificatul pe care îl poți primi la capătul drumului de 15 luni.
 
 ## Ce este Programul MD?
 
@@ -106,7 +106,7 @@ Pe certificat nu există punctaj și nici clasament. Rezultatele tale exacte sta
 
 Nu trebuie să hotărăști nimic azi. Nu trebuie să promiți nimic. E de ajuns un pas: aruncă o privire pe pagina Programului și completează **Evaluarea stării inițiale**. Nu e o judecată — e un punct de plecare. Locul de unde, privind înapoi, vei vedea cât ai înaintat.
 
-[Pagina MD Megvalósító Rendszer](https://mdmegvalositorendszer.hu/)
+[Pagina Sistemului de Realizare MD](https://mdmegvalositorendszer.hu/)
 
 Ce cauți nu e departe și nu va fi mai târziu.
 
@@ -126,7 +126,7 @@ Dacă acest articol ți-a vorbit, urmărește blogul și împărtășește-l cu 
 
 ---
 
-**Întrebarea: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Întrebarea: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

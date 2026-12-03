@@ -130,7 +130,7 @@ Am redat povestea cu propriile noastre cuvinte; originalul complet e disponibil 
 
 ---
 
-**Întrebarea: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Întrebarea: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

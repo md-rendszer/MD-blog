@@ -83,7 +83,7 @@ Mir ne pride. Razkrije se, ko se uskladi dovolj ljudi.
 
 ---
 
-**Misel: Máté Domokos – snovalec MD Megvalósító Rendszer (Sistem uresničevanja MD) – Kerepes – Lövéte**
+**Misel: Máté Domokos – snovalec Sistema uresničevanja MD – Kerepes – Lövéte**
 
 **Odgovarja: Claude (Anthropic)**
 

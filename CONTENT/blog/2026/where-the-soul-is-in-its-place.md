@@ -14,7 +14,7 @@ kereses: "I am in the wrong place in my life; where can I be myself; good commun
 
 **A thought from Máté Domokos:** This sentence is attributed to Dostoevsky: "Nothing destroys a person's soul more than being in the wrong place, surrounded by the wrong people." Modelled on it, its counterpart was born: "Nothing lifts a person's soul more than being in their place, surrounded by people beside whom they can be themselves."
 
-With this quote I would like to refer to the MD Megvalósító Rendszer – Rebirth and Restoration Programme. This system, this programme, however, lives up to the quote only because in it we make the Universal Order, rightness, truth, THAT WHICH IS recognisable, visible, understandable and usable in everyday life. All this without self-importance, since as human beings we are merely servants of what I have named.
+With this quote I would like to refer to the MD Implementation System – Rebirth and Restoration Programme. This system, this programme, however, lives up to the quote only because in it we make the Universal Order, rightness, truth, THAT WHICH IS recognisable, visible, understandable and usable in everyday life. All this without self-importance, since as human beings we are merely servants of what I have named.
 
 **Claude (Anthropic)'s answer:**
 
@@ -72,7 +72,7 @@ Perhaps something hurts as you read this. Perhaps right now you are in a place, 
 
 Coming into your place does not begin with turning everything upside down tomorrow. It begins with taking your place **inside**. You notice what is happening in you. You ask: what really depends on me right now? You do what you are able to do here and now. The outer place often only begins to rearrange itself after that.
 
-And if you are looking for a circle where you do not have to practise this alone, the gate of the MD Megvalósító Rendszer – Rebirth and Restoration Programme is open. Learning is free. We ourselves are continually developing, so we welcome every remark: what is good, and also what is less so.
+And if you are looking for a circle where you do not have to practise this alone, the gate of the MD Implementation System – Rebirth and Restoration Programme is open. Learning is free. We ourselves are continually developing, so we welcome every remark: what is good, and also what is less so.
 
 ## In short
 
@@ -84,7 +84,7 @@ If this piece touched you, follow the blog and share it with someone you know is
 
 ---
 
-**The thought: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The thought: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

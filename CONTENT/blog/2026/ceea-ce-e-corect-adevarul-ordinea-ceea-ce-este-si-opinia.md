@@ -107,7 +107,7 @@ Dacă acest articol te-a atins, urmărește blogul și împărtășește-l cu ci
 
 ---
 
-**Gândul: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

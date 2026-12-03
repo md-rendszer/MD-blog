@@ -84,7 +84,7 @@ Mai mult, cu fiecare rău nou crește și frica: dacă se află odată adevărul
 
 ## În limbajul MD: STĂPÂNIREA nu tolerează ce se află în afara ei
 
-MD Megvalósító Rendszer deosebește două stări ale conștiinței de sine. [CONȘTIINȚA DE SINE INSTINCTUALĂ](https://mdmegvalositorendszer.hu/fogalomtar/) trăiește din stăpânire: totul trebuie să i se subordoneze, trebuie să controleze totul, iar fiecare om e fie unealtă, fie amenințare. [CONȘTIINȚA DE SINE PURĂ](https://mdmegvalositorendszer.hu/fogalomtar/) se aliniază [ORDINII](https://mdmegvalositorendszer.hu/fogalomtar/) și nu are nevoie să stăpânească.
+Sistemul de Realizare MD deosebește două stări ale conștiinței de sine. [CONȘTIINȚA DE SINE INSTINCTUALĂ](https://mdmegvalositorendszer.hu/fogalomtar/) trăiește din stăpânire: totul trebuie să i se subordoneze, trebuie să controleze totul, iar fiecare om e fie unealtă, fie amenințare. [CONȘTIINȚA DE SINE PURĂ](https://mdmegvalositorendszer.hu/fogalomtar/) se aliniază [ORDINII](https://mdmegvalositorendszer.hu/fogalomtar/) și nu are nevoie să stăpânească.
 
 > Cel blând nu e slab. Doar nu are nevoie să stăpânească.
 
@@ -164,7 +164,7 @@ Dacă acest articol te-a ajutat să înțelegi ceva ce până acum era un mister
 
 ---
 
-**Gândul: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

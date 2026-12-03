@@ -84,7 +84,7 @@ Navyše s každou novou škodou rastie aj strach: ak raz vyjde pravda najavo, ve
 
 ## Jazykom MD: NADVLÁDA neznesie to, čo je mimo nej
 
-MD Megvalósító Rendszer rozlišuje dva stavy sebauvedomenia. [INŠTINKTÍVNE SEBAUVEDOMENIE](https://mdmegvalositorendszer.hu/fogalomtar/) žije z nadvlády: všetko sa mu musí podriadiť, musí všetko kontrolovať a každý človek je buď nástroj, alebo hrozba. [ČISTÉ SEBAUVEDOMENIE](https://mdmegvalositorendszer.hu/fogalomtar/) sa prispôsobuje [PORIADKU](https://mdmegvalositorendszer.hu/fogalomtar/) a nepotrebuje vládnuť.
+Realizačný systém MD rozlišuje dva stavy sebauvedomenia. [INŠTINKTÍVNE SEBAUVEDOMENIE](https://mdmegvalositorendszer.hu/fogalomtar/) žije z nadvlády: všetko sa mu musí podriadiť, musí všetko kontrolovať a každý človek je buď nástroj, alebo hrozba. [ČISTÉ SEBAUVEDOMENIE](https://mdmegvalositorendszer.hu/fogalomtar/) sa prispôsobuje [PORIADKU](https://mdmegvalositorendszer.hu/fogalomtar/) a nepotrebuje vládnuť.
 
 > Mierny nie je slabý. Len nepotrebuje vládnuť.
 
@@ -164,7 +164,7 @@ Ak ti tento článok pomohol pochopiť niečo, čo bolo doteraz bolestnou záhad
 
 ---
 
-**Myšlienka: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

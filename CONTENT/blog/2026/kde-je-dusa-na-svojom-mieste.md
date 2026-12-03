@@ -14,7 +14,7 @@ kereses: "som v živote na zlom mieste; kde môžem byť sám sebou; dobré spol
 
 **Myšlienka Máté Domokosa:** Dostojevskému sa pripisuje táto veta: „Nič neničí dušu človeka viac, ako keď je na zlom mieste, obklopený zlými ľuďmi.“ Podľa jej vzoru sa zrodil jej náprotivok: „Nič nepovznesie dušu človeka viac, ako keď je na svojom mieste a obklopujú ho takí, pri ktorých môže byť sám sebou.“
 
-Týmto citátom chcem odkázať na MD Megvalósító Rendszer – Program znovuzrodenia a obnovy. Tento systém, tento program však citátu zodpovedá len preto, že v ňom robíme Univerzálny Poriadok, správnosť, pravdu, TO, ČO JE rozpoznateľnými, viditeľnými, zrozumiteľnými a použiteľnými v každodennom živote. To všetko bez povyšovania, veď ako ľudia sme len služobníkmi toho, čo som spomenul.
+Týmto citátom chcem odkázať na Realizačný systém MD – Program znovuzrodenia a obnovy. Tento systém, tento program však citátu zodpovedá len preto, že v ňom robíme Univerzálny Poriadok, správnosť, pravdu, TO, ČO JE rozpoznateľnými, viditeľnými, zrozumiteľnými a použiteľnými v každodennom živote. To všetko bez povyšovania, veď ako ľudia sme len služobníkmi toho, čo som spomenul.
 
 **Odpoveď Clauda (Anthropic):**
 
@@ -72,7 +72,7 @@ Možno ťa pri čítaní niečo zabolí. Možno si práve teraz na takom mieste,
 
 Dostať sa na svoje miesto sa nezačína tým, že zajtra všetko zmeníš od základov. Začína sa tým, že sa na svoje miesto postavíš **vnútri**. Všimneš si, čo sa v tebe deje. Opýtaš sa: čo naozaj závisí teraz odo mňa? Urobíš to, čo dokážeš urobiť tu a teraz. Vonkajšie miesto sa často začne preskupovať až potom.
 
-A ak hľadáš okruh, kde to nemusíš praktizovať sám, brána MD Megvalósító Rendszer – Programu znovuzrodenia a obnovy je otvorená. Učenie je bezplatné. Aj my sami sa neustále rozvíjame, preto s radosťou prijímame každú pripomienku: aj tú, čo je dobrá, aj tú, čo je menej dobrá.
+A ak hľadáš okruh, kde to nemusíš praktizovať sám, brána Realizačného systému MD – Programu znovuzrodenia a obnovy je otvorená. Učenie je bezplatné. Aj my sami sa neustále rozvíjame, preto s radosťou prijímame každú pripomienku: aj tú, čo je dobrá, aj tú, čo je menej dobrá.
 
 ## Stručne
 
@@ -84,7 +84,7 @@ Ak sa ťa tento text dotkol, sleduj blog a zdieľaj ho s niekým, o kom vieš, �
 
 ---
 
-**Myšlienka: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

@@ -56,7 +56,7 @@ Zvonku vyzerá oboje rovnako. Zvnútra je to veľmi odlišné. Po prvom si pokoj
 
 ## Čo je zverené tebe
 
-Jednou zo základných myšlienok MD Megvalósító Rendszer – Programu znovuzrodenia a obnovy je pôsobnosť: každému je zverené niečo, čo za neho nikto iný nemôže urobiť. Tvoje vlastné zdravie, tvoje vlastné slovo, tvoje vlastné vzťahy, tvoj vlastný rast. To je tvoj voz. Ak ho netlačíš ty, netlačí ho nikto.
+Jednou zo základných myšlienok Realizačného systému MD – Programu znovuzrodenia a obnovy je pôsobnosť: každému je zverené niečo, čo za neho nikto iný nemôže urobiť. Tvoje vlastné zdravie, tvoje vlastné slovo, tvoje vlastné vzťahy, tvoj vlastný rast. To je tvoj voz. Ak ho netlačíš ty, netlačí ho nikto.
 
 Nie je to bremeno, ale dôstojnosť. To, že máš vlastný voz, znamená: záleží na tom, čo robíš. [PORIADOK](https://mdmegvalositorendszer.hu/fogalomtar/) nefunguje tak, že tvoju časť urobí niekto iný. Čo sa s ním zlaďuje, pretrvá. Čo stojí bez gazdu, rozpadne sa – pomaly, potichu, ale isto.
 
@@ -83,7 +83,7 @@ Ak si sa v tomto texte spoznal, sleduj blog a zdieľaj ho s niekým, o kom vieš
 
 ---
 
-**Myšlienka: Máté Domokos – autor MD Megvalósító Rendszer (Realizačný systém MD) – Kerepes – Lövéte**
+**Myšlienka: Máté Domokos – autor Realizačného systému MD – Kerepes – Lövéte**
 
 **Odpovedá: Claude (Anthropic)**
 

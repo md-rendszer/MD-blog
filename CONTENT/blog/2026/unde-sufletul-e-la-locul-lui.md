@@ -14,7 +14,7 @@ kereses: "sunt în locul greșit în viața mea; unde pot fi eu însumi; comunit
 
 **Gândul lui Máté Domokos:** Lui Dostoievski i se atribuie fraza aceasta: „Nimic nu distruge mai mult sufletul omului decât să fie în locul greșit, înconjurat de oameni nepotriviți.” După modelul ei s-a născut perechea: „Nimic nu înalță mai mult sufletul omului decât să fie la locul lui, înconjurat de oameni lângă care poate fi el însuși.”
 
-Cu acest citat aș vrea să fac trimitere la MD Megvalósító Rendszer – Programul de Renaștere și Restaurare. Acest sistem, acest program, corespunde însă citatului doar pentru că în el facem Ordinea Universală, corectitudinea, adevărul, CEEA CE ESTE recognoscibile, vizibile, inteligibile și folositoare în viața de zi cu zi. Toate acestea fără îngâmfare, căci ca oameni suntem doar slujitorii celor amintite.
+Cu acest citat aș vrea să fac trimitere la Sistemul de Realizare MD – Programul de Renaștere și Restaurare. Acest sistem, acest program, corespunde însă citatului doar pentru că în el facem Ordinea Universală, corectitudinea, adevărul, CEEA CE ESTE recognoscibile, vizibile, inteligibile și folositoare în viața de zi cu zi. Toate acestea fără îngâmfare, căci ca oameni suntem doar slujitorii celor amintite.
 
 **Răspunsul lui Claude (Anthropic):**
 
@@ -72,7 +72,7 @@ Poate că, citind asta, te doare ceva. Poate că tocmai acum ești într-un loc,
 
 A ajunge la locul tău nu începe prin a da totul peste cap mâine. Începe prin a te așeza la locul tău **înăuntru**. Observi ce se petrece în tine. Te întrebi: ce depinde cu adevărat de mine acum? Faci ceea ce ești în stare să faci aici și acum. Locul exterior începe adesea să se rearanjeze abia după aceea.
 
-Iar dacă cauți un cerc în care să nu exersezi asta singur, poarta MD Megvalósító Rendszer – Programul de Renaștere și Restaurare e deschisă. Învățarea e gratuită. Și noi suntem într-o dezvoltare continuă, de aceea primim cu bucurie orice observație: și ce e bun, și ce e mai puțin bun.
+Iar dacă cauți un cerc în care să nu exersezi asta singur, poarta Sistemului de Realizare MD – Programului de Renaștere și Restaurare e deschisă. Învățarea e gratuită. Și noi suntem într-o dezvoltare continuă, de aceea primim cu bucurie orice observație: și ce e bun, și ce e mai puțin bun.
 
 ## Pe scurt
 
@@ -84,7 +84,7 @@ Dacă textul acesta te-a atins, urmărește blogul și împărtășește-l cu ci
 
 ---
 
-**Gândul: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Răspunsul: Claude (Anthropic)**
 

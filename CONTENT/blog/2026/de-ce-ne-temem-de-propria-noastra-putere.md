@@ -51,7 +51,7 @@ Slăbiciunea e comodă. De la cel slab nu se așteaptă nimic. Puterea însă ob
 
 ## Puterea nu e stăpânire
 
-Aici trebuie să vorbim cel mai limpede. MD Megvalósító Rendszer – Programul de Renaștere și Restaurare nu te cheamă să dobândești putere asupra altora. Puterea despre care e vorba aici nu e a vocii din capul tău care caută confort și recunoaștere, a [CONȘTIINȚEI DE SINE INSTINCTUALE](https://mdmegvalositorendszer.hu/fogalomtar/). Vocea aceea fie te arată mic, fie te face să te lauzi. Niciuna nu e adevărată.
+Aici trebuie să vorbim cel mai limpede. Sistemul de Realizare MD – Programul de Renaștere și Restaurare nu te cheamă să dobândești putere asupra altora. Puterea despre care e vorba aici nu e a vocii din capul tău care caută confort și recunoaștere, a [CONȘTIINȚEI DE SINE INSTINCTUALE](https://mdmegvalositorendszer.hu/fogalomtar/). Vocea aceea fie te arată mic, fie te face să te lauzi. Niciuna nu e adevărată.
 
 Puterea adevărată vine din [aliniere](https://mdmegvalositorendszer.hu/fogalomtar/). Când te aliniezi la [ORDINEA](https://mdmegvalositorendszer.hu/fogalomtar/) care creează și susține viața, nu trebuie să cari tu totul. Puterea nu e a ta așa cum e un obiect. Lucrează prin tine. Tu ești canal, nu proprietar.
 
@@ -75,7 +75,7 @@ Dacă textul acesta te-a atins, urmărește blogul și împărtășește-l cu ci
 
 ---
 
-**Gândul: Máté Domokos – autorul MD Megvalósító Rendszer (Sistemul de Realizare MD) – Kerepes – Lueta**
+**Gândul: Máté Domokos – autorul Sistemului de Realizare MD – Kerepes – Lueta**
 
 **Sursa de inspirație: Gregg Braden**
 

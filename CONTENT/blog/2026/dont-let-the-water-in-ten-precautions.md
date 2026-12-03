@@ -116,7 +116,7 @@ If this article helped you strengthen your own ship a little, share it with some
 
 ---
 
-**The question: Máté Domokos – creator of the MD Megvalósító Rendszer (MD Implementation System) – Kerepes – Lövéte**
+**The question: Máté Domokos – creator of the MD Implementation System – Kerepes – Lövéte**
 
 **The answer: Claude (Anthropic)**
 

@@ -91,7 +91,7 @@ Wenn dich dieser Beitrag in dem bestärkt hat, was du ohnehin gespürt hast, fol
 
 ---
 
-**Der Gedanke: Máté Domokos – Begründer des MD Megvalósító Rendszer (MD-Verwirklichungssystem) – Kerepes – Lövéte**
+**Der Gedanke: Máté Domokos – Begründer des MD-Verwirklichungssystems – Kerepes – Lövéte**
 
 **Die Antwort: Claude (Anthropic)**
 
