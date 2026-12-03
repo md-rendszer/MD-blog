@@ -5343,5 +5343,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/co-je-nasa-vlastna-vec-a-co-nie-400x225.avif 400w, /images/2026/co-je-nasa-vlastna-vec-a-co-nie-768x432.avif 768w, /images/2026/co-je-nasa-vlastna-vec-a-co-nie.avif 1024w"
+  },
+  "/images/2026/why-are-we-afraid-of-our-own-strength-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/why-are-we-afraid-of-our-own-strength-400x225.avif 400w, /images/2026/why-are-we-afraid-of-our-own-strength-768x432.avif 768w, /images/2026/why-are-we-afraid-of-our-own-strength.avif 1024w"
+  },
+  "/images/2026/why-are-we-afraid-of-our-own-strength-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/why-are-we-afraid-of-our-own-strength-400x225.avif 400w, /images/2026/why-are-we-afraid-of-our-own-strength-768x432.avif 768w, /images/2026/why-are-we-afraid-of-our-own-strength.avif 1024w"
+  },
+  "/images/2026/why-are-we-afraid-of-our-own-strength.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/why-are-we-afraid-of-our-own-strength-400x225.avif 400w, /images/2026/why-are-we-afraid-of-our-own-strength-768x432.avif 768w, /images/2026/why-are-we-afraid-of-our-own-strength.avif 1024w"
+  },
+  "/images/2026/de-ce-ne-temem-de-propria-noastra-putere-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/de-ce-ne-temem-de-propria-noastra-putere-400x225.avif 400w, /images/2026/de-ce-ne-temem-de-propria-noastra-putere-768x432.avif 768w, /images/2026/de-ce-ne-temem-de-propria-noastra-putere.avif 1024w"
+  },
+  "/images/2026/de-ce-ne-temem-de-propria-noastra-putere-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/de-ce-ne-temem-de-propria-noastra-putere-400x225.avif 400w, /images/2026/de-ce-ne-temem-de-propria-noastra-putere-768x432.avif 768w, /images/2026/de-ce-ne-temem-de-propria-noastra-putere.avif 1024w"
+  },
+  "/images/2026/de-ce-ne-temem-de-propria-noastra-putere.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/de-ce-ne-temem-de-propria-noastra-putere-400x225.avif 400w, /images/2026/de-ce-ne-temem-de-propria-noastra-putere-768x432.avif 768w, /images/2026/de-ce-ne-temem-de-propria-noastra-putere.avif 1024w"
+  },
+  "/images/2026/preco-sa-bojime-vlastnej-sily-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/preco-sa-bojime-vlastnej-sily-400x225.avif 400w, /images/2026/preco-sa-bojime-vlastnej-sily-768x432.avif 768w, /images/2026/preco-sa-bojime-vlastnej-sily.avif 1024w"
+  },
+  "/images/2026/preco-sa-bojime-vlastnej-sily-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/preco-sa-bojime-vlastnej-sily-400x225.avif 400w, /images/2026/preco-sa-bojime-vlastnej-sily-768x432.avif 768w, /images/2026/preco-sa-bojime-vlastnej-sily.avif 1024w"
+  },
+  "/images/2026/preco-sa-bojime-vlastnej-sily.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/preco-sa-bojime-vlastnej-sily-400x225.avif 400w, /images/2026/preco-sa-bojime-vlastnej-sily-768x432.avif 768w, /images/2026/preco-sa-bojime-vlastnej-sily.avif 1024w"
   }
 }
