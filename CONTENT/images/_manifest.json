@@ -5703,5 +5703,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/nebojime-sa-dobra-ale-toho-co-od-nas-dobro-ziada-400x225.avif 400w, /images/2026/nebojime-sa-dobra-ale-toho-co-od-nas-dobro-ziada-768x432.avif 768w, /images/2026/nebojime-sa-dobra-ale-toho-co-od-nas-dobro-ziada.avif 1024w"
+  },
+  "/images/2026/those-who-live-wrongly-punish-themselves-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/those-who-live-wrongly-punish-themselves-400x225.avif 400w, /images/2026/those-who-live-wrongly-punish-themselves-768x432.avif 768w, /images/2026/those-who-live-wrongly-punish-themselves.avif 1024w"
+  },
+  "/images/2026/those-who-live-wrongly-punish-themselves-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/those-who-live-wrongly-punish-themselves-400x225.avif 400w, /images/2026/those-who-live-wrongly-punish-themselves-768x432.avif 768w, /images/2026/those-who-live-wrongly-punish-themselves.avif 1024w"
+  },
+  "/images/2026/those-who-live-wrongly-punish-themselves.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/those-who-live-wrongly-punish-themselves-400x225.avif 400w, /images/2026/those-who-live-wrongly-punish-themselves-768x432.avif 768w, /images/2026/those-who-live-wrongly-punish-themselves.avif 1024w"
+  },
+  "/images/2026/cine-traieste-gresit-se-pedepseste-singur-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/cine-traieste-gresit-se-pedepseste-singur-400x225.avif 400w, /images/2026/cine-traieste-gresit-se-pedepseste-singur-768x432.avif 768w, /images/2026/cine-traieste-gresit-se-pedepseste-singur.avif 1024w"
+  },
+  "/images/2026/cine-traieste-gresit-se-pedepseste-singur-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/cine-traieste-gresit-se-pedepseste-singur-400x225.avif 400w, /images/2026/cine-traieste-gresit-se-pedepseste-singur-768x432.avif 768w, /images/2026/cine-traieste-gresit-se-pedepseste-singur.avif 1024w"
+  },
+  "/images/2026/cine-traieste-gresit-se-pedepseste-singur.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/cine-traieste-gresit-se-pedepseste-singur-400x225.avif 400w, /images/2026/cine-traieste-gresit-se-pedepseste-singur-768x432.avif 768w, /images/2026/cine-traieste-gresit-se-pedepseste-singur.avif 1024w"
+  },
+  "/images/2026/kto-zije-nespravne-tresta-sam-seba-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/kto-zije-nespravne-tresta-sam-seba-400x225.avif 400w, /images/2026/kto-zije-nespravne-tresta-sam-seba-768x432.avif 768w, /images/2026/kto-zije-nespravne-tresta-sam-seba.avif 1024w"
+  },
+  "/images/2026/kto-zije-nespravne-tresta-sam-seba-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/kto-zije-nespravne-tresta-sam-seba-400x225.avif 400w, /images/2026/kto-zije-nespravne-tresta-sam-seba-768x432.avif 768w, /images/2026/kto-zije-nespravne-tresta-sam-seba.avif 1024w"
+  },
+  "/images/2026/kto-zije-nespravne-tresta-sam-seba.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/kto-zije-nespravne-tresta-sam-seba-400x225.avif 400w, /images/2026/kto-zije-nespravne-tresta-sam-seba-768x432.avif 768w, /images/2026/kto-zije-nespravne-tresta-sam-seba.avif 1024w"
   }
 }
