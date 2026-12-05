@@ -930,7 +930,9 @@ def audience_box(post: Document) -> str:
   <p class="audience-text">{html.escape(lab['kinek_prefix'])} {html.escape(post.kinek)}.</p>
 </aside>"""
     topic = ""
-    if post.tema in TOPICS:
+    if post.film in FILMS:
+        topic = f'<a class="audience-topic" href="{href("/filmek/")}">Filmek a tisztességről →</a>'
+    elif post.tema in TOPICS:
         topic = (
             f'<a class="audience-topic" href="{href(f"/tema/{post.tema}/")}">'
             f"Téma: {html.escape(TOPICS[post.tema][0])} →</a>"
@@ -943,7 +945,11 @@ def audience_box(post: Document) -> str:
 
 
 def related_posts(post: Document, posts: list[Document], limit: int = 3) -> list[Document]:
-    same = [p for p in posts if p.tema == post.tema and p.slug != post.slug]
+    # A filmrészek írásai külön, a Filmek oldalon élnek (2026. december): nem ajánljuk
+    # őket más írások alatt, és a filmrészek alatt a sorozat doboza ajánl helyettük.
+    if post.film:
+        return []
+    same = [p for p in posts if p.tema == post.tema and p.slug != post.slug and not p.film]
     position = {p.slug: i for i, p in enumerate(posts)}
     me = position[post.slug]
     same.sort(key=lambda p: abs(position[p.slug] - me))
@@ -1080,7 +1086,7 @@ def write_topic_pages(posts: list[Document]) -> list[str]:
     urls = []
     cards = []
     for slug, (name, intro) in TOPICS.items():
-        topic_posts = [p for p in posts if p.tema == slug]
+        topic_posts = [p for p in posts if p.tema == slug and not p.film]
         if not topic_posts:
             continue
         cards.append(
@@ -1131,6 +1137,11 @@ def write_sitemap(paths: list[tuple[str, str]]) -> None:
 
 
 def post_navigation(posts: list[Document], index: int) -> str:
+    # Az előző/következő link a saját soron belül marad: filmrésznél ugyanannak a
+    # filmnek a részei, más írásnál a filmrészek nélküli írások (2026. december).
+    current = posts[index]
+    posts = [p for p in posts if p.film == current.film]
+    index = posts.index(current)
     links = []
     if index < len(posts) - 1:
         older = posts[index + 1]
