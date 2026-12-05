@@ -5748,5 +5748,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/kto-zije-nespravne-tresta-sam-seba-400x225.avif 400w, /images/2026/kto-zije-nespravne-tresta-sam-seba-768x432.avif 768w, /images/2026/kto-zije-nespravne-tresta-sam-seba.avif 1024w"
+  },
+  "/images/2026/what-is-wrong-is-wrong-in-every-language-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-is-wrong-is-wrong-in-every-language-400x225.avif 400w, /images/2026/what-is-wrong-is-wrong-in-every-language-768x432.avif 768w, /images/2026/what-is-wrong-is-wrong-in-every-language.avif 1024w"
+  },
+  "/images/2026/what-is-wrong-is-wrong-in-every-language-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-is-wrong-is-wrong-in-every-language-400x225.avif 400w, /images/2026/what-is-wrong-is-wrong-in-every-language-768x432.avif 768w, /images/2026/what-is-wrong-is-wrong-in-every-language.avif 1024w"
+  },
+  "/images/2026/what-is-wrong-is-wrong-in-every-language.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-is-wrong-is-wrong-in-every-language-400x225.avif 400w, /images/2026/what-is-wrong-is-wrong-in-every-language-768x432.avif 768w, /images/2026/what-is-wrong-is-wrong-in-every-language.avif 1024w"
+  },
+  "/images/2026/ce-e-gresit-e-gresit-in-orice-limba-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ce-e-gresit-e-gresit-in-orice-limba-400x225.avif 400w, /images/2026/ce-e-gresit-e-gresit-in-orice-limba-768x432.avif 768w, /images/2026/ce-e-gresit-e-gresit-in-orice-limba.avif 1024w"
+  },
+  "/images/2026/ce-e-gresit-e-gresit-in-orice-limba-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ce-e-gresit-e-gresit-in-orice-limba-400x225.avif 400w, /images/2026/ce-e-gresit-e-gresit-in-orice-limba-768x432.avif 768w, /images/2026/ce-e-gresit-e-gresit-in-orice-limba.avif 1024w"
+  },
+  "/images/2026/ce-e-gresit-e-gresit-in-orice-limba.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ce-e-gresit-e-gresit-in-orice-limba-400x225.avif 400w, /images/2026/ce-e-gresit-e-gresit-in-orice-limba-768x432.avif 768w, /images/2026/ce-e-gresit-e-gresit-in-orice-limba.avif 1024w"
+  },
+  "/images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku-400x225.avif 400w, /images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku-768x432.avif 768w, /images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku.avif 1024w"
+  },
+  "/images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku-400x225.avif 400w, /images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku-768x432.avif 768w, /images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku.avif 1024w"
+  },
+  "/images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku-400x225.avif 400w, /images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku-768x432.avif 768w, /images/2026/co-je-nespravne-je-nespravne-v-kazdom-jazyku.avif 1024w"
   }
 }
