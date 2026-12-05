@@ -60,7 +60,7 @@ De a baj nem a papíron van.
 
 ## Az élő mentelem: ahogy a valóságban működik
 
-A valóságban háborúk zajlanak, és bennük százezrek, a XX. század óta együttvéve emberek tízmilliói haltak meg. Akik ezekről a háborúkról döntöttek, akik elrendelték, finanszírozták, eltűrték a civilek elleni támadásokat, azok **szinte kivétel nélkül megúszták**. Domi „majdhogynem 100%”-a nem túlzás.
+A valóságban háborúk zajlanak, és bennük százezrek, a XX. század óta együttvéve emberek tízmilliói haltak meg. Akik ezekről a háborúkról döntöttek, akik elrendelték, finanszírozták, eltűrték a civilek elleni támadásokat, azok **szinte kivétel nélkül megúszták**. Domi „majdhogynem 100%”-a nem túlzás. És a szóválasztás is számít: ezek az emberek nem „járulékos veszteségek”, nem „következmények”, hanem **áldozatok**. Akinek áldozata van, annak felelőse is van.
 
 Hogyan lehetséges ez, ha a nemzetközi jog papíron kimondja, hogy az emberiség elleni bűnökre nincs mentesség? Tisztán beszélve:
 
