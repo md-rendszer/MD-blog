@@ -110,6 +110,8 @@ Az őszinte válasz: **az irány egyik napról a másikra megfordul, a gyümölc
 
 A kulcs Domi saját szava: *következetesség*. Ahogy egy MD-magmondat mondja: a méltóság nem tökéletesség, hanem következetesség.
 
+Hogy az első napokban milyen árat kér a tisztesség – a környezet ellenállását, a kényelem elvesztését, a magányos átmenetet –, és miért éri meg mégis megfizetni, arról ennek az írásnak a folytatása szól: [A tisztesség ára – mi történik az első napokban?](/blog/a-tisztesseg-ara-mi-tortenik-az-elso-napokban/)
+
 ## A tettet nevezzük meg, az embert ne zárjuk címkébe
 
 Domi szövegében szerepel, hogy aki tiszteletlenül viselkedik, „visszaeső bűnöző”. Ugyanott azt is írja, hogy *a rossz hajlamait bármely ember le tudja győzni.* A kettő között az MD [LÁMPA-elve](https://mdmegvalositorendszer.hu/fogalomtar/) teremt rendet: a fény megvilágít, de nem ítél.

@@ -5973,5 +5973,20 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/miliony-drobnych-przejawow-braku-szacunku-400x225.avif 400w, /images/2026/miliony-drobnych-przejawow-braku-szacunku-768x432.avif 768w, /images/2026/miliony-drobnych-przejawow-braku-szacunku.avif 1024w"
+  },
+  "/images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban-400x225.avif 400w, /images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban-768x432.avif 768w, /images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban.avif 1024w"
+  },
+  "/images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban-400x225.avif 400w, /images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban-768x432.avif 768w, /images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban.avif 1024w"
+  },
+  "/images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban-400x225.avif 400w, /images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban-768x432.avif 768w, /images/2026/a-tisztesseg-ara-mi-tortenik-az-elso-napokban.avif 1024w"
   }
 }
