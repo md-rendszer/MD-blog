@@ -5838,5 +5838,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/mier-v-karpatskej-kotline-len-na-zaklade-pravdy-400x225.avif 400w, /images/2026/mier-v-karpatskej-kotline-len-na-zaklade-pravdy-768x432.avif 768w, /images/2026/mier-v-karpatskej-kotline-len-na-zaklade-pravdy.avif 1024w"
+  },
+  "/images/2026/a-fine-life-is-this-simple-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/a-fine-life-is-this-simple-400x225.avif 400w, /images/2026/a-fine-life-is-this-simple-768x432.avif 768w, /images/2026/a-fine-life-is-this-simple.avif 1024w"
+  },
+  "/images/2026/a-fine-life-is-this-simple-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/a-fine-life-is-this-simple-400x225.avif 400w, /images/2026/a-fine-life-is-this-simple-768x432.avif 768w, /images/2026/a-fine-life-is-this-simple.avif 1024w"
+  },
+  "/images/2026/a-fine-life-is-this-simple.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/a-fine-life-is-this-simple-400x225.avif 400w, /images/2026/a-fine-life-is-this-simple-768x432.avif 768w, /images/2026/a-fine-life-is-this-simple.avif 1024w"
+  },
+  "/images/2026/o-viata-frumoasa-e-atat-de-simpla-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/o-viata-frumoasa-e-atat-de-simpla-400x225.avif 400w, /images/2026/o-viata-frumoasa-e-atat-de-simpla-768x432.avif 768w, /images/2026/o-viata-frumoasa-e-atat-de-simpla.avif 1024w"
+  },
+  "/images/2026/o-viata-frumoasa-e-atat-de-simpla-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/o-viata-frumoasa-e-atat-de-simpla-400x225.avif 400w, /images/2026/o-viata-frumoasa-e-atat-de-simpla-768x432.avif 768w, /images/2026/o-viata-frumoasa-e-atat-de-simpla.avif 1024w"
+  },
+  "/images/2026/o-viata-frumoasa-e-atat-de-simpla.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/o-viata-frumoasa-e-atat-de-simpla-400x225.avif 400w, /images/2026/o-viata-frumoasa-e-atat-de-simpla-768x432.avif 768w, /images/2026/o-viata-frumoasa-e-atat-de-simpla.avif 1024w"
+  },
+  "/images/2026/pekny-zivot-je-taky-jednoduchy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/pekny-zivot-je-taky-jednoduchy-400x225.avif 400w, /images/2026/pekny-zivot-je-taky-jednoduchy-768x432.avif 768w, /images/2026/pekny-zivot-je-taky-jednoduchy.avif 1024w"
+  },
+  "/images/2026/pekny-zivot-je-taky-jednoduchy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/pekny-zivot-je-taky-jednoduchy-400x225.avif 400w, /images/2026/pekny-zivot-je-taky-jednoduchy-768x432.avif 768w, /images/2026/pekny-zivot-je-taky-jednoduchy.avif 1024w"
+  },
+  "/images/2026/pekny-zivot-je-taky-jednoduchy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/pekny-zivot-je-taky-jednoduchy-400x225.avif 400w, /images/2026/pekny-zivot-je-taky-jednoduchy-768x432.avif 768w, /images/2026/pekny-zivot-je-taky-jednoduchy.avif 1024w"
   }
 }
