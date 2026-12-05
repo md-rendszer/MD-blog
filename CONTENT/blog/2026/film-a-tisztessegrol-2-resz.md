@@ -74,7 +74,7 @@ Néhány rövid pillanat, amely mellett könnyű elmenni:
 - **A hivatalnok, Musa** szól Baharnak, hogy a támogatást mégis egy másik család kapja. Bahar nem háborog, hanem megköszöni, hogy mindent megtett az ügyében. A csalódásban is megmarad a tisztelet.
 - **Bahar nem adja fel.** Délutáni műszakot kér az étterem tulajdonosától, pedig tudja, hogy kevesebbet fizet.
 - **Jeliz az esküvőjén** azt mondja: most először ért el valamit egyedül. A barátnője öröme Bahar öröme is.
-- **Musa** a volt feleségének, aki orvos, és mindig elfoglalt, azt mondja: a fiuknak csak egy kis figyelem kell. Sokszor ennyi a különbség egy gyerek boldogsága és boldogtalansága között.
+- **Musa** a feleségének, aki orvos, és mindig elfoglalt, azt mondja: a fiuknak csak egy kis figyelem kell. Sokszor ennyi a különbség egy gyerek boldogsága és boldogtalansága között.
 
 ## Mit vihetsz magaddal a második részből?
 
