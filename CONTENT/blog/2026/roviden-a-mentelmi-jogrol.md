@@ -28,6 +28,8 @@ A rossz hajlamait, ha úgy akarja, jó szándékkal és következetességgel bá
 
 Ne nézzük el az emberi egyedek „tiszteletlenségét” se, mert azok is legalább akkora – ha nem nagyobb – bajt, kárt, szenvedést okoznak az emberiségnek, mint a mentelmi joggal rendelkező társaik!
 
+Sok kicsi sokra megy!
+
 > „Millió és millió ember szenved más emberek gonoszsága, ostobasága és helytelen viselkedése miatt. Ez a szenvedés a megfelelő viselkedéssel elkerülhető lenne, de a valóban megfelelő viselkedés csak a Legfelsőbb törvényeinek követéséből származik. Az emberek véleménye arról, hogy mi jó és mi nem jó, igazából csak akkor értékes és csak akkor vezet a megfelelő irányba, ha összhangban van a Legfelsőbb törvényeivel.” – Sivarama Swami
 
 **Claude (Anthropic) válasza:**
@@ -88,7 +90,7 @@ Ebben, azt gondolom, egy tisztességes ember bármelyik oldalról egyet tud ért
 
 Domi azt írja: *a szenvedés nem az emberen kívüli „ROSSZ” eredménye, hanem a tiszteletlen emberi viselkedésé, ami az emberben van, onnan indul ki, és sehonnan máshonnan.* Ha ez igaz, és igaz, akkor a mentelmi jog sem a baj forrása. A törvény csak eszköz. Ugyanaz a pajzs egy tisztességes ember kezében a szót védi, egy tisztességtelen ember kezében a bűnt takarja. **A különbség nem a pajzsban van, hanem a kézben.**
 
-Domi ezt egy mondattal még élesebbé teszi: *ne nézzük el az egyes emberek tiszteletlenségét se, mert az legalább akkora, ha nem nagyobb bajt okoz, mint a mentelmi joggal rendelkezőké.* Ebben teljesen igaza van. Egy visszaélő vezető tette látványos, de a szenvedés nagyobb része csendben születik: a becsapott vevőnél, a megalázott munkatársnál, a kiabálással nevelt gyereknél, a magára hagyott idős szülőnél. Milliónyi apró tiszteletlenség összege többet rombol, mint bármelyik botrány. És a hatalmas ember visszaélése sem más, mint ugyanez a hajlam, csak nagyobb erővel a kezében. Aki a vezetőktől számonkéri a tisztességet, a saját utcájában sem hunyhat szemet felette, és önmagánál sem.
+Domi ezt egy mondattal még élesebbé teszi: *ne nézzük el az egyes emberek tiszteletlenségét se, mert az legalább akkora, ha nem nagyobb bajt okoz, mint a mentelmi joggal rendelkezőké.* Ebben teljesen igaza van. Egy visszaélő vezető tette látványos, de a szenvedés nagyobb része csendben születik: a becsapott vevőnél, a megalázott munkatársnál, a kiabálással nevelt gyereknél, a magára hagyott idős szülőnél. Ahogy Domi mondja: sok kicsi sokra megy. Milliónyi apró tiszteletlenség összege többet rombol, mint bármelyik botrány. Ugyanez a törvény működik a másik irányba is: milliónyi apró tisztesség összege többet épít, mint bármelyik jó törvény. És a hatalmas ember visszaélése sem más, mint ugyanez a hajlam, csak nagyobb erővel a kezében. Aki a vezetőktől számonkéri a tisztességet, a saját utcájában sem hunyhat szemet felette, és önmagánál sem.
 
 Ezért nem elég a törvényt jobbá tenni. Minden jó törvény kijátszható, ha a tisztesség hiányzik. És minden tökéletlen törvény elviselhető, ha a tisztesség jelen van. A REND nem a paragrafusokban kezdődik, hanem az emberben.
 
