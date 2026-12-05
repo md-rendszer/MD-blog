@@ -15,7 +15,7 @@ kereses: "mentelmi jog és büntetlenség; háborús felelősök felelősségre 
 
 A „Mentelmi Jog” azt jelenti, hogy a gazdasági érdekek a legfontosabbak, hogy semmibe lehet venni „az emberek akaratát”, és hogyha sérülnek a „gazdasági érdekek”, akár halomra lehet ölni az embereket, és hogy azok a vezető emberek, akik meghozzák „az ember ellenes, az emberiség ellenes intézkedéseket”, azok „a mentelmi joguk védelme alatt” megúszhassanak minden, az emberiség ellen elkövetett bűncselekményt! Azt a joggyakorlatot azonnal és véglegesen „MEG KELL SZÜNTETNI”!!!
 
-A „mentelmi jog” ahhoz képest, ahogy le van írva, és ahogy és amire azt a mai világunkban alkalmazzuk, nem egy és ugyanaz, mert a valóságban sok százezer – millió ember lesz háborús események következménye, de a következményekért felelős emberek majdhogynem 100%-ban mindig megússzák büntetés, felelősségre vonás nélkül… Beszéljünk tisztán, a felelősség mentegetése nélkül!
+A „mentelmi jog” ahhoz képest, ahogy le van írva, és ahogy és amire azt a mai világunkban alkalmazzuk, nem egy és ugyanaz, mert a valóságban sok százezer – millió ember lesz háborús események áldozata, de a következményekért felelős emberek majdhogynem 100%-ban mindig megússzák büntetés, felelősségre vonás nélkül… Beszéljünk tisztán, a felelősség mentegetése nélkül!
 
 Bátran kijelenthetjük, hogy azoknak az embereknek, pároknak, családoknak az élete egyik napról a másikra exponenciálisan jobbá válhat, akik mindenkor tisztességesen igyekeznek viselkedni, és ha néha mégis botlanak, igyekeznek azt kijavítani?
 
