@@ -111,6 +111,8 @@ Upřímná odpověď: **směr se obrátí ze dne na den a ovoce od té doby dozr
 
 Klíčem je Domiho vlastní slovo: *důslednost*. Jak říká jedna základní věta MD: důstojnost není dokonalost, ale důslednost.
 
+Jakou cenu si slušnost žádá v prvních dnech – odpor okolí, ztrátu pohodlí, osamělý přechod – a proč se ji přesto vyplatí zaplatit, o tom mluví pokračování tohoto článku: [Cena slušnosti – co se děje v prvních dnech?](/blog/cena-slusnosti-co-se-deje-v-prvnich-dnech/)
+
 ## Čin pojmenujme, člověka nezavírejme do nálepky
 
 V Domiho textu se píše, že kdo se chová neuctivě, je „recidivista“. Na témže místě však píše i to, že *své špatné sklony dokáže překonat kterýkoli člověk.* Mezi těmito dvěma dělá pořádek [princip LAMPY](https://mdmegvalositorendszer.hu/fogalomtar/) z MD: světlo osvětluje, ale nesoudí.

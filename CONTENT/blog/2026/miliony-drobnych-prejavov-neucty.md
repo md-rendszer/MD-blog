@@ -111,6 +111,8 @@ Domiho otázka: je pravda, že život toho, kto sa snaží žiť slušne, a keď
 
 Kľúčom je Domiho vlastné slovo: *dôslednosť*. Ako hovorí jedna základná veta MD: dôstojnosť nie je dokonalosť, ale dôslednosť.
 
+Akú cenu si slušnosť pýta v prvých dňoch – odpor okolia, stratu pohodlia, osamelý prechod – a prečo sa ju predsa oplatí zaplatiť, o tom hovorí pokračovanie tohto článku: [Cena slušnosti – čo sa deje v prvých dňoch?](/blog/cena-slusnosti-co-sa-deje-v-prvych-dnoch/)
+
 ## Čin pomenujme, človeka nezatvárajme do nálepky
 
 V Domiho texte sa píše, že kto sa správa neúctivo, je „recidivista“. Na tom istom mieste však píše aj to, že *svoje zlé sklony dokáže prekonať ktorýkoľvek človek.* Medzi týmito dvoma robí poriadok [princíp LAMPY](https://mdmegvalositorendszer.hu/fogalomtar/) z MD: svetlo osvetľuje, ale nesúdi.

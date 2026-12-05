@@ -111,6 +111,8 @@ The honest answer: **the direction turns around from one day to the next, and fr
 
 The key is Domi's own word: *consistency*. As an MD core sentence says: dignity is not perfection, but consistency.
 
+What price decency asks in the first days – resistance from those around you, the loss of comfort, the lonely transition – and why it is still worth paying, is the subject of this article's continuation: [The price of decency – what happens in the first days?](/blog/the-price-of-decency-what-happens-in-the-first-days/)
+
 ## Name the act, do not lock the person in a label
 
 Domi's text says that whoever behaves disrespectfully is a "repeat offender". In the same place he also writes that *any person can overcome their bad tendencies.* Between the two, the MD [LAMP principle](https://mdmegvalositorendszer.hu/fogalomtar/) brings order: the light illuminates, but does not judge.

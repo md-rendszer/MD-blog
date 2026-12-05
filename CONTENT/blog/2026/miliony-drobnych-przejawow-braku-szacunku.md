@@ -111,6 +111,8 @@ Szczera odpowiedź: **kierunek odwraca się z dnia na dzień, a owoce dojrzewaj�
 
 Kluczem jest własne słowo Domiego: *konsekwencja*. Jak mówi jedno z podstawowych zdań MD: godność to nie doskonałość, lecz konsekwencja.
 
+Jakiej ceny uczciwość żąda w pierwszych dniach – oporu otoczenia, utraty wygody, samotnego przejścia – i dlaczego mimo to warto ją zapłacić, o tym mówi ciąg dalszy tego tekstu: [Cena uczciwości – co dzieje się w pierwszych dniach?](/blog/cena-uczciwosci-co-dzieje-sie-w-pierwszych-dniach/)
+
 ## Nazwijmy czyn, nie zamykajmy człowieka w etykiecie
 
 W tekście Domiego pada określenie, że kto zachowuje się bez szacunku, jest „recydywistą”. W tym samym miejscu pisze on jednak, że *każdy człowiek potrafi przezwyciężyć swoje złe skłonności.* Między jednym a drugim porządek wprowadza [zasada LAMPY](https://mdmegvalositorendszer.hu/fogalomtar/) z MD: światło oświetla, ale nie osądza.

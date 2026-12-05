@@ -111,6 +111,8 @@ Răspunsul sincer: **direcția se întoarce de la o zi la alta, iar roadele se c
 
 Cheia este chiar cuvântul lui Domi: *consecvența*. Cum spune o frază de bază a MD: demnitatea nu este perfecțiune, ci consecvență.
 
+Ce preț cere onestitatea în primele zile – împotrivirea celor din jur, pierderea comodității, trecerea singuratică – și de ce merită totuși plătit, despre asta vorbește continuarea acestui articol: [Prețul onestității – ce se întâmplă în primele zile?](/blog/pretul-onestitatii-ce-se-intampla-in-primele-zile/)
+
 ## Să numim fapta, nu să închidem omul într-o etichetă
 
 În textul lui Domi apare că cel care se poartă fără respect este „recidivist”. Tot acolo scrie și că *orice om își poate învinge înclinațiile rele.* Între cele două face ordine [principiul LĂMPII](https://mdmegvalositorendszer.hu/fogalomtar/) din MD: lumina luminează, dar nu judecă.
