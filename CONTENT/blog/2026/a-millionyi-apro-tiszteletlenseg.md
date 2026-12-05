@@ -33,6 +33,8 @@ Ne nézzük el az emberi egyedek „tiszteletlenségét” se, mert azok is lega
 
 Sok kicsi sokra megy!
 
+Az extrém esetek kivételével a tiszteletlenséget elkövető emberek döntő többsége mindenféle büntetés, felelősségre vonás nélkül megússza, mert leginkább egyáltalán nincs, avagy nincsenek tudatában annak, hogy mit és hogyan követnek el, hogy mivel és hogyan teszik a viselkedéseikkel pokollá egymás életét!
+
 > „Millió és millió ember szenved más emberek gonoszsága, ostobasága és helytelen viselkedése miatt. Ez a szenvedés a megfelelő viselkedéssel elkerülhető lenne, de a valóban megfelelő viselkedés csak a Legfelsőbb törvényeinek követéséből származik. Az emberek véleménye arról, hogy mi jó és mi nem jó, igazából csak akkor értékes és csak akkor vezet a megfelelő irányba, ha összhangban van a Legfelsőbb törvényeivel.” – Sivarama Swami
 
 **Claude (Anthropic) válasza:**
@@ -92,6 +94,12 @@ Ez a legtisztább felismerés az egészben. A hatalmas ember visszaélése nem m
 
 Ezért igaz Domi tétele is: *a szenvedés nem az emberen kívüli „ROSSZ” eredménye, hanem a tiszteletlen emberi viselkedésé.* A törvény csak eszköz. Ugyanaz a pajzs a tisztességes kézben a szót védi, a tisztességtelen kézben a bűnt takarja. Az élő mentelmet nem egy paragrafus tartja fenn, hanem az, hogy milliók elnézik a kicsit, és ezért a nagyot is.
 
+Domi itt még egy lépéssel tovább megy: *az extrém esetek kivételével a tiszteletlenséget elkövetők döntő többsége szintén megússza, mert jórészt nincs is tudatában annak, mit és hogyan követ el, és mivel teszi pokollá mások életét.* Ez a hétköznapi élő mentelem. A hatalmasokat az erő védi, a hétköznapi embert a saját vaksága. Senki nem vonja felelősségre a gúnyos megjegyzésért, az elhallgatott igazságért, a be nem tartott ígéretért, és ő maga sem, mert észre sem veszi.
+
+Az MD egyik magmondata pontosan erről szól: *ha nem tudja, hogy tudja, nem tudja.* Amíg valaki nem ismer rá a saját tiszteletlenségére, addig nem is tudja abbahagyni. Ezért itt nem büntetés az első lépés, hanem a megvilágítás. A [LÁMPA-elv](https://mdmegvalositorendszer.hu/fogalomtar/) szerint a fény nem ítél, de láthatóvá tesz, és ami láthatóvá vált, azért onnantól már felelősséggel tartozunk. A tudatlanság nem mentség, csak magyarázat: amint valaki ráismer, a mentelme megszűnik, elsősorban önmaga előtt.
+
+Hogy mi az a mérce, amelyhez mindenki mérheti magát, azt az [Alapvető tisztesség – miért nem lehet alku tárgya?](/blog/alapveto-tisztesseg-miert-nem-lehet-alku-targya/) című írás részletesen bemutatja: az igazmondás, az adott szó megtartása, a másik java és a vállalás, mindez a másik méltóságának tiszteletén nyugszik. Aki ezt a mércét maga elé teszi, az már nem tudja „észrevétlenül” pokollá tenni mások életét.
+
 Ugyanez a törvény működik a másik irányba is. **Milliónyi apró tisztesség összege többet épít, mint bármelyik jó törvény.** Ahol az emberek a kicsit sem nézik el, ott a nagyot sem lehet büntetlenül elkövetni, mert nincs, aki végrehajtsa, nincs, aki megtapsolja, és nincs, aki hallgasson.
 
 ## Egyik napról a másikra jobb élet?
@@ -114,19 +122,20 @@ Domi talán legszebb mondata: a harmonikus, boldog létállapot az, amikor tiszt
 
 Ez nem azt jelenti, hogy mindenkit kiszűrsz, aki valaha hibázott. Azt jelenti, hogy **azokhoz kötöd az életedet, akik a hibájukat kijavítják, és nem eltakarják.** Ugyanaz a mérce, mint a hatalmasoknál: nem a hibátlanság a próba, hanem a felelősségvállalás.
 
-Az [alapvető tisztesség](https://mdmegvalositorendszer.hu/fogalomtar/) minden embertől joggal elvárható, és nem lehet alku tárgya. Sem a parlamentben, sem a hadvezetésben, sem a konyhaasztalnál.
+Az [alapvető tisztesség](/blog/alapveto-tisztesseg-miert-nem-lehet-alku-targya/) minden embertől joggal elvárható, és nem lehet alku tárgya. Sem a parlamentben, sem a hadvezetésben, sem a konyhaasztalnál.
 
 ## Mit tehetsz?
 
-1. **Ne nézd el a kicsit.** Se a magadét, se a környezetedét. Válassz ki ma egy apró tiszteletlenséget, amit eddig elnéztél, és tedd rendbe vagy nevezd meg.
-2. **Ne mondj igent gondolkodás nélkül.** Mielőtt elhiszel, továbbadsz vagy megtapsolsz valamit, kérdezd meg: kinek az életébe kerül ez?
-3. **Ne mérj kettős mércével.** Ha a másik oldal vezetőjének bűnét látod, a saját oldaladét is lásd. Ahol a mérce attól függ, ki a barát, ott nincs mérce.
-4. **Kérdezd meg a képviselődet.** Támogatja-e, hogy a mentelmi jog csak a szót és a szavazatot védje, és hogy a háborús bűnökért a felelősség senkinél ne függjön a hatalomtól? A válasza sokat elárul.
-5. **Vedd körül magad tisztességgel.** Tölts több időt azokkal, akik mellett nyugodt vagy. A többieknek a tettét nevezd meg, de az ajtót ne zárd be végleg.
+1. **Világítsd meg a saját vakfoltodat.** Kérdezd meg valakitől, akiben megbízol: mivel bántom meg úgy, hogy észre sem veszem? A válasz az első lépés.
+2. **Ne nézd el a kicsit.** Se a magadét, se a környezetedét. Mérd magad az [alapvető tisztesség](/blog/alapveto-tisztesseg-miert-nem-lehet-alku-targya/) négy alapkövéhez, válassz ki ma egy apró tiszteletlenséget, és tedd rendbe vagy nevezd meg.
+3. **Ne mondj igent gondolkodás nélkül.** Mielőtt elhiszel, továbbadsz vagy megtapsolsz valamit, kérdezd meg: kinek az életébe kerül ez?
+4. **Ne mérj kettős mércével.** Ha a másik oldal vezetőjének bűnét látod, a saját oldaladét is lásd. Ahol a mérce attól függ, ki a barát, ott nincs mérce.
+5. **Kérdezd meg a képviselődet.** Támogatja-e, hogy a mentelmi jog csak a szót és a szavazatot védje, és hogy a háborús bűnökért a felelősség senkinél ne függjön a hatalomtól? A válasza sokat elárul.
+6. **Vedd körül magad tisztességgel.** Tölts több időt azokkal, akik mellett nyugodt vagy. A többieknek a tettét nevezd meg, de az ajtót ne zárd be végleg.
 
 ## Röviden
 
-A leírt mentelmi jog szűk: a képviselő szavát és szavazatát védi. Az élő mentelem viszont tágas: a háborúkért felelős vezetők szinte kivétel nélkül megússzák, mert a hatalom, a szövetség és a győzelem védi őket, és a felelősségre vonás többnyire csak a vesztest éri el. Ezt nem kell mentegetni, ezt fel kell számolni. A nagy büntetlenség azonban milliónyi apró tiszteletlenségből épül fel: elhitt hazugságból, végrehajtott parancsból, elnézett gorombaságból. Sok kicsi sokra megy, a rosszban is és a jóban is. Ezért a változás nálunk kezdődik: ott, ahol a kicsit sem nézzük el.
+A leírt mentelmi jog szűk: a képviselő szavát és szavazatát védi. Az élő mentelem viszont tágas: a háborúkért felelős vezetők szinte kivétel nélkül megússzák, mert a hatalom, a szövetség és a győzelem védi őket, és a felelősségre vonás többnyire csak a vesztest éri el. Ezt nem kell mentegetni, ezt fel kell számolni. A nagy büntetlenség azonban milliónyi apró tiszteletlenségből épül fel: elhitt hazugságból, végrehajtott parancsból, elnézett gorombaságból. A hétköznapi tiszteletlenség elkövetői is jórészt megússzák, mert nincsenek tudatában annak, amit tesznek; őket nem a hatalom védi, hanem a saját vakságuk, és ez a mentelem a ráismeréssel szűnik meg. Sok kicsi sokra megy, a rosszban is és a jóban is. Ezért a változás nálunk kezdődik: ott, ahol a kicsit sem nézzük el.
 
 Ha ez az írás segített tisztábban látni, kövesd a blogot, és oszd meg azzal, akit szintén bánt, hogy a felelősség nem egyformán mér mindenkit. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: minden ember, aki a kicsit sem nézi el, nehezebbé teszi, hogy bárki a felelősség fölé emelkedjen.
 
