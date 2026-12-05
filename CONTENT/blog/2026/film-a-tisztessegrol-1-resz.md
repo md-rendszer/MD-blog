@@ -9,7 +9,7 @@ kinek: "szereted azokat a filmeket, amelyekből a saját életedre is tanulhatsz
 tema: konyvek-es-filmek
 film: egy-csodalatos-asszony
 resz: 1
-video: dgaXAmTVJwU
+video: kXGXuYWy1cA
 kereses: "Egy csodálatos asszony 1. rész; film a tisztességről; Kadın sorozat tanulsága"
 ---
 

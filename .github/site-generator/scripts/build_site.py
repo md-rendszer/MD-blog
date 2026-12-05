@@ -67,7 +67,8 @@ FILMS: dict[str, dict[str, str]] = {
         "name": "Egy csodálatos asszony (Kadın)",
         "intro": "Török drámasorozat magyar szinkronnal. Egy kétgyermekes anya története, aki a szegénység és a veszteség közepette sem alkuszik a tisztességével – és akinek a környezetében a tisztesség és a tiszteletlenség minden apró formája megjelenik.",
         "url": "https://www.youtube.com/@Kad%C4%B1nHungary",
-        # A 32 részes lejátszási lista; a bejegyzés `resz: N` sora a lista N. videójára mutat.
+        # A 32 részes lejátszási lista. A lista sorrendje NEM egyezik a részek sorrendjével,
+        # ezért minden rész a saját `video: <YouTube-azonosító>` sorával mutat a videójára.
         "playlist": "PLrIKkCKyyupiFl9BkXm4iSR62o3fHvRuu",
     },
 }
@@ -954,21 +955,14 @@ def film_parts(slug: str, posts: list[Document]) -> list[Document]:
 
 
 def film_part_url(post: Document) -> str:
-    """A filmrész saját YouTube-címe: a megadott videó, vagy a lejátszási lista N. eleme."""
-    film = FILMS.get(post.film, {})
-    playlist = film.get("playlist", "")
+    """A filmrész saját YouTube-címe a bejegyzés `video:` sorából; ha nincs, a teljes sorozat."""
     if post.video:
-        query = {"v": post.video}
-        if playlist:
-            query["list"] = playlist
-        return "https://www.youtube.com/watch?" + urllib.parse.urlencode(query)
-    if playlist and post.resz:
-        return "https://www.youtube.com/watch?" + urllib.parse.urlencode({"list": playlist, "index": post.resz})
-    return film.get("url", "")
+        return "https://www.youtube.com/watch?" + urllib.parse.urlencode({"v": post.video})
+    return ""
 
 
 def film_watch(post: Document) -> str:
-    if post.film not in FILMS or post.lang != "hu":
+    if post.film not in FILMS or post.lang != "hu" or not film_part_url(post):
         return ""
     # Névelő: „az” az 1., 5. (és pl. 50.) előtt, minden más rész előtt „a”.
     article = "Az" if post.resz and str(post.resz)[0] in "15" and len(str(post.resz)) in (1, 2) and not (10 <= post.resz <= 19) else "A"
