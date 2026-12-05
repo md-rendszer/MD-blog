@@ -67,6 +67,8 @@ FILMS: dict[str, dict[str, str]] = {
         "name": "Egy csodálatos asszony (Kadın)",
         "intro": "Török drámasorozat magyar szinkronnal. Egy kétgyermekes anya története, aki a szegénység és a veszteség közepette sem alkuszik a tisztességével – és akinek a környezetében a tisztesség és a tiszteletlenség minden apró formája megjelenik.",
         "url": "https://www.youtube.com/@Kad%C4%B1nHungary",
+        # A 32 részes lejátszási lista; a bejegyzés `resz: N` sora a lista N. videójára mutat.
+        "playlist": "PLrIKkCKyyupiFl9BkXm4iSR62o3fHvRuu",
     },
 }
 # Hozzászólások: Hyvor Talk (talk.hyvor.com). Üresen hagyva nincs hozzászólás-mező.
@@ -103,6 +105,7 @@ class Document:
     eredeti: str = ""
     film: str = ""
     resz: int = 0
+    video: str = ""
 
 
 # Nyelvi változatok (2026. november): egy magyar bejegyzés fordításai a Kárpát-medence
@@ -303,6 +306,7 @@ def load_document(path: Path) -> Document:
         eredeti=metadata.get("eredeti", ""),
         film=metadata.get("film", ""),
         resz=int(metadata.get("resz", "0") or 0),
+        video=metadata.get("video", ""),
     )
 
 
@@ -949,6 +953,32 @@ def film_parts(slug: str, posts: list[Document]) -> list[Document]:
     return sorted((p for p in posts if p.film == slug and p.lang == "hu"), key=lambda p: (p.resz, p.date))
 
 
+def film_part_url(post: Document) -> str:
+    """A filmrész saját YouTube-címe: a megadott videó, vagy a lejátszási lista N. eleme."""
+    film = FILMS.get(post.film, {})
+    playlist = film.get("playlist", "")
+    if post.video:
+        query = {"v": post.video}
+        if playlist:
+            query["list"] = playlist
+        return "https://www.youtube.com/watch?" + urllib.parse.urlencode(query)
+    if playlist and post.resz:
+        return "https://www.youtube.com/watch?" + urllib.parse.urlencode({"list": playlist, "index": post.resz})
+    return film.get("url", "")
+
+
+def film_watch(post: Document) -> str:
+    if post.film not in FILMS or post.lang != "hu":
+        return ""
+    # Névelő: „az” az 1., 5. (és pl. 50.) előtt, minden más rész előtt „a”.
+    article = "Az" if post.resz and str(post.resz)[0] in "15" and len(str(post.resz)) in (1, 2) and not (10 <= post.resz <= 19) else "A"
+    label = f"{article} {post.resz}. rész megtekintése a YouTube-on" if post.resz else "A film megtekintése a YouTube-on"
+    return (
+        f'<p class="film-watch"><a href="{html.escape(film_part_url(post), quote=True)}" rel="noopener">'
+        f"▶ {html.escape(label)} →</a></p>"
+    )
+
+
 def film_box(post: Document, posts: list[Document]) -> str:
     if post.film not in FILMS or post.lang != "hu":
         return ""
@@ -964,9 +994,17 @@ def film_box(post: Document, posts: list[Document]) -> str:
     return f"""<aside class="related film-series" aria-label="A filmsorozat részei">
   <p class="related-title">Film a tisztességről: {html.escape(film["name"])}</p>
   <ul>{''.join(items)}</ul>
-  <p><a class="related-more" href="{html.escape(film["url"], quote=True)}" rel="noopener">A sorozat megtekinthető a YouTube-on →</a></p>
+  {film_watch(post)}
+  <p><a class="related-more" href="{html.escape(film_list_url(post.film), quote=True)}" rel="noopener">A teljes sorozat a YouTube-on →</a></p>
   <p><a class="related-more" href="{href('/filmek/')}">Minden film a tisztességről →</a></p>
 </aside>"""
+
+
+def film_list_url(slug: str) -> str:
+    film = FILMS.get(slug, {})
+    if film.get("playlist"):
+        return "https://www.youtube.com/playlist?" + urllib.parse.urlencode({"list": film["playlist"]})
+    return film.get("url", "")
 
 
 def write_film_pages(posts: list[Document]) -> list[str]:
@@ -978,7 +1016,7 @@ def write_film_pages(posts: list[Document]) -> list[str]:
         sections.append(f"""<section class="film-section">
   <h2>{html.escape(film["name"])}</h2>
   <p class="topic-intro">{html.escape(film["intro"])}</p>
-  <p><a class="related-more" href="{html.escape(film["url"], quote=True)}" rel="noopener">A sorozat megtekinthető a YouTube-on →</a></p>
+  <p><a class="related-more" href="{html.escape(film_list_url(slug), quote=True)}" rel="noopener">A teljes sorozat a YouTube-on →</a></p>
   <div class="post-grid">{''.join(post_card(p, index) for index, p in enumerate(parts))}</div>
 </section>""")
     if not sections:
@@ -1431,7 +1469,7 @@ def main() -> None:
         if post.lang == "hu":
             content = f"""<article class="page-content article">
   {featured_image(post, "featured-image")}
-  <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{share_top(post_url, post.title)}{switcher}</header>
+  <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{film_watch(post)}{share_top(post_url, post.title)}{switcher}</header>
   <div class="prose">{body}</div>
   {closing_question(post)}
   {film_box(post, posts)}
