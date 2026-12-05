@@ -105,6 +105,20 @@ Egy éjjel Alp Baharról álmodik, aki azt mondja neki: nem halott, csak fáradt
 
 **Amit a szívünkből nem téphetünk ki, az előbb-utóbb visszatér.** Alp nem tud új életet élni úgy, hogy a régit elfelejti. Piril pedig attól fél, hogy a férje egyszer rájön az igazságra.
 
+## 9. „Mihez kezdenél a sakálokkal?”
+
+Ceyda felajánlja, hogy szól Baharnak, ha a klubban, ahol énekel, felszabadul egy munkahely: könyvelő, titkárnő vagy mosogató. Bahar hálás érte, hiszen munka nélkül maradt, két gyereket nevel, és a műtét előtt pénzt kell gyűjtenie.
+
+Arif azonban négyszemközt megkéri: **ne dolgozzon ott.** Bahar visszakérdez: ott talán nem tisztességes munkával keresik a pénzt? Meg tudja védeni magát. Arif így felel: **Bahar nem ismeri az ilyen helyeket. Még a saját testvérétől sem tudta megvédeni magát. Mihez kezdene a sakálokkal?**
+
+A mondat fáj, és Arif azonnal bocsánatot is kér érte. Bahar mégis belátja: **ami igaz, az igaz.** Nem megy oda dolgozni.
+
+**Ezt a jelenetet érdemes nagyon komolyan venni.** A világban nemcsak olyan emberek vannak, akik egyszer-egyszer hibáznak, vagy akár bűnt követnek el. Vannak „sakálok” is: olyanok, akik tudatosan a gyengét, a kiszolgáltatottat, a bajban lévőt keresik, és abból élnek, hogy kihasználják. Ők sokkal veszélyesebbek a közönséges bűnözőknél, mert nem a pillanat viszi őket, hanem a módszer. A sorozat sok ilyet megmutat: Hikmet és apósa, Seyfullah a maga hatalmával, a klub, ahol Ceydát kiszolgáltatottá teszik, és azok, akik Şirint fenyegetik.
+
+**A jóhiszeműség és a tisztánlátás összetartozik.** Enver tanítása igaz: jót kell feltételezni másokról, és meghallgatni őket, mielőtt ítélkezünk. Ez a hétköznapi emberekre érvényes. Aki azonban a kiszolgáltatottak kihasználásából él, attól a bizalom nem véd meg, csak a tisztánlátás és a távolság. Bahar erős asszony, de a betegsége, a szegénysége és az, hogy egyedül neveli a gyerekeit, pontosan olyan helyzetbe hozza, amelyre a sakálok vadásznak. Arif ezt látja, és szól.
+
+**Az igazi barát nemcsak bátorít, hanem figyelmeztet is,** akkor is, ha a figyelmeztetés nem esik jól. Bahar pedig attól bölcs, hogy meghallja, és nem a büszkeségére hallgat.
+
 ## A rész mondatai
 
 A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
@@ -157,6 +171,12 @@ A rész legfontosabb mondata.
 >
 > – Alp Pirilnek
 
+> „Bahar, nem ismered az ilyen helyeket. Még a saját testvéredtől sem tudod megvédeni magad. Mihez kezdenél a sakálokkal?”
+>
+> – Arif Baharnak
+
+**A jóhiszeműség mellé tisztánlátás kell: vannak, akik a kiszolgáltatottakra vadásznak.**
+
 > „Én tényleg hiszek benne, hogy egy szebb jövő vár ránk.”
 >
 > – Arif Baharnak
@@ -171,10 +191,11 @@ A rész legfontosabb mondata.
 6. **Ha valakit csúfolnak, állj mellé.**
 7. **Ne fojtsd alkoholba a bánatot, és ne ígérj olyat, amit nem tudsz betartani.**
 8. **Amit a szívedből nem téphetsz ki, az visszatér.**
+9. **Légy jóhiszemű, de ne vak.** A sakálok a kiszolgáltatottakra vadásznak: tőlük nem a bizalom, hanem a tisztánlátás és a távolság véd meg.
 
 ## Röviden
 
-Az *Egy csodálatos asszony* huszonharmadik része arról szól, hogyan maradhatunk önmagunk, és hogyan tarthatunk össze. Ceyda és Jeliz megfizet a bosszúért, Enver pedig kimondja: a tetteinkért mi vagyunk felelősek, és nem hagyhatjuk, hogy mások megváltoztassanak minket. Bahar belátja, hogy nem akar haragtartó ember lenni, és bocsánatot kér. A barátok egy kartonlapra írják fel, mire van szükségük, és megfogadják, hogy segítik egymást. A varroda huszonkilenc nője békésen kiáll Bahar mellett, és visszaszerzi neki a munkáját. Nisant csúfolják, de az anyja és az öccse mellé áll. Enver részegen tett ígérete csalódást okoz Haticének, Alp pedig rájön, hogy a múltját nem tudja kitépni a szívéből.
+Az *Egy csodálatos asszony* huszonharmadik része arról szól, hogyan maradhatunk önmagunk, és hogyan tarthatunk össze. Ceyda és Jeliz megfizet a bosszúért, Enver pedig kimondja: a tetteinkért mi vagyunk felelősek, és nem hagyhatjuk, hogy mások megváltoztassanak minket. Bahar belátja, hogy nem akar haragtartó ember lenni, és bocsánatot kér. A barátok egy kartonlapra írják fel, mire van szükségük, és megfogadják, hogy segítik egymást. A varroda huszonkilenc nője békésen kiáll Bahar mellett, és visszaszerzi neki a munkáját. Nisant csúfolják, de az anyja és az öccse mellé áll. Arif pedig figyelmezteti Bahart, hogy ne menjen dolgozni egy olyan helyre, ahol sakálok vadásznak a kiszolgáltatottakra. Enver részegen tett ígérete csalódást okoz Haticének, Alp pedig rájön, hogy a múltját nem tudja kitépni a szívéből.
 
 Ha szereted az ilyen filmeket, kövesd a blogot, mert a sorozat következő részeiről is lesz írás, és oszd meg azzal, akinek erőt adhat Bahar története. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: minden jó példa, amely eljut valakihez, egy kicsit könnyebbé teszi neki a tisztességet.
 
