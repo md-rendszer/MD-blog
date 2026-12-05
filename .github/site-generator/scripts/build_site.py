@@ -1404,9 +1404,13 @@ def main() -> None:
     blog_page = next((page for page in pages if page.slug == "blog"), None)
     blog_intro = document_body(blog_page) if blog_page else ""
     per_page = 20
-    total_pages = math.ceil(len(posts) / per_page)
+    # A filmrészekről szóló írások (`film:` mező) csak a Filmek oldalon és a témájukban
+    # jelennek meg, az Írások listában nem, hogy ne legyenek két menüpontban is
+    # (2026. december). Saját címük, a hírcsatorna és az oldaltérkép változatlan.
+    archive_posts = [post for post in posts if not post.film]
+    total_pages = math.ceil(len(archive_posts) / per_page)
     for current_page in range(1, total_pages + 1):
-        page_posts = posts[(current_page - 1) * per_page : current_page * per_page]
+        page_posts = archive_posts[(current_page - 1) * per_page : current_page * per_page]
         archive = f"""<section class="blog-archive">
   {blog_intro}
   <div class="post-grid">{''.join(post_card(post, index) for index, post in enumerate(page_posts))}</div>
