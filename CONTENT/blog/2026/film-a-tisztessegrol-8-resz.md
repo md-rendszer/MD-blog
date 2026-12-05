@@ -95,6 +95,28 @@ A rész több mellékszála ugyanarról a kísértésről szól: a felelősség 
 
 **Az önsajnálat és a vádaskodás kényelmesebb, mint a saját döntéseink vállalása.** Bersan egyetlen őszinte mondata a beszélgetésben az, hogy fiatalon rosszul döntött. Ha ennél a mondatnál maradna, el is kezdődhetne a változás.
 
+## A rész mondatai
+
+A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
+
+> „Azt mondják, hogy amit megvetünk, azt egy nap mi is elkövetjük.”
+>
+> – Jale doktornő
+
+Figyelmeztetés mindenkinek, aki gyorsan ítél. **Az ítélkezés nem véd meg attól, hogy mi is ugyanabba a hibába essünk.**
+
+> „Talán azért, hogy megmutassam neki, milyen ember lett belőlem.”
+>
+> – Sarp levele arról, miért kereste fel az anyját
+
+Sarp nem bosszúért ment, hanem azért, hogy az anyja lássa: a fia felnőtt, és rendben van. **Aki megbántott, annak is megmutathatjuk, hogy nem tört össze minket.**
+
+> „Apukád szívében voltál.”
+>
+> – Bahar Doruknak, aki azt hiszi, az apja sosem látta őt
+
+Egy egyszerű mondat, amely egy kisfiúnak visszaadja az apját.
+
 ## Mit vihetsz magaddal a nyolcadik részből?
 
 1. **Taníts meg a gyerekednek egy telefonszámot és egy közös dalt.** Az egyik a biztonságot adja, a másik az otthon hangját.

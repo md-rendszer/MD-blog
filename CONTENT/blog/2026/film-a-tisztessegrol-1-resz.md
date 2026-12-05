@@ -74,6 +74,34 @@ Közben kiderül, hogy Sarp annak idején titokban felkereste az anyját, mert k
 
 Az első rész ezt nyitva hagyja, és jól teszi. A megbocsátás nem parancsra történik. Az viszont már most látszik, hogy a harag, bármilyen érthető, egy újabb láncszem abban a sorban, amely elválasztja egymástól azokat, akiknek a legnagyobb szükségük lenne egymásra. Érdemes figyelni, hová viszi ezt a szálat a sorozat.
 
+## A rész mondatai
+
+A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
+
+> „A legmagasabb csúcs, amit meghódíthat, az a saját kislánya szíve.”
+>
+> – Sarp, Nisan születésekor, ahogy Bahar felidézi
+
+Egy hegymászó, aki a gyereke kedvéért mond le a hegyekről. **A legnagyobb teljesítmény nem kint van, hanem otthon.**
+
+> „Nevetnünk kell, hogy ő is lássa, mennyire boldogok vagyunk együtt.”
+>
+> – Bahar a gyerekeinek
+
+Ez nem a gyász tagadása, hanem döntés: **a hiány mellett is lehet örömben élni.**
+
+> „El is felejtettem, hogy a boldogság milyen természetes dolog, és hogy az élet erről szól.”
+>
+> – Bahar, amikor Jeliz elmondja, hogy eljegyezték
+
+A nehézségek közt könnyű elfelejteni, hogy **a boldogság nem kivétel, hanem az élet természetes rendje.**
+
+> „Egy gyereknek nincs nehezebb, mint nélkülözni a szeretetet, amit az anyja adhat.”
+>
+> – Bahar
+
+A rész egyik legfájdalmasabb igazsága, amely a későbbi részekben újra és újra visszatér.
+
 ## Mit vihetsz magaddal az első részből?
 
 1. **Van, amit nem adunk el.** Nézd meg: van-e olyan „megoldás” az életedben, amely kényelmes, de a tisztességed vagy a hozzád tartozók biztonsága árán működik?

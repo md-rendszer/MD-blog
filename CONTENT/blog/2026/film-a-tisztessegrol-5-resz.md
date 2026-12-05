@@ -91,6 +91,22 @@ Egy apró, de beszédes jelenet: a főbérlő látja, hogy egy férfi ül Bahar 
 
 Ugyanez a minta, mint a hajón történt hamis vádnál, csak kisebben: valaki lát egy darabot a valóságból, és a saját előítéletével egészíti ki. **A pletyka a hamis vád kistestvére.** Ahogy [A milliónyi apró tiszteletlenség](/blog/a-millionyi-apro-tiszteletlenseg/) mondja: a nagy igazságtalanság a sok kis elnézett igazságtalanságból nő ki.
 
+## A rész mondatai
+
+A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
+
+> „Senki nem tűnik el, amíg emlékszünk rá, és amíg szeretetet érzünk iránta.”
+>
+> – Bahar egy emlékképben, Sarpnak
+
+Ez a mondat az egész sorozat kulcsa. Sarp azért él tovább a gyerekeiben, mert Bahar minden nap emlékezik rá, és szeretettel beszél róla.
+
+> „Nem apukád miatt volt szomorú, hanem az igazságtalanság miatt.”
+>
+> – Bahar Doruknak
+
+Pontos különbségtétel egy gyereknek: **nem az a hibás, akit megbántottak, hanem az igazságtalanság.**
+
 ## Mit vihetsz magaddal az ötödik részből?
 
 1. **Mondd ki, amit biztosan tudsz.** Ha egy szeretted ellen igaztalan dolgot terjesztenek, és te ismered őt, állj ki mellette.

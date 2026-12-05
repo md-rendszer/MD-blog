@@ -86,6 +86,16 @@ Domi egyik alapszabálya pontosan erre a helyzetre való: *amiről nem tudjuk eg
 - **Bahar** a lányának azt mondja: nincsenek rossz gyerekek, csak dühösek, mert még nem tudják, hogyan bánjanak az érzéseikkel. Ez a [LÁMPA-elv](https://mdmegvalositorendszer.hu/fogalomtar/) gyerekeknek: a tettet látjuk, az embert nem ítéljük el.
 - **Enver** a vacsora alatt a gyerekek kedvéért pudingot hoz, és elviszi őket a szobából, hogy ne hallják a veszekedést. Ő az egyetlen, aki a vita közepén a gyerekekre gondol.
 
+## A rész mondatai
+
+A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
+
+> „A kenyérevők mosolya ezerszer szebb. Biztos, mert a pékek raknak bele egy kis szeretetet.”
+>
+> – Sarp és Bahar első közös estéjén
+
+Egy tréfás mondat, amely mégis igaz: **amit szeretettel készítenek, az táplál.** A szegény ember asztalán is ott lehet a szeretet.
+
 ## Mit vihetsz magaddal a harmadik részből?
 
 1. **Fordítsd a szükségletet örömmé.** Ha valaki szégyelli, hogy szüksége van valamire, mutasd meg neki, hogy a szükséglet nem szégyen, hanem az élet része.

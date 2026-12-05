@@ -70,6 +70,22 @@ Bahar is fél: attól, hogy a lánya csalódik. Ez a pillanat megmutatja, milyen
 - **A félreértett szomszéd:** Hikmet felesége tévesen Bahart vádolja azzal, hogy a férje szeretője. Bahar határozottan kiáll magáért és a gyerekeiért. Aztán, amikor kiderül, hogy a feleség a házban leleplezheti Hikmet valódi titkát, és ezzel Ceyda élete is veszélybe kerülhet, Bahar leleményesen elsimítja a helyzetet. Hikmet hálából bármit megígér neki, és Bahar csak annyit kér: hadd maradhassanak a lakásban. A főbérlő ezután meggondolja magát.
 - **Ceyla** csak a szabályok szerint jár el: Bahar Hatice lánya, közeli rokon, ezért beengedi. A tisztesség itt egyszerűen annyi, hogy a jogos dolgot nem tagadják meg tőle.
 
+## A rész mondatai
+
+A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
+
+> „Tudod, mivel lehet gyorsan elűzni a bánatot? Egy mosollyal. Ha mosolyog az arcod, a szíved és az agyad is egyből mosolyogni fog veled.”
+>
+> – Bahar a lányának, ahogy Sarptól tanulta
+
+Ezért érdemes mosolyogni akkor is, ha épp nincs rá okunk. **A mosoly nem a jó kedv következménye, hanem sokszor az elindítója.** A test után a lélek is követi.
+
+> „A harc közben az arcunkról lassan lefogy a mosoly. Ezt viszont nem szabad hagynunk. Az is fontos, hogy közben mosolyogva tegyük.”
+>
+> – egy beszélgetésben Bahar és ismerőse között
+
+Aki küzd, könnyen megkeményedik. **A tisztességes küzdelemnek része az is, hogy közben ne veszítsük el a derűnket.**
+
 ## Mit vihetsz magaddal a hatodik részből?
 
 1. **Figyelj a gyerek hallgatására.** Ha egy gyerek elhallgat valamit, nézd meg, mitől fél. Legtöbbször attól, hogy elveszít valakit.

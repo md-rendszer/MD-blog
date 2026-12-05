@@ -76,6 +76,28 @@ Néhány rövid pillanat, amely mellett könnyű elmenni:
 - **Jeliz az esküvőjén** azt mondja: most először ért el valamit egyedül. A barátnője öröme Bahar öröme is.
 - **Musa** a feleségének, aki orvos, és mindig elfoglalt, azt mondja: a fiuknak csak egy kis figyelem kell. Sokszor ennyi a különbség egy gyerek boldogsága és boldogtalansága között.
 
+## A rész mondatai
+
+A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
+
+> „Mit gondolsz, mit jelent szeretni valakit? Azt, hogy néha azt mondod a másiknak: nagyon szeretlek? Ha nem mondasz le a számodra fontos dolgokról, ha nem teszel meg mindent, hogy a másik igazán boldog legyen, ezek csak üres szavak, nem érnek semmit. Számomra a szerelem a boldogság az arcodon.”
+>
+> – Sarp Baharnak
+
+Ez a sorozat egyik legszebb meghatározása arról, mi a szeretet. **A szeretet nem kijelentés, hanem lemondás és tett.** A mérce nem az, amit mondunk, hanem az, ami a másik arcán látszik.
+
+> „Az életben a valódi boldogságot csakis ez jelenti: a család, és az út, amelyen együtt járunk.”
+>
+> – Sarp
+
+Nem a cél, hanem a közös út. **A boldogság nem megérkezés, hanem együtt járás.**
+
+> „A boldog emberek szépek, és te az vagy.”
+>
+> – Bahar Jeliznek
+
+A szépség belülről indul. Aki boldog, annak nem kell bizonyítania semmit.
+
 ## Mit vihetsz magaddal a második részből?
 
 1. **Mérd a szeretetet tettekben.** Ne azt nézd, hányszor mondod, hogy szeretsz, hanem azt, miről mondtál le utoljára a másikért.

@@ -85,6 +85,28 @@ A rész emlékképei Sarpról újra megmutatják, ki volt ez az ember, akit egy 
 
 És Sarp mondta azt is, amit Nisan most visszaidéz: **ha egy gyerek szomorú, az egész világ szomorú lesz.** Sarp maga is árvaházban nőtt fel, és emlékezett, milyen az, amikor nem jut ajándék. Nisan erre azt feleli: akkor ő nem lesz szomorú, hogy ne történjen rossz.
 
+## A rész mondatai
+
+A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
+
+> „Nincs annál szebb, mint amikor egy gyermek őszintén mosolyog. Ha viszont egy gyermek szomorú lesz, az ő szomorúsága az egész világ szomorúságává válik.”
+>
+> – Sarp Baharnak
+
+Sarp az árvaházban tanulta meg, mit jelent egy gyerek mosolya. **Egy gyerek öröme nem magánügy, hanem a világ ügye.**
+
+> „Nagyon magam alatt voltam, de ránéztem a többiekre, és láttam, hogy mosolyognak, és ez felvidított engem.”
+>
+> – Sarp az árvaházi emlékeiről
+
+A mosoly ragályos. Aki mosolyog, az nemcsak magát emeli fel, hanem azt is, aki mellette van.
+
+> „Néha az emberek azért sírnak, mert boldogok.”
+>
+> – Bahar a lányának
+
+A könny nem mindig fájdalom. Egy gyereknek is megtanítható, hogy az érzések többarcúak.
+
 ## Mit vihetsz magaddal a hetedik részből?
 
 1. **Tanítsd a tisztességet apróságokon.** Számold meg kétszer a visszajárót. Ne add el, ami a földre esett.

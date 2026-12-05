@@ -76,6 +76,22 @@ Az MD szemlélete szerint ez is a tisztesség része. Az igazmondás nemcsak a r
 - **Ferdane**, Bahar munkatársa, csendben elintézi, hogy Baharnak ne kelljen kifizetnie az eltört vasalót, amikor az a túlhajszoltságtól elájul a munkahelyén.
 - **Sarp** egy emlékben megkéri Bahar kezét az elhunyt nagymama házában, mert a lány szüleinek és nagyanyjának áldását is meg akarja kérni, ha már csak így lehet. Bahar ugyanebben a jelenetben rákérdez a fenyőfára, amelyet Sarp a munkahelyéről hozott: ugye nem csak úgy elvitte? A legszebb pillanatban is figyel arra, hogy minden tisztességes úton jöjjön.
 
+## A rész mondatai
+
+A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
+
+> „A családtagjaink azok, akiktől legszívesebben sosem köszönnél el. Akik hatással voltak ránk, akik formáltak, és akiket a szívünkbe zártunk. Akikre nem tudunk haragudni, még ha bántottak is. Megbocsátunk nekik, mert már a részünkké váltak.”
+>
+> – Sarp, a lánykérés estéjén
+
+Ez a mondat Bahar és az anyja kapcsolatára is fényt vet. **A család nem az, aki sosem bánt, hanem az, akinek meg tudunk bocsátani.**
+
+> „Nem is kell, hogy nagy igazságot mondj. Csak kérdezd meg, milyen volt a napom. Vagy mondd el, hogy a piacon nem kaptál káposztát.”
+>
+> – Sarp Baharnak
+
+A szeretet a hétköznapokban él. **Nem a nagy szavak tartják meg a kapcsolatot, hanem a mindennapi figyelem.**
+
 ## Mit vihetsz magaddal a negyedik részből?
 
 1. **Ne mondj ki vádat, amit nem tudsz biztosan.** És ha már kimondtad, és kiderül, hogy nem igaz, vond vissza annak, akinek ártottál.
