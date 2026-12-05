@@ -75,6 +75,8 @@ main { min-height: 70vh; }
 /* Blog-archívum */
 .blog-archive { width: 100%; max-width: 1180px; margin: 0 auto; padding: 56px 20px 80px; }
 .blog-archive::before { content: "Írások"; display: block; margin: 0 0 36px; font-family: var(--display); font-size: clamp(30px, 4vw, 42px); font-weight: 600; color: var(--night); text-align: center; }
+.blog-archive.films::before { content: none; }
+.films .film-section { margin: 40px 0 0; }
 .post-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; }
 .post-card { min-width: 0; background: #fff; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; transition: border-color .2s, box-shadow .2s; }
 .post-card:hover { border-color: var(--gold-deep); box-shadow: 0 6px 22px rgba(14, 4, 18, .08); }

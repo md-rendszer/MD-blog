@@ -58,6 +58,17 @@ TOPICS: dict[str, tuple[str, str]] = {
     "md-megvalosito-rendszer": ("Az MD Megvalósító Rendszer", "Ha az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program érdekel: mi ez, hogyan épül fel, és hol kezdheted."),
     "domi-utja": ("Domi útja – személyes írások", "Ha szeretnéd tudni, ki ír neked: Máté Domokos személyes vallomásai és életútja."),
 }
+# Filmek (2026. december): a „Filmek a tisztességről” sorozatok. Nem részei az MD
+# Megvalósító Rendszernek, hanem kísérő anyagok mellette. Egy bejegyzés fejlécében
+# `film: <slug>` és `resz: <szám>` jelöli, melyik film hányadik részéről szól; a /filmek/
+# oldal és a bejegyzések végi „A sorozat részei” doboz ebből épül.
+FILMS: dict[str, dict[str, str]] = {
+    "egy-csodalatos-asszony": {
+        "name": "Egy csodálatos asszony (Kadın)",
+        "intro": "Török drámasorozat magyar szinkronnal. Egy kétgyermekes anya története, aki a szegénység és a veszteség közepette sem alkuszik a tisztességével – és akinek a környezetében a tisztesség és a tiszteletlenség minden apró formája megjelenik.",
+        "url": "https://www.youtube.com/@Kad%C4%B1nHungary",
+    },
+}
 # Hozzászólások: Hyvor Talk (talk.hyvor.com). Üresen hagyva nincs hozzászólás-mező.
 # A Website ID nem titkos, a Hyvor Talk konzoljában látható.
 HYVOR_WEBSITE_ID = os.environ.get("HYVOR_WEBSITE_ID", "").strip()
@@ -90,6 +101,8 @@ class Document:
     kereses: tuple[str, ...] = ()
     lang: str = "hu"
     eredeti: str = ""
+    film: str = ""
+    resz: int = 0
 
 
 # Nyelvi változatok (2026. november): egy magyar bejegyzés fordításai a Kárpát-medence
@@ -288,6 +301,8 @@ def load_document(path: Path) -> Document:
         ),
         lang=metadata.get("lang", "hu") or "hu",
         eredeti=metadata.get("eredeti", ""),
+        film=metadata.get("film", ""),
+        resz=int(metadata.get("resz", "0") or 0),
     )
 
 
@@ -516,6 +531,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
     <nav aria-label="Fő navigáció">
       <a href="{href('/')}">Írások</a>
       <a href="{href('/temak/')}">Témák</a>
+      <a href="{href('/filmek/')}">Filmek</a>
       <a href="{href('/rolam/')}">Rólam</a>
       <a href="{href('/online-kozossegeim/')}">Online közösségeim</a>
       <a href="{href('/ajanlott/')}">Ajánlott</a>
@@ -927,6 +943,58 @@ def related_posts(post: Document, posts: list[Document], limit: int = 3) -> list
     me = position[post.slug]
     same.sort(key=lambda p: abs(position[p.slug] - me))
     return same[:limit]
+
+
+def film_parts(slug: str, posts: list[Document]) -> list[Document]:
+    return sorted((p for p in posts if p.film == slug and p.lang == "hu"), key=lambda p: (p.resz, p.date))
+
+
+def film_box(post: Document, posts: list[Document]) -> str:
+    if post.film not in FILMS or post.lang != "hu":
+        return ""
+    film = FILMS[post.film]
+    items = []
+    for p in film_parts(post.film, posts):
+        label = p.title
+        if p.slug == post.slug:
+            items.append(f'<li><strong>{html.escape(label)}</strong> (ezt olvasod most)</li>')
+        else:
+            link = href("/blog/" + urllib.parse.quote(p.slug, safe="-_.~") + "/")
+            items.append(f'<li><a href="{link}">{html.escape(label)}</a></li>')
+    return f"""<aside class="related film-series" aria-label="A filmsorozat részei">
+  <p class="related-title">Film a tisztességről: {html.escape(film["name"])}</p>
+  <ul>{''.join(items)}</ul>
+  <p><a class="related-more" href="{html.escape(film["url"], quote=True)}" rel="noopener">A sorozat megtekinthető a YouTube-on →</a></p>
+  <p><a class="related-more" href="{href('/filmek/')}">Minden film a tisztességről →</a></p>
+</aside>"""
+
+
+def write_film_pages(posts: list[Document]) -> list[str]:
+    sections = []
+    for slug, film in FILMS.items():
+        parts = film_parts(slug, posts)
+        if not parts:
+            continue
+        sections.append(f"""<section class="film-section">
+  <h2>{html.escape(film["name"])}</h2>
+  <p class="topic-intro">{html.escape(film["intro"])}</p>
+  <p><a class="related-more" href="{html.escape(film["url"], quote=True)}" rel="noopener">A sorozat megtekinthető a YouTube-on →</a></p>
+  <div class="post-grid">{''.join(post_card(p, index) for index, p in enumerate(parts))}</div>
+</section>""")
+    if not sections:
+        return []
+    content = f"""<section class="blog-archive topic-page films">
+  <h1>Filmek a tisztességről</h1>
+  <p class="topic-intro">Ezek a filmek nem részei az <a href="{MAIN_SITE_URL}">MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programnak</a>, hanem kísérői: élő, hétköznapi jeleneteken mutatják meg, hogyan működik a tisztesség és a tiszteletlenség, mit ad és mibe kerül. Minden részhez tartozik egy írás, amely kiemeli belőle, ami a saját életedre lefordítható.</p>
+  {''.join(sections)}
+</section>"""
+    write_page(
+        OUTPUT / "filmek" / "index.html",
+        "Filmek a tisztességről",
+        content,
+        "Filmek a tisztességről: sorozatok és részek, amelyek élő példákon mutatják meg a tisztesség és a tiszteletlenség hatását – kísérő anyag az MD Megvalósító Rendszer mellé.",
+    )
+    return ["/filmek/"]
 
 
 def related_section(post: Document, posts: list[Document]) -> str:
@@ -1366,6 +1434,7 @@ def main() -> None:
   <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{share_top(post_url, post.title)}{switcher}</header>
   <div class="prose">{body}</div>
   {closing_question(post)}
+  {film_box(post, posts)}
   {related_section(post, posts)}
   {feedback_section(post, post_url)}
   {share_bar(post_url, post.title)}
@@ -1414,6 +1483,7 @@ def main() -> None:
             )
 
     topic_urls = write_topic_pages(posts)
+    topic_urls += write_film_pages(posts)
     # A lapozóoldalak (/blog/page/N/) nem kerülnek az oldaltérképbe: a bejegyzések
     # és a témaoldalak közvetlenül szerepelnek, a lapozók csak ismétlik őket.
     sitemap = [("/", posts[0].date[:10])]
