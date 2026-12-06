@@ -13,6 +13,12 @@ video: 2FkqTckN8Ys
 kereses: "Egy csodálatos asszony 33. rész; hogyan mondjuk el a gyereknek a halált; kegyes hazugság ára"
 ---
 
+> ## Kedves Nézőnk, elnézést kérünk!
+>
+> **Ennek a résznek a videója egyelőre még nem érhető el magyar szinkronnal. A sorozat további részeit akkortól fogjuk közölni, amikor azok magyar szinkronnal is elérhetőek lesznek.**
+>
+> Köszönjük a türelmedet és a megértésedet!
+
 **Máté Domokos gondolata:** Film a tisztességről 33. rész…(?)…
 
 Ez a film nagyon jól bemutatja az emberi viselkedés előnyeit és buktatóit.
