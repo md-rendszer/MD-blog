@@ -6543,5 +6543,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/film-a-tisztessegrol-32-resz-400x225.avif 400w, /images/2026/film-a-tisztessegrol-32-resz-768x432.avif 768w, /images/2026/film-a-tisztessegrol-32-resz.avif 1024w"
+  },
+  "/images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law-400x225.avif 400w, /images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law-768x432.avif 768w, /images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law.avif 1024w"
+  },
+  "/images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law-400x225.avif 400w, /images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law-768x432.avif 768w, /images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law.avif 1024w"
+  },
+  "/images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law-400x225.avif 400w, /images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law-768x432.avif 768w, /images/2026/water-asks-for-no-passport-the-law-of-the-order-and-human-law.avif 1024w"
+  },
+  "/images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca-400x225.avif 400w, /images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca-768x432.avif 768w, /images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca.avif 1024w"
+  },
+  "/images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca-400x225.avif 400w, /images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca-768x432.avif 768w, /images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca.avif 1024w"
+  },
+  "/images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca-400x225.avif 400w, /images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca-768x432.avif 768w, /images/2026/apa-nu-cere-pasaport-legea-ordinii-si-legea-omeneasca.avif 1024w"
+  },
+  "/images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon-400x225.avif 400w, /images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon-768x432.avif 768w, /images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon.avif 1024w"
+  },
+  "/images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon-400x225.avif 400w, /images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon-768x432.avif 768w, /images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon.avif 1024w"
+  },
+  "/images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon-400x225.avif 400w, /images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon-768x432.avif 768w, /images/2026/voda-neziada-pas-zakon-poriadku-a-ludsky-zakon.avif 1024w"
   }
 }
