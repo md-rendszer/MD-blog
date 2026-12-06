@@ -6723,5 +6723,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/existoval-zakon-na-ochranu-geografickej-jednoty-karpatska-kotlina-a-trianon-400x225.avif 400w, /images/2026/existoval-zakon-na-ochranu-geografickej-jednoty-karpatska-kotlina-a-trianon-768x432.avif 768w, /images/2026/existoval-zakon-na-ochranu-geografickej-jednoty-karpatska-kotlina-a-trianon.avif 1024w"
+  },
+  "/images/2026/the-sign-does-not-shout-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-sign-does-not-shout-400x225.avif 400w, /images/2026/the-sign-does-not-shout-768x432.avif 768w, /images/2026/the-sign-does-not-shout.avif 1024w"
+  },
+  "/images/2026/the-sign-does-not-shout-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-sign-does-not-shout-400x225.avif 400w, /images/2026/the-sign-does-not-shout-768x432.avif 768w, /images/2026/the-sign-does-not-shout.avif 1024w"
+  },
+  "/images/2026/the-sign-does-not-shout.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-sign-does-not-shout-400x225.avif 400w, /images/2026/the-sign-does-not-shout-768x432.avif 768w, /images/2026/the-sign-does-not-shout.avif 1024w"
+  },
+  "/images/2026/semnul-nu-striga-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/semnul-nu-striga-400x225.avif 400w, /images/2026/semnul-nu-striga-768x432.avif 768w, /images/2026/semnul-nu-striga.avif 1024w"
+  },
+  "/images/2026/semnul-nu-striga-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/semnul-nu-striga-400x225.avif 400w, /images/2026/semnul-nu-striga-768x432.avif 768w, /images/2026/semnul-nu-striga.avif 1024w"
+  },
+  "/images/2026/semnul-nu-striga.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/semnul-nu-striga-400x225.avif 400w, /images/2026/semnul-nu-striga-768x432.avif 768w, /images/2026/semnul-nu-striga.avif 1024w"
+  },
+  "/images/2026/znamenie-nekrici-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/znamenie-nekrici-400x225.avif 400w, /images/2026/znamenie-nekrici-768x432.avif 768w, /images/2026/znamenie-nekrici.avif 1024w"
+  },
+  "/images/2026/znamenie-nekrici-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/znamenie-nekrici-400x225.avif 400w, /images/2026/znamenie-nekrici-768x432.avif 768w, /images/2026/znamenie-nekrici.avif 1024w"
+  },
+  "/images/2026/znamenie-nekrici.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/znamenie-nekrici-400x225.avif 400w, /images/2026/znamenie-nekrici-768x432.avif 768w, /images/2026/znamenie-nekrici.avif 1024w"
   }
 }
