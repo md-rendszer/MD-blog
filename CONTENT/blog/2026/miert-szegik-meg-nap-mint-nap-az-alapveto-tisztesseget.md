@@ -71,6 +71,30 @@ A [LÁMPA-elv](https://mdmegvalositorendszer.hu/fogalomtar/) szerint a fény meg
 
 ---
 
+## Ha nagyban nézzük: a háború
+
+**Máté Domokos gondolata:** Én ott látom az alapvető tisztesség hiányát, hogy háborúk törnek ki, embereket gyilkolnak meg. Ha valóban betartanák, hogy az alapvető tisztesség nem alku tárgya, és be is tartatnák, akkor szerintem elejét vennénk a legtöbb erőszakos cselekménynek.
+
+Ez így van. A háború az alapvető tisztesség megszegésének legnagyobb méretű formája. Ha végignézed, minden alapja sérül benne:
+
+- **Igazmondás:** minden háború hazugsággal kezdődik. A propaganda eltorzítja, mi történt, és ki kezdte.
+- **Méltóság:** előbb a másik népből „ellenség” lesz, aztán „kártevő”. Embert ölni nehéz, ezért előbb elveszik tőle az emberi arcát.
+- **Méltányosság:** amit mi teszünk, az „védekezés”, amit ők, az „bűn”. Ez a kettős mérce.
+- **Vállalás:** akik döntenek, szinte soha nem viselik a következményeket.
+
+A „betartatás” szónál azonban van egy csapda. Ha a tisztességet erővel tartatják be, könnyen az erő lesz az új uralom. Hány háborút indítottak már azzal, hogy „mi rendet teszünk”? A betartatás csak akkor működik, ha a betartató maga is alá van vetve ugyanannak a mércének. Különben csak egy újabb kettős mérce lesz belőle.
+
+Ezért a legmélyebb betartatás lent kezdődik, nem fent. Egyetlen vezető sem tud egyedül háborút viselni. Kellenek hozzá:
+
+- katonák, akik engedelmeskednek,
+- tisztviselők, akik aláírnak,
+- újságírók, akik továbbadják a hazugságot,
+- és egy csendes többség, amely félrenéz.
+
+Ez ugyanaz a lánc, amely a hétköznapokban forog: apró alku, hallgatás, következmény nélküliség, „mindenki így csinálja” – csak egy egész nép méretében. Ha elég sok ember mondja minden szinten, hogy „Ez így nincs rendben”, a háború egyszerűen nem tud elindulni, mert nincs, aki végrehajtsa. Erről szól [A milliónyi apró tiszteletlenség](/blog/a-millionyi-apro-tiszteletlenseg/) című írás is: a nagy felelőtlenség milliónyi apró, elnézett tiszteletlenségből épül fel.
+
+---
+
 ## A te tisztességed nem a többségen múlik
 
 Van még egy fontos dolog. Az, hogy sokan megszegik, nem változtat azon, hogy az alapvető tisztesség [nem lehet alku tárgya](/blog/alapveto-tisztesseg-miert-nem-lehet-alku-targya/). A függőón akkor is a függőlegest mutatja, ha a városban minden fal ferde.
@@ -97,7 +121,7 @@ A történelemben minden jó változás kevés ember következetességével kezd
 
 ## Röviden
 
-Az alapvető tisztességet nem „senki" nem tartja be – csak a megszegése hangos, a megtartása csendes. A megszegés egy körbeforgó láncon terjed: apró alku, hallgatás, következmény nélküliség, „mindenki így csinálja". A betartatás nem csak a hatóság dolga: elsősorban azon múlik, hogy az emberek nem néznek félre. A lánc minden szemnél megtörhető, és mindegyikhez elég egyetlen ember. A te tisztességed nem a többségen múlik – a függőón akkor is egyenes, ha minden fal ferde.
+Az alapvető tisztességet nem „senki" nem tartja be – csak a megszegése hangos, a megtartása csendes. A megszegés egy körbeforgó láncon terjed: apró alku, hallgatás, következmény nélküliség, „mindenki így csinálja". A betartatás nem csak a hatóság dolga: elsősorban azon múlik, hogy az emberek nem néznek félre. A lánc minden szemnél megtörhető, és mindegyikhez elég egyetlen ember. A háború ugyanennek a láncnak a legnagyobb formája: egyetlen vezető sem tudja egyedül viselni, ezért ott is a sok kis „nem” állíthatja meg. A te tisztességed nem a többségen múlik – a függőón akkor is egyenes, ha minden fal ferde.
 
 Ha ez az írás erőt adott ahhoz, hogy ne add fel a tisztességed csak azért, mert sokan feladták, kövesd a blogot, és oszd meg azzal, akiről tudod, hogy most éppen elkeseredett. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: egy jó szó a megfelelő pillanatban megtörhet egy szemet a láncban.
 
