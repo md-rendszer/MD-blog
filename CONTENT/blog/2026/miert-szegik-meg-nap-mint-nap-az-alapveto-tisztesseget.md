@@ -63,7 +63,7 @@ Ez utóbbi a legcsendesebb, és talán a legerősebb. Aki maga is köt apró alk
 Minden szemnél. És mindegyiknél egyetlen ember is elég hozzá.
 
 - **Az apró alkunál:** amikor észreveszed magadon a „csak egy kicsit"-et, és nem kötöd meg. Ez a legolcsóbb pont: senki nem látja, senkivel nem kell vitatkozni.
-- **A hallgatásnál:** amikor szólsz. Nem kiabálva, nem ítélkezve, csak nyugodtan, tényszerűen: „Ez így nem rendben van." Egy hang sokszor elég ahhoz, hogy a többiek is merjenek.
+- **A hallgatásnál:** amikor szólsz. Nem kiabálva, nem ítélkezve, csak nyugodtan, tényszerűen: „Ez így nincs rendben." Egy hang sokszor elég ahhoz, hogy a többiek is merjenek.
 - **A következménynél:** amikor nem jutalmazod a tisztességtelent. Nem vásárolsz ott, ahol becsapnak. Nem nevetsz azon, aki a másikat megalázza. Nem mondod, hogy „ügyes", amikor valaki átvert valakit.
 - **A „mindenki így csinálja"-nál:** amikor te nem csinálod így. Csendben, feltűnés nélkül, következetesen. Minden tisztességes ember élő ellenpélda arra, hogy „mindenki".
 
@@ -87,7 +87,7 @@ A történelemben minden jó változás kevés ember következetességével kezd
 
 1. **Vedd észre a csendes tisztességet.** Ma este írj össze három esetet, amikor valaki tisztességes volt veled. Ez nem naivság – ez a pontos látás.
 2. **Keresd meg a saját apró alkudat.** Hol mondtad mostanában: „ez még nem számít"? Csak vedd észre, ítélet nélkül.
-3. **Szólj egyszer.** Egyetlen alkalommal, nyugodtan, tényszerűen: „Ez így nem rendben van." Figyeld meg, mi történik – benned és körülötted.
+3. **Szólj egyszer.** Egyetlen alkalommal, nyugodtan, tényszerűen: „Ez így nincs rendben." Figyeld meg, mi történik – benned és körülötted.
 4. **Ne jutalmazd a tisztességtelent.** Se nevetéssel, se pénzzel, se csodálattal.
 5. **Mérd vissza magad este.** Nem a többséghez, hanem a tegnapi önmagadhoz. Ez a [visszamérés](https://mdmegvalositorendszer.hu/fogalomtar/).
 
