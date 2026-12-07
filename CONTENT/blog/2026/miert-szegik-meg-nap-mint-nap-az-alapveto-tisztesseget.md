@@ -73,18 +73,20 @@ A [LÁMPA-elv](https://mdmegvalositorendszer.hu/fogalomtar/) szerint a fény meg
 
 ## Ha nagyban nézzük: a háború
 
-**Máté Domokos gondolata:** Én ott látom az alapvető tisztesség hiányát, hogy háborúk törnek ki, embereket gyilkolnak meg. Ha valóban betartanák, hogy az alapvető tisztesség nem alku tárgya, és be is tartatnák, akkor szerintem elejét vennénk a legtöbb erőszakos cselekménynek.
+**Máté Domokos gondolata:** Én ott látom az alapvető tisztesség hiányát, hogy háborúk törnek ki, embereket gyilkolnak meg. Ha mi, emberek, mindannyian valóban betartanánk, hogy az alapvető tisztesség nem alku tárgya, mi több, felszólítanánk minden embert az alapvető tisztesség betartására, akkor szerintem elejét vennénk a legtöbb erőszakos cselekménynek.
 
-Ez így van. A háború az alapvető tisztesség megszegésének legnagyobb méretű formája. Ha végignézed, minden alapja sérül benne:
+Ez így van. És a lényeg abban a szóban van, hogy *mi*. Nem „ők” – nem a vezetők, nem a hatalmasok, nem a többiek. Amíg a tisztességet csak másokon kérjük számon, a lánc tovább forog. Ott kezdődik a betartás, ahol én magam tartom be. És ahol én magam betartom, ott már jogom és hitelem is van arra, hogy másokat is felszólítsak rá.
+
+A háború az alapvető tisztesség megszegésének legnagyobb méretű formája. Ha végignézed, minden alapja sérül benne:
 
 - **Igazmondás:** minden háború hazugsággal kezdődik. A propaganda eltorzítja, mi történt, és ki kezdte.
 - **Méltóság:** előbb a másik népből „ellenség” lesz, aztán „kártevő”. Embert ölni nehéz, ezért előbb elveszik tőle az emberi arcát.
 - **Méltányosság:** amit mi teszünk, az „védekezés”, amit ők, az „bűn”. Ez a kettős mérce.
 - **Vállalás:** akik döntenek, szinte soha nem viselik a következményeket.
 
-A „betartatás” szónál azonban van egy csapda. Ha a tisztességet erővel tartatják be, könnyen az erő lesz az új uralom. Hány háborút indítottak már azzal, hogy „mi rendet teszünk”? A betartatás csak akkor működik, ha a betartató maga is alá van vetve ugyanannak a mércének. Különben csak egy újabb kettős mérce lesz belőle.
+Ezért beszélünk felszólításról, és nem kikényszerítésről. Itt ugyanis van egy csapda. Ha a tisztességet erővel tartatják be, könnyen az erő lesz az új uralom. Hány háborút indítottak már azzal, hogy „mi rendet teszünk”? A betartatás csak akkor működik, ha a betartató maga is alá van vetve ugyanannak a mércének. Különben csak egy újabb kettős mérce lesz belőle.
 
-Ezért a legmélyebb betartatás lent kezdődik, nem fent. Egyetlen vezető sem tud egyedül háborút viselni. Kellenek hozzá:
+A legmélyebb betartatás ráadásul lent kezdődik, nem fent. Egyetlen vezető sem tud egyedül háborút viselni. Kellenek hozzá:
 
 - katonák, akik engedelmeskednek,
 - tisztviselők, akik aláírnak,
@@ -107,6 +109,22 @@ A történelemben minden jó változás kevés ember következetességével kezd
 
 ---
 
+## Felhívás minden emberhez
+
+**Máté Domokos felhívása:**
+
+Felhívom minden ember figyelmét – minden ember fiáét és lányáét, bárhol él, bármilyen nyelven beszél, bármiben hisz –: az alapvető tisztesség nem alku tárgya.
+
+Tartsuk be mindannyian, mindenhol, minden nap. Mondjunk igazat. Tartsuk meg az adott szót. Ne vegyük el, ami a másé. Vállaljuk a hibáinkat. Tiszteljük a másik ember méltóságát – azét is, aki másképp gondolkodik, máshol él, más nyelven beszél.
+
+És mert a százpengős paripa is megbotlik néha: ha elestünk, ne mentegetőzzünk, hanem igazodjunk vissza a tisztességhez.
+
+Ne várjuk meg, hogy más kezdje el. Kezdjük el mi – ma. És szóljunk, amikor más szegi meg: nyugodtan, gyűlölet nélkül, de félre nem nézve.
+
+Harmonikus, boldog élet – külön-külön és együtt is – csak az alapvető tisztességre épülhet. Béke is csak erre épülhet.
+
+---
+
 ## Mit tehetsz ma?
 
 1. **Vedd észre a csendes tisztességet.** Ma este írj össze három esetet, amikor valaki tisztességes volt veled. Ez nem naivság – ez a pontos látás.
@@ -121,9 +139,9 @@ A történelemben minden jó változás kevés ember következetességével kezd
 
 ## Röviden
 
-Az alapvető tisztességet nem „senki" nem tartja be – csak a megszegése hangos, a megtartása csendes. A megszegés egy körbeforgó láncon terjed: apró alku, hallgatás, következmény nélküliség, „mindenki így csinálja". A betartatás nem csak a hatóság dolga: elsősorban azon múlik, hogy az emberek nem néznek félre. A lánc minden szemnél megtörhető, és mindegyikhez elég egyetlen ember. A háború ugyanennek a láncnak a legnagyobb formája: egyetlen vezető sem tudja egyedül viselni, ezért ott is a sok kis „nem” állíthatja meg. A te tisztességed nem a többségen múlik – a függőón akkor is egyenes, ha minden fal ferde.
+Az alapvető tisztességet nem „senki" nem tartja be – csak a megszegése hangos, a megtartása csendes. A megszegés egy körbeforgó láncon terjed: apró alku, hallgatás, következmény nélküliség, „mindenki így csinálja". A betartatás nem csak a hatóság dolga: elsősorban azon múlik, hogy az emberek nem néznek félre. A lánc minden szemnél megtörhető, és mindegyikhez elég egyetlen ember. A háború ugyanennek a láncnak a legnagyobb formája: egyetlen vezető sem tudja egyedül viselni, ezért ott is a sok kis „nem” állíthatja meg. A kulcs a *mi*: ha mi magunk betartjuk, és minden embert felszólítunk rá, a lánc nem tud körbeforogni. A te tisztességed nem a többségen múlik – a függőón akkor is egyenes, ha minden fal ferde.
 
-Ha ez az írás erőt adott ahhoz, hogy ne add fel a tisztességed csak azért, mert sokan feladták, kövesd a blogot, és oszd meg azzal, akiről tudod, hogy most éppen elkeseredett. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: egy jó szó a megfelelő pillanatban megtörhet egy szemet a láncban.
+Ha ez az írás erőt adott ahhoz, hogy ne add fel a tisztességed csak azért, mert sokan feladták, kövesd a blogot, és oszd meg azzal, akiről tudod, hogy most éppen elkeseredett – hogy a felhívás minél több emberhez eljusson. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: egy jó szó a megfelelő pillanatban megtörhet egy szemet a láncban.
 
 ---
 
