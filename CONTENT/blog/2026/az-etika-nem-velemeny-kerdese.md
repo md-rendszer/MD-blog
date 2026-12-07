@@ -44,7 +44,9 @@ Ezért igaz, amit érzel: **az etika nem lehet személyes vélemény kérdése.*
 
 Itt meg kell állni egy pillanatra, mert van egy csapda, és érdemes kikerülni.
 
-Az, hogy az etika nem alku tárgya, nem jelenti azt, hogy az alkalmazása gépies. Az élet néha két alapelvet állít szembe egymással. A klasszikus példa: ajtódon kopogtatnak, és egy fegyveres azt kérdezi, hol bújik az ember, akit üldöz. Az igazmondás azt mondaná: mondd meg. A nem-ártás azt mondja: ne add ki.
+Az, hogy az etika nem alku tárgya, nem jelenti azt, hogy az alkalmazása gépies. Az élet néha két alapelvet állít szembe egymással. Egy példa. Valaki menekül, mert egy fegyveres ember bántani akarja. Beszalad hozzád, és elbújik a házadban. Kis idő múlva kopogtatnak: ott áll az üldözője, és megkérdezi: „Itt van nálad?”
+
+Ha csak az igazmondást nézed, azt kellene felelned: „Igen, itt van.” Ha a nem-ártást nézed, nem szabad kiadnod, mert akkor bántódása esik. A két alapelv itt egymásnak feszül.
 
 Ilyenkor nem a vélemény dönt, hanem a **belátás**. A kettő nem ugyanaz:
 
