@@ -7008,5 +7008,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/nebud-sam-sebe-nepriatelom-400x225.avif 400w, /images/2026/nebud-sam-sebe-nepriatelom-768x432.avif 768w, /images/2026/nebud-sam-sebe-nepriatelom.avif 1024w"
+  },
+  "/images/2026/dodge-it-or-own-it-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/dodge-it-or-own-it-400x225.avif 400w, /images/2026/dodge-it-or-own-it-768x432.avif 768w, /images/2026/dodge-it-or-own-it.avif 1024w"
+  },
+  "/images/2026/dodge-it-or-own-it-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/dodge-it-or-own-it-400x225.avif 400w, /images/2026/dodge-it-or-own-it-768x432.avif 768w, /images/2026/dodge-it-or-own-it.avif 1024w"
+  },
+  "/images/2026/dodge-it-or-own-it.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/dodge-it-or-own-it-400x225.avif 400w, /images/2026/dodge-it-or-own-it-768x432.avif 768w, /images/2026/dodge-it-or-own-it.avif 1024w"
+  },
+  "/images/2026/sa-scapi-sau-sa-ti-asumi-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/sa-scapi-sau-sa-ti-asumi-400x225.avif 400w, /images/2026/sa-scapi-sau-sa-ti-asumi-768x432.avif 768w, /images/2026/sa-scapi-sau-sa-ti-asumi.avif 1024w"
+  },
+  "/images/2026/sa-scapi-sau-sa-ti-asumi-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/sa-scapi-sau-sa-ti-asumi-400x225.avif 400w, /images/2026/sa-scapi-sau-sa-ti-asumi-768x432.avif 768w, /images/2026/sa-scapi-sau-sa-ti-asumi.avif 1024w"
+  },
+  "/images/2026/sa-scapi-sau-sa-ti-asumi.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/sa-scapi-sau-sa-ti-asumi-400x225.avif 400w, /images/2026/sa-scapi-sau-sa-ti-asumi-768x432.avif 768w, /images/2026/sa-scapi-sau-sa-ti-asumi.avif 1024w"
+  },
+  "/images/2026/vyhnut-sa-alebo-vziat-na-seba-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/vyhnut-sa-alebo-vziat-na-seba-400x225.avif 400w, /images/2026/vyhnut-sa-alebo-vziat-na-seba-768x432.avif 768w, /images/2026/vyhnut-sa-alebo-vziat-na-seba.avif 1024w"
+  },
+  "/images/2026/vyhnut-sa-alebo-vziat-na-seba-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/vyhnut-sa-alebo-vziat-na-seba-400x225.avif 400w, /images/2026/vyhnut-sa-alebo-vziat-na-seba-768x432.avif 768w, /images/2026/vyhnut-sa-alebo-vziat-na-seba.avif 1024w"
+  },
+  "/images/2026/vyhnut-sa-alebo-vziat-na-seba.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/vyhnut-sa-alebo-vziat-na-seba-400x225.avif 400w, /images/2026/vyhnut-sa-alebo-vziat-na-seba-768x432.avif 768w, /images/2026/vyhnut-sa-alebo-vziat-na-seba.avif 1024w"
   }
 }
