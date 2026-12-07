@@ -6963,5 +6963,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/zakladna-slusnost-nemoze-byt-predmetom-vyjednavania-pretoze-zhrnutie-400x225.avif 400w, /images/2026/zakladna-slusnost-nemoze-byt-predmetom-vyjednavania-pretoze-zhrnutie-768x432.avif 768w, /images/2026/zakladna-slusnost-nemoze-byt-predmetom-vyjednavania-pretoze-zhrnutie.avif 1024w"
+  },
+  "/images/2026/dont-be-your-own-enemy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/dont-be-your-own-enemy-400x225.avif 400w, /images/2026/dont-be-your-own-enemy-768x432.avif 768w, /images/2026/dont-be-your-own-enemy.avif 1024w"
+  },
+  "/images/2026/dont-be-your-own-enemy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/dont-be-your-own-enemy-400x225.avif 400w, /images/2026/dont-be-your-own-enemy-768x432.avif 768w, /images/2026/dont-be-your-own-enemy.avif 1024w"
+  },
+  "/images/2026/dont-be-your-own-enemy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/dont-be-your-own-enemy-400x225.avif 400w, /images/2026/dont-be-your-own-enemy-768x432.avif 768w, /images/2026/dont-be-your-own-enemy.avif 1024w"
+  },
+  "/images/2026/nu-fi-propriul-tau-dusman-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nu-fi-propriul-tau-dusman-400x225.avif 400w, /images/2026/nu-fi-propriul-tau-dusman-768x432.avif 768w, /images/2026/nu-fi-propriul-tau-dusman.avif 1024w"
+  },
+  "/images/2026/nu-fi-propriul-tau-dusman-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nu-fi-propriul-tau-dusman-400x225.avif 400w, /images/2026/nu-fi-propriul-tau-dusman-768x432.avif 768w, /images/2026/nu-fi-propriul-tau-dusman.avif 1024w"
+  },
+  "/images/2026/nu-fi-propriul-tau-dusman.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nu-fi-propriul-tau-dusman-400x225.avif 400w, /images/2026/nu-fi-propriul-tau-dusman-768x432.avif 768w, /images/2026/nu-fi-propriul-tau-dusman.avif 1024w"
+  },
+  "/images/2026/nebud-sam-sebe-nepriatelom-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nebud-sam-sebe-nepriatelom-400x225.avif 400w, /images/2026/nebud-sam-sebe-nepriatelom-768x432.avif 768w, /images/2026/nebud-sam-sebe-nepriatelom.avif 1024w"
+  },
+  "/images/2026/nebud-sam-sebe-nepriatelom-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nebud-sam-sebe-nepriatelom-400x225.avif 400w, /images/2026/nebud-sam-sebe-nepriatelom-768x432.avif 768w, /images/2026/nebud-sam-sebe-nepriatelom.avif 1024w"
+  },
+  "/images/2026/nebud-sam-sebe-nepriatelom.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nebud-sam-sebe-nepriatelom-400x225.avif 400w, /images/2026/nebud-sam-sebe-nepriatelom-768x432.avif 768w, /images/2026/nebud-sam-sebe-nepriatelom.avif 1024w"
   }
 }
