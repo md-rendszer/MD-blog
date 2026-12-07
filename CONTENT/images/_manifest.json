@@ -6873,5 +6873,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/dostojnost-ako-utieranie-prachu-400x225.avif 400w, /images/2026/dostojnost-ako-utieranie-prachu-768x432.avif 768w, /images/2026/dostojnost-ako-utieranie-prachu.avif 1024w"
+  },
+  "/images/2026/what-we-least-want-to-know-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-we-least-want-to-know-400x225.avif 400w, /images/2026/what-we-least-want-to-know-768x432.avif 768w, /images/2026/what-we-least-want-to-know.avif 1024w"
+  },
+  "/images/2026/what-we-least-want-to-know-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-we-least-want-to-know-400x225.avif 400w, /images/2026/what-we-least-want-to-know-768x432.avif 768w, /images/2026/what-we-least-want-to-know.avif 1024w"
+  },
+  "/images/2026/what-we-least-want-to-know.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-we-least-want-to-know-400x225.avif 400w, /images/2026/what-we-least-want-to-know-768x432.avif 768w, /images/2026/what-we-least-want-to-know.avif 1024w"
+  },
+  "/images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim-400x225.avif 400w, /images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim-768x432.avif 768w, /images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim.avif 1024w"
+  },
+  "/images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim-400x225.avif 400w, /images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim-768x432.avif 768w, /images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim.avif 1024w"
+  },
+  "/images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim-400x225.avif 400w, /images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim-768x432.avif 768w, /images/2026/ceea-ce-vrem-cel-mai-putin-sa-stim.avif 1024w"
+  },
+  "/images/2026/co-najmenej-chceme-vediet-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-najmenej-chceme-vediet-400x225.avif 400w, /images/2026/co-najmenej-chceme-vediet-768x432.avif 768w, /images/2026/co-najmenej-chceme-vediet.avif 1024w"
+  },
+  "/images/2026/co-najmenej-chceme-vediet-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-najmenej-chceme-vediet-400x225.avif 400w, /images/2026/co-najmenej-chceme-vediet-768x432.avif 768w, /images/2026/co-najmenej-chceme-vediet.avif 1024w"
+  },
+  "/images/2026/co-najmenej-chceme-vediet.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-najmenej-chceme-vediet-400x225.avif 400w, /images/2026/co-najmenej-chceme-vediet-768x432.avif 768w, /images/2026/co-najmenej-chceme-vediet.avif 1024w"
   }
 }
