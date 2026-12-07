@@ -1,24 +1,39 @@
 ---
-title: If basic decency is not negotiable, why is it broken every single day?
+title: If basic decency is not negotiable, why do we break it every single day?
 date: 2026-12-07 17:40:00
 lang: en
 eredeti: miert-szegik-meg-nap-mint-nap-az-alapveto-tisztesseget
 image: 2026/if-basic-decency-is-not-negotiable-why-is-it-broken-every-day.avif
 image_alt: "A turning chain with four burgundy links: A small bargain, Nobody speaks up, No consequence, Everybody does it. A golden link breaks one of them: I speak up. I don't look away."
-lead: "If decency cannot be bargained with, how can it be broken every day, everywhere, with nobody making anyone keep it? This piece shows how the chain of silence keeps turning, why we see more indecency than there really is, where the chain can be broken – and it ends with a call to every human being."
+lead: "If decency cannot be bargained with, how is it that we humans break it every day, and do not make one another keep it? This piece is about us, not about others: it is in our power to behave decently, to depart from it, and to return to it as many times as it takes – the responsibility is ours alone. It shows how the chain of silence keeps turning, where we ourselves can break it – and it ends with a call to every human being."
 kerdes: "Where did you look away recently when you could have spoken up – and what would you say if you were there again today?"
 kinek: "it saddens you that nobody around you seems to keep basic decency, and you wonder whether there is any point to it at all"
 tema: felelosseg-es-napi-gyakorlat
-kereses: "why people do not keep decency; indecency in everyday life; looking away; who makes people keep the rules; a call for decency"
+kereses: "why people do not keep decency; indecency in everyday life; looking away; who makes people keep the rules; a call for decency; personal responsibility; returning to decency"
+---
+**A thought from Máté Domokos:** Basic decency cannot be bargained with. Then how can it happen day after day – every single day – that we humans break it all the same, and neither keep it nor make one another keep it…(?)…
+
 ---
 
-**A thought from Máté Domokos:** Basic decency cannot be bargained with. Then how can it happen day after day – every single day – that nowhere and nobody keeps it, and nobody makes others keep it either…(?)…
+## It is about us – not about others
+
+Before we go on, a clarification. This piece is not about "them". Not about the powerful, not about the system, not about everyone else – and not about something or someone else who would have power over us. It is about us: about the human being. About me and about you.
+
+**Máté Domokos's clarification:** It is in our power, as human beings, to behave decently. It is also in our power to depart from decent behaviour. And it is also in our power to return to it, consistently, as many times as it takes. The responsibility for our behaviour is ours alone – we cannot hand it over to anyone else.
+
+There are three possibilities in this, and all three are in our hands:
+
+- **We are capable of it.** Decency needs no rank, money or education. Every person can practise it, in every situation.
+- **We can also depart from it.** Nobody does this in our place. If we break it, we are the ones breaking it – not the circumstances, not "everybody", not the boss, not the times.
+- **We can return as many times as it takes.** A departure is not a final verdict. There is no stumble after which realignment is impossible. The way back never closes – but only we can step onto it.
+
+**The responsibility is ours.** That is why we cannot say "they break it". As long as we say that, we place the responsibility outside ourselves – and what we have placed outside, we cannot change. But when we say "we break it", we are also saying: *we can keep it*. That is how the question becomes a possibility.
 
 ---
 
 ## First, a gentle objection
 
-There is one word in the question worth looking at more closely: *nobody*.
+When we talk about the lack of decency, one word often slips out that is worth looking at more closely: *nobody*. "Nobody keeps it."
 
 Think back over your day. The baker did not cheat you with the bread. The bus driver stopped at the stop. The neighbour said hello. Someone handed back the glove you dropped. A stranger in a car gave way to you. Every one of these is basic decency being kept – it is just that nobody talks about them.
 
@@ -32,7 +47,7 @@ I am not saying this to make light of the problem. The problem is real, and it i
 
 Indecency is rarely one big decision. It is more like a chain that turns in a circle and grows stronger with every turn.
 
-**1. The small bargain.** Nobody starts with "today I will be indecent". They start with "just a little", "just this once", "this doesn't count yet". A small fib, a reply never sent, a mistake overlooked.
+**1. The small bargain.** None of us starts with "today I will be indecent". We start with "just a little", "just this once", "this doesn't count yet". A small fib, a reply never sent, a mistake overlooked.
 
 **2. Nobody speaks up.** The people around see it, but stay silent. Because it is awkward. Because it is not their business. Because "nothing would change anyway". Because there are ten other people there, one of them will say something. And since there are ten of them, none of them does.
 
@@ -42,13 +57,13 @@ Indecency is rarely one big decision. It is more like a chain that turns in a ci
 
 Then the circle starts again – only now with a bigger bargain, because the previous one "doesn't even count any more".
 
-This chain also explains the second half of your question: why does nobody *make others keep it*? Because enforcing it is not only the job of the authorities, the boss or the law. Basic decency is kept, first of all, not by the police but by people **not looking away**. Where everyone looks away, even the best law remains paper.
+This chain also explains the second half of the question: why do we not *make one another keep it*? Because we gladly push enforcement onto the authorities, the boss, the law. Yet basic decency is kept, first of all, not by the police but by us, human beings, **not looking away**. Where we all look away, even the best law remains paper.
 
 ---
 
-## Why do people look away?
+## Why do we look away?
 
-Not because they are bad. But because [INSTINCTIVE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/) protects momentary safety, and speaking up is risky:
+Not because we are bad. But because within us [INSTINCTIVE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/) protects momentary safety, and speaking up is risky. These are explanations, not excuses – even then, the decision is ours:
 
 - **Fear:** "What if I get hurt for it? What if I lose my job, a friend, a good relationship?"
 - **Comfort:** "It's not my business. I have enough problems of my own."
@@ -68,6 +83,7 @@ At every link. And at each of them, a single person is enough.
 - **At the silence:** when you speak up. Not shouting, not judging, just calmly and factually: "This is not right." One voice is often enough for the others to dare as well.
 - **At the consequence:** when you don't reward indecency. You don't buy where you are cheated. You don't laugh at someone who humiliates another. You don't say "clever" when someone has deceived someone.
 - **At "everybody does it":** when you don't do it. Quietly, without fuss, consistently. Every decent person is a living counter-example to "everybody".
+- **At the return:** when you notice that you have already struck the bargain, or already looked away – and instead of making excuses, you return. This is possible at any time, as many times as it takes. Whoever returns breaks the chain too.
 
 According to the [LAMP principle](https://mdmegvalositorendszer.hu/fogalomtar/), light illuminates, it does not judge. Speaking up is not a fight but illumination: you show what is there. You name the deed; you do not write off the person. Because it is not they who are finished, but the rule over them – the rule of the fear, comfort and habit they live under.
 
@@ -94,6 +110,8 @@ The deepest enforcement, moreover, begins at the bottom, not at the top. No lead
 - officials who sign,
 - journalists who pass the lie on,
 - and a silent majority that looks away.
+
+Every one of them is a human being. And every one of them decides for themselves what they do – even someone who received an order cannot hand over their responsibility.
 
 This is the same chain that turns in everyday life: the small bargain, silence, no consequence, "everybody does it" – only on the scale of a whole nation. If enough people at every level say "This is not right", the war simply cannot start, because there is nobody to carry it out. This is also what [The million small acts of disrespect](/blog/the-million-small-acts-of-disrespect/) is about: great irresponsibility is built from millions of small, overlooked acts of disrespect.
 
@@ -141,7 +159,7 @@ A harmonious, happy life – for each of us and for all of us together – can o
 
 ## In short
 
-It is not true that "nobody" keeps basic decency – it is only that breaking it is loud and keeping it is quiet. Breaking it spreads along a turning chain: the small bargain, silence, no consequence, "everybody does it". Enforcement is not only the job of the authorities: first of all it depends on people not looking away. The chain can be broken at every link, and a single person is enough for each. War is the largest form of the same chain: no leader can wage it alone, so there too the many small "no"s can stop it. The key is *we*: if we keep it ourselves and call on every human being to keep it, the chain cannot turn. Your decency does not depend on the majority – the plumb line stays straight even if every wall is crooked.
+This piece is about us, not about others: it is in our power to behave decently, to depart from it, and to return to it as many times as it takes – the responsibility for our behaviour is ours alone, and it cannot be handed over to anyone else. It is not true that "nobody" keeps basic decency – it is only that breaking it is loud and keeping it is quiet. Breaking it spreads along a turning chain: the small bargain, silence, no consequence, "everybody does it". Enforcement is not only the job of the authorities: first of all it depends on people not looking away. The chain can be broken at every link, and a single person is enough for each. War is the largest form of the same chain: no leader can wage it alone, so there too the many small "no"s can stop it. The key is *we*: if we keep it ourselves and call on every human being to keep it, the chain cannot turn. Your decency does not depend on the majority – the plumb line stays straight even if every wall is crooked.
 
 If this article gave you strength not to give up your decency just because many have given up theirs, follow the blog and share it with someone you know is disheartened right now – so that the call reaches as many people as possible. This is not a duty, but a quiet service to the ORDER: a good word at the right moment can break a link in the chain.
 
