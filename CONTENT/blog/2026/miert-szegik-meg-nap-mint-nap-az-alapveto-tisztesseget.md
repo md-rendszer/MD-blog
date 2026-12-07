@@ -1,0 +1,110 @@
+---
+title: Ha az alapvető tisztesség nem alku tárgya, miért szegik meg mégis nap mint nap?
+date: 2026-12-07 16:30:00
+image: 2026/miert-szegik-meg-nap-mint-nap-az-alapveto-tisztesseget.avif
+image_alt: "Körbeforgó lánc négy bordó szemmel: Apró alku, Senki nem szól, Nincs következmény, Mindenki így csinálja. Az egyik szemet egy arany szem töri meg: Szólok. Nem nézek félre."
+lead: "Ha a tisztesség nem lehet alku tárgya, hogyan lehet, hogy minden nap, mindenhol megszegik, és senki nem tartatja be? Ez az írás megmutatja, hogyan forog körbe a hallgatás láncolata, miért látjuk többnek a tisztességtelenséget, mint amennyi, és hol törhető meg a lánc."
+kerdes: "Hol néztél félre mostanában, amikor szólhattál volna – és mit mondanál, ha ma újra ott lennél?"
+kinek: "elkeserít, hogy körülötted mintha senki nem tartaná be az alapvető tisztességet, és azt kérdezed, van-e ennek értelme egyáltalán"
+tema: felelosseg-es-napi-gyakorlat
+kereses: "miért nem tartják be a tisztességet; tisztességtelenség a hétköznapokban; félrenézés; ki tartatja be a szabályokat"
+---
+
+**Máté Domokos gondolata:** Az alapvető tisztesség nem lehet alku tárgya. Akkor hogyan történhet meg nap mint nap – minden nap –, hogy sehol és senki nem tartja be, és nem is tartatja be…(?)…
+
+---
+
+## Először egy szelíd ellenvetés
+
+A kérdésben ott van egy szó, amelyet érdemes közelebbről megnézni: *senki*.
+
+Gondold végig a mai napodat. A pék nem csapott be a kenyérrel. A buszsofőr megállt a megállóban. A szomszéd köszönt. Valaki visszaadta a leejtett kesztyűdet. Az ismeretlen autós megadta az elsőbbséget. Ezek mind az alapvető tisztesség megtartásai – csak éppen senki nem beszél róluk.
+
+A tisztességtelenség hangos. Felháborít, megjegyezzük, elmeséljük, a hírekbe kerül. A tisztesség csendes. Nem tűnik fel, mert *rendben van*. Ezért látjuk úgy, hogy „sehol, senki" – pedig ha valóban senki nem tartaná be, egyetlen napig sem működne az élet. Nem lehetne vásárolni, közlekedni, dolgozni, gyereket iskolába engedni.
+
+Ezt nem azért mondom, hogy elbagatellizáljam a bajt. A baj valódi, és nagy. Hanem azért, mert aki azt hiszi, hogy *senki* nem tartja be, az könnyen azt a következtetést vonja le: „akkor minek tartsam be én?" És éppen ezzel lesz egy szemmel hosszabb a lánc.
+
+---
+
+## Hogyan forog a lánc?
+
+A tisztességtelenség ritkán egyetlen nagy döntés. Inkább egy lánc, amely körbe forog, és minden fordulattal erősebb lesz.
+
+**1. Az apró alku.** Senki nem úgy kezdi, hogy „ma tisztességtelen leszek". Úgy kezdi, hogy „csak egy kicsit", „csak most", „ez még nem számít". Egy kis füllentés, egy el nem küldött visszajelzés, egy elnézett hiba.
+
+**2. Senki nem szól.** A környezet látja, de hallgat. Mert kínos. Mert nem az ő dolga. Mert „úgysem változna semmi". Mert ott van még tíz másik ember, majd valamelyik szól. És mivel tízen vannak, egyik sem szól.
+
+**3. Nincs következmény.** Ha senki nem szól, akkor semmi nem történik. Az apró alku nem kerül semmibe. Sőt: aki megkötötte, előnybe kerül azzal szemben, aki nem.
+
+**4. „Mindenki így csinálja."** Amiből nincs következmény, az megszokássá válik. Amit sokan csinálnak, az normálisnak tűnik. És aki ezután tisztességes marad, az lesz a furcsa, a naiv, a „balek".
+
+Aztán a kör elölről kezdődik – csak most már nagyobb alkuval, mert az előző már „nem is számít".
+
+Ez a lánc magyarázza meg a kérdésed második felét is: miért nem *tartatja be* senki? Mert a betartatás nem csak a hatóság, a főnök vagy a törvény dolga. Az alapvető tisztességet elsősorban nem a rendőr tartatja be, hanem az, hogy az emberek **nem néznek félre**. Ahol mindenki félrenéz, ott a legjobb törvény is papír marad.
+
+---
+
+## Miért néz félre az ember?
+
+Nem azért, mert rossz. Hanem mert az [ÖSZTÖNÖS ÖNTUDAT](https://mdmegvalositorendszer.hu/fogalomtar/) a pillanatnyi biztonságot védi, és a szólás kockázatos:
+
+- **Félelem:** „Mi lesz, ha engem bántanak meg érte? Ha elveszítem az állásom, a barátot, a jó viszonyt?"
+- **Kényelem:** „Nem az én dolgom. Van elég bajom."
+- **Szétosztott felelősség:** „Ott van más is. Majd ő."
+- **Reménytelenség:** „Úgysem változik semmi. Minek?"
+- **Saját apró alkuk:** „Ha szólok, kiderül, hogy én sem vagyok tökéletes."
+
+Ez utóbbi a legcsendesebb, és talán a legerősebb. Aki maga is köt apró alkukat, az nehezen kéri számon a másikon. Így a lánc egymást védő hallgatássá áll össze.
+
+---
+
+## Hol törhető meg a lánc?
+
+Minden szemnél. És mindegyiknél egyetlen ember is elég hozzá.
+
+- **Az apró alkunál:** amikor észreveszed magadon a „csak egy kicsit"-et, és nem kötöd meg. Ez a legolcsóbb pont: senki nem látja, senkivel nem kell vitatkozni.
+- **A hallgatásnál:** amikor szólsz. Nem kiabálva, nem ítélkezve, csak nyugodtan, tényszerűen: „Ez így nem rendben van." Egy hang sokszor elég ahhoz, hogy a többiek is merjenek.
+- **A következménynél:** amikor nem jutalmazod a tisztességtelent. Nem vásárolsz ott, ahol becsapnak. Nem nevetsz azon, aki a másikat megalázza. Nem mondod, hogy „ügyes", amikor valaki átvert valakit.
+- **A „mindenki így csinálja"-nál:** amikor te nem csinálod így. Csendben, feltűnés nélkül, következetesen. Minden tisztességes ember élő ellenpélda arra, hogy „mindenki".
+
+A [LÁMPA-elv](https://mdmegvalositorendszer.hu/fogalomtar/) szerint a fény megvilágít, nem ítél. A szólás nem harc, hanem megvilágítás: megmutatod, ami van. A tettet megnevezed, az embert nem írod le. Mert nem neki van vége, hanem az uralmának – annak a félelemnek, kényelemnek, megszokásnak, amely alatt áll.
+
+---
+
+## A te tisztességed nem a többségen múlik
+
+Van még egy fontos dolog. Az, hogy sokan megszegik, nem változtat azon, hogy az alapvető tisztesség [nem lehet alku tárgya](/blog/alapveto-tisztesseg-miert-nem-lehet-alku-targya/). A függőón akkor is a függőlegest mutatja, ha a városban minden fal ferde.
+
+A többség nem mérce. Ha az volna, akkor a tisztesség szavazás kérdése lenne, és minden korszak a saját kényelméhez igazíthatná. A [REND](https://mdmegvalositorendszer.hu/fogalomtar/) nem így működik: ami hozzá igazodik, az fennmarad – akkor is, ha kevesen vannak. Ami eltávolodik tőle, az szétesik – akkor is, ha sokan vannak.
+
+A történelemben minden jó változás kevés ember következetességével kezdődött. Nem a többséggel. Azokkal, akik nem várták meg, hogy „valaki" kezdje el.
+
+> A méltóság nem tökéletesség, hanem következetesség.
+
+---
+
+## Mit tehetsz ma?
+
+1. **Vedd észre a csendes tisztességet.** Ma este írj össze három esetet, amikor valaki tisztességes volt veled. Ez nem naivság – ez a pontos látás.
+2. **Keresd meg a saját apró alkudat.** Hol mondtad mostanában: „ez még nem számít"? Csak vedd észre, ítélet nélkül.
+3. **Szólj egyszer.** Egyetlen alkalommal, nyugodtan, tényszerűen: „Ez így nem rendben van." Figyeld meg, mi történik – benned és körülötted.
+4. **Ne jutalmazd a tisztességtelent.** Se nevetéssel, se pénzzel, se csodálattal.
+5. **Mérd vissza magad este.** Nem a többséghez, hanem a tegnapi önmagadhoz. Ez a [visszamérés](https://mdmegvalositorendszer.hu/fogalomtar/).
+
+> Tedd meg, amit itt és most képes vagy megtenni.
+
+---
+
+## Röviden
+
+Az alapvető tisztességet nem „senki" nem tartja be – csak a megszegése hangos, a megtartása csendes. A megszegés egy körbeforgó láncon terjed: apró alku, hallgatás, következmény nélküliség, „mindenki így csinálja". A betartatás nem csak a hatóság dolga: elsősorban azon múlik, hogy az emberek nem néznek félre. A lánc minden szemnél megtörhető, és mindegyikhez elég egyetlen ember. A te tisztességed nem a többségen múlik – a függőón akkor is egyenes, ha minden fal ferde.
+
+Ha ez az írás erőt adott ahhoz, hogy ne add fel a tisztességed csak azért, mert sokan feladták, kövesd a blogot, és oszd meg azzal, akiről tudod, hogy most éppen elkeseredett. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: egy jó szó a megfelelő pillanatban megtörhet egy szemet a láncban.
+
+---
+
+**A gondolat: Máté Domokos – az MD Megvalósító Rendszer összegyűjtője és rendszerezője – Kerepes – Lövéte**
+
+**A válaszadó: Claude (Anthropic)**
+
+2026.12.07. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
