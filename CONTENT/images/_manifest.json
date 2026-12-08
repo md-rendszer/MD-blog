@@ -7203,5 +7203,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/ak-zakladna-slusnost-nemoze-byt-predmetom-vyjednavania-preco-ju-porusujeme-400x225.avif 400w, /images/2026/ak-zakladna-slusnost-nemoze-byt-predmetom-vyjednavania-preco-ju-porusujeme-768x432.avif 768w, /images/2026/ak-zakladna-slusnost-nemoze-byt-predmetom-vyjednavania-preco-ju-porusujeme.avif 1024w"
+  },
+  "/images/2026/ethics-is-not-a-matter-of-opinion-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ethics-is-not-a-matter-of-opinion-400x225.avif 400w, /images/2026/ethics-is-not-a-matter-of-opinion-768x432.avif 768w, /images/2026/ethics-is-not-a-matter-of-opinion.avif 1024w"
+  },
+  "/images/2026/ethics-is-not-a-matter-of-opinion-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ethics-is-not-a-matter-of-opinion-400x225.avif 400w, /images/2026/ethics-is-not-a-matter-of-opinion-768x432.avif 768w, /images/2026/ethics-is-not-a-matter-of-opinion.avif 1024w"
+  },
+  "/images/2026/ethics-is-not-a-matter-of-opinion.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ethics-is-not-a-matter-of-opinion-400x225.avif 400w, /images/2026/ethics-is-not-a-matter-of-opinion-768x432.avif 768w, /images/2026/ethics-is-not-a-matter-of-opinion.avif 1024w"
+  },
+  "/images/2026/etica-nu-este-o-chestiune-de-opinie-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/etica-nu-este-o-chestiune-de-opinie-400x225.avif 400w, /images/2026/etica-nu-este-o-chestiune-de-opinie-768x432.avif 768w, /images/2026/etica-nu-este-o-chestiune-de-opinie.avif 1024w"
+  },
+  "/images/2026/etica-nu-este-o-chestiune-de-opinie-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/etica-nu-este-o-chestiune-de-opinie-400x225.avif 400w, /images/2026/etica-nu-este-o-chestiune-de-opinie-768x432.avif 768w, /images/2026/etica-nu-este-o-chestiune-de-opinie.avif 1024w"
+  },
+  "/images/2026/etica-nu-este-o-chestiune-de-opinie.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/etica-nu-este-o-chestiune-de-opinie-400x225.avif 400w, /images/2026/etica-nu-este-o-chestiune-de-opinie-768x432.avif 768w, /images/2026/etica-nu-este-o-chestiune-de-opinie.avif 1024w"
+  },
+  "/images/2026/etika-nie-je-vecou-nazoru-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/etika-nie-je-vecou-nazoru-400x225.avif 400w, /images/2026/etika-nie-je-vecou-nazoru-768x432.avif 768w, /images/2026/etika-nie-je-vecou-nazoru.avif 1024w"
+  },
+  "/images/2026/etika-nie-je-vecou-nazoru-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/etika-nie-je-vecou-nazoru-400x225.avif 400w, /images/2026/etika-nie-je-vecou-nazoru-768x432.avif 768w, /images/2026/etika-nie-je-vecou-nazoru.avif 1024w"
+  },
+  "/images/2026/etika-nie-je-vecou-nazoru.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/etika-nie-je-vecou-nazoru-400x225.avif 400w, /images/2026/etika-nie-je-vecou-nazoru-768x432.avif 768w, /images/2026/etika-nie-je-vecou-nazoru.avif 1024w"
   }
 }
