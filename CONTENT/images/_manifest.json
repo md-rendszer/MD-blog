@@ -7293,5 +7293,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/nepozorny-clovek-a-nasilie-400x225.avif 400w, /images/2026/nepozorny-clovek-a-nasilie-768x432.avif 768w, /images/2026/nepozorny-clovek-a-nasilie.avif 1024w"
+  },
+  "/images/2026/to-rule-or-to-serve-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/to-rule-or-to-serve-400x225.avif 400w, /images/2026/to-rule-or-to-serve-768x432.avif 768w, /images/2026/to-rule-or-to-serve.avif 1024w"
+  },
+  "/images/2026/to-rule-or-to-serve-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/to-rule-or-to-serve-400x225.avif 400w, /images/2026/to-rule-or-to-serve-768x432.avif 768w, /images/2026/to-rule-or-to-serve.avif 1024w"
+  },
+  "/images/2026/to-rule-or-to-serve.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/to-rule-or-to-serve-400x225.avif 400w, /images/2026/to-rule-or-to-serve-768x432.avif 768w, /images/2026/to-rule-or-to-serve.avif 1024w"
+  },
+  "/images/2026/a-stapani-sau-a-sluji-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/a-stapani-sau-a-sluji-400x225.avif 400w, /images/2026/a-stapani-sau-a-sluji-768x432.avif 768w, /images/2026/a-stapani-sau-a-sluji.avif 1024w"
+  },
+  "/images/2026/a-stapani-sau-a-sluji-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/a-stapani-sau-a-sluji-400x225.avif 400w, /images/2026/a-stapani-sau-a-sluji-768x432.avif 768w, /images/2026/a-stapani-sau-a-sluji.avif 1024w"
+  },
+  "/images/2026/a-stapani-sau-a-sluji.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/a-stapani-sau-a-sluji-400x225.avif 400w, /images/2026/a-stapani-sau-a-sluji-768x432.avif 768w, /images/2026/a-stapani-sau-a-sluji.avif 1024w"
+  },
+  "/images/2026/vladnut-alebo-sluzit-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/vladnut-alebo-sluzit-400x225.avif 400w, /images/2026/vladnut-alebo-sluzit-768x432.avif 768w, /images/2026/vladnut-alebo-sluzit.avif 1024w"
+  },
+  "/images/2026/vladnut-alebo-sluzit-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/vladnut-alebo-sluzit-400x225.avif 400w, /images/2026/vladnut-alebo-sluzit-768x432.avif 768w, /images/2026/vladnut-alebo-sluzit.avif 1024w"
+  },
+  "/images/2026/vladnut-alebo-sluzit.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/vladnut-alebo-sluzit-400x225.avif 400w, /images/2026/vladnut-alebo-sluzit-768x432.avif 768w, /images/2026/vladnut-alebo-sluzit.avif 1024w"
   }
 }
