@@ -42,7 +42,13 @@ Domi hasonlata pontos, és van benne egy fontos fordulat.
 
 Az újszülött járása valóban megmutatkozik. Senkinek nem kell bizonygatnia, hogy a gyerek már jár – mindenki látja. Ugyanígy a lelki járás is látszik: abban, ahogy valaki egy vitában megáll, ahogy egy botlás után még aznap visszatér, ahogy megtartja a szavát.
 
-A különbség ez: **az újszülött magától megtanul járni. A lelki járás magától nem jön.** A testet a természet felneveli. Az elmét viszont, ha senki nem gyakoroltatja, az indulatai és a megszokásai nevelik fel. Ezért kell a gyakorlás – és ezért kell a mérés is. Mert aki nem méri, az könnyen becsapja magát mindkét irányban: vagy azt hiszi, hogy már jár, vagy azt, hogy soha nem fog.
+A gyerek önmagától tanul meg járni – de nem ölbe tett kézzel. Feláll, elesik, újra feláll. Kapaszkodik, elenged, lép egyet, aztán kettőt. Ennek minden előzménye jól látható annak, aki figyel. Senki nem tanulhat meg helyette járni.
+
+**A lelki járást is minden ember önmagától tanulja meg, ugyanígy: gyakorlás által.** Megáll, elsodródik, visszatér. Megígér valamit, elmulasztja, aztán legközelebb megtartja. Senki nem tanulhat meg helyetted megállni, visszatérni, a szavadat tartani.
+
+Egyetlen különbség van a kettő között: **a lelki járás nem szemmel látható. Az ember viselkedésében tapasztalható.** Ott látszik meg, ahogy egy vitában felelsz, ahogy egy botlás után folytatod, ahogy a hétköznapjaidban bánsz magaddal és másokkal. Ezek a tapasztalatok viszont könnyen elmosódnak. Aki nem méri, az becsapja magát mindkét irányban: vagy azt hiszi, hogy már jár, vagy azt, hogy soha nem fog.
+
+Ezért kell az időszakos mérés. A gyerek első lépéseit mindenki látja. A lelki lépéseidet a tesztek mutatják meg a legegyértelműbben – akkor, amikor ugyanazt a lapot 3, 6, 9, 12 és 15 hónap múlva újra kitöltöd, és leteszed a régi mellé.
 
 Erre való az állapotfelmérő tesztlap. Nem ítél. Világít. Ez a LÁMPA-elv: a fény megmutatja, ami van, és nem mondja meg, mennyit érsz.
 
@@ -249,7 +255,7 @@ Ha szeretnéd, hogy legyen hozzá térkép, napi lépés és kis kör, ahol nem 
 
 ## Röviden
 
-A legtöbb, amit ember a Földön elérhet: két lábon állni – elmében is –, igazodni a REND-hez, és kísérni tudni másokat uralkodás nélkül. A legkevesebb az, amit az élet magától ad: a sodródás. A lelki járás nem jön magától, mint a testi; gyakorlás és mérés kell hozzá. Az állapotfelmérő tesztlap tizenkét képességet mér, abban, amit teszel, nem abban, amit érzel. Kitöltöd ma, majd 3, 6, 9, 12 és 15 hónap múlva újra, és a saját szemeddel látod, merre mentél.
+A legtöbb, amit ember a Földön elérhet: két lábon állni – elmében is –, igazodni a REND-hez, és kísérni tudni másokat uralkodás nélkül. A legkevesebb az, amit az élet magától ad: a sodródás. A lelki járást is mindenki önmagától, gyakorlás által tanulja meg, mint a testit; csak nem szemmel látható, hanem a viselkedésben tapasztalható, és az időszakos mérés mutatja meg a legegyértelműbben. Az állapotfelmérő tesztlap tizenkét képességet mér, abban, amit teszel, nem abban, amit érzel. Kitöltöd ma, majd 3, 6, 9, 12 és 15 hónap múlva újra, és a saját szemeddel látod, merre mentél.
 
 *Az MD Program és mi magunk is folyamatosan fejlődünk. Ez a tesztlap is. Minden észrevételedet – a jót és a kevésbé jót is – hálásan fogadjuk.*
 
