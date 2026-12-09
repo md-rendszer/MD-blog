@@ -3,7 +3,7 @@ title: Mi a legtöbb, amit ember elérhet a Földön…(?)… – Állapotfelmé
 date: 2026-12-09 08:30:00
 image: 2026/mi-a-legtobb-amit-ember-elerhet-a-foldon-allapotfelmero-tesztlap.avif
 image_alt: "Dupla arany keretben két út: egy lapos, szaggatott vonal „gyakorlás nélkül” és egy emelkedő arany vonal hat ponttal: kezdés, 3, 6, 9, 12, 15 hónap."
-lead: "Mi a legtöbb, amit egy ember elérhet az életében, és mi a legkevesebb, amivel beéri, ha nem tesz semmit? Ebben az írásban egy egyszerű, papíron is kitölthető állapotfelmérő tesztlapot kapsz, amellyel ma megnézheted, hol állsz – és 3, 6, 9, 12, 15 hónap múlva a saját szemeddel láthatod, merre mentél."
+lead: "Mi a legtöbb, amit egy ember elérhet az életében, és mi a legkevesebb, amivel beéri, ha nem tesz semmit? Ebből az írásból megtudod, hogyan működik az MD állapotfelmérő tesztlapja, és egy tizenkét mondatos ízelítővel már ma megnézheted, hol állsz."
 kerdes: "Ha ma kitöltöd a tesztlapot, melyik az a képesség, ahol a legalacsonyabb a pontod – és mi az az egy kis lépés, amit holnap ezen a területen megtehetsz?"
 kinek: "szeretnéd tisztán látni, hol tartasz most az életedben, és mérhetően követni, hogy a változás valóban megtörténik-e"
 tema: md-megvalosito-rendszer
@@ -56,170 +56,55 @@ Ezért kell az időszakos mérés. A gyerek első lépéseit mindenki látja. A 
 
 Erre való az állapotfelmérő tesztlap. Nem ítél. Világít. Ez a LÁMPA-elv: a fény megmutatja, ami van, és nem mondja meg, mennyit érsz.
 
-## Az állapotfelmérő tesztlap
+## Az állapotfelmérő tesztlap – hogyan működik?
 
-**Hogyan töltsd ki?**
+Az MD Programban minden tanuló egy **Kezdeti állapot felmérővel** indul. Ez a kiindulópontja. Ugyanezt a lapot tölti ki újra a **3., 6., 9., 12. és 15. hónapban**, és a számokat egy visszamérési táblázatba írja. Így a saját szemével látja, merre ment – senkihez nem hasonlítva, csak a korábbi önmagához.
 
-- Szánj rá csendben 20–30 percet. Papír és toll elég.
-- Mindig **az elmúlt két hétre** gondolj, ne arra, milyen szeretnél lenni.
-- Nem az érzéseidre kérdez rá, hanem arra, **mit teszel.** Ha nem tudod eldönteni, az alacsonyabb számot írd.
-- Senkinek nem kell megmutatnod. Ez a te lapod.
-- Írd fel a dátumot, és tedd el. Ugyanezt a lapot töltöd ki újra 3, 6, 9, 12 és 15 hónap múlva.
+A teljes tesztlap öt részből áll:
 
-**A pontozás:**
+1. **Állapotmérő:** tizenkét képesség, képességenként három mondattal. Nem az érzéseidre kérdez rá, hanem arra, **mit teszel** az elmúlt két hétben.
+2. **Értés:** néhány kérdés, amelyre a saját szavaiddal válaszolsz, könyv és jegyzet nélkül.
+3. **Élethelyzetek:** valós helyzetek, amelyekre leírod, mit veszel észre magadban, mi a következő helyes lépés, és honnan tudod este, hogy megtetted.
+4. **Tanú:** egy hozzád közel álló ember is pontoz néhány mondatot rólad. Ha az ő pontjai és a tieid eltérnek, az a legértékesebb információ.
+5. **Visszamérési táblázat:** hat oszlop, a kezdéstől a 15. hónapig.
 
-- **0** – szinte soha
-- **1** – ritkán
-- **2** – gyakran
-- **3** – szinte mindig
+**A teljes tesztlap a tanulóké.** Ingyenes, csak egy feliratkozás kell hozzá. Az IRODÁDBAN elmentődik a kiindulópontod, a rendszer szól, amikor jön a következő mérés, és a haladásod görbéje magától kirajzolódik. A papírlap a fiókban ritkán ér el a 15. hónapig – az IRODÁBAN megőrzött lap igen.
 
-### I. rész – Állapotmérő: tizenkét képesség
+## Ízelítő: tizenkét mondat, tizenkét képesség
 
-Minden képességhez három mondat tartozik. Mindegyik mellé írj 0 és 3 közötti számot. Képességenként legfeljebb 9 pont jár, összesen legfeljebb 108.
+Ezt most, itt, bárki kitöltheti. Papír és toll elég. Gondolj **az elmúlt két hétre**, ne arra, milyen szeretnél lenni. Ha nem tudod eldönteni, az alacsonyabb számot írd.
 
-**1. Megállás**
+**0** – szinte soha · **1** – ritkán · **2** – gyakran · **3** – szinte mindig
 
-- Amikor a nap elsodorna, megállok, és veszek egy lélegzetet, mielőtt cselekszem.
-- Észreveszem, ha a rohanás visz, és lassítok.
-- Egy erős érzés közepén várok, mielőtt kimondanám, ami először eszembe jut.
-
-**2. Jelenlét**
-
-- Amikor valaki beszél hozzám, rá figyelek, nem a telefonomra vagy a gondolataimra.
-- Észreveszem, ha a figyelmem elkalandozott, és visszahozom.
-- Egy egyszerű tevékenységet (evés, séta, mosogatás) végig figyelemmel végzek.
-
-**3. Tanú-tudat**
-
-- Észreveszem a saját gondolatomat, mielőtt elhinném.
-- Ha a fejemben ítélkező vagy aggódó hang szól, meghallom, és nem követem automatikusan.
-- Ki tudom mondani magamban: „ez most egy gondolat, nem a valóság”.
-
-**4. Tiszta látás**
-
-- Egy nehéz helyzetben szétválasztom, mi történt, mit gondoltam hozzá, és mit érzek.
-- Mielőtt valakiről véleményt mondok, megkérdezem, mi történt valójában.
-- Elfogadom a tényt akkor is, ha nem tetszik.
-
-**5. Belső iránytű**
-
-- Egy döntés előtt elcsendesedem, és megkérdezem magamtól, mi a következő helyes lépés.
-- Akkor is a helyeset teszem, ha senki nem látja.
-- Nemet mondok arra, ami ellentmond annak, amit helyesnek tudok.
-
-**6. Visszatérés**
-
-- Ha elrontok valamit, még aznap visszatérek a napi rendemhez.
-- Botlás után önostorozás nélkül folytatom.
-- Ha megbántottam valakit, bocsánatot kérek, és helyrehozom, amit tudok.
-
-**7. Válasz-szabadság**
-
-- Amikor megbántanak, választok, hogyan felelek, nem visszavágok.
-- Egy vitában meghallgatom a másikat, mielőtt válaszolok.
-- Ugyanarra a bosszúságra másként felelek, mint régen.
-
-**8. Megbízhatóság**
-
-- Megtartom, amit megígérek – magamnak is.
-- Időben szólok, ha valamit mégsem tudok megtartani.
-- Kevesebbet ígérek, és azt teljesítem.
-
-**9. Megvalósítás**
-
-- Egy régóta váró tervemet kis, mai lépésre bontom.
-- Befejezem, amit elkezdtem.
-- Naponta teszek legalább egy lépést azért, ami fontos nekem.
-
-**10. Értékteremtés**
-
-- Valódi segítséget adok valakinek, nem csak jó tanácsot.
-- Megkérdezem, mire van szüksége a másiknak, mielőtt segítek.
-- Azt adom tovább, amit magam is gyakorlok.
-
-**11. Méltóságtér**
-
-- Végighallgatom a másikat úgy, hogy nem szakítom félbe.
-- Határt húzok bántás nélkül.
-- Egy vitát rendezek úgy, hogy közben senkit nem alázok meg – magamat sem.
-
-**12. Szelíd erő**
-
-- Kísérek valakit úgy, hogy nem döntök helyette.
-- Elengedem, hogy nekem legyen igazam, ha a kapcsolat fontosabb.
-- Erőt mutatok anélkül, hogy uralkodnék a másikon.
+1. **Megállás:** Amikor a nap elsodorna, megállok, és veszek egy lélegzetet, mielőtt cselekszem.
+2. **Jelenlét:** Amikor valaki beszél hozzám, rá figyelek, nem a telefonomra vagy a gondolataimra.
+3. **Tanú-tudat:** Észreveszem a saját gondolatomat, mielőtt elhinném.
+4. **Tiszta látás:** Egy nehéz helyzetben szétválasztom, mi történt, mit gondoltam hozzá, és mit érzek.
+5. **Belső iránytű:** Akkor is a helyeset teszem, ha senki nem látja.
+6. **Visszatérés:** Ha elrontok valamit, még aznap visszatérek a napi rendemhez.
+7. **Válasz-szabadság:** Amikor megbántanak, választok, hogyan felelek, nem visszavágok.
+8. **Megbízhatóság:** Megtartom, amit megígérek – magamnak is.
+9. **Megvalósítás:** Befejezem, amit elkezdtem.
+10. **Értékteremtés:** Valódi segítséget adok valakinek, nem csak jó tanácsot.
+11. **Méltóságtér:** Határt húzok bántás nélkül.
+12. **Szelíd erő:** Kísérek valakit úgy, hogy nem döntök helyette.
 
 > A szelíd nem gyenge. Csak nem kell uralkodnia.
 
-**Az I. rész összesítése:** add össze a tizenkét képesség pontjait (0–108).
-
-### II. rész – Értés: saját szavaiddal
-
-Válaszolj röviden, a saját szavaiddal, könyv és jegyzet nélkül. Mindegyik válasz után adj magadnak pontot: **0** – nem tudom elmondani, **1** – el tudom mondani, de bizonytalanul, **2** – el tudom mondani úgy, hogy egy idegen is megértené.
-
-1. Mit jelent számodra a REND?
-2. Mi a különbség a sodródás és az igazodás között?
-3. Mi a [visszamérés](https://mdmegvalositorendszer.hu/fogalomtar/), és miért csak a saját korábbi önmagadhoz mérünk?
-4. Mit jelent az, hogy a szenvedés jelzés, nem büntetés?
-5. Mit jelent az, hogy „Ha nem tudja, hogy tudja, nem tudja”?
-
-**A II. rész összesítése:** 0–10 pont. Kezdéskor teljesen rendben van, ha itt 0 a pontod. Ezért kezdesz.
-
-### III. rész – Élethelyzetek
-
-Minden helyzetre írd le három mondatban: **mit veszel észre magadban, mi a következő helyes lépés, és honnan tudod majd este, hogy megtetted.**
-
-1. Reggel a kollégád mindenki előtt igazságtalanul rád szól.
-2. Megígérted magadnak, hogy ma elkezded a régóta halogatott feladatot. Este van, és még nem kezdted el.
-3. A párod vagy egy családtagod harmadszor mondja ugyanazt a kritikát rólad.
-
-Ennek a résznek nincs pontszáma. 3, 6, 9, 12 és 15 hónap múlva újra megválaszolod ugyanezt – és a régi válaszaid mellé téve magad is látod, mi változott.
-
-### IV. rész – Tanú (ha vállalod)
-
-Kérj meg egy hozzád közel álló embert, hogy pontozza ugyanazon a 0–3 skálán ezt a hat mondatot rólad, az elmúlt hónapra gondolva. Ne vitatkozz a pontjaival, csak köszönd meg.
-
-1. Megtartja, amit ígér.
-2. Végighallgat, mielőtt válaszol.
-3. Ha hibázik, beismeri és helyrehozza.
-4. Nehéz helyzetben is nyugodt marad.
-5. Befejezi, amit elkezd.
-6. Mellette könnyebb élni.
-
-**A IV. rész összesítése:** 0–18 pont. Ha a saját pontjaid és a tanúd pontjai nagyon eltérnek, az nem baj, hanem a legértékesebb információ az egész lapon.
-
-### V. rész – A visszamérési táblázat
-
-Ezt a táblázatot rajzold fel egy külön lapra, és őrizd meg. Minden mérésnél ide írod be a számokat.
-
-| Képesség | Kezdés | 3. hó | 6. hó | 9. hó | 12. hó | 15. hó |
-|---|---|---|---|---|---|---|
-| 1. Megállás | | | | | | |
-| 2. Jelenlét | | | | | | |
-| 3. Tanú-tudat | | | | | | |
-| 4. Tiszta látás | | | | | | |
-| 5. Belső iránytű | | | | | | |
-| 6. Visszatérés | | | | | | |
-| 7. Válasz-szabadság | | | | | | |
-| 8. Megbízhatóság | | | | | | |
-| 9. Megvalósítás | | | | | | |
-| 10. Értékteremtés | | | | | | |
-| 11. Méltóságtér | | | | | | |
-| 12. Szelíd erő | | | | | | |
-| **I. Állapotmérő (0–108)** | | | | | | |
-| **II. Értés (0–10)** | | | | | | |
-| **IV. Tanú (0–18)** | | | | | | |
+Add össze a pontjaidat (0–36), és írd mellé a mai dátumot.
 
 ## Mit mutat a szám?
 
-Az I. rész összpontszáma egy irányt mutat, nem egy értéket. Nem azt mondja meg, mennyit érsz, hanem azt, **hol állsz most az úton.**
+A szám egy irányt mutat, nem egy értéket. Nem azt mondja meg, mennyit érsz, hanem azt, **hol állsz most az úton.**
 
-- **0–35 – Sodródó szakasz.** Az élet többnyire veled történik. Ez nem ítélet, hanem kiindulópont. Itt a legnagyobb a változás lehetősége, mert minden kis lépés látszik.
-- **36–62 – Ébredő szakasz.** Már észreveszed, mi történik benned, de még gyakran csak utólag. A tudás megvan, a gyakorlat még nem állandó.
-- **63–85 – Igazodó szakasz.** Többnyire te vezetsz. A botlások nem tűnnek el, de a visszatérés gyors lett.
-- **86–108 – Két lábon álló szakasz.** Amit tudsz, azt éled is. Itt kezdődik az, hogy másokat is kísérni tudj.
+- **0–11 – Sodródó szakasz.** Az élet többnyire veled történik. Ez nem ítélet, hanem kiindulópont. Itt a legnagyobb a változás lehetősége, mert minden kis lépés látszik.
+- **12–20 – Ébredő szakasz.** Már észreveszed, mi történik benned, de még gyakran csak utólag.
+- **21–28 – Igazodó szakasz.** Többnyire te vezetsz. A botlások nem tűnnek el, de a visszatérés gyors lett.
+- **29–36 – Két lábon álló szakasz.** Amit tudsz, azt éled is. Itt kezdődik az, hogy másokat is kísérni tudj.
 
-Ha valaki 108 pontot ad magának kezdéskor, azt érdemes egy tanúval is megnézetni. Az őszinte lap többet ér, mint a szép lap.
+Nézd meg azt is, **melyik mondatnál a legalacsonyabb a pontod.** Gyakran ott van a következő lépésed. És ha mindenhol 3-ast adtál magadnak, kérdezd meg valakit, aki közel áll hozzád. Az őszinte lap többet ér, mint a szép lap.
+
+Ez csak ízelítő: egy pillanatfelvétel, egyetlen mondattal képességenként. A teljes lap ennél sokkal pontosabban mutat – és főleg: idővel, ismételve mutat.
 
 ## Hova juthatsz el – gyakorlással és gyakorlás nélkül?
 
@@ -249,9 +134,9 @@ Ugyanúgy látszani fog, mint ahogy a gyerek egyszer csak elindul.
 
 ## Az első lépés
 
-Nem kell ma eldöntened semmit. Vegyél egy lapot, írd fel a mai dátumot, és töltsd ki az I. részt. Ennyi. Ez a kiindulópontod.
+Nem kell ma eldöntened semmit. Töltsd ki a tizenkét mondatos ízelítőt, és írd mellé a mai dátumot. Ennyi. Ez egy első pillantás arra, hol állsz.
 
-Ha szeretnéd, hogy legyen hozzá térkép, napi lépés és kis kör, ahol nem egyedül mész: az MD Program ingyenes, és bármeddig az is marad.
+Ha látni szeretnéd, merre mész, a teljes tesztlapot és az időszakos visszamérést ingyen megkapod tanulóként – térképpel, napi lépéssel és egy kis körrel, ahol nem egyedül mész. Az MD Program ingyenes, és bármeddig az is marad.
 
 [Az MD Megvalósító Rendszer oldala](https://mdmegvalositorendszer.hu/)
 
@@ -259,7 +144,7 @@ Ha szeretnéd, hogy legyen hozzá térkép, napi lépés és kis kör, ahol nem 
 
 ## Röviden
 
-A legtöbb, amit ember a Földön elérhet: két lábon állni – elmében is –, igazodni a REND-hez, és kísérni tudni másokat uralkodás nélkül. A legkevesebb az, amit az élet magától ad: a sodródás. A lelki járást is mindenki önmagától, gyakorlás által tanulja meg, mint a testit; csak nem szemmel látható, hanem a viselkedésben tapasztalható, és az időszakos mérés mutatja meg a legegyértelműbben. Az állapotfelmérő tesztlap tizenkét képességet mér, abban, amit teszel, nem abban, amit érzel. Kitöltöd ma, majd 3, 6, 9, 12 és 15 hónap múlva újra, és a saját szemeddel látod, merre mentél.
+A legtöbb, amit ember a Földön elérhet: két lábon állni – elmében is –, igazodni a REND-hez, és kísérni tudni másokat uralkodás nélkül. A legkevesebb az, amit az élet magától ad: a sodródás. A lelki járást is mindenki önmagától, gyakorlás által tanulja meg, mint a testit; csak nem szemmel látható, hanem a viselkedésben tapasztalható, és az időszakos mérés mutatja meg a legegyértelműbben. Az állapotfelmérő tesztlap tizenkét képességet mér, abban, amit teszel, nem abban, amit érzel. A tanuló kitölti kezdéskor, majd 3, 6, 9, 12 és 15 hónap múlva újra, és a saját szemével látja, merre ment. Ízelítőként tizenkét mondattal bárki kipróbálhatja; a teljes lap a tanulóké.
 
 *Az MD Program és mi magunk is folyamatosan fejlődünk. Ez a tesztlap is. Minden észrevételedet – a jót és a kevésbé jót is – hálásan fogadjuk.*
 
