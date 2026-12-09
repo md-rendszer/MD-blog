@@ -46,6 +46,10 @@ A gyerek önmagától tanul meg járni – de nem ölbe tett kézzel. Feláll, e
 
 **A lelki járást is minden ember önmagától tanulja meg, ugyanígy: gyakorlás által.** Megáll, elsodródik, visszatér. Megígér valamit, elmulasztja, aztán legközelebb megtartja. Senki nem tanulhat meg helyetted megállni, visszatérni, a szavadat tartani.
 
+![Ugyanaz az út – más szinten. Fent a test fejlődése: a csecsemő megszületik, felül, felkúszik, ül, mászik, feláll, és jár. Lent az önálló ember újjászületése: a felnőtt a Jelenléttől az Igazodáson, az Alkalmazkodáson, a Felelősségen, a Szolgálaton és a Vállalkozáson át eljut az önálló életig, 15 hónap alatt.](/images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa.avif)
+
+*Ugyanaz az út – más szinten. A gyermek teste tanul járni. A felnőtt ember élete tanul újra a saját lábán állni.*
+
 Egyetlen különbség van a kettő között: **a lelki járás nem szemmel látható. Az ember viselkedésében tapasztalható.** Ott látszik meg, ahogy egy vitában felelsz, ahogy egy botlás után folytatod, ahogy a hétköznapjaidban bánsz magaddal és másokkal. Ezek a tapasztalatok viszont könnyen elmosódnak. Aki nem méri, az becsapja magát mindkét irányban: vagy azt hiszi, hogy már jár, vagy azt, hogy soha nem fog.
 
 Ezért kell az időszakos mérés. A gyerek első lépéseit mindenki látja. A lelki lépéseidet a tesztek mutatják meg a legegyértelműbben – akkor, amikor ugyanazt a lapot 3, 6, 9, 12 és 15 hónap múlva újra kitöltöd, és leteszed a régi mellé.

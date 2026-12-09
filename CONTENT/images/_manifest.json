@@ -7623,5 +7623,20 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/mi-a-legtobb-amit-ember-elerhet-a-foldon-allapotfelmero-tesztlap-400x225.avif 400w, /images/2026/mi-a-legtobb-amit-ember-elerhet-a-foldon-allapotfelmero-tesztlap-768x432.avif 768w, /images/2026/mi-a-legtobb-amit-ember-elerhet-a-foldon-allapotfelmero-tesztlap.avif 1024w"
+  },
+  "/images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa-400x419.avif": {
+    "width": 400,
+    "height": 419,
+    "srcset": "/images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa-400x419.avif 400w, /images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa-768x805.avif 768w, /images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa.avif 1024w"
+  },
+  "/images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa-768x805.avif": {
+    "width": 768,
+    "height": 805,
+    "srcset": "/images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa-400x419.avif 400w, /images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa-768x805.avif 768w, /images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa.avif 1024w"
+  },
+  "/images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa.avif": {
+    "width": 1024,
+    "height": 1073,
+    "srcset": "/images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa-400x419.avif 400w, /images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa-768x805.avif 768w, /images/2026/ugyanaz-az-ut-mas-szinten-a-test-es-a-lelek-jarasa.avif 1024w"
   }
 }
