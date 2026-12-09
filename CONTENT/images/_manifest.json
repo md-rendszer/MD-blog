@@ -7383,5 +7383,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/ucenie-vedie-k-cielu-ak-styri-skusky-400x225.avif 400w, /images/2026/ucenie-vedie-k-cielu-ak-styri-skusky-768x432.avif 768w, /images/2026/ucenie-vedie-k-cielu-ak-styri-skusky.avif 1024w"
+  },
+  "/images/2026/where-is-the-gap-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/where-is-the-gap-400x225.avif 400w, /images/2026/where-is-the-gap-768x432.avif 768w, /images/2026/where-is-the-gap.avif 1024w"
+  },
+  "/images/2026/where-is-the-gap-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/where-is-the-gap-400x225.avif 400w, /images/2026/where-is-the-gap-768x432.avif 768w, /images/2026/where-is-the-gap.avif 1024w"
+  },
+  "/images/2026/where-is-the-gap.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/where-is-the-gap-400x225.avif 400w, /images/2026/where-is-the-gap-768x432.avif 768w, /images/2026/where-is-the-gap.avif 1024w"
+  },
+  "/images/2026/unde-este-fisura-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/unde-este-fisura-400x225.avif 400w, /images/2026/unde-este-fisura-768x432.avif 768w, /images/2026/unde-este-fisura.avif 1024w"
+  },
+  "/images/2026/unde-este-fisura-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/unde-este-fisura-400x225.avif 400w, /images/2026/unde-este-fisura-768x432.avif 768w, /images/2026/unde-este-fisura.avif 1024w"
+  },
+  "/images/2026/unde-este-fisura.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/unde-este-fisura-400x225.avif 400w, /images/2026/unde-este-fisura-768x432.avif 768w, /images/2026/unde-este-fisura.avif 1024w"
+  },
+  "/images/2026/kde-je-trhlina-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/kde-je-trhlina-400x225.avif 400w, /images/2026/kde-je-trhlina-768x432.avif 768w, /images/2026/kde-je-trhlina.avif 1024w"
+  },
+  "/images/2026/kde-je-trhlina-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/kde-je-trhlina-400x225.avif 400w, /images/2026/kde-je-trhlina-768x432.avif 768w, /images/2026/kde-je-trhlina.avif 1024w"
+  },
+  "/images/2026/kde-je-trhlina.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/kde-je-trhlina-400x225.avif 400w, /images/2026/kde-je-trhlina-768x432.avif 768w, /images/2026/kde-je-trhlina.avif 1024w"
   }
 }
