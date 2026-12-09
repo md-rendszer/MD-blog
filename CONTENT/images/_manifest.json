@@ -7518,5 +7518,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/preco-to-neprejde-400x225.avif 400w, /images/2026/preco-to-neprejde-768x432.avif 768w, /images/2026/preco-to-neprejde.avif 1024w"
+  },
+  "/images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too-400x225.avif 400w, /images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too-768x432.avif 768w, /images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too.avif 1024w"
+  },
+  "/images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too-400x225.avif 400w, /images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too-768x432.avif 768w, /images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too.avif 1024w"
+  },
+  "/images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too-400x225.avif 400w, /images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too-768x432.avif 768w, /images/2026/i-am-not-perfect-and-that-is-good-news-for-you-too.avif 1024w"
+  },
+  "/images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine-400x225.avif 400w, /images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine-768x432.avif 768w, /images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine.avif 1024w"
+  },
+  "/images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine-400x225.avif 400w, /images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine-768x432.avif 768w, /images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine.avif 1024w"
+  },
+  "/images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine-400x225.avif 400w, /images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine-768x432.avif 768w, /images/2026/nu-sunt-perfect-si-asta-e-o-veste-buna-si-pentru-tine.avif 1024w"
+  },
+  "/images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba-400x225.avif 400w, /images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba-768x432.avif 768w, /images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba.avif 1024w"
+  },
+  "/images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba-400x225.avif 400w, /images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba-768x432.avif 768w, /images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba.avif 1024w"
+  },
+  "/images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba-400x225.avif 400w, /images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba-768x432.avif 768w, /images/2026/nie-som-dokonaly-a-to-je-dobra-sprava-aj-pre-teba.avif 1024w"
   }
 }
