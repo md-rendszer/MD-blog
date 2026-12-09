@@ -7473,5 +7473,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/preco-vzdy-potlacili-nasu-slobodu-400x225.avif 400w, /images/2026/preco-vzdy-potlacili-nasu-slobodu-768x432.avif 768w, /images/2026/preco-vzdy-potlacili-nasu-slobodu.avif 1024w"
+  },
+  "/images/2026/why-doesnt-it-get-through-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/why-doesnt-it-get-through-400x225.avif 400w, /images/2026/why-doesnt-it-get-through-768x432.avif 768w, /images/2026/why-doesnt-it-get-through.avif 1024w"
+  },
+  "/images/2026/why-doesnt-it-get-through-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/why-doesnt-it-get-through-400x225.avif 400w, /images/2026/why-doesnt-it-get-through-768x432.avif 768w, /images/2026/why-doesnt-it-get-through.avif 1024w"
+  },
+  "/images/2026/why-doesnt-it-get-through.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/why-doesnt-it-get-through-400x225.avif 400w, /images/2026/why-doesnt-it-get-through-768x432.avif 768w, /images/2026/why-doesnt-it-get-through.avif 1024w"
+  },
+  "/images/2026/de-ce-nu-trece-mesajul-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/de-ce-nu-trece-mesajul-400x225.avif 400w, /images/2026/de-ce-nu-trece-mesajul-768x432.avif 768w, /images/2026/de-ce-nu-trece-mesajul.avif 1024w"
+  },
+  "/images/2026/de-ce-nu-trece-mesajul-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/de-ce-nu-trece-mesajul-400x225.avif 400w, /images/2026/de-ce-nu-trece-mesajul-768x432.avif 768w, /images/2026/de-ce-nu-trece-mesajul.avif 1024w"
+  },
+  "/images/2026/de-ce-nu-trece-mesajul.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/de-ce-nu-trece-mesajul-400x225.avif 400w, /images/2026/de-ce-nu-trece-mesajul-768x432.avif 768w, /images/2026/de-ce-nu-trece-mesajul.avif 1024w"
+  },
+  "/images/2026/preco-to-neprejde-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/preco-to-neprejde-400x225.avif 400w, /images/2026/preco-to-neprejde-768x432.avif 768w, /images/2026/preco-to-neprejde.avif 1024w"
+  },
+  "/images/2026/preco-to-neprejde-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/preco-to-neprejde-400x225.avif 400w, /images/2026/preco-to-neprejde-768x432.avif 768w, /images/2026/preco-to-neprejde.avif 1024w"
+  },
+  "/images/2026/preco-to-neprejde.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/preco-to-neprejde-400x225.avif 400w, /images/2026/preco-to-neprejde-768x432.avif 768w, /images/2026/preco-to-neprejde.avif 1024w"
   }
 }
