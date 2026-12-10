@@ -7908,5 +7908,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/csillagok-bekeje-400x225.avif 400w, /images/2026/csillagok-bekeje-768x432.avif 768w, /images/2026/csillagok-bekeje.avif 1024w"
+  },
+  "/images/2026/the-peace-of-the-stars-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-peace-of-the-stars-400x225.avif 400w, /images/2026/the-peace-of-the-stars-768x432.avif 768w, /images/2026/the-peace-of-the-stars.avif 1024w"
+  },
+  "/images/2026/the-peace-of-the-stars-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-peace-of-the-stars-400x225.avif 400w, /images/2026/the-peace-of-the-stars-768x432.avif 768w, /images/2026/the-peace-of-the-stars.avif 1024w"
+  },
+  "/images/2026/the-peace-of-the-stars.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-peace-of-the-stars-400x225.avif 400w, /images/2026/the-peace-of-the-stars-768x432.avif 768w, /images/2026/the-peace-of-the-stars.avif 1024w"
+  },
+  "/images/2026/pacea-stelelor-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/pacea-stelelor-400x225.avif 400w, /images/2026/pacea-stelelor-768x432.avif 768w, /images/2026/pacea-stelelor.avif 1024w"
+  },
+  "/images/2026/pacea-stelelor-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/pacea-stelelor-400x225.avif 400w, /images/2026/pacea-stelelor-768x432.avif 768w, /images/2026/pacea-stelelor.avif 1024w"
+  },
+  "/images/2026/pacea-stelelor.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/pacea-stelelor-400x225.avif 400w, /images/2026/pacea-stelelor-768x432.avif 768w, /images/2026/pacea-stelelor.avif 1024w"
+  },
+  "/images/2026/mier-hviezd-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/mier-hviezd-400x225.avif 400w, /images/2026/mier-hviezd-768x432.avif 768w, /images/2026/mier-hviezd.avif 1024w"
+  },
+  "/images/2026/mier-hviezd-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/mier-hviezd-400x225.avif 400w, /images/2026/mier-hviezd-768x432.avif 768w, /images/2026/mier-hviezd.avif 1024w"
+  },
+  "/images/2026/mier-hviezd.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/mier-hviezd-400x225.avif 400w, /images/2026/mier-hviezd-768x432.avif 768w, /images/2026/mier-hviezd.avif 1024w"
   }
 }
