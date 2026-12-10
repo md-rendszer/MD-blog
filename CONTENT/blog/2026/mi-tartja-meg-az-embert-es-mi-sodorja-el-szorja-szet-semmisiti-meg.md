@@ -3,7 +3,7 @@ title: Mi tartja meg az embert, és mi sodorja el, szórja szét, semmisíti meg
 date: 2026-12-10 04:45:00
 image: 2026/mi-tartja-meg-az-embert-es-mi-sodorja-el-szorja-szet-semmisiti-meg.avif
 image_alt: "Két oszlop az MD arculatában: arany oldalon MEGTART – igazat mond, megtartja a szavát, visszatér; bordó oldalon ELSODOR, SZÉTSZÓR, MEGSEMMISÍT – hazudik, halogat, félrenéz."
-lead: "Nem sejtetés, hanem egyértelmű lista: egy táblázatba gyűjtöttem, mely viselkedések tartják meg az embert, és melyek sodorják el, szórják szét, végül semmisítik meg. Huszonkét élethelyzet, két oszlop – és mindegyik sorban te döntöd el, melyik oldalon állsz ma."
+lead: "Nem sejtetés, hanem egyértelmű lista: egy táblázatba gyűjtöttem, mely viselkedések tartják meg az embert, és melyek sodorják el, szórják szét, végül semmisítik meg. Huszonhárom élethelyzet, két oszlop – és mindegyik sorban te döntöd el, melyik oldalon állsz ma."
 kerdes: "A táblázat melyik sorában álltál ma a jobb oldalon – és mi az az egy lépés, amellyel holnap átléphetsz a bal oldalra?"
 kinek: "érzed, hogy valami szétszór, elsodor, de nem tudod pontosan megnevezni, mi az, és mit kellene másként tenned"
 tema: felelosseg-es-napi-gyakorlat
@@ -68,6 +68,21 @@ A megtartás is három lépcsőben épül, csak felfelé:
 | **20. A hatalom, ha van** | Szolgál vele, és tiszteli a másik méltóságát. | Uralkodik, manipulál, megfélemlít. |
 | **21. A társasága** | Olyanok közé megy, akik felemelik, és ő is felemel másokat. | Olyanok közé megy, akik lehúzzák, és ő is lehúz másokat. |
 | **22. A döntései** | Dönt, vállalja a döntése következményét, és végigviszi. | Nem dönt, másra hagyja, aztán a sorsot okolja. |
+| **23. Ha siettetik, sarokba szorítják, félelmet keltenek benne** | Megáll, időt kér, ellenőriz, és megkérdez valakit, akiben megbízik. | Azonnal dönt, elhiszi, hogy nincs más út, és a félelme alapján cselekszik. |
+
+---
+
+## A MEGTARTÓ ERŐ örök
+
+**Máté Domokos gondolata:** Mindennél fontosabb, hogy az a VISELKEDÉS, amely MEGTARTJA AZ EMBERT, mindig és egyértelműen az ember szeme előtt legyen. Annak lényegét, elsőbbségét, fontosságát egyetlen félelemkeltésre, elsodrásra, szétszórásra, elpusztításra hivatott viselkedés se legyen képes FELÜLMÚLNI. Mert a MEGTARTÓ ERŐ ÖRÖK, a ROMBOLÓ ERŐ pedig mindig csupán azokat a dolgokat söpri el, tisztítja el a MEGTARTÁS – MEGMARADÁS útjából, amelyek nem méltók a MEGMARADÁSRA.
+
+Ma a leghangosabb elsodró viselkedés a siettetés, a kizárólagosság látszata és a félelemkeltés: „csak ma”, „utolsó esély”, „nincs más út”, „ne kérdezz senkit”. Mindhárom ugyanazt akarja elvenni tőled: a megállást. Aki nem áll meg, az nem dönt, hanem sodródik.
+
+Ezért a 23. sor a legfontosabb próba. A valódi sürgetés megmondja, miért kell sietni, és hagyja, hogy ellenőrizd. A manipuláló sürgetés éppen az ellenőrzést tiltja. **Ha valaki nem enged időt a gondolkodásra, éppen akkor állj meg.**
+
+És hogy mit söpör el a romboló erő? Nem az embert, hanem a viselkedést, amely nem méltó a megmaradásra: a hazugságot, a kibúvót, a hamis uralmat. Az ember maga mindig visszatérhet: elég, ha a bal oldali oszlopot választja.
+
+> **Nem neki van vége, hanem az URALMÁNAK.**
 
 ---
 
@@ -91,7 +106,7 @@ A jobb oszlopban is egyetlen szál fut végig: **az ember kiadja magát a kezéb
 
 Ne olvasd végig egyszer, aztán tedd félre. Használd tükörként:
 
-1. **Ma este nézd végig a 22 sort.** Mindegyiknél jelöld meg magadban: ma melyik oldalon álltam? Ítélet nélkül, csak pontosan.
+1. **Ma este nézd végig a 23 sort.** Mindegyiknél jelöld meg magadban: ma melyik oldalon álltam? Ítélet nélkül, csak pontosan.
 2. **Válassz ki egyetlen sort,** ahol a jobb oldalon álltál. Csak egyet.
 3. **Írd le a bal oldali viselkedést** a saját szavaiddal, a saját életedre: holnap mit teszel másképp, konkrétan?
 4. **Holnap este mérd vissza magad.** Nem másokhoz, hanem a mai önmagadhoz.
@@ -105,7 +120,7 @@ Egyetlen sor egy hét alatt kevésnek tűnik. De egy év alatt ez ötvenkét meg
 
 ## Röviden
 
-Az embert nem a szerencséje, nem a körülményei és nem a jelleme tartja meg, hanem a viselkedése. Ami megtart: igazat mond, megtartja a szavát, vállalja a hibáját, jelen van, mértéket tart, befejezi, amit elkezdett, szól, ha baj van, megköszöni, ami VAN, és elesés után visszatér. Ami elsodor, szétszór és megsemmisít: hazudik, kimagyaráz, mást hibáztat, szétszórja a figyelmét, kábítja magát, halogat, félrenéz, panaszkodik, és feladja. A lefelé vezető út három lépcső – elsodor, szétszór, megsemmisít –, a felfelé vezető is három: megáll, összegyűjti magát, igazodik. Minden sorban te döntesz, és minden nap újra dönthetsz.
+Az embert nem a szerencséje, nem a körülményei és nem a jelleme tartja meg, hanem a viselkedése. Ami megtart: igazat mond, megtartja a szavát, vállalja a hibáját, jelen van, mértéket tart, befejezi, amit elkezdett, szól, ha baj van, megáll, ha siettetik, megköszöni, ami VAN, és elesés után visszatér. Ami elsodor, szétszór és megsemmisít: hazudik, kimagyaráz, mást hibáztat, szétszórja a figyelmét, kábítja magát, halogat, félrenéz, panaszkodik, és feladja. A MEGTARTÓ ERŐ örök, a romboló erő csak azt söpri el, ami nem méltó a megmaradásra. A lefelé vezető út három lépcső – elsodor, szétszór, megsemmisít –, a felfelé vezető is három: megáll, összegyűjti magát, igazodik. Minden sorban te döntesz, és minden nap újra dönthetsz.
 
 Ha ez a táblázat segített megnevezni, mi sodor el, és mi tart meg, kövesd a blogot, és oszd meg azzal, akiről tudod, hogy most éppen keresi a kapaszkodót. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: lehet, hogy éppen ez az egy táblázat segít valakinek átlépni a jó oldalra.
 
