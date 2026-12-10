@@ -7683,5 +7683,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/co-najviac-moze-clovek-dosiahnut-na-zemi-test-na-hodnotenie-stavu-400x225.avif 400w, /images/2026/co-najviac-moze-clovek-dosiahnut-na-zemi-test-na-hodnotenie-stavu-768x432.avif 768w, /images/2026/co-najviac-moze-clovek-dosiahnut-na-zemi-test-na-hodnotenie-stavu.avif 1024w"
+  },
+  "/images/2026/the-fifth-direction-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-fifth-direction-400x225.avif 400w, /images/2026/the-fifth-direction-768x432.avif 768w, /images/2026/the-fifth-direction.avif 1024w"
+  },
+  "/images/2026/the-fifth-direction-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-fifth-direction-400x225.avif 400w, /images/2026/the-fifth-direction-768x432.avif 768w, /images/2026/the-fifth-direction.avif 1024w"
+  },
+  "/images/2026/the-fifth-direction.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-fifth-direction-400x225.avif 400w, /images/2026/the-fifth-direction-768x432.avif 768w, /images/2026/the-fifth-direction.avif 1024w"
+  },
+  "/images/2026/al-cincilea-punct-cardinal-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/al-cincilea-punct-cardinal-400x225.avif 400w, /images/2026/al-cincilea-punct-cardinal-768x432.avif 768w, /images/2026/al-cincilea-punct-cardinal.avif 1024w"
+  },
+  "/images/2026/al-cincilea-punct-cardinal-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/al-cincilea-punct-cardinal-400x225.avif 400w, /images/2026/al-cincilea-punct-cardinal-768x432.avif 768w, /images/2026/al-cincilea-punct-cardinal.avif 1024w"
+  },
+  "/images/2026/al-cincilea-punct-cardinal.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/al-cincilea-punct-cardinal-400x225.avif 400w, /images/2026/al-cincilea-punct-cardinal-768x432.avif 768w, /images/2026/al-cincilea-punct-cardinal.avif 1024w"
+  },
+  "/images/2026/piata-svetova-strana-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/piata-svetova-strana-400x225.avif 400w, /images/2026/piata-svetova-strana-768x432.avif 768w, /images/2026/piata-svetova-strana.avif 1024w"
+  },
+  "/images/2026/piata-svetova-strana-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/piata-svetova-strana-400x225.avif 400w, /images/2026/piata-svetova-strana-768x432.avif 768w, /images/2026/piata-svetova-strana.avif 1024w"
+  },
+  "/images/2026/piata-svetova-strana.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/piata-svetova-strana-400x225.avif 400w, /images/2026/piata-svetova-strana-768x432.avif 768w, /images/2026/piata-svetova-strana.avif 1024w"
   }
 }
