@@ -50,7 +50,11 @@ A régiek jobbról balra írtak, mi balról jobbra írunk. A viselkedésben azon
 
 Ezért a táblázatot ne úgy olvasd, mint két tábort, ahol az egyikben vagy, a másikban nem. Úgy olvasd, mint egy irányjelzőt. A megtartó viselkedés nem egy távoli cél, ahová egyszer majd eljutsz – az a VAN, ami mindig itt van. Az elsodró viselkedés pedig a látszat, amely egy időre eltakarja.
 
-A látszat attól még fájhat, és nagy kárt tehet. Éppen ezért kell néven nevezni: amit megneveztél, az már nem tud észrevétlenül sodorni.
+A látszat attól még fájhat, és nagy kárt tehet. Éppen ezért kell néven nevezni: amit megneveztél, az már nem tud észrevétlenül sodorni. De bármekkora is a kár, a látszat elmúlik – a VAN marad.
+
+**Máté Domokos gondolata:**
+
+> **A LÁTSZAT mindig múló állapot, a VAN örök, múlhatatlan.**
 
 > **A VAN-nak végtelensok arca, formája, ruhája van, a NINCS-nek semmilye nincs…(?)…**
 
@@ -134,7 +138,7 @@ Egyetlen sor egy hét alatt kevésnek tűnik. De egy év alatt ez ötvenkét meg
 
 ## Röviden
 
-Az embert nem a szerencséje, nem a körülményei és nem a jelleme tartja meg, hanem a viselkedése. Ami megtart: igazat mond, megtartja a szavát, vállalja a hibáját, jelen van, mértéket tart, befejezi, amit elkezdett, szól, ha baj van, megáll, ha siettetik, megköszöni, ami VAN, és elesés után visszatér. Ami elsodor, szétszór és megsemmisít: hazudik, kimagyaráz, mást hibáztat, szétszórja a figyelmét, kábítja magát, halogat, félrenéz, panaszkodik, és feladja. A MEGTARTÓ ERŐ örök, a romboló erő csak azt söpri el, ami nem méltó a megmaradásra. A lefelé vezető út három lépcső – elsodor, szétszór, megsemmisít –, a felfelé vezető is három: megáll, összegyűjti magát, igazodik. Minden sorban te döntesz, és minden nap újra dönthetsz.
+Az embert nem a szerencséje, nem a körülményei és nem a jelleme tartja meg, hanem a viselkedése. Ami megtart: igazat mond, megtartja a szavát, vállalja a hibáját, jelen van, mértéket tart, befejezi, amit elkezdett, szól, ha baj van, megáll, ha siettetik, megköszöni, ami VAN, és elesés után visszatér. Ami elsodor, szétszór és megsemmisít: hazudik, kimagyaráz, mást hibáztat, szétszórja a figyelmét, kábítja magát, halogat, félrenéz, panaszkodik, és feladja. A MEGTARTÓ ERŐ örök, a romboló erő csak azt söpri el, ami nem méltó a megmaradásra. A lefelé vezető út három lépcső – elsodor, szétszór, megsemmisít –, a felfelé vezető is három: megáll, összegyűjti magát, igazodik. Minden sorban te döntesz, és minden nap újra dönthetsz. A LÁTSZAT mindig múló állapot, a VAN örök, múlhatatlan.
 
 Ha ez a táblázat segített megnevezni, mi sodor el, és mi tart meg, kövesd a blogot, és oszd meg azzal, akiről tudod, hogy most éppen keresi a kapaszkodót. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: lehet, hogy éppen ez az egy táblázat segít valakinek visszatérni a MEGTARTÓ ÁLLAPOTBA.
 
