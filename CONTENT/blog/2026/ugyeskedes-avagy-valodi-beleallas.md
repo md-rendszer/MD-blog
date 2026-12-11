@@ -155,6 +155,8 @@ Mit csinál a dobó, amitől egy-egy dobása megbízhatóbb lesz?
 - **Csak az előtte álló dobással foglalkozik.** Nem az előzővel, és nem a tizedikkel. Itt és most.
 - **A kihagyott dobás után nem áll meg.** Visszalép a vonalra, és dobja a következőt. Egy elrontott dobás nem rontja el a sorozatot, csak ha feladod.
 
+A dobó mozdulata mögött pedig ott van az is, amiből erőt merít: minél inkább a méltóságában áll az ember, annál nagyobb a végrehajtó ereje. Erről a [Mit vesztünk, ha elvesztjük a méltóságunkat…(?)…](/blog/mit-vesztunk-ha-elvesztjuk-a-meltosagunkat/) című írás szól.
+
 Hát így lehet bárki tízből tízes, ha ritkán is. Nem azzal, hogy a tökéletességet hajszolja, hanem azzal, hogy minden pillanatban ugyanúgy odaáll. A hibátlan nap ajándék. A következetesség a munka.
 
 ---
