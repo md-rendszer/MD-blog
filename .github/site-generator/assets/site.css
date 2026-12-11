@@ -77,6 +77,14 @@ main { min-height: 70vh; }
 .blog-archive::before { content: "Írások"; display: block; margin: 0 0 36px; font-family: var(--display); font-size: clamp(30px, 4vw, 42px); font-weight: 600; color: var(--night); text-align: center; }
 .blog-archive.films::before { content: none; }
 .films .film-section { margin: 40px 0 0; }
+.films .film-toc { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; margin: 18px 0 8px; font-size: 18px; }
+.films .film-toc a { color: var(--link); font-weight: 600; }
+.films .film-group { margin: 48px 0 0; padding-top: 8px; border-top: 1px solid var(--gold-deep); }
+.films .film-group > h2 { font-family: var(--display); font-size: clamp(26px, 3.4vw, 36px); text-align: center; margin: 24px 0 0; }
+.films .film-section h3 { font-family: var(--display); font-size: clamp(21px, 2.6vw, 27px); margin: 0 0 8px; }
+.films .film-count { margin: 6px 0 4px; font-weight: 600; }
+.films .film-episodes { columns: 2 280px; column-gap: 36px; margin: 0; padding-left: 1.6em; }
+.films .film-episodes li { margin: 0 0 6px; break-inside: avoid; }
 .film-watch { margin: 0 0 18px; }
 .film-watch a { display: inline-block; padding: 10px 16px; border: 1px solid var(--gold-deep); border-radius: 8px; color: var(--link); font-weight: 600; text-decoration: none; }
 .film-watch a:hover { background: #FAF6EF; }

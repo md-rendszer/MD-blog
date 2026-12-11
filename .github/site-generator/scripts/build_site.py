@@ -70,6 +70,8 @@ FILMS: dict[str, dict[str, str]] = {
         # A 32 részes lejátszási lista. A lista sorrendje NEM egyezik a részek sorrendjével,
         # ezért minden rész a saját `video: <YouTube-azonosító>` sorával mutat a videójára.
         "playlist": "PLrIKkCKyyupiFl9BkXm4iSR62o3fHvRuu",
+        # `tipus`: "sorozat" a Sorozatok alá kerül (epizódlistával), minden más az Egyedi filmek alá.
+        "tipus": "sorozat",
     },
     # Egyrészes filmek (2026. december): jogszerűen nézhető filmek erősségi sorrendben.
     # A `url` a JustWatch magyarországi oldalára mutat, ahol a jogszerű elérhetőség látszik.
@@ -1070,29 +1072,57 @@ def film_list_url(slug: str) -> str:
 
 
 def write_film_pages(posts: list[Document]) -> list[str]:
-    sections = []
+    # Felépítés (2026. december, Domi kérése): Filmek → Sorozatok (sorozatcím alatt az
+    # epizódok) és Egyedi filmek (filmcím alatt a bemutató írások).
+    series_blocks, film_blocks = [], []
     for slug, film in FILMS.items():
         parts = film_parts(slug, posts)
         if not parts:
             continue
-        sections.append(f"""<section class="film-section">
-  <h2>{html.escape(film["name"])}</h2>
+        link = (
+            f'<p><a class="related-more" href="{html.escape(film_list_url(slug), quote=True)}" rel="noopener">'
+            f'{html.escape(film.get("link_label", "A teljes sorozat a YouTube-on →"))}</a></p>'
+        )
+        if film.get("tipus") == "sorozat":
+            items = "".join(
+                f'<li><a href="{href("/blog/" + urllib.parse.quote(p.slug, safe="-_.~") + "/")}">{html.escape(p.title)}</a></li>'
+                for p in parts
+            )
+            series_blocks.append(f"""<section class="film-section" id="{html.escape(slug, quote=True)}">
+  <h3>{html.escape(film["name"])}</h3>
   <p class="topic-intro">{html.escape(film["intro"])}</p>
-  <p><a class="related-more" href="{html.escape(film_list_url(slug), quote=True)}" rel="noopener">{html.escape(film.get("link_label", "A teljes sorozat a YouTube-on →"))}</a></p>
+  {link}
+  <p class="film-count">Epizódok ({len(parts)}):</p>
+  <ol class="film-episodes">{items}</ol>
+</section>""")
+        else:
+            film_blocks.append(f"""<section class="film-section" id="{html.escape(slug, quote=True)}">
+  <h3>{html.escape(film["name"])}</h3>
+  <p class="topic-intro">{html.escape(film["intro"])}</p>
+  {link}
   <div class="post-grid">{''.join(post_card(p, index) for index, p in enumerate(parts))}</div>
 </section>""")
-    if not sections:
+    if not series_blocks and not film_blocks:
         return []
+    toc = []
+    groups = []
+    if series_blocks:
+        toc.append(f'<a href="#sorozatok">Sorozatok ({len(series_blocks)})</a>')
+        groups.append(f'<section class="film-group" id="sorozatok"><h2>Sorozatok</h2>{"".join(series_blocks)}</section>')
+    if film_blocks:
+        toc.append(f'<a href="#egyedi-filmek">Egyedi filmek ({len(film_blocks)})</a>')
+        groups.append(f'<section class="film-group" id="egyedi-filmek"><h2>Egyedi filmek</h2>{"".join(film_blocks)}</section>')
     content = f"""<section class="blog-archive topic-page films">
-  <h1>Filmek a tisztességről</h1>
-  <p class="topic-intro">Ezek a filmek nem részei az <a href="{MAIN_SITE_URL}">MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programnak</a>, hanem kísérői: élő, hétköznapi jeleneteken mutatják meg, hogyan működik a tisztesség és a tiszteletlenség, mit ad és mibe kerül. Minden részhez tartozik egy írás, amely kiemeli belőle, ami a saját életedre lefordítható.</p>
-  {''.join(sections)}
+  <h1>Filmek</h1>
+  <p class="topic-intro">Ezek a filmek nem részei az <a href="{MAIN_SITE_URL}">MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programnak</a>, hanem kísérői: élő, hétköznapi jeleneteken mutatják meg, hogyan működik a tisztesség és a tiszteletlenség, mit ad és mibe kerül. Minden filmhez tartozik írás, amely kiemeli belőle, ami a saját életedre lefordítható.</p>
+  <nav class="film-toc" aria-label="Filmek csoportjai">{' · '.join(toc)}</nav>
+  {''.join(groups)}
 </section>"""
     write_page(
         OUTPUT / "filmek" / "index.html",
-        "Filmek a tisztességről",
+        "Filmek – sorozatok és egyedi filmek",
         content,
-        "Filmek a tisztességről: sorozatok és részek, amelyek élő példákon mutatják meg a tisztesség és a tiszteletlenség hatását – kísérő anyag az MD Megvalósító Rendszer mellé.",
+        "Filmek a tisztességről: sorozatok epizódonként és egyedi filmek ajánlói, amelyek élő példákon mutatják meg a tisztesség és a tiszteletlenség hatását – kísérő anyag az MD Megvalósító Rendszer mellé.",
     )
     return ["/filmek/"]
 
