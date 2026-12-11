@@ -7953,5 +7953,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/mier-hviezd-400x225.avif 400w, /images/2026/mier-hviezd-768x432.avif 768w, /images/2026/mier-hviezd.avif 1024w"
+  },
+  "/images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them-400x225.avif 400w, /images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them-768x432.avif 768w, /images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them.avif 1024w"
+  },
+  "/images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them-400x225.avif 400w, /images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them-768x432.avif 768w, /images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them.avif 1024w"
+  },
+  "/images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them-400x225.avif 400w, /images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them-768x432.avif 768w, /images/2026/what-holds-a-person-and-what-sweeps-them-away-scatters-them-destroys-them.avif 1024w"
+  },
+  "/images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste-400x225.avif 400w, /images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste-768x432.avif 768w, /images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste.avif 1024w"
+  },
+  "/images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste-400x225.avif 400w, /images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste-768x432.avif 768w, /images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste.avif 1024w"
+  },
+  "/images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste-400x225.avif 400w, /images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste-768x432.avif 768w, /images/2026/ce-il-tine-pe-om-si-ce-il-duce-in-deriva-il-risipeste-il-nimiceste.avif 1024w"
+  },
+  "/images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici-400x225.avif 400w, /images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici-768x432.avif 768w, /images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici.avif 1024w"
+  },
+  "/images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici-400x225.avif 400w, /images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici-768x432.avif 768w, /images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici.avif 1024w"
+  },
+  "/images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici-400x225.avif 400w, /images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici-768x432.avif 768w, /images/2026/co-cloveka-drzi-a-co-ho-strhne-rozptyli-znici.avif 1024w"
   }
 }
