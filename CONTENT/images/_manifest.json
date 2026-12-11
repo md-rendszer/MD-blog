@@ -8088,5 +8088,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/kto-dnes-zije-v-karpatskej-kotline-narody-od-najpocetnejsieho-po-najmensi-400x225.avif 400w, /images/2026/kto-dnes-zije-v-karpatskej-kotline-narody-od-najpocetnejsieho-po-najmensi-768x432.avif 768w, /images/2026/kto-dnes-zije-v-karpatskej-kotline-narody-od-najpocetnejsieho-po-najmensi.avif 1024w"
+  },
+  "/images/2026/who-is-native-to-the-carpathian-basin-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/who-is-native-to-the-carpathian-basin-400x225.avif 400w, /images/2026/who-is-native-to-the-carpathian-basin-768x432.avif 768w, /images/2026/who-is-native-to-the-carpathian-basin.avif 1024w"
+  },
+  "/images/2026/who-is-native-to-the-carpathian-basin-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/who-is-native-to-the-carpathian-basin-400x225.avif 400w, /images/2026/who-is-native-to-the-carpathian-basin-768x432.avif 768w, /images/2026/who-is-native-to-the-carpathian-basin.avif 1024w"
+  },
+  "/images/2026/who-is-native-to-the-carpathian-basin.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/who-is-native-to-the-carpathian-basin-400x225.avif 400w, /images/2026/who-is-native-to-the-carpathian-basin-768x432.avif 768w, /images/2026/who-is-native-to-the-carpathian-basin.avif 1024w"
+  },
+  "/images/2026/cine-este-autohton-in-bazinul-carpatic-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/cine-este-autohton-in-bazinul-carpatic-400x225.avif 400w, /images/2026/cine-este-autohton-in-bazinul-carpatic-768x432.avif 768w, /images/2026/cine-este-autohton-in-bazinul-carpatic.avif 1024w"
+  },
+  "/images/2026/cine-este-autohton-in-bazinul-carpatic-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/cine-este-autohton-in-bazinul-carpatic-400x225.avif 400w, /images/2026/cine-este-autohton-in-bazinul-carpatic-768x432.avif 768w, /images/2026/cine-este-autohton-in-bazinul-carpatic.avif 1024w"
+  },
+  "/images/2026/cine-este-autohton-in-bazinul-carpatic.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/cine-este-autohton-in-bazinul-carpatic-400x225.avif 400w, /images/2026/cine-este-autohton-in-bazinul-carpatic-768x432.avif 768w, /images/2026/cine-este-autohton-in-bazinul-carpatic.avif 1024w"
+  },
+  "/images/2026/kto-je-povodny-v-karpatskej-kotline-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/kto-je-povodny-v-karpatskej-kotline-400x225.avif 400w, /images/2026/kto-je-povodny-v-karpatskej-kotline-768x432.avif 768w, /images/2026/kto-je-povodny-v-karpatskej-kotline.avif 1024w"
+  },
+  "/images/2026/kto-je-povodny-v-karpatskej-kotline-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/kto-je-povodny-v-karpatskej-kotline-400x225.avif 400w, /images/2026/kto-je-povodny-v-karpatskej-kotline-768x432.avif 768w, /images/2026/kto-je-povodny-v-karpatskej-kotline.avif 1024w"
+  },
+  "/images/2026/kto-je-povodny-v-karpatskej-kotline.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/kto-je-povodny-v-karpatskej-kotline-400x225.avif 400w, /images/2026/kto-je-povodny-v-karpatskej-kotline-768x432.avif 768w, /images/2026/kto-je-povodny-v-karpatskej-kotline.avif 1024w"
   }
 }
