@@ -14,9 +14,9 @@ kereses: "felelősségvállalás a hétköznapokban; ügyeskedés helyett felel�
 
 Erre a kérdésre kézenfekvő volna egy számot mondani. Hat a négyhez. Hét a háromhoz. Jól mutatna egy grafikonon.
 
-Csakhogy nincs ilyen szám. Nincs mérés, amely megmondaná, hogy „az ember” tízből hányszor ügyeskedik, mert ilyen ember nincs: csak te vagy, én vagyok, és a mai napunk. Aki mégis kimond egy ilyen átlagot, maga is ügyeskedik egy kicsit – a valóság helyett egy kényelmes számot ad a kezedbe.
+Csakhogy nincs ilyen szám. Nincs mérés, amely megmondaná, hogy „az ember” tízből hányszor ügyeskedik, mert ilyen ember nincs: csak te vagy, én vagyok, és a mai napunk. Ha mégis kimondanék egy ilyen átlagot, az maga is egy kis ügyeskedés volna: a valóság helyett egy kényelmes számot adnék a kezedbe.
 
-A viselkedéskutatás annyit mutat meg következetesen, hogy **kevesen csalnak nagyot, és nagyon sokan csalnak keveset**, és hogy a helyzet – a fáradtság, a „senki sem látja”, a tét nagysága – sokszor többet számít, mint az, hogy kinek tartjuk magunkat. Vagyis a szám nem a jellemedbe van égetve. Napról napra, pillanatról pillanatra mozog.
+A viselkedéskutatás visszatérő tapasztalata annyi, hogy **kevesen csalnak nagyot, és nagyon sokan csalnak keveset**, és hogy a helyzet – a fáradtság, a „senki sem látja”, a tét nagysága – sokszor többet számít, mint az, hogy kinek tartjuk magunkat. Vagyis a szám nem a jellemedbe van égetve. Napról napra, pillanatról pillanatra mozog.
 
 Ezért a LÁMPA nem számol. A LÁMPA megvilágít. Nem mondja meg, mennyit érsz, csak megmutatja, mi történik. A számot neked kell megszámolnod – és ez a jó hír, mert amit meg tudsz számolni, azon változtatni is tudsz.
 
@@ -106,7 +106,7 @@ Ha őszintén visszanézel egy napra, valószínűleg a kis pillanatokban több 
 3. **A legtöbb pillanatot senki sem látja.** Nincs visszajelzés, nincs következmény, nincs, aki számon kérné. Ott csak te vagy magadnak.
 4. **Minden ügyeskedés könnyíti a következőt.** Az első kifogás még éget. A tizedik már észre sem vehető. A szokás lejtőt ás, és a lejtőn lefelé könnyű menni.
 5. **A környezet sodor.** „Mindenki így csinálja.” „Nincs más választás.” „Gyorsan, most kell dönteni.” A siettetés, a kizárólagosság látszata és a félelemkeltés mind arra tanít, hogy ne állj meg egy lélegzetnyire sem.
-6. **A döntés akkor születik, amikor a legkevesebb az erőd.** Fáradtan, sietve, sértetten. Ha előre nincs eldöntve, a pillanat dönt helyetted, és a pillanat mindig a megúszást választja.
+6. **A döntés akkor születik, amikor a legkevesebb az erőd.** Fáradtan, sietve, sértetten. Ha előre nincs eldöntve, a pillanat dönt helyetted, és a pillanat többnyire a megúszást választja.
 
 ---
 
@@ -130,7 +130,7 @@ Minden egyes beleállás könnyíti a következőt, éppúgy, ahogy minden ügye
 
 Képzelj el egy kosárlabdázót a büntetővonalon. Tíz dobás. Ha mind a tíz bemegy, aznap tízből tízes.
 
-Ritkán sikerül. A világ legjobb büntetődobói nagyjából tízből kilencet dobnak be. Mégis, ha valaki tízes sorozatokat dob, és minden egyes dobása 90 százalékos, akkor nagyjából minden harmadik sorozata lesz hibátlan. Akinek viszont minden dobása csak 60 százalékos, annak ezerből körülbelül hat.
+Ritkán sikerül. A világ legjobb büntetődobói nagyjából tízből kilencet dobnak be. Ha valaki tízes sorozatokat dob, és minden egyes dobása 90 százalékos, akkor nagyjából minden harmadik sorozata lesz hibátlan. Akinek viszont minden dobása csak 60 százalékos, annak ezerből körülbelül hat.
 
 <div style="margin:1.5em 0;border:3px double #9C7A3C;background:#FAF6EF;padding:1em 1.1em;border-radius:4px;">
 <div style="text-align:center;color:#6E1423;font-weight:bold;font-size:1.1em;margin-bottom:0.2em;">Milyen gyakran jön össze a tízből tíz?</div>
@@ -146,14 +146,14 @@ Ritkán sikerül. A világ legjobb büntetődobói nagyjából tízből kilencet
 
 Itt van a lényeg. A jó dobó nem a tízből tízre céloz. **Mindig csak a következő dobásra.** A tízből tíz nem cél, hanem következmény: annak a következménye, hogy minden egyes dobás egy kicsit megbízhatóbb lett.
 
-És ez a kicsi nagyon sokat számít. Ha egyetlen pillanatod 60 százalékról 90-re javul, a hibátlan napjaid esélye nem a másfélszeresére nő, hanem nagyjából hatvanszorosára.
+És ez a kicsi nagyon sokat számít. Ha minden egyes pillanatod megbízhatósága 60 százalékról 90-re javul, a hibátlan napjaid esélye nem a másfélszeresére nő, hanem nagyjából hatvanszorosára.
 
 Mit csinál a dobó, amitől egy-egy dobása megbízhatóbb lesz?
 
 - **Ezerszer gyakorol, amikor senki sem nézi.** A meccsen az jön elő, amit edzésen ezerszer megcsinált. A beleállás is a „senki sem látja” pillanatokban épül.
 - **Minden dobás előtt ugyanazt teszi.** Megáll, pattint, levegőt vesz, dob. Nem a pillanatban találja ki. Ez az előre eldöntött saját szabály.
 - **Csak az előtte álló dobással foglalkozik.** Nem az előzővel, és nem a tizedikkel. Itt és most.
-- **A kihagyott dobás után nem áll meg.** Visszalép a vonalra, és dobja a következőt. Egy elrontott dobás nem rontja el a sorozatot, csak ha feladod.
+- **A kihagyott dobás után nem áll meg.** Visszalép a vonalra, és dobja a következőt. Egy kihagyott dobás elrontja az adott sorozatot, de a következőt nem – azt csak az rontja el, ha feladod.
 
 A dobó mozdulata mögött pedig ott van az is, amiből erőt merít: minél inkább a méltóságában áll az ember, annál nagyobb a végrehajtó ereje. Erről a [Mit vesztünk, ha elvesztjük a méltóságunkat…(?)…](/blog/mit-vesztunk-ha-elvesztjuk-a-meltosagunkat/) című írás szól.
 
