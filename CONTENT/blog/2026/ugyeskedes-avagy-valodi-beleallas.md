@@ -97,6 +97,35 @@ A beleállás ára ezzel szemben a pillanatban a legnagyobb. Kicsit éget, az Ö
 
 ---
 
+## Miért húz erősebben az ügyeskedés?
+
+Ha őszintén visszanézel egy napra, valószínűleg a kis pillanatokban több üres kört találsz, mint szeretnél. Ennek nem az az oka, hogy rossz ember vagy. Az oka az, hogy a mérleg ezekben a pillanatokban eleve lejt. Hat dolog billenti:
+
+1. **Az ÖSZTÖNÖS ÖNTUDAT a pillanatot védi.** Egyetlen dolgot figyel: hogy most ne fájjon. A mostani kellemetlenség hangos, a holnapi következmény halk. Ezért szinte mindig a könnyebbet súgja.
+2. **A következmény késik, és szétterül.** Az ügyeskedés ára nem most jön, és sokszor nem is te fizeted, hanem a társad, a gyereked, a munkatársad. Ami messze van, és másra esik, az nem ijeszt meg.
+3. **A legtöbb pillanatot senki sem látja.** Nincs visszajelzés, nincs következmény, nincs, aki számon kérné. Ott csak te vagy magadnak.
+4. **Minden ügyeskedés könnyíti a következőt.** Az első kifogás még éget. A tizedik már észre sem vehető. A szokás lejtőt ás, és a lejtőn lefelé könnyű menni.
+5. **A környezet sodor.** „Mindenki így csinálja.” „Nincs más választás.” „Gyorsan, most kell dönteni.” A siettetés, a kizárólagosság látszata és a félelemkeltés mind arra tanít, hogy ne állj meg egy lélegzetnyire sem.
+6. **A döntés akkor születik, amikor a legkevesebb az erőd.** Fáradtan, sietve, sértetten. Ha előre nincs eldöntve, a pillanat dönt helyetted, és a pillanat mindig a megúszást választja.
+
+---
+
+## Hogyan fordítható az arány?
+
+Nem akaraterővel. Az akaraterő éppen ezekben a pillanatokban fogy el. Hanem azzal, hogy a mérleget előre átbillented:
+
+- **Dönts előre, ne a pillanatban.** Hozz magadnak két-három egyszerű saját szabályt, például: *„Ha hibázom, még aznap szólok.” „Amit megígértem, megtartom, vagy szemtől szembe újratárgyalom.”* Ami el van döntve, azt nem kell a fáradt pillanatban újra eldönteni.
+- **Tedd láthatóvá.** Amit nem látsz, azon nem tudsz változtatni. Erre való az esti tíz kör.
+- **Tedd kicsivé a belépést.** Ne a tökéletes megoldást keresd, hanem a legkisebb következő lépést. Egy mondatot, egy telefont, egy „igen, én voltam”-ot.
+- **Hozd közel a következményt.** A pillanatban kérdezd meg: *ha most megúszom, ki fogja felemelni?* Amint arcot kap a következmény, a mérleg kiegyenesedik.
+- **Kezdd ott, ahol senki sem látja.** Ott dől el a legtöbb. Aki a láthatatlan pillanatokban beleáll, annak a láthatókban már nem nehéz.
+- **Mondd ki valakinek.** Egy társ, akinek elmondod, mit vállaltál, többet tart meg, mint bármilyen fogadalom.
+- **Ne a hibán rágódj, hanem térj vissza.** Egy üres kör nem bukás. Az a következetesség, hogy holnap újra odaállsz.
+
+Minden egyes beleállás könnyíti a következőt, éppúgy, ahogy minden ügyeskedés a következő ügyeskedést. A lejtő megfordítható. Nem egyszerre, hanem pillanatról pillanatra.
+
+---
+
 ## A te számod: esti visszamérés
 
 Most jön a lényeg. A fenti nap nem a tiéd. A tiédet csak te tudod megszámolni.
