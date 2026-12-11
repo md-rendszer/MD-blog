@@ -71,6 +71,38 @@ FILMS: dict[str, dict[str, str]] = {
         # ezért minden rész a saját `video: <YouTube-azonosító>` sorával mutat a videójára.
         "playlist": "PLrIKkCKyyupiFl9BkXm4iSR62o3fHvRuu",
     },
+    # Egyrészes filmek (2026. december): jogszerűen nézhető filmek erősségi sorrendben.
+    # A `url` a JustWatch magyarországi oldalára mutat, ahol a jogszerű elérhetőség látszik.
+    "egy-rejtett-elet": {
+        "name": "Egy rejtett élet (A Hidden Life, 2019)",
+        "intro": "Terrence Malick filmje igaz történet alapján: egy osztrák földműves, aki nem hajlandó hűséget esküdni Hitlerre. Az alapvető tisztesség filmje – arról, hogy van, ami nem alku tárgya.",
+        "url": "https://www.justwatch.com/hu/film/egy-rejtett-elet",
+        "link_label": "Hol nézheted jogszerűen? →",
+    },
+    "idetlen-idokig": {
+        "name": "Idétlen időkig (Groundhog Day, 1993)",
+        "intro": "Egy önző tévés újra és újra ugyanazt a napot éli – amíg meg nem változik. Az újjászületés és a napi gyakorlás filmje.",
+        "url": "https://www.justwatch.com/hu/film/idetlen-idokig",
+        "link_label": "Hol nézheted jogszerűen? →",
+    },
+    "a-remeny-rabjai": {
+        "name": "A remény rabjai (The Shawshank Redemption, 1994)",
+        "intro": "Egy ártatlanul elítélt ember a börtönben is megőrzi a méltóságát és a reményét. A belső szabadság filmje.",
+        "url": "https://www.justwatch.com/hu/film/a-remeny-rabjai",
+        "link_label": "Hol nézheted jogszerűen? →",
+    },
+    "tokeletes-nap": {
+        "name": "Tökéletes nap (A Perfect Day, 2006)",
+        "intro": "Egy író, akit a siker elszakít a családjától, és egy idegen, aki ráébreszti, mi a legfontosabb. A legfontosabb dolgok elsőbbségének filmje.",
+        "url": "https://www.justwatch.com/hu/film/tokeletes-nap",
+        "link_label": "Hol nézheted jogszerűen? →",
+    },
+    "forrest-gump": {
+        "name": "Forrest Gump (1994)",
+        "intro": "Egy egyszerű ember, aki megtartja a szavát, és nem engedi, hogy a világ zaja elsodorja. A megtartó viselkedés egyszerűségének filmje.",
+        "url": "https://www.justwatch.com/hu/film/forrest-gump",
+        "link_label": "Hol nézheted jogszerűen? →",
+    },
     # Egyrészes film: nincs YouTube-lejátszási lista, ezért a `url` a film magyar
     # adatlapjára mutat, a `link_label` pedig ezt a linket nevezi meg.
     "tokeletes-napok": {
