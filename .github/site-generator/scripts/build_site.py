@@ -71,6 +71,14 @@ FILMS: dict[str, dict[str, str]] = {
         # ezért minden rész a saját `video: <YouTube-azonosító>` sorával mutat a videójára.
         "playlist": "PLrIKkCKyyupiFl9BkXm4iSR62o3fHvRuu",
     },
+    # Egyrészes film: nincs YouTube-lejátszási lista, ezért a `url` a film magyar
+    # adatlapjára mutat, a `link_label` pedig ezt a linket nevezi meg.
+    "tokeletes-napok": {
+        "name": "Tökéletes napok (Perfect Days)",
+        "intro": "Wim Wenders 2023-as japán–német filmje egy tokiói mosdótakarító csendes, rendben tartott napjairól. A NAPI REND, a jelenlét és a hála filmje: arról szól, hogy a legszerényebbnek látszó élet is lehet teljes.",
+        "url": "https://mafab.hu/movies/perfect-days-626471.html",
+        "link_label": "A film adatlapja és előzetese →",
+    },
 }
 # Hozzászólások: Hyvor Talk (talk.hyvor.com). Üresen hagyva nincs hozzászólás-mező.
 # A Website ID nem titkos, a Hyvor Talk konzoljában látható.
@@ -1017,7 +1025,7 @@ def film_box(post: Document, posts: list[Document]) -> str:
   <p class="related-title">Film a tisztességről: {html.escape(film["name"])}</p>
   <ul>{''.join(items)}</ul>
   {film_watch(post)}
-  <p><a class="related-more" href="{html.escape(film_list_url(post.film), quote=True)}" rel="noopener">A teljes sorozat a YouTube-on →</a></p>
+  <p><a class="related-more" href="{html.escape(film_list_url(post.film), quote=True)}" rel="noopener">{html.escape(film.get("link_label", "A teljes sorozat a YouTube-on →"))}</a></p>
   <p><a class="related-more" href="{href('/filmek/')}">Minden film a tisztességről →</a></p>
 </aside>"""
 
@@ -1038,7 +1046,7 @@ def write_film_pages(posts: list[Document]) -> list[str]:
         sections.append(f"""<section class="film-section">
   <h2>{html.escape(film["name"])}</h2>
   <p class="topic-intro">{html.escape(film["intro"])}</p>
-  <p><a class="related-more" href="{html.escape(film_list_url(slug), quote=True)}" rel="noopener">A teljes sorozat a YouTube-on →</a></p>
+  <p><a class="related-more" href="{html.escape(film_list_url(slug), quote=True)}" rel="noopener">{html.escape(film.get("link_label", "A teljes sorozat a YouTube-on →"))}</a></p>
   <div class="post-grid">{''.join(post_card(p, index) for index, p in enumerate(parts))}</div>
 </section>""")
     if not sections:
