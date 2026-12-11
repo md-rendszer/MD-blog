@@ -126,6 +126,39 @@ Minden egyes beleállás könnyíti a következőt, éppúgy, ahogy minden ügye
 
 ---
 
+## Tízből tíz: amit a kosárlabdázó tud
+
+Képzelj el egy kosárlabdázót a büntetővonalon. Tíz dobás. Ha mind a tíz bemegy, aznap tízből tízes.
+
+Ritkán sikerül. A világ legjobb büntetődobói nagyjából tízből kilencet dobnak be. Mégis, ha valaki tízes sorozatokat dob, és minden egyes dobása 90 százalékos, akkor nagyjából minden harmadik sorozata lesz hibátlan. Akinek viszont minden dobása csak 60 százalékos, annak ezerből körülbelül hat.
+
+<div style="margin:1.5em 0;border:3px double #9C7A3C;background:#FAF6EF;padding:1em 1.1em;border-radius:4px;">
+<div style="text-align:center;color:#6E1423;font-weight:bold;font-size:1.1em;margin-bottom:0.2em;">Milyen gyakran jön össze a tízből tíz?</div>
+<div style="text-align:center;color:#9C7A3C;font-style:italic;margin-bottom:0.9em;">ha egyetlen dobás (egyetlen pillanat) ennyire megbízható</div>
+<div style="display:flex;align-items:center;gap:0.6em;margin:0.35em 0;"><span style="flex:0 0 7.5em;color:#6E1423;">60% dobásonként</span><div style="flex:1;background:#EFE7D8;height:1.3em;border-radius:3px;"><div style="width:0.6%;min-width:3px;height:100%;background:#E0B455;border-radius:3px;"></div></div><b style="flex:0 0 4.2em;text-align:right;color:#6E1423;">0,6%</b></div>
+<div style="display:flex;align-items:center;gap:0.6em;margin:0.35em 0;"><span style="flex:0 0 7.5em;color:#6E1423;">70% dobásonként</span><div style="flex:1;background:#EFE7D8;height:1.3em;border-radius:3px;"><div style="width:2.8%;height:100%;background:#E0B455;border-radius:3px;"></div></div><b style="flex:0 0 4.2em;text-align:right;color:#6E1423;">2,8%</b></div>
+<div style="display:flex;align-items:center;gap:0.6em;margin:0.35em 0;"><span style="flex:0 0 7.5em;color:#6E1423;">80% dobásonként</span><div style="flex:1;background:#EFE7D8;height:1.3em;border-radius:3px;"><div style="width:10.7%;height:100%;background:#E0B455;border-radius:3px;"></div></div><b style="flex:0 0 4.2em;text-align:right;color:#6E1423;">10,7%</b></div>
+<div style="display:flex;align-items:center;gap:0.6em;margin:0.35em 0;"><span style="flex:0 0 7.5em;color:#6E1423;">90% dobásonként</span><div style="flex:1;background:#EFE7D8;height:1.3em;border-radius:3px;"><div style="width:34.9%;height:100%;background:#E0B455;border-radius:3px;"></div></div><b style="flex:0 0 4.2em;text-align:right;color:#6E1423;">34,9%</b></div>
+<div style="display:flex;align-items:center;gap:0.6em;margin:0.35em 0;"><span style="flex:0 0 7.5em;color:#6E1423;">95% dobásonként</span><div style="flex:1;background:#EFE7D8;height:1.3em;border-radius:3px;"><div style="width:59.9%;height:100%;background:#E0B455;border-radius:3px;"></div></div><b style="flex:0 0 4.2em;text-align:right;color:#6E1423;">59,9%</b></div>
+<div style="display:flex;align-items:center;gap:0.6em;margin:0.35em 0;"><span style="flex:0 0 7.5em;color:#6E1423;">99% dobásonként</span><div style="flex:1;background:#EFE7D8;height:1.3em;border-radius:3px;"><div style="width:90.4%;height:100%;background:#E0B455;border-radius:3px;"></div></div><b style="flex:0 0 4.2em;text-align:right;color:#6E1423;">90,4%</b></div>
+<div style="margin-top:0.8em;padding-top:0.7em;border-top:2px solid #9C7A3C;text-align:center;color:#7A5A1E;font-style:italic;font-size:0.92em;">Egyszerű valószínűségszámítás, nem emberekről végzett mérés. A tanulság: a tízből tíz nem a tízes sorozaton múlik, hanem minden egyes dobáson.</div>
+</div>
+
+Itt van a lényeg. A jó dobó nem a tízből tízre céloz. **Mindig csak a következő dobásra.** A tízből tíz nem cél, hanem következmény: annak a következménye, hogy minden egyes dobás egy kicsit megbízhatóbb lett.
+
+És ez a kicsi nagyon sokat számít. Ha egyetlen pillanatod 60 százalékról 90-re javul, a hibátlan napjaid esélye nem a másfélszeresére nő, hanem nagyjából hatvanszorosára.
+
+Mit csinál a dobó, amitől egy-egy dobása megbízhatóbb lesz?
+
+- **Ezerszer gyakorol, amikor senki sem nézi.** A meccsen az jön elő, amit edzésen ezerszer megcsinált. A beleállás is a „senki sem látja” pillanatokban épül.
+- **Minden dobás előtt ugyanazt teszi.** Megáll, pattint, levegőt vesz, dob. Nem a pillanatban találja ki. Ez az előre eldöntött saját szabály.
+- **Csak az előtte álló dobással foglalkozik.** Nem az előzővel, és nem a tizedikkel. Itt és most.
+- **A kihagyott dobás után nem áll meg.** Visszalép a vonalra, és dobja a következőt. Egy elrontott dobás nem rontja el a sorozatot, csak ha feladod.
+
+Hát így lehet bárki tízből tízes, ha ritkán is. Nem azzal, hogy a tökéletességet hajszolja, hanem azzal, hogy minden pillanatban ugyanúgy odaáll. A hibátlan nap ajándék. A következetesség a munka.
+
+---
+
 ## A te számod: esti visszamérés
 
 Most jön a lényeg. A fenti nap nem a tiéd. A tiédet csak te tudod megszámolni.
