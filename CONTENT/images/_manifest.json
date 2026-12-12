@@ -8328,5 +8328,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/jo-ember-rossz-ember-400x225.avif 400w, /images/2026/jo-ember-rossz-ember-768x432.avif 768w, /images/2026/jo-ember-rossz-ember.avif 1024w"
+  },
+  "/images/2026/good-person-bad-person-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/good-person-bad-person-400x225.avif 400w, /images/2026/good-person-bad-person-768x432.avif 768w, /images/2026/good-person-bad-person.avif 1024w"
+  },
+  "/images/2026/good-person-bad-person-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/good-person-bad-person-400x225.avif 400w, /images/2026/good-person-bad-person-768x432.avif 768w, /images/2026/good-person-bad-person.avif 1024w"
+  },
+  "/images/2026/good-person-bad-person.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/good-person-bad-person-400x225.avif 400w, /images/2026/good-person-bad-person-768x432.avif 768w, /images/2026/good-person-bad-person.avif 1024w"
+  },
+  "/images/2026/om-bun-om-rau-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/om-bun-om-rau-400x225.avif 400w, /images/2026/om-bun-om-rau-768x432.avif 768w, /images/2026/om-bun-om-rau.avif 1024w"
+  },
+  "/images/2026/om-bun-om-rau-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/om-bun-om-rau-400x225.avif 400w, /images/2026/om-bun-om-rau-768x432.avif 768w, /images/2026/om-bun-om-rau.avif 1024w"
+  },
+  "/images/2026/om-bun-om-rau.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/om-bun-om-rau-400x225.avif 400w, /images/2026/om-bun-om-rau-768x432.avif 768w, /images/2026/om-bun-om-rau.avif 1024w"
+  },
+  "/images/2026/dobry-clovek-zly-clovek-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/dobry-clovek-zly-clovek-400x225.avif 400w, /images/2026/dobry-clovek-zly-clovek-768x432.avif 768w, /images/2026/dobry-clovek-zly-clovek.avif 1024w"
+  },
+  "/images/2026/dobry-clovek-zly-clovek-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/dobry-clovek-zly-clovek-400x225.avif 400w, /images/2026/dobry-clovek-zly-clovek-768x432.avif 768w, /images/2026/dobry-clovek-zly-clovek.avif 1024w"
+  },
+  "/images/2026/dobry-clovek-zly-clovek.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/dobry-clovek-zly-clovek-400x225.avif 400w, /images/2026/dobry-clovek-zly-clovek-768x432.avif 768w, /images/2026/dobry-clovek-zly-clovek.avif 1024w"
   }
 }
