@@ -63,7 +63,7 @@ Whoever answers hatred with hatred has allowed the other's hatred to move into t
 ## What can you do today?
 
 1. **Notice who is dictating.** When a strong impulse arises in you, stop for the space of one breath and ask: is this me now, or my hurt?
-2. **Don't carry out the order at once.** You don't have to suppress the impulse, you just don't have to act on it immediately. A night's sleep strips many dictators of their power.
+2. **Don't carry out the order at once.** You don't have to suppress the impulse, you just don't have to act on it immediately. If you sleep on it for a night, most impulses lose their power over you: by morning it no longer commands, it is only a feeling you can look at calmly.
 3. **Name what you are protecting.** If you have to say no, say it knowing what you are protecting with it – and not whom you want to hurt.
 4. **Let go of an old hatred.** Not for the other's sake. So that you untie the chain from yourself.
 5. **Measure.** In a week, look: how many times did you decide, and how many times did the impulse decide for you? You are not comparing yourself with others, only with your self of last week.

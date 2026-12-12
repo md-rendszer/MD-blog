@@ -63,7 +63,7 @@ Kto odpovedá na nenávisť nenávisťou, dovolil, aby sa nenávisť druhého na
 ## Čo môžeš urobiť dnes?
 
 1. **Všimni si, kto diktuje.** Keď v tebe vznikne silný popud, zastav sa na jeden nádych a opýtaj sa: som to teraz ja, alebo moja krivda?
-2. **Nesplň rozkaz hneď.** Nemusíš popud potláčať, len ho nemusíš okamžite vykonať. Jedna noc spánku zbaví moci mnohých diktátorov.
+2. **Nesplň rozkaz hneď.** Nemusíš popud potláčať, len ho nemusíš okamžite vykonať. Ak sa na to jednu noc vyspíš, väčšina popudov nad tebou stratí moc: ráno už nerozkazujú, sú len pocitom, na ktorý sa môžeš pokojne pozrieť.
 3. **Pomenuj, čo chrániš.** Ak musíš povedať nie, povedz ho s vedomím, čo ním chrániš – a nie koho chceš zraniť.
 4. **Pusti jednu starú nenávisť.** Nie kvôli tomu druhému. Kvôli tomu, aby si zo seba sňal reťaz.
 5. **Meraj.** O týždeň sa pozri: koľkokrát si rozhodol ty a koľkokrát rozhodol namiesto teba popud? Neporovnávaš sa s inými, len so sebou spred týždňa.

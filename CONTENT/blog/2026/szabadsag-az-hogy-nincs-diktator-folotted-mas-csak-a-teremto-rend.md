@@ -61,7 +61,7 @@ Aki gyűlöletre gyűlölettel felel, az megengedte, hogy a másik gyűlölete b
 ## Mit tehetsz ma?
 
 1. **Figyeld meg, ki diktál.** Amikor erős indulat támad benned, állj meg egy lélegzetnyi időre, és kérdezd meg: ez most én vagyok, vagy a sérelmem?
-2. **Ne teljesítsd azonnal a parancsot.** Nem kell elfojtanod az indulatot, csak nem kell rögtön végrehajtanod. Egy éjszaka alvás sok diktátort megfoszt a hatalmától.
+2. **Ne teljesítsd azonnal a parancsot.** Nem kell elfojtanod az indulatot, csak nem kell rögtön végrehajtanod. Ha egy éjszakát alszol rá, a legtöbb indulat elveszíti a hatalmát fölötted: reggelre már nem parancsol, csak egy érzés, amelyet higgadtan megnézhetsz.
 3. **Nevezd meg, mit védesz.** Ha nemet kell mondanod, mondd ki úgy, hogy tudod, mit védesz vele – és ne azt, akit bántani akarsz.
 4. **Engedj el egy régi gyűlöletet.** Nem a másik kedvéért. Azért, hogy a láncot leold magadról.
 5. **Mérj.** Egy hét múlva nézd meg: hányszor döntöttél te, és hányszor döntött helyetted az indulat? Nem másokhoz hasonlítasz, csak a múlt heti önmagadhoz.

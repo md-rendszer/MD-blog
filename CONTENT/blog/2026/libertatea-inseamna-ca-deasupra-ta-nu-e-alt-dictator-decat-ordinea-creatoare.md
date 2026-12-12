@@ -63,7 +63,7 @@ Cine răspunde la ură cu ură a lăsat ura celuilalt să se mute în propria in
 ## Ce poți face azi?
 
 1. **Observă cine dictează.** Când se ridică în tine o pornire puternică, oprește-te cât o respirație și întreabă: acum eu sunt, sau rana mea?
-2. **Nu îndeplini porunca imediat.** Nu trebuie să înăbuși pornirea, doar nu trebuie s-o execuți pe loc. O noapte de somn îi ia puterea multor dictatori.
+2. **Nu îndeplini porunca imediat.** Nu trebuie să înăbuși pornirea, doar nu trebuie s-o execuți pe loc. Dacă dormi o noapte pe asta, cele mai multe porniri își pierd puterea asupra ta: până dimineață nu mai poruncesc, rămân doar un sentiment pe care îl poți privi cu calm.
 3. **Numește ce aperi.** Dacă trebuie să spui nu, spune-l știind ce aperi cu el – și nu pe cine vrei să rănești.
 4. **Lasă să plece o ură veche.** Nu de dragul celuilalt. Ci ca să-ți dezlegi lanțul de pe tine.
 5. **Măsoară.** Peste o săptămână uită-te: de câte ori ai decis tu și de câte ori a decis pornirea în locul tău? Nu te compari cu alții, ci doar cu sinele tău de săptămâna trecută.
