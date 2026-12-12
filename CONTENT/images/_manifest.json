@@ -8823,5 +8823,80 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/turansky-mytus-a-skutocnost-cesta-madarov-od-pociatkov-po-dnesok-400x225.avif 400w, /images/2026/turansky-mytus-a-skutocnost-cesta-madarov-od-pociatkov-po-dnesok-768x432.avif 768w, /images/2026/turansky-mytus-a-skutocnost-cesta-madarov-od-pociatkov-po-dnesok.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-1.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-2.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-3.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4.avif 1024w"
+  },
+  "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4-400x225.avif 400w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4-768x432.avif 768w, /images/2026/a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben-inline-4.avif 1024w"
   }
 }
