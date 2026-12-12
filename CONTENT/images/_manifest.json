@@ -8463,5 +8463,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/lahko-ziskane-peniaze-400x225.avif 400w, /images/2026/lahko-ziskane-peniaze-768x432.avif 768w, /images/2026/lahko-ziskane-peniaze.avif 1024w"
+  },
+  "/images/2026/what-are-most-people-really-seeking-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-are-most-people-really-seeking-400x225.avif 400w, /images/2026/what-are-most-people-really-seeking-768x432.avif 768w, /images/2026/what-are-most-people-really-seeking.avif 1024w"
+  },
+  "/images/2026/what-are-most-people-really-seeking-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-are-most-people-really-seeking-400x225.avif 400w, /images/2026/what-are-most-people-really-seeking-768x432.avif 768w, /images/2026/what-are-most-people-really-seeking.avif 1024w"
+  },
+  "/images/2026/what-are-most-people-really-seeking.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-are-most-people-really-seeking-400x225.avif 400w, /images/2026/what-are-most-people-really-seeking-768x432.avif 768w, /images/2026/what-are-most-people-really-seeking.avif 1024w"
+  },
+  "/images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni-400x225.avif 400w, /images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni-768x432.avif 768w, /images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni.avif 1024w"
+  },
+  "/images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni-400x225.avif 400w, /images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni-768x432.avif 768w, /images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni.avif 1024w"
+  },
+  "/images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni-400x225.avif 400w, /images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni-768x432.avif 768w, /images/2026/ce-cauta-de-fapt-cei-mai-multi-oameni.avif 1024w"
+  },
+  "/images/2026/co-vlastne-hlada-vacsina-ludi-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-vlastne-hlada-vacsina-ludi-400x225.avif 400w, /images/2026/co-vlastne-hlada-vacsina-ludi-768x432.avif 768w, /images/2026/co-vlastne-hlada-vacsina-ludi.avif 1024w"
+  },
+  "/images/2026/co-vlastne-hlada-vacsina-ludi-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-vlastne-hlada-vacsina-ludi-400x225.avif 400w, /images/2026/co-vlastne-hlada-vacsina-ludi-768x432.avif 768w, /images/2026/co-vlastne-hlada-vacsina-ludi.avif 1024w"
+  },
+  "/images/2026/co-vlastne-hlada-vacsina-ludi.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-vlastne-hlada-vacsina-ludi-400x225.avif 400w, /images/2026/co-vlastne-hlada-vacsina-ludi-768x432.avif 768w, /images/2026/co-vlastne-hlada-vacsina-ludi.avif 1024w"
   }
 }
