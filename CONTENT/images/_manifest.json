@@ -8373,5 +8373,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/dobry-clovek-zly-clovek-400x225.avif 400w, /images/2026/dobry-clovek-zly-clovek-768x432.avif 768w, /images/2026/dobry-clovek-zly-clovek.avif 1024w"
+  },
+  "/images/2026/cutting-corners-or-truly-stepping-up-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/cutting-corners-or-truly-stepping-up-400x225.avif 400w, /images/2026/cutting-corners-or-truly-stepping-up-768x432.avif 768w, /images/2026/cutting-corners-or-truly-stepping-up.avif 1024w"
+  },
+  "/images/2026/cutting-corners-or-truly-stepping-up-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/cutting-corners-or-truly-stepping-up-400x225.avif 400w, /images/2026/cutting-corners-or-truly-stepping-up-768x432.avif 768w, /images/2026/cutting-corners-or-truly-stepping-up.avif 1024w"
+  },
+  "/images/2026/cutting-corners-or-truly-stepping-up.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/cutting-corners-or-truly-stepping-up-400x225.avif 400w, /images/2026/cutting-corners-or-truly-stepping-up-768x432.avif 768w, /images/2026/cutting-corners-or-truly-stepping-up.avif 1024w"
+  },
+  "/images/2026/smecherie-sau-implicare-adevarata-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/smecherie-sau-implicare-adevarata-400x225.avif 400w, /images/2026/smecherie-sau-implicare-adevarata-768x432.avif 768w, /images/2026/smecherie-sau-implicare-adevarata.avif 1024w"
+  },
+  "/images/2026/smecherie-sau-implicare-adevarata-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/smecherie-sau-implicare-adevarata-400x225.avif 400w, /images/2026/smecherie-sau-implicare-adevarata-768x432.avif 768w, /images/2026/smecherie-sau-implicare-adevarata.avif 1024w"
+  },
+  "/images/2026/smecherie-sau-implicare-adevarata.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/smecherie-sau-implicare-adevarata-400x225.avif 400w, /images/2026/smecherie-sau-implicare-adevarata-768x432.avif 768w, /images/2026/smecherie-sau-implicare-adevarata.avif 1024w"
+  },
+  "/images/2026/kluckovanie-alebo-skutocne-nasadenie-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/kluckovanie-alebo-skutocne-nasadenie-400x225.avif 400w, /images/2026/kluckovanie-alebo-skutocne-nasadenie-768x432.avif 768w, /images/2026/kluckovanie-alebo-skutocne-nasadenie.avif 1024w"
+  },
+  "/images/2026/kluckovanie-alebo-skutocne-nasadenie-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/kluckovanie-alebo-skutocne-nasadenie-400x225.avif 400w, /images/2026/kluckovanie-alebo-skutocne-nasadenie-768x432.avif 768w, /images/2026/kluckovanie-alebo-skutocne-nasadenie.avif 1024w"
+  },
+  "/images/2026/kluckovanie-alebo-skutocne-nasadenie.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/kluckovanie-alebo-skutocne-nasadenie-400x225.avif 400w, /images/2026/kluckovanie-alebo-skutocne-nasadenie-768x432.avif 768w, /images/2026/kluckovanie-alebo-skutocne-nasadenie.avif 1024w"
   }
 }
