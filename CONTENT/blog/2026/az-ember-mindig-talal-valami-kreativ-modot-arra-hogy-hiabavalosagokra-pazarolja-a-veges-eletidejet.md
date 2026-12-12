@@ -10,13 +10,17 @@ tema: felelosseg-es-napi-gyakorlat
 kereses: "halogatás okai és megoldása; önszabotázs jelei; hogyan hagyjam abba a halogatást"
 ---
 
-**Máté Domokos gondolata:** Az ember, tisztelet a ritka kivételeknek, mindig talál valami kreatív módot arra, hogy hiábavalóságokra pazarolja a véges életidejét…(?)… Láttam egy rövid videót „Egy mindent elszabotáló ember intő jelei” címmel. Azt mondja: sikert akar, mégis addig halogat, amíg elszalasztja a lehetőséget. Bűntudata van, amikor nem dolgozik, mégis mindig talál valami kreatív módot arra, hogy elpazarolja az ÉLET-IDEJÉT. Azok után fut, akiknek nem kell. A más dolgával törődik, amire egyáltalán nincs hatásköre, a saját dolgaival viszont, ahol a legtöbbet érhetne el, majdhogynem egyáltalán nem foglalkozik. Elhiteti magával, hogy csak a nyugalmát védi, valójában a saját fejlődése elől menekül, és legbelül retteg attól, mi történik, ha végül minden jól alakul, mert nem áll készen az ezzel járó felelősségre. A videó végén pedig: töltsd ki a „Dolgozz az árnyékoddal” kvízt, aztán jönnek a napi mentális gyakorlatok, és szinte azonnal érezni fogod a változást. Az emberek valóban elszabotálják a saját idejüket? És valóban az a legfontosabb, hogy kvízeket töltsenek ki – vagy mi más?
+**Máté Domokos gondolata:** Az ember, tisztelet a ritka kivételeknek, mindig talál valami kreatív módot arra, hogy hiábavalóságokra pazarolja a véges életidejét…(?)… Láttam egy rövid videót „Egy mindent elszabotáló ember intő jelei” címmel. Azt mondja: az illető sikert akar, mégis addig halogat, amíg elszalasztja a lehetőséget. Bűntudata van, amikor nem dolgozik, mégis mindig talál valami kreatív módot arra, hogy elpazarolja az idejét. Azok után fut, akiknek nem kell. A más dolgával törődik. Elhiteti magával, hogy csak a nyugalmát védi, valójában a saját fejlődése elől menekül, és legbelül retteg attól, mi történik, ha végül minden jól alakul, mert nem áll készen az ezzel járó felelősségre. A videó végén pedig: töltsd ki a „Dolgozz az árnyékoddal” kvízt, aztán jönnek a napi mentális gyakorlatok, és szinte azonnal érezni fogod a változást.
+
+Két dolgot én tettem hozzá, mert úgy gondolom, oda férnek. Az egyik: a videó csak elpazarolt **időről** beszél – én úgy mondom: **ÉLET-IDŐ**, mert a véges életünk megy el vele. A másik a **hatáskör**: hogy az ember olyan dolgokkal törődik, amelyekre egyáltalán nincs hatásköre, a saját hatáskörébe tartozó saját dolgaival viszont, ahol a lehető legtöbbet érhetné el, majdhogynem egyáltalán nem foglalkozik.
+
+Az emberek valóban elszabotálják a saját idejüket? És valóban az a legfontosabb, hogy kvízeket töltsenek ki – vagy mi más?
 
 **Claude (Anthropic) válasza:**
 
 ## Röviden: a tünetlista igaz, az ígéret nem
 
-A videót nem láttam, csak abból dolgozom, ahogy leírtad. Ami benne van, annak a nagyobbik része nem kitaláció. A halogatás valós és gyakori: aki ezzel foglalkozik, úgy becsüli, hogy a felnőttek nagyjából ötöde krónikus halogató – nem alkalmanként tolja el a dolgait, hanem ez lett az életmódja. A bűntudat, a más dolgaival való foglalkozás, a „csak a nyugalmamat védem” kifogás és a sikertől való félelem mind ismerős minták.
+A videót nem láttam, csak abból dolgozom, ahogy leírtad. Ami benne van – és amit te tettél hozzá –, annak a nagyobbik része nem kitaláció. A halogatás valós és gyakori: aki ezzel foglalkozik, úgy becsüli, hogy a felnőttek nagyjából ötöde krónikus halogató – nem alkalmanként tolja el a dolgait, hanem ez lett az életmódja. A bűntudat, a más dolgaival való foglalkozás, a „csak a nyugalmamat védem” kifogás és a sikertől való félelem mind ismerős minták.
 
 Ami nem igaz, az a vége. Egy kvíztől nem fogsz „szinte azonnal” változást érezni. És ez nem apróság, hanem a lényeg: a videó ugyanazt a mintát kínálja megoldásként, amelyről szól.
 
@@ -38,7 +42,7 @@ Ez pontosan az, amit az MD az alapvető tisztességről mond: a viselkedésünk�
 
 ## A más dolga és a saját dolgod
 
-A videó jól látja: rengeteg energia megy el arra, amire semmi hatásunk nincs. Más életére, más döntéseire, hírekre, vitákra, idegenek véleményére. Ez kényelmes, mert ott nem nekünk kell lépnünk. A saját hatáskörünk viszont kicsi és kényelmetlen: a mai napunk, a következő óránk, a következő mondatunk.
+Ezt a részt Domi tette hozzá a videóhoz, és jó helyre tette: rengeteg energia megy el arra, amire semmi hatásunk nincs. Más életére, más döntéseire, hírekre, vitákra, idegenek véleményére. Ez kényelmes, mert ott nem nekünk kell lépnünk. A saját hatáskörünk viszont kicsi és kényelmetlen: a mai napunk, a következő óránk, a következő mondatunk.
 
 Egy egyszerű kérdés sokat tisztít: **ez az én dolgom, vagy a másé?** Ha a másé, letehetem. Ha az enyém, megtehetem – nem holnap, nem „ha majd minden kész lesz”, hanem amennyit itt és most képes vagyok.
 
