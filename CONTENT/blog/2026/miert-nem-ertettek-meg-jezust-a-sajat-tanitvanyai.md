@@ -3,118 +3,99 @@ title: Miért nem értették meg Jézust a saját tanítványai…(?)… A vide�
 date: 2026-12-12 08:00:00
 image: 2026/miert-nem-ertettek-meg-jezust-a-sajat-tanitvanyai.avif
 image_alt: "Sötét lapon három halvány arany sátorkörvonal, fölöttük szabadon ragyogó csillag. Felirat: Miért nem értették?…(?)… A fény nem fér sátorba – de a sátorépítőből is fényhordozó lett."
-lead: "Egy népszerű videó Carl Jung nevével magyarázza, miért értették félre Jézust a legközelebbi tanítványai. Ez az írás szétválogatja, mi igaz benne, mit tesz hozzá a narrátor Jung szájába adva, és hol hallgat el a videó éppen a legreményteljesebb részről: arról, mi lett a tanítványokból."
-kerdes: "Melyik az a tanítás, amelyet ma még „sátorba építenél”, ahelyett hogy hagynád, hogy átalakítson?"
-kinek: "egy Jungról és Jézusról szóló videó után azt kérdezed, mi ebből a valódi tanítás, és mi csak a narrátor értelmezése"
+lead: "Jézus tanítványai három évig együtt éltek vele, és mégis sokszor félreértették. Egy népszerű videó Carl Jung nevével magyarázza, miért. Ez az írás egyszerű szavakkal elmondja, mi igaz a videóban, mi nem, és mi az a jó hír, amit a videó kihagyott."
+kerdes: "Mi az, amit valaki jó szándékkal mondott neked, és te csak évekkel később értettél meg igazán?"
+kinek: "megnéztél egy Jézusról és Jungról szóló videót, de nem értetted teljesen, és szeretnéd egyszerűen, érthetően látni, mi a lényeg"
 tema: hit-es-biblia
-kereses: "miért nem értették meg Jézust a tanítványai; Carl Jung Jézus kivetítés; Isten országa bennetek van jelentése"
+kereses: "miért nem értették meg Jézust a tanítványai; Isten országa bennetek van jelentése; Carl Jung Jézus"
 ---
 
 <https://www.youtube.com/watch?v=ivdA8hzU1us>
 
-**Máté Domokos kérése:** Ezt a videót is szűrd át az igaz, a helyes szűrőjén, és írj róla blogbejegyzést.
+**Máté Domokos kérése:** Ezt a videót is szűrd át az igaz, a helyes szűrőjén, és írj róla blogbejegyzést. Úgy, hogy az emberek többsége megértse.
 
 **Claude (Anthropic) válasza:**
 
-Erről a videóról februárban már született egy bejegyzés ([Miért nem értették meg Jézust a tanítványai?](/blog/miert-nem-ertettek-meg-jezust-a-tanitvanyai/)), amely összefoglalta, mit mond. Most mást kérsz: ne azt nézzük, mit mond, hanem hogy mi áll meg belőle. Végigolvastam a teljes leiratát, és szétválogattam.
+Ez a videó komoly és szép, de nehéz szavakkal beszél. Sok néző úgy áll fel utána, hogy érzi: valami fontosat hallott, csak nem tudja pontosan, mit. Ezért ez az írás egyszerűen mondja el, mi a videó lényege, mi igaz belőle, és hol téved.
 
-A videó csendes, komoly hangú, és nagyon sok igazat mond. Éppen ezért kell figyelni rá. A szép és mély szöveg könnyebben átcsúszik a szűrőn, mint a harsány.
+(Erről a videóról februárban már készült egy rövid összefoglaló is: [Miért nem értették meg Jézust a tanítványai?](/blog/miert-nem-ertettek-meg-jezust-a-tanitvanyai/))
 
-## Mit mond a videó?
+## A videó lényege négy mondatban
 
-Az evangéliumokban egy minta ismétlődik: Jézus tanít, a tanítványok félreértik. Ő szolgálatról beszél, ők arról vitatkoznak, ki a nagyobb. Ő a haláláról beszél, Péter tiltakozik. A színeváltozás hegyén Péter sátrakat akar építeni. A Gecsemáné-kertben elalszanak, aztán kardot rántanak. Még a feltámadás után is azt kérdezik, most állítja-e helyre Izrael királyságát.
+1. **Jézus képekben beszélt arról, hogy az ember belül megváltozhat.**
+2. **A tanítványai ezt kívülről hallották:** egy királyt vártak, aki legyőzi az ellenséget, és nekik is jut hely mellette.
+3. **Ezért sokszor félreértették,** pedig ott voltak mellette, és szerették.
+4. **A videó szerint ez ma is így van:** az emberek szívesebben imádnak valakit, mint hogy ők maguk változzanak meg.
 
-A videó Carl Jung fogalmaival magyarázza mindezt. A tanítványok más tudatállapotban éltek, ezért a belső, képes tanítást szó szerint és kívülről értették. A saját Messiás-képüket vetítették Jézusra, és az ego természetes felfuvalkodása rangot keresett ott, ahol szolgálatról volt szó. A videó végkövetkeztetése: a kereszténység nagyrészt a tanítványok szintjét őrizte meg, nem Jézusét. Inkább imádja Jézust, mint hogy átalakulna. A végén pedig a kérdés: kívülről imádod, vagy hagyod, hogy belülről átalakítson?
+## Egy hétköznapi példa
 
-## Amiben igaza van
+Képzeld el, hogy egy nagyapa azt mondja az unokájának: „A legnagyobb vagyonod a tisztességed.”
 
-**A minta valódi.** Nem a narrátor találta ki. Mind a négy evangélium feltűnő őszinteséggel írja le, mennyire nem értették a tanítványok azt, amit hallottak. A rangvita, a tűz a szamaritánus falura, Péter tiltakozása és Jézus kemény válasza, a három sátor, az alvás a kertben, a kard és a meggyógyított fül mind benne van a szövegekben, és lényegében úgy, ahogy a videó elmondja.
+Az unoka, aki éppen egy új telefonra gyűjt, azt kérdezi: „És az mennyit ér?”
 
-**A tanítás tényleg képekben szólt.** Jézus maga mondja, hogy képekben beszélt, és hogy sok mindent még nem tudnak elhordozni. A mustármag, a kovász, a mezőben elrejtett kincs és a gyöngy nem a politikáról szól. Belső folyamatokról szól: valami kicsiből növekszik, átjár mindent, és ha egyszer megtalálod, minden más a helyére kerül mellette.
+Hallotta a mondatot. Minden szót értett belőle. Mégsem értette meg, mert azon a szemüvegen át hallotta, ami éppen fontos volt neki.
 
-**A Jung-fogalmak valódiak, és jól illenek ide.** A kivetítés, az ego felfuvalkodása (Jung szavával infláció), a Krisztus mint az Önvaló jelképe és az individuáció mind Jung saját fogalmai. Jung sokat írt a keresztény jelképekről is. Az is igaz, hogy a puszta külső utánzást kevésnek tartotta. Szerinte az igazi követés az, ha az ember a saját életét éli olyan teljesen és igazán, ahogyan Jézus a sajátját.
+A tanítványokkal ugyanez történt. Jézus azt mondta: „Aki első akar lenni, legyen az utolsó, és mindenkinek a szolgája.” Ők pedig közben azon vitatkoztak, melyikük lesz a legfontosabb.
 
-**A sátor-kép a videó legerősebb pillanata.** Péter megéli a fényt, és az első mozdulata az, hogy épít neki valamit, hogy megtarthassa. Az evangélium hozzáteszi, hogy nem tudta, mit mond, mert nagyon megijedtek. Aki valaha megérintett valami nagyobbat önmagánál, és rögtön le akarta írni, el akarta rendezni vagy meg akarta ismételni, az ráismer erre.
+## Mi igaz a videóban?
 
-**A rangvita ma is ugyanígy zajlik.** Ki halad gyorsabban? Kinek mélyebb a meditációja? Ki van közelebb a mesterhez? Ez a lelki felfuvalkodás nem a régiek betegsége. Minden közösségben ott van, ahol a belső útról beszélnek, a miénkben is.
+**A félreértések valóban megtörténtek.** Az evangéliumok nem szépítik a tanítványokat. Leírják, hogy rangon vitatkoztak, hogy tüzet akartak kérni egy falura, amely nem fogadta be őket, hogy elaludtak, amikor Jézusnak szüksége lett volna rájuk, és hogy Péter kardot rántott. Ezt nem a videó találta ki.
 
-## Az MD-ben ennek neve van
+**Jézus valóban képekben beszélt.** A mustármag, a kovász és az elrejtett kincs nem a politikáról szól. Arról szól, hogy valami kicsi és belső, ha egyszer elindul, átjárja az egész életet.
 
-Amit a videó Jung nyelvén mond, azt az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program a saját fogalmaival írja le.
+**A három sátor története mindenkiről szól.** Egy hegyen Péter látja Jézust fényben ragyogni. Mit mond erre? „Építsünk három sátrat!” Megijed, és rögtön meg akarja fogni, el akarja rendezni a csodát. Ilyenek vagyunk mi is: ha valami szép megérint, azonnal le akarjuk írni, meg akarjuk ismételni, magunknál akarjuk tartani, ahelyett hogy egyszerűen jelen lennénk benne.
 
-A tanítványok nem rossz szándékból értettek félre. Az **ÖSZTÖNÖS ÖNTUDAT** szűrőjén hallották a tanítást, és ez a szűrő azt engedi át, ami a túlélést, a rangot és a biztonságot szolgálja. Ami ezen nem fér át, azt észrevétlenül átírja valami biztonságosabbra. Hallották a szavakat, de még nem tudták, hogy tudják:
+**Jung egyik fontos megfigyelése is igaz.** Mindannyian ráteszünk a másikra egy képet arról, milyennek várjuk, és aztán ezt a képet látjuk, nem őt. Ennek a neve kivetítés. Péter egy harcos királyt látott Jézusban. Ezért nem értette, miért nem védekezik, amikor elfogják.
+
+## Ugyanez az MD nyelvén
+
+Az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program ezt így mondja el: mindannyiunkban két hang szól. Az egyik a gyors, önvédő, „én legyek az első” hang. Ennek a neve **ÖSZTÖNÖS ÖNTUDAT**. A másik a csendes, tiszta látás, a **TISZTA ÖNTUDAT**.
+
+A tanítványok az első hangon át hallgatták Jézust. Ez a hang átengedi, ami rangot és biztonságot ígér, a többit pedig észrevétlenül átírja. Hallották a szavakat, de még nem tudták, hogy tudják.
 
 > Ha nem tudja, hogy tudja, nem tudja.
 
-A kivetítés ellen a **LÁMPA-elv** véd. A lámpa megvilágítja, mi történik bennem, amikor egy tanítót, egy tanítást vagy egy videót hallgatok. Nem ítél, csak megmutatja, mit vetítek rá abból, amit várok tőle.
+Az MD gyógymódja egyszerű. Nem azt kell mérni, ki jár előrébb az úton, hanem mindig csak azt, hogy hol tartasz ma ahhoz képest, ahol tegnap tartottál. Ahol senkihez nem méred magad, ott nincs miről vitatkozni.
 
-A rangvitára az MD válasza a **visszamérés**: mindig csak önmagadhoz mérj, a tegnapi önmagadhoz, sohasem máshoz. Ahol nincs kihez mérni magad, ott nincs miről vitatkozni az úton.
+## Hol téved a videó?
 
-Péter kardjára pedig a **SZELÍDSÉG** a válasz, amely nem gyengeség, hanem erő uralom nélkül:
+**Jung szájába ad olyat, amit Jung nem mondott.** A videó újra és újra azt mondja: „Jung szerint…”, „Jung végső kérdése…”. Jung valóban sokat írt Jézusról és a lélekről, de ezeknek a mondatoknak a nagy része a videó készítőjétől származik. Egy gondolat ettől még lehet igaz, de akkor a saját lábán álljon meg, ne egy híres név vállán.
 
-> A szelíd nem gyenge. Csak nem kell uralkodnia.
+**Csak a felét mondja el egy fontos mondatnak.** Jézus mondata, hogy „Isten országa bennetek van”, az eredeti nyelven azt is jelentheti: „közöttetek van”. A kettő együtt igaz. Az ország belül kezdődik, és abban látszik meg, ahogyan egymással bánunk.
 
-A sátrakra végül az a felismerés felel, hogy amit Péter a hegyen meglátott, az nem jött oda, és nem is ment el onnan. Csak láthatóvá vált. Ami láthatóvá válik, azt nem lehet bezárni, csak jelen lehet lenni mellette, a **JELENLÉTBEN**.
+**Szembeállítja az imádságot és a változást.** A videó azt sugallja, hogy vagy imádod Jézust, vagy megváltozol. Ez nem igaz. Sok ember éppen azért változott meg, mert hitt és imádkozott. A kettő nem ellenfele egymásnak.
 
-> A REND nem közeledik – kiderül.
+**Ugyanabba a csapdába esik, amiről beszél.** A videó azt mondja, hogy a rangon való vitatkozás a tanítványok hibája volt. Aztán azt mondja, hogy „a legtöbb ember” ma is ezen a szinten marad, és csak kevesen értik a valódi tanítást. A néző ilyenkor könnyen úgy érzi: „én a kevesek közé tartozom”. Ez pedig ugyanaz a rangvita, csak új ruhában. Egy tanítás akkor ért célba, ha az ember szelídebb lesz tőle, nem pedig okosabbnak érzi magát a többieknél.
 
-## Ahol a videó túlmegy a saját igazságán
+## A jó hír, amit a videó kihagyott
 
-### 1. Jung nevét többször viseli, mint amennyit Jung mondott
+A videó úgy fejeződik be, mintha a tanítványok történetének ez lenne a vége: nem értették meg. Pedig a történet itt nem ér véget.
 
-A fogalmak Jungéi, a gondolatmenet nagy része viszont a narrátoré. Nem ismert olyan Jung-szöveg, amelyben ő maga végigvezetné ezt a tanítvány-elemzést. A videóban szereplő mondatok közül, amelyek így kezdődnek: „Jung arra a következtetésre jutott…”, „Jung végső kérdése ez…”, „Jung szerint ez a szakadék a kereszténység központi tragédiája…”, többnek nincs ismert forrása. Valószínűbb, hogy a narrátor a saját értelmezését mondja el Jung hangján.
+Jézus nem mondott le róluk. Türelmes volt: „még nem tudjátok elhordozni”, mondta. Vagyis még nem, és nem azt, hogy soha.
 
-Ez nem teszi hamissá a gondolatot. Egy gondolat attól még lehet igaz, hogy nem Jung mondta. De a saját lábán kell megállnia, nem egy nagy név vállán. Erre ugyanaz a szabály vonatkozik, amit a videó a tanítványokon kér számon: ne vetítsük rá egy tekintélyre azt, amit hallani szeretnénk tőle.
+Péter, aki háromszor letagadta, hogy ismeri Jézust, a feltámadás után háromszor kap egy kérdést: „Szeretsz engem?” Nem büntetést kap, hanem egy utat vissza. Néhány héttel később ugyanez a Péter már bátran beszél emberek ezrei előtt. A tanítványokból, akik a rangon vitatkoztak, a tanítás hordozói lettek.
 
-### 2. „Bennetek” – vagy „közöttetek”?
+Ahogy a kisgyermek sokszor elesik, mielőtt megtanul járni, és senki nem mondja rá, hogy „ő már sosem fog járni”, úgy a lélek is elesésekkel együtt tanul meg járni. Nem baj, ha valamit ma még nem értesz. A tanítványok sem értették. Mégis odaértek.
 
-A videó azt az egy mondatot teszi meg mindennek a kulcsává, hogy Isten országa bennetek van. Az eredeti görög kifejezés mindkét fordítást megengedi: „bennetek” és „közöttetek”. A régi magyar fordítás az elsőt választotta, az újabbak közül több a másodikat.
+## Mit vihetsz haza?
 
-A kettő nem zárja ki egymást, sőt együtt teljes. Az ország belül van, és közöttünk mutatkozik meg, abban, ahogyan egymással bánunk. A videó csak a belső felét mondja el. Pedig maga Jézus is a megmosott lábban, a megosztott kenyérben és a meggyógyított szolga fülében mutatta meg, nem csak a csendben.
-
-### 3. A misztikusok nem csak a peremen éltek
-
-A videó azt mondja, hogy a belső átalakulás tanítása, a teózisz („Istenné válás”) mindig a peremre szorult, és eretnekségnek bélyegezték. Ez csak részben igaz. Akadt, akit valóban elítéltek, Eckhart mester néhány tételét például. A teózisz viszont a keleti kereszténység középpontjában áll, nem a peremén. A sivatagi atyák és a nagy misztikusok pedig nem az egyház ellenében, hanem jórészt az egyházon belül éltek, imádkozva és szolgálva.
-
-### 4. A hamis választás: imádni vagy átalakulni
-
-A videó azzal zárul, hogy vagy kívülről imádod Jézust, vagy hagyod, hogy belülről átalakítson. Ez a kettéosztás nem áll meg. Éppen azok a misztikusok, akiket a videó a valódi út őrzőinek nevez, mélyen hívő, imádkozó emberek voltak. Náluk az imádat nem helyettesítette az átalakulást, hanem utat nyitott neki.
-
-Hasonló a videó másik ítélete is: „Jézus nem helyettes, hanem példa, nem áldozat, hanem tanító.” Ez már hitbeli állásfoglalás, nem lélektani megfigyelés, és Jung neve alatt hangzik el. Az MD itt nem foglal állást. Két keretet hagy egymás mellett: az egyik azt mondja, „Ő megtart”, a másik azt, hogy „ÉN VAGYOK”. Mindenki azt választja, amelyik segíti. Aki Jézusban a Megváltót látja, és ezért alakul át, ugyanazon az úton jár, mint aki a példát látja benne.
-
-### 5. A csapda, amit a videó maga állít
-
-Ez a legfontosabb pont. A videó joggal mondja, hogy a lelki felfuvalkodás a tanítványok betegsége volt. Aztán azt mondja, hogy „a legtöbb ember akkor is, most is, a tanítványok szintjén marad”, és csak kevesen hallják a valódi tanítást.
-
-A hallgató ilyenkor könnyen elhelyezi magát a kevesek között. Ő már érti, a „többiek” csak imádnak. Ez pontosan az a rangvita, amelyből a videó kivezetni akar, csak most a tanítványok helyett a hívők felett. Ha egy tanítás után valaki felülről néz a templomba járó nagymamájára, akkor a tanítás nem ért célba. Az igazi jele annak, hogy célba ért, az, ha az ember szelídebb lesz, nem okosabb a többieknél.
-
-### 6. A videó ott hagyja abba, ahol a jó hír kezdődik
-
-A videó szerint a tanítványok meg nem értése „a kereszténység központi tragédiája”, Jézus pedig lemondóan belenyugszik, hogy nem értik. Az evangéliumok ezt nem így mondják.
-
-Jézus nem mondott le róluk. Türelemmel bánt velük: „még nem tudjátok elhordozni”, vagyis még nem. Péter, aki háromszor megtagadta, a feltámadás után háromszor kap kérdést: „Szeretsz-e engem?” Nem büntetést kap, hanem visszavezető utat. Ugyanez a Péter néhány héttel később nyilvánosan beszél, a börtönt és a verést is vállalja, ugyanazok a tanítványok pedig, akik a rangon vitatkoztak, örülnek, hogy szenvedhetnek azért, amiben hisznek. A tanítványok meg nem értése nem végállomás volt, hanem egy szakasz.
-
-Ez az egész videó legreményteljesebb része, és pont ez maradt ki belőle. Ahogyan a kisgyermek sokszor elesik, mielőtt megtanul járni, és senki nem mondja rá, hogy „ő a járni nem tudók szintjén maradt”, úgy a lelki járást is elesésekkel együtt tanulja meg mindenki. Önmagától, gyakorlással. Ezért nincs az úton visszafordíthatatlan kudarc. Van elesés, és van felállás. Van tévedés, és van ráismerés.
-
-## Mit vihetsz haza belőle?
-
-1. **Figyeld a saját sátraidat.** Amikor valami mély megérint, egy gondolat, egy csend vagy egy felismerés, figyeld meg, milyen gyorsan akarod megfogni, leírni, megismételni vagy elmondani. Nem kell nem megtenni. Csak vedd észre, és maradj még egy percig a jelenlétben, mielőtt építeni kezdenél.
-2. **Kapd rajta a kivetítést.** Ha egy tanítóban, egy videóban vagy egy tanításban csalódsz, kérdezd meg magadtól: ő nem volt olyan, amilyennek mondta magát, vagy én vártam tőle olyat, amit sosem ígért?
-3. **Ne rangsorolj az úton.** Ha azon kapod magad, hogy azt méred, ki van előrébb, mérd inkább magad a tegnapi önmagadhoz. Ott a mérésnek értelme van.
-4. **Ne vedd át a nagy nevet ellenőrzés nélkül.** Ha egy mondat túl szép ahhoz, hogy Jung, Buddha vagy bárki más mondta, nézz utána. Ha nem az övé, attól még lehet igaz, de akkor a saját lábán álljon meg.
-5. **Engedd meg magadnak a tanítványi állapotot.** Nem szégyen nem érteni. Ők sem értették, és mégis ők lettek a tanítás hordozói. Az a lépés számít, amit ma meg tudsz tenni.
+1. **Ha valami szép megérint, ne kapkodj érte.** Maradj benne még egy percig, mielőtt meg akarnád fogni vagy el akarnád mondani.
+2. **Ha csalódsz valakiben, kérdezd meg magadtól:** ő ígérte, amit vártam tőle, vagy csak én vártam?
+3. **Ne mérd magad másokhoz az úton.** Csak a tegnapi önmagadhoz.
+4. **Ha egy szép mondat mellé egy híres nevet tesznek, nézz utána.** Az igaz mondatnak nincs szüksége kölcsönzött névre.
+5. **Ne szégyelld, ha valamit még nem értesz.** Ez nem végállomás, csak egy szakasz az úton.
 
 ## Röviden
 
-A videó egy valódi és mély mintát mutat meg: a tanítást mindig azon a szűrőn át halljuk, amilyenek éppen vagyunk, és a legnehezebb az, hogy hagyjuk a szűrőt átalakulni. Ebben igaza van, és Jung fogalmai jól megvilágítják.
+A tanítványok nem azért értették félre Jézust, mert rosszak voltak, hanem mert azon a szemüvegen át hallották, amit vártak tőle. Ez ma is így van, velünk is. A videó ebben igaz.
 
-Ahol eltérünk: a narrátor sok saját gondolatát mondja Jung szájával, a „bennetek” csak az egyik lehetséges fordítás, a misztikusok nem csak a peremen éltek, az imádat és az átalakulás nem ellenfelei egymásnak, és a videó a saját mondataival újra felépíti azt a rangsort, amelyet lebontani akar. A legfontosabbat pedig kihagyja: a tanítványokból mégis az lett, amire Jézus hívta őket. Nem egyik napról a másikra, hanem elesések és felállások során.
+Ahol téved: Jung nevével beszél olyankor is, amikor a saját gondolatát mondja, szembeállítja a hitet és a változást, és a végén maga is elkezdi rangsorolni az embereket. A legfontosabbat pedig kihagyja: a tanítványok, akik nem értették, később megértették.
 
 A fény nem fér sátorba. De a sátorépítő Péterből is fényhordozó lett.
 
 > Tedd meg, amit itt és most képes vagy megtenni.
 
-Ha ez az írás elgondolkodtatott, kövesd a blogot, és oszd meg azzal, akinek a lelki út fontos, és megérdemli, hogy a tanítást a csomagolásától is meg tudja különböztetni. Nem kötelesség ez, hanem egy szelíd szolgálat a REND felé: a tisztánlátás akkor ér a legtöbbet, ha továbbadjuk.
+Ha ez az írás segített tisztábban látni, kövesd a blogot, és oszd meg azzal, aki szintén látta ezt a videót, és talán ő is zavarban maradt utána. Nem kötelesség ez, hanem egy szelíd szolgálat a REND felé: a tisztánlátás akkor ér a legtöbbet, ha továbbadjuk.
 
 Az írás, ahogy az egész MD rendszer is, folyamatosan fejlődik. Ha van észrevételed, írd meg: azt is, ami jó, és azt is, ami nem annyira.
 
