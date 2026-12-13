@@ -9783,5 +9783,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/vieme-a-predsa-nekoname-400x225.avif 400w, /images/2026/vieme-a-predsa-nekoname-768x432.avif 768w, /images/2026/vieme-a-predsa-nekoname.avif 1024w"
+  },
+  "/images/2026/you-dont-blow-the-wind-but-you-set-the-sail-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/you-dont-blow-the-wind-but-you-set-the-sail-400x225.avif 400w, /images/2026/you-dont-blow-the-wind-but-you-set-the-sail-768x432.avif 768w, /images/2026/you-dont-blow-the-wind-but-you-set-the-sail.avif 1024w"
+  },
+  "/images/2026/you-dont-blow-the-wind-but-you-set-the-sail-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/you-dont-blow-the-wind-but-you-set-the-sail-400x225.avif 400w, /images/2026/you-dont-blow-the-wind-but-you-set-the-sail-768x432.avif 768w, /images/2026/you-dont-blow-the-wind-but-you-set-the-sail.avif 1024w"
+  },
+  "/images/2026/you-dont-blow-the-wind-but-you-set-the-sail.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/you-dont-blow-the-wind-but-you-set-the-sail-400x225.avif 400w, /images/2026/you-dont-blow-the-wind-but-you-set-the-sail-768x432.avif 768w, /images/2026/you-dont-blow-the-wind-but-you-set-the-sail.avif 1024w"
+  },
+  "/images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu-400x225.avif 400w, /images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu-768x432.avif 768w, /images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu.avif 1024w"
+  },
+  "/images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu-400x225.avif 400w, /images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu-768x432.avif 768w, /images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu.avif 1024w"
+  },
+  "/images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu-400x225.avif 400w, /images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu-768x432.avif 768w, /images/2026/vantul-nu-l-sufli-tu-dar-panza-o-potrivesti-tu.avif 1024w"
+  },
+  "/images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty-400x225.avif 400w, /images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty-768x432.avif 768w, /images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty.avif 1024w"
+  },
+  "/images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty-400x225.avif 400w, /images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty-768x432.avif 768w, /images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty.avif 1024w"
+  },
+  "/images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty-400x225.avif 400w, /images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty-768x432.avif 768w, /images/2026/vietor-nefukas-ty-ale-plachtu-nastavujes-ty.avif 1024w"
   }
 }
