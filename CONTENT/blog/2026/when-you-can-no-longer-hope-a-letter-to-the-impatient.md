@@ -54,6 +54,16 @@ And here is the turn: **hope does not come before the deed, but after it.** Whoe
 
 ![Seeds falling from a tilted bowl into the dark soil, one of them already sprouting, a faint dawn above; two captions: hope does not come before the deed, but after it – do what you are able to do here and now](/images/2026/when-you-can-no-longer-hope-a-letter-to-the-impatient-inline-2.avif)
 
+## Nothing lasting can be built on lies
+
+Today's human world often feels as if old lies were being kept alive. Many believe them, many *want* to believe them, and some want to make others believe them too – even by force. As if something good and lasting could grow out of everyday life built on lies.
+
+It cannot. This is not an opinion but how the ORDER works: what aligns with it endures; what moves away from it falls apart. A house built on lies may be tall and shining, but there is a crack in its foundation. Every day we build on it only pushes suffering further into the unforeseeable future – onto our children and grandchildren.
+
+Yet there is comfort in this too. If a lie cannot build anything lasting, then its dominion is not lasting either. And the reverse is also true: what is built on decency and truth endures, even if today it looks small and quiet. You do not need to overthrow the old lies. It is enough that your own day is not built on them: that your word is true, your work is decent, and when you stray, you return.
+
+Máté Domokos puts it like this: **life is only worth living well. But without decency, truth and constant alignment with the ORDER, a happy human life is not possible.** So you do not need to wait for hope. Even today you can choose what endures.
+
 ## The world was not placed on your shoulders
 
 Someone with this much compassion tends to take the weight of the whole world onto their own shoulders. And then they collapse under it, and believe they have failed.

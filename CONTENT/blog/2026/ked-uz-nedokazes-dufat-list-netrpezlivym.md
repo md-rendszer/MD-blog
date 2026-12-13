@@ -54,6 +54,16 @@ A tu je obrat: **nádej neprichádza pred činom, ale po ňom.** Kto urobí jedn
 
 ![Z naklonenej misy padajú semená do tmavej zeme, jedno z nich už vyklíčilo, nad ňou slabý úsvit; dva nápisy: nádej neprichádza pred činom, ale po ňom – urob, čo tu a teraz dokážeš urobiť](/images/2026/ked-uz-nedokazes-dufat-list-netrpezlivym-inline-2.avif)
 
+## Na lži sa nedá postaviť nič trvalé
+
+Dnešný ľudský svet často pôsobí, akoby sme udržiavali pri živote staré lži. Mnohí im veria, mnohí im *chcú* veriť a niektorí chcú, aby im verili aj iní – hoci aj násilím. Akoby z každodenného života postaveného na lžiach mohlo vzniknúť niečo dobré a trvalé.
+
+Nemôže. Nie je to názor, ale spôsob, akým funguje PORIADOK: čo sa s ním zlaďuje, pretrvá; čo sa od neho vzďaľuje, rozpadne sa. Dom postavený na lži môže byť vysoký a lesklý, ale v základoch má trhlinu. Každý deň, ktorý naň ešte postavíme, len odsúva utrpenie do nedohľadnej budúcnosti – na naše deti a vnúčatá.
+
+No aj v tom je útecha. Ak lož nedokáže postaviť nič trvalé, potom ani jej nadvláda nie je trvalá. A platí to aj naopak: čo stojí na slušnosti a pravde, pretrvá, aj keď sa dnes zdá malé a tiché. Nemusíš zvrhnúť staré lži. Stačí, ak tvoj deň na nich nestojí: ak je tvoje slovo pravdivé, tvoja práca poctivá, a keď sa odchýliš, vrátiš sa.
+
+Máté Domokos to hovorí takto: **žiť sa oplatí len dobre. Ale bez slušnosti, pravdy a neustáleho zlaďovania s PORIADKOM nie je možné žiť šťastný ľudský život.** Preto nemusíš čakať na nádej. Aj dnes si môžeš zvoliť to, čo pretrvá.
+
 ## Svet nepoložili na tvoje plecia
 
 Kto má v sebe toľko súcitu, má sklon brať na svoje plecia ťarchu celého sveta. A potom sa pod ňou zrúti a myslí si, že zlyhal.

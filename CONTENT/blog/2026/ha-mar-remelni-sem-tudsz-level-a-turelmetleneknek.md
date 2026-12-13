@@ -52,6 +52,16 @@ A paraszt sem tudja, milyen termés lesz jövőre. Mégis elveti a magot. Nem az
 
 ![Egy megdöntött tálból magok hullanak a sötét földbe, egyikből már kihajtott a csíra, fölötte halvány hajnal; két felirat: a remény nem a tett előtt jön, hanem utána – tedd meg, amit itt és most képes vagy megtenni](/images/2026/ha-mar-remelni-sem-tudsz-level-a-turelmetleneknek-inline-2.avif)
 
+## Hazugságra nem lehet maradandót építeni
+
+Sokszor olyan ez a mai emberi világ, mintha régi hazugságokat éltetnénk tovább. Sokan elhiszik őket, sokan el *akarják* hinni, és van, aki másokkal is el akarja hitetni – akár erőszakkal is. Mintha a hazugságra épített mindennapokból valami maradandó jó születhetne.
+
+Nem születhet. Ez nem vélemény, hanem a REND működése: ami hozzá igazodik, az fennmarad; ami eltávolodik tőle, az szétesik. A hazugságra épített ház lehet magas és fényes, de repedés van az alapjában. Minden nap, amelyet ráépítünk, csak kitolja a szenvedést a beláthatatlan jövőbe – a gyermekeinkre, az unokáinkra.
+
+Ebben azonban vigasztalás is rejlik. Ha a hazugság nem tud maradandót építeni, akkor az uralma sem maradandó. És fordítva is igaz: ami tisztességre, igazságra épül, az akkor is megmarad, ha ma kicsinek és csendesnek látszik. Nem kell megdöntened a régi hazugságokat. Elég, ha a te napod nem épül rájuk: ha a szavad igaz, a munkád tisztességes, és amikor eltérsz, visszatérsz.
+
+Máté Domokos így mondja: **élni csak jól érdemes. De tisztesség, igazság és a REND-hez való mindenkori igazodás nélkül boldog emberi életet élni nem lehet.** Ezért nem a reményre kell várnod. Ma is választhatod azt, ami megmarad.
+
 ## A világot nem a te válladra rakták
 
 Akiben ennyi együttérzés van, az hajlamos az egész világ súlyát a saját vállára venni. És aztán összeroskad alatta, és azt hiszi, kudarcot vallott.

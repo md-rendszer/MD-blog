@@ -54,6 +54,16 @@ Nici țăranul nu știe ce recoltă va fi la anul. Și totuși seamănă. Nu pen
 
 ![Dintr-un bol înclinat cad semințe în pământul întunecat, una dintre ele a încolțit deja, deasupra zorii abia mijind; două inscripții: speranța nu vine înaintea faptei, ci după ea – fă ce ești în stare să faci aici și acum](/images/2026/cand-nu-mai-poti-spera-scrisoare-catre-cei-nerabdatori-inline-2.avif)
 
+## Pe minciună nu se poate clădi nimic trainic
+
+Lumea oamenilor de azi pare adesea că ține în viață minciuni vechi. Mulți le cred, mulți *vor* să le creadă, iar unii vor să-i facă și pe alții să le creadă – chiar și cu forța. Ca și cum din viața de zi cu zi clădită pe minciuni s-ar putea naște ceva bun și trainic.
+
+Nu se poate. Aceasta nu e o părere, ci felul în care funcționează ORDINEA: ce se aliniază ei dăinuie; ce se îndepărtează de ea se destramă. O casă clădită pe minciună poate fi înaltă și strălucitoare, dar are o fisură în temelie. Fiecare zi pe care o mai clădim pe ea doar împinge suferința mai departe, într-un viitor nevăzut – asupra copiilor și nepoților noștri.
+
+Totuși, și în asta e o mângâiere. Dacă minciuna nu poate clădi nimic trainic, atunci nici dominația ei nu e trainică. Și invers: ce e clădit pe cinste și adevăr rămâne, chiar dacă azi pare mic și tăcut. Nu trebuie să dobori minciunile vechi. E de ajuns ca ziua ta să nu fie clădită pe ele: cuvântul tău să fie adevărat, munca ta cinstită, iar când te abați, să te întorci.
+
+Máté Domokos o spune așa: **merită să trăiești doar trăind bine. Dar fără cinste, adevăr și aliniere neîncetată la ORDINE, o viață omenească fericită nu este cu putință.** De aceea nu trebuie să aștepți speranța. Chiar și azi poți alege ceea ce rămâne.
+
 ## Lumea nu a fost pusă pe umerii tăi
 
 Cine are atâta compasiune e înclinat să ia pe umerii săi greutatea lumii întregi. Apoi se prăbușește sub ea și crede că a eșuat.
