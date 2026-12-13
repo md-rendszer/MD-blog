@@ -65,6 +65,34 @@ Eine Aussage konnte ich nicht anhand einer Quelle überprüfen: das im Video als
 - **Hunnen und Langobarden** – die Völker des 5. und 6. Jahrhunderts, über die das Video schweigt.
 - **Die neuesten Untersuchungen zu den landnehmenden Ungarn.** Eine Studie von 2022 fand, dass die Vorfahren des eingewanderten Kerns der Landnehmer Verwandte der heutigen Mansen waren, die sich unterwegs mit Sarmaten und Hunnen vermischten; und dass die Einwanderer in jeder Epoche gegenüber den Einheimischen in der Minderheit waren. Eine Studie von 2025 bestimmte den Südural als eine Hauptquelle der landnehmenden Ungarn und zeigte eine rasche Wanderung. Nach derselben Forschung war die Mehrheit der Bewohner des Beckens zu Beginn des 10. Jahrhunderts europäisch geprägt, und die von den Awaren mitgebrachte ostasiatische Komponente war damals nur noch in Spuren vorhanden.
 
+## Skythen, Daker, Sarmaten, Hunnen – und die Partherfrage
+
+Das Video sagt über diese Völker fast nichts, obwohl sie wichtige Schichten der Vergangenheit des Beckens sind.
+
+- **Skythen.** Im 7.–6. Jahrhundert v. Chr. verbreitete sich die skythische Kultur in der Großen Ungarischen Tiefebene. Sie waren ein iranischsprachiges Reitervolk aus der Steppe.
+- **Daker.** Im 1. Jahrhundert v. Chr. herrschten sie östlich der Theiß und in Siebenbürgen. Rom besiegte sie erst in Trajans zwei Kriegen (101–102 und 105–106); 106 entstand die Provinz Dakien.
+- **Sarmaten (Jazygen).** Um 50 n. Chr. ließen sie sich zwischen Donau und Theiß nieder und lebten dort bis ins 4. Jahrhundert. Die Tiefebene wurde nie römische Provinz: Die Reichsgrenze blieb an der Donau, und die Jazygen lebten neben ihr – mal als Pufferstaat Roms, mal als seine Gegner. Auch in der Abstammung der landnehmenden Ungarn gibt es eine sarmatische Komponente, und die Jassen alanischer Herkunft, die sich im 13. Jahrhundert hier ansiedelten, sind späte Verwandte derselben Völkerfamilie.
+- **Hunnen.** Zu Beginn des 5. Jahrhunderts wurde das Becken zum Zentrum ihres Reiches; 433 trat Rom ihnen auch Pannonien ab. Nach der Genetik kam ihr eingewanderter Kern aus dem heutigen Mongolei-Gebiet, von Nachfahren der asiatischen Hunnen (Xiongnu), und eine hunnische Linie wurde auch unter den landnehmenden Ungarn nachgewiesen.
+
+### Die Parther-Daher-Behauptung
+
+Seit Jahrzehnten kursiert die Ansicht, das Karpatenbecken habe unter parthischem Schutz gestanden, die Parther hätten hier einen daischen Stamm skythischer Herkunft gegen Rom angesiedelt, und die Römer hätten deshalb erst um 101 n. Chr. eindringen können.
+
+Daran ist ein echter Kern:
+
+- Die Namen der Daker und der Daher ähneln sich (lateinisch *Daci* und *Dahae*), und manche Forscher vermuten eine alte Verwandtschaft zwischen ihnen.
+- Das parthische Herrscherhaus stammte aus einem der daischen Stämme, den Parnern.
+- Die Daker leisteten Rom tatsächlich lange Widerstand, und der entscheidende Krieg begann 101.
+
+Hier aber reißt die Kette:
+
+- Ähnliche Namen beweisen nicht, dass es dasselbe Volk war.
+- Die Daher lebten südöstlich des Kaspischen Meeres, im Gebiet des heutigen Turkmenistan. Für ihre Anwesenheit im Karpatenbecken gibt es weder eine antike Quelle noch einen archäologischen Fund.
+- Die Parther kämpften gegen Rom im Osten, in Mesopotamien und Armenien. Nichts deutet darauf hin, dass sie das Karpatenbecken verteidigten oder hier jemanden ansiedelten.
+- Transdanubien hatte Rom bereits bis 9 n. Chr. erobert. Nach 101 folgte nur noch Dakien.
+
+Kurz gesagt: der dakische Widerstand und die sarmatische Tiefebene sind echte Geschichte; der parthische Schutz ist die übertriebene Fortführung einer echten Vermutung.
+
 ## Woran du ein solches Video erkennst
 
 Dieses Video ist nicht böswillig. Eher wurde es schnell und ohne Prüfung gemacht. Einige Zeichen, die du selbst erkennen kannst:

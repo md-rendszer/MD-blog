@@ -65,6 +65,34 @@ O afirmație nu am putut-o verifica din surse: „marea necropolă avară de la 
 - **Hunii și longobarzii** – popoarele secolelor V și VI, despre care videoclipul nu spune nimic.
 - **Cele mai noi studii despre cuceritorii maghiari.** Un studiu din 2022 arată că strămoșii nucleului de imigranți ai cuceritorilor erau rude ale mansilor de azi, care pe drum s-au amestecat cu sarmați și huni; și că în fiecare epocă imigranții au fost minoritari față de localnici. Un studiu din 2025 a identificat zona Uralului de Sud drept una dintre sursele principale ale cuceritorilor maghiari și a arătat o migrație rapidă. Potrivit aceleiași cercetări, majoritatea locuitorilor Bazinului de la începutul secolului X aveau un caracter european, iar componenta est-asiatică adusă de avari mai supraviețuia atunci doar în urme.
 
+## Sciți, daci, sarmați, huni – și întrebarea partă
+
+Videoclipul nu spune aproape nimic despre aceste popoare, deși ele sunt straturi importante ale trecutului Bazinului.
+
+- **Sciții.** În secolele VII–VI î.Hr., cultura scitică s-a răspândit în Câmpia Panonică. Erau un popor de călăreți din stepă, de limbă iraniană.
+- **Dacii.** În secolul I î.Hr. stăpâneau la est de Tisa și în Transilvania. Roma i-a învins abia în cele două războaie ale lui Traian (101–102 și 105–106); provincia Dacia a fost creată în 106.
+- **Sarmații (iazigii).** În jurul anului 50 d.Hr. s-au așezat între Dunăre și Tisa și au trăit acolo până în secolul IV. Câmpia nu a devenit niciodată provincie romană: granița imperiului a rămas pe Dunăre, iar iazigii au trăit alături, când ca stat-tampon al Romei, când ca dușmani ai ei. Există o componentă sarmatică și în ascendența cuceritorilor maghiari, iar iașii (jászii), de origine alană, așezați aici în secolul XIII, sunt rude târzii ale aceleiași familii de popoare.
+- **Hunii.** La începutul secolului V, Bazinul a devenit centrul imperiului lor; în 433 Roma le-a cedat și Pannonia. Potrivit geneticii, nucleul lor de imigranți a venit de pe teritoriul Mongoliei de azi, din urmașii hunilor asiatici (Xiongnu), iar o linie hunică a fost găsită și printre cuceritorii maghiari.
+
+### Afirmația despre parți și dahi
+
+De decenii circulă ideea că Bazinul Carpatic s-ar fi aflat sub protecție partă, că parții ar fi așezat aici, împotriva Romei, un trib dah de origine scitică și că din acest motiv romanii ar fi putut pătrunde abia în jurul anului 101 d.Hr.
+
+Există un sâmbure real:
+
+- Numele dacilor și al dahilor se aseamănă (în latină *Daci* și *Dahae*), iar unii cercetători presupun o înrudire străveche între ei.
+- Dinastia partă provine dintr-unul dintre triburile dahilor, parnii.
+- Dacii au rezistat într-adevăr mult timp Romei, iar războiul decisiv a început în 101.
+
+Dar aici lanțul se rupe:
+
+- Asemănarea numelor nu dovedește că este vorba de același popor.
+- Dahii trăiau la sud-est de Marea Caspică, în zona Turkmenistanului de azi. Pentru prezența lor în Bazinul Carpatic nu există nici sursă antică, nici descoperire arheologică.
+- Parții s-au luptat cu Roma în est, în Mesopotamia și Armenia. Nimic nu indică faptul că ar fi apărat Bazinul Carpatic sau că ar fi așezat pe cineva aici.
+- Roma ocupase Transdanubia deja până în anul 9 d.Hr. După 101 a urmat doar Dacia.
+
+Pe scurt: rezistența dacă și Câmpia sarmatică sunt istorie reală; protecția partă este o extindere exagerată a unei ipoteze reale.
+
 ## După ce recunoști un astfel de videoclip
 
 Acest videoclip nu este rău intenționat. Mai degrabă a fost făcut repede și fără verificare. Câteva semne pe care le poți observa singur:

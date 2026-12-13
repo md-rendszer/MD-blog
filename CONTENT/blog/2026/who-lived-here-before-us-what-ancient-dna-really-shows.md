@@ -65,6 +65,34 @@ One claim I could not verify from a source: the “large Avar-period cemetery of
 - **Huns and Longobards** – the peoples of the 5th and 6th centuries, whom the video does not mention.
 - **The newest studies of the conquering Hungarians.** A 2022 study found that the ancestors of the conquerors’ immigrant core were relatives of today’s Mansi, who mixed with Sarmatians and Huns on the way; and that in every period the immigrants were a minority compared with the locals. A 2025 study identified the southern Urals as a primary source of the conquering Hungarians and showed a rapid migration. According to the same research, most inhabitants of the Basin in the early 10th century were European in character, and the East Asian component brought by the Avars survived only in traces by then.
 
+## Scythians, Dacians, Sarmatians, Huns – and the Parthian question
+
+The video says almost nothing about these peoples, although they are important layers of the Basin’s past.
+
+- **Scythians.** In the 7th–6th centuries BC Scythian culture spread across the Great Hungarian Plain. They were an Iranian-speaking horse-riding people from the steppe.
+- **Dacians.** In the 1st century BC they ruled east of the Tisza and in Transylvania. Rome defeated them only in Trajan’s two wars (101–102 and 105–106); the province of Dacia was created in 106.
+- **Sarmatians (Iazyges).** Around AD 50 they settled between the Danube and the Tisza and lived there until the 4th century. The Great Plain never became a Roman province: the empire’s border stayed on the Danube, and the Iazyges lived beside it, sometimes as Rome’s buffer state, sometimes as its enemy. There is a Sarmatian component in the ancestry of the conquering Hungarians, too, and the Jász, of Alan origin, who settled here in the 13th century, are late relatives of the same family of peoples.
+- **Huns.** In the early 5th century the Basin became the centre of their empire; in 433 Rome also ceded Pannonia to them. According to genetics, their immigrant core came from present-day Mongolia, from descendants of the Asian Huns (Xiongnu), and a Hun-related strand has been found among the conquering Hungarians as well.
+
+### The Parthian–Dahae claim
+
+For decades a view has circulated that the Carpathian Basin stood under Parthian protection, that the Parthians settled a Dahae tribe of Scythian origin here against Rome, and that the Romans could therefore break in only around AD 101.
+
+There is a real kernel to this:
+
+- The names of the Dacians and the Dahae are similar (in Latin *Daci* and *Dahae*), and some scholars assume an ancient kinship between them.
+- The Parthian ruling house came from one of the Dahae tribes, the Parni.
+- The Dacians really did resist Rome for a long time, and the decisive war began in 101.
+
+But here the chain breaks:
+
+- Similar names do not prove that they were the same people.
+- The Dahae lived south-east of the Caspian Sea, in the region of today’s Turkmenistan. There is neither an ancient source nor an archaeological find for their presence in the Carpathian Basin.
+- The Parthians fought Rome in the east, in Mesopotamia and Armenia. Nothing suggests that they defended the Carpathian Basin or settled anyone here.
+- Rome had conquered Transdanubia by AD 9. After 101 only Dacia followed.
+
+In short: Dacian resistance and the Sarmatian Great Plain are real history; Parthian protection is an exaggerated extension of a real suggestion.
+
 ## How to recognise a video like this
 
 This video is not malicious. Rather, it was made quickly and without checking. A few signs you can spot yourself:

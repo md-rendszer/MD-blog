@@ -63,6 +63,34 @@ Egy állítást nem tudtam forrással ellenőrizni: a videóban említett „ér
 - **Hunok és longobárdok** – az 5. és a 6. század népei, akikről a videó nem szól.
 - **A honfoglalók legújabb vizsgálatai.** Egy 2022-es tanulmány szerint a honfoglalók bevándorló magjának ősei a mai manysik rokonai voltak, akik útközben szarmatákkal és hunokkal keveredtek; és minden korszakban a bevándorlók voltak kisebbségben a helyiekhez képest. Egy 2025-ös tanulmány a Dél-Urál vidékét azonosította a honfoglalók egyik elsődleges forrásaként, és gyors vándorlást mutatott ki. Ugyanez a kutatás szerint a 10. század eleji medence lakóinak többsége európai jellegű volt, az avar kori kelet-ázsiai összetevő ekkorra már csak nyomokban maradt meg.
 
+## Szkíták, dákok, szarmaták, hunok – és a pártus kérdés
+
+A videó ezekről a népekről szinte semmit nem mond, pedig a medence múltjának fontos rétegei.
+
+- **Szkíták.** A Kr. e. 7–6. században a szkíta kultúra elterjedt az Alföldön. Iráni nyelvű lovas nép voltak a sztyeppéről.
+- **Dákok.** A Kr. e. 1. században a Tiszától keletre és Erdélyben uralkodtak. Róma csak Traianus két háborújában (101–102 és 105–106) győzte le őket; 106-ban jött létre Dácia provincia.
+- **Szarmaták (jazigok).** Kr. u. 50 körül telepedtek meg a Duna–Tisza közén, és a 4. századig ott éltek. Az Alföld soha nem lett római tartomány: a birodalom határa a Duna maradt, a jazigok pedig hol Róma ütközőállamaként, hol ellenfeleként éltek mellette. A honfoglalók őseinek génállományában is van szarmata összetevő, és a 13. században betelepült, alán eredetű jászok ugyanennek a népcsaládnak a késői rokonai.
+- **Hunok.** Az 5. század elején a medence lett birodalmuk központja; 433-ban Róma Pannóniát is átengedte nekik. A genetika szerint bevándorló magjuk a mai Mongólia területéről, az ázsiai hunok (hsziungnuk) leszármazottaiból érkezett, és hun eredetű szálat a honfoglalók között is kimutattak.
+
+### A pártus–daha állítás
+
+Évtizedek óta kering az a nézet, hogy a Kárpát-medence pártus védelem alatt állt, a pártusok egy szkíta eredetű daha törzset telepítettek ide Róma ellen, és a rómaiak emiatt csak Kr. u. 101 körül tudtak betörni.
+
+Ennek van valódi magja:
+
+- A dákok és a dahák neve hasonlít (latinul *Daci* és *Dahae*), és egyes kutatók ókori rokonságot is feltételeznek közöttük.
+- A dahák egyik törzséből, a parnokból lett a pártus uralkodóház.
+- A dákok valóban sokáig ellenálltak Rómának, és 101-ben kezdődött a döntő háború.
+
+A lánc viszont itt elszakad:
+
+- A névhasonlóság nem bizonyítja, hogy ugyanarról a népről van szó.
+- A dahák a Kaszpi-tengertől délkeletre, a mai Türkmenisztán vidékén éltek. Kárpát-medencei jelenlétükről nincs se ókori forrás, se régészeti lelet.
+- A pártusok Rómával keleten, Mezopotámiában és Örményországban harcoltak. Semmi nem szól amellett, hogy a Kárpát-medencét védték vagy ide telepítettek volna bárkit.
+- A Dunántúlt Róma már Kr. u. 9-re elfoglalta. 101 után csak Dácia következett.
+
+Röviden: a dák ellenállás és a szarmata Alföld valódi történelem; a pártus védelem egy valódi felvetés túlzó továbbgondolása.
+
 ## Miről ismered fel az ilyen videót?
 
 Ez a videó nem rosszindulatú. Inkább gyorsan, ellenőrzés nélkül készült. Néhány jel, amiről magad is felismered:

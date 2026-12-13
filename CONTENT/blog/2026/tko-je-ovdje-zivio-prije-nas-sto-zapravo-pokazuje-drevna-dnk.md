@@ -65,6 +65,34 @@ Jednu tvrdnju nisam mogao provjeriti u izvorima: „veliko avarsko groblje Érd�
 - **Huni i Langobardi** – narodi 5. i 6. stoljeća o kojima video šuti.
 - **Najnovija istraživanja Mađara osvajača.** Istraživanje iz 2022. utvrdilo je da su preci doseljeničke jezgre osvajača bili srodnici današnjih Mansa, koji su se putem pomiješali sa Sarmatima i Hunima; te da su u svakom razdoblju doseljenici bili manjina u odnosu na domaće. Istraživanje iz 2025. odredilo je južni Ural kao jedan od glavnih izvora Mađara osvajača i pokazalo brzu seobu. Prema istom istraživanju, većina stanovnika kotline početkom 10. stoljeća bila je europskog obilježja, a istočnoazijska sastavnica koju su donijeli Avari tada je preživjela samo u tragovima.
 
+## Skiti, Dačani, Sarmati, Huni – i partsko pitanje
+
+Video o tim narodima ne govori gotovo ništa, iako su oni važni slojevi prošlosti kotline.
+
+- **Skiti.** U 7.–6. st. pr. Kr. skitska se kultura proširila Velikom mađarskom nizinom. Bili su konjanički narod sa stepe, iranskog jezika.
+- **Dačani.** U 1. st. pr. Kr. vladali su istočno od Tise i u Transilvaniji. Rim ih je pobijedio tek u dva Trajanova rata (101.–102. i 105.–106.); provincija Dacija stvorena je 106.
+- **Sarmati (Jazigi).** Oko 50. godine nastanili su se između Dunava i Tise i živjeli ondje do 4. stoljeća. Nizina nikada nije postala rimska provincija: granica carstva ostala je na Dunavu, a Jazigi su živjeli uz nju – čas kao tampon-država Rima, čas kao njegovi neprijatelji. Sarmatska sastavnica postoji i u podrijetlu Mađara osvajača, a Jazi alanskog podrijetla, koji su se ovdje naselili u 13. stoljeću, kasni su srodnici iste obitelji naroda.
+- **Huni.** Početkom 5. stoljeća kotlina je postala središte njihova carstva; Rim im je 433. prepustio i Panoniju. Prema genetici, njihova je doseljenička jezgra došla s područja današnje Mongolije, od potomaka azijskih Huna (Xiongnu), a hunska je loza pronađena i među Mađarima osvajačima.
+
+### Tvrdnja o Partima i Dahima
+
+Desetljećima kruži mišljenje da je Karpatska kotlina bila pod partskom zaštitom, da su Parti ovdje protiv Rima naselili dahijsko pleme skitskog podrijetla i da su zato Rimljani mogli prodrijeti tek oko 101. godine.
+
+Tu postoji pravo zrno:
+
+- Imena Dačana i Daha slična su (latinski *Daci* i *Dahae*), a neki istraživači pretpostavljaju drevno srodstvo među njima.
+- Partska vladarska kuća potekla je iz jednog od dahijskih plemena, Parna.
+- Dačani su se doista dugo opirali Rimu, a odlučujući rat počeo je 101.
+
+No ovdje lanac puca:
+
+- Sličnost imena ne dokazuje da je riječ o istom narodu.
+- Dahi su živjeli jugoistočno od Kaspijskog jezera, u području današnjeg Turkmenistana. O njihovoj prisutnosti u Karpatskoj kotlini nema ni antičkog izvora ni arheološkog nalaza.
+- Parti su ratovali s Rimom na istoku, u Mezopotamiji i Armeniji. Ništa ne upućuje na to da su branili Karpatsku kotlinu ili ovdje ikoga naselili.
+- Zadunavlje je Rim osvojio već do 9. godine. Nakon 101. došla je na red samo Dacija.
+
+Ukratko: dački otpor i sarmatska nizina stvarna su povijest; partska zaštita pretjerano je proširenje jedne stvarne pretpostavke.
+
 ## Kako prepoznati takav video
 
 Ovaj video nije zlonamjeran. Prije je napravljen brzo i bez provjere. Nekoliko znakova koje možeš i sam uočiti:

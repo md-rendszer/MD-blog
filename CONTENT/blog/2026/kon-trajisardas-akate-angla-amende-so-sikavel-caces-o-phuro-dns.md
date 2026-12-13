@@ -65,6 +65,34 @@ Jekh phenipe našti dikhlem ande izvorura: „o baro avarikano limoripe Érd–S
 - **Hunura thaj Longobardura** – le narodura katar o pandžto thaj šovto šelberšipe, pa save o video či phenel khanči.
 - **Le maj neve rodimata pa le Ungrikane kon avile.** Jekh rodipe katar o 2022 arakhlas, kaj le phure le avile manušenqe sas rodosqe le adjesutne Mansenqe, kon pe drom mestecisajle Sarmatonca thaj Hununca; thaj kaj ande sako vrjama le avile manuša sas maj cikne gindesa sar le lokalnone. Jekh rodipe katar o 2025 sikadas o Telutno Uralo sar jekh katar le maj importantne izvorura le Ungrikanenqe, thaj jekh sigutno phiripe. Palal kodo rodipe, i maj bari rig le manušenqi ando bazino ko starto le X. šelberšipesqo sas europaki, thaj i ešti-azijaki rig, so anle le Avarura, atunči ačhili ferdi ande urme.
 
+## Skitura, Dakura, Sarmatura, Hunura – thaj o partikano pučhipe
+
+O video pa kadala narodura paše khanči či phenel, vi te si importantne stratura le bazinosqe phuripnasqe.
+
+- **Skitura.** Ando VII–VI. šelberšipe angla Kristos i skitikani kultura bharjardilas pe Bari Ungrikani Kâmpija. Sas grastenqo narodo katar i stepa, iranikane čhibasa.
+- **Dakura.** Ando I. šelberšipe angla Kristos raj sas pe ešti rig la Tisaqi thaj ande Transilvanija. O Rom lenge ferdi ande duj marimata le Traianosqe (101–102 thaj 105–106) pharadas len; i provincija Dakija kerdili ando 106.
+- **Sarmatura (Jazigura).** Pašal o berš 50 pala Kristos bešle maškar i Duna thaj i Tisa, thaj trajisarde othe dži ko IV. šelberšipe. I Kâmpija šoha na sas romani provincija: o hotaro le thagarimasqo ačhilo pe Duna, thaj le Jazigura trajisarde paše leste – vareso data sar tampon-them le Romesqo, vareso data sar lesqe dušmanura. Vi ando rodo le Ungrikanenqo kon avile si sarmatikani rig, thaj le Jasura alanikane rodosqe, kon ando XIII. šelberšipe bešle akate, si palutne njamura kodola narodurenqe familijaqe.
+- **Hunura.** Ko starto le V. šelberšipesqo o bazino kerdilo o maškar lengo thagarimasqo; ando 433 o Rom dias lenge vi i Panonija. Palal i genetika, lengo nukleo, so avilo akate, sas katar i adjesutni Mongolija, katar le avera le azijake Hunurenqe (Xiongnu), thaj hunikani linija arakhle vi maškar le Ungrikane kon avile.
+
+### O phenipe pa le Partura thaj le Dahura
+
+Imar but deš berš phirel o gindo, kaj o Karpatongo Bazino sas tel partikano arakhipe, kaj le Partura bešarde akate, kontra o Rom, jekh dahikani kumpanija skitikane rodosqe, thaj vash kodo le Romanura ferdi pašal o berš 101 pala Kristos šaj avile andre.
+
+Si andre čačo dudum:
+
+- Le nava le Dakurenqe thaj le Dahurenqe si sar jekh (latinikanes *Daci* thaj *Dahae*), thaj varesave rodlimaskere gindin kaj maškar lende sas phuro njamipe.
+- O partikano thagarikano kher avilo katar jekh le dahikane kumpanijendar, le Parnura.
+- Le Dakura čačes but vrjama marde pe kontra o Rom, thaj o baro marimos startisardas ando 101.
+
+Numa akate o lanco phagel pes:
+
+- Te le nava si sar jekh, kodo či sikavel kaj si jekh narodo.
+- Le Dahura trajisarde pe telutni-ešti rig la Kaspikane Marjaqi, ando than la adjesutna Turkmenistanosqo. Pa lengo trajo ando Karpatongo Bazino naj nikaj phuro izvoro, ni arheologikano arakhipe.
+- Le Partura marde pe le Romesa pe ešti rig, ande Mezopotamija thaj Armenija. Khanči či sikavel, kaj von arakhle o Karpatongo Bazino vaj bešarde varekas akate.
+- I Transdanubija o Rom imar dži ko berš 9 pala Kristos lias. Pala 101 avili ferdi i Dakija.
+
+Ande xanci vorbi: o dakikano kontra-marimos thaj i sarmatikani Kâmpija si čači historija; o partikano arakhipe si jekh baro, maj dur gindo pe jekh čačo gindo.
+
 ## Sar prindžares kasavo video
 
 Kado video naj nasul godjaqo. Maj but kerdilo sigo thaj bi dikhimasqo. Varesave semnura, so šaj dikhes korkoro:

@@ -65,6 +65,34 @@ Jedno tvrdenie som nevedel overiť z prameňa: „veľké avarské pohrebisko É
 - **Huni a Longobardi** – národy 5. a 6. storočia, o ktorých video mlčí.
 - **Najnovšie výskumy staromaďarov.** Štúdia z roku 2022 zistila, že predkovia prisťahovaleckého jadra staromaďarov boli príbuzní dnešných Mansijcov, ktorí sa cestou zmiešali so Sarmatmi a Hunmi; a že v každom období boli prisťahovalci v menšine voči miestnym. Štúdia z roku 2025 určila oblasť južného Uralu ako jeden z hlavných zdrojov staromaďarov a ukázala rýchlu migráciu. Podľa toho istého výskumu mala väčšina obyvateľov kotliny začiatkom 10. storočia európsky ráz a východoázijská zložka, ktorú priniesli Avari, sa vtedy zachovala už len v stopách.
 
+## Skýti, Dákovia, Sarmati, Huni – a partská otázka
+
+Video o týchto národoch nehovorí takmer nič, hoci sú dôležitými vrstvami minulosti kotliny.
+
+- **Skýti.** V 7.–6. storočí pred n. l. sa skýtska kultúra rozšírila na Veľkej dunajskej kotline. Boli to jazdci zo stepi, hovoriaci iránskym jazykom.
+- **Dákovia.** V 1. storočí pred n. l. vládli na východ od Tisy a v Sedmohradsku. Rím ich porazil až v dvoch Trajánových vojnách (101–102 a 105–106); provincia Dácia vznikla v roku 106.
+- **Sarmati (Jazygovia).** Okolo roku 50 n. l. sa usadili medzi Dunajom a Tisou a žili tam do 4. storočia. Nížina sa nikdy nestala rímskou provinciou: hranica ríše zostala na Dunaji a Jazygovia žili vedľa nej, raz ako nárazníkový štát Ríma, inokedy ako jeho nepriatelia. Sarmatská zložka je aj v pôvode staromaďarov a Jasi alanského pôvodu, ktorí sa tu usadili v 13. storočí, sú neskorými príbuznými tej istej rodiny národov.
+- **Huni.** Začiatkom 5. storočia sa kotlina stala centrom ich ríše; v roku 433 im Rím prenechal aj Panóniu. Podľa genetiky ich prisťahovalecké jadro prišlo z územia dnešného Mongolska, z potomkov ázijských Hunov (Siung-nu), a hunská línia sa našla aj medzi staromaďarmi.
+
+### Tvrdenie o Partoch a Dahoch
+
+Už desaťročia koluje názor, že Karpatská kotlina bola pod partskou ochranou, že Parti sem proti Rímu usadili dahský kmeň skýtskeho pôvodu a že Rimania sa preto mohli votrieť až okolo roku 101 n. l.
+
+Má to skutočné jadro:
+
+- Mená Dákov a Dahov sa podobajú (latinsky *Daci* a *Dahae*) a niektorí bádatelia predpokladajú medzi nimi starovekú príbuznosť.
+- Partská dynastia pochádzala z jedného z dahských kmeňov, z Parnov.
+- Dákovia naozaj dlho odolávali Rímu a rozhodujúca vojna sa začala v roku 101.
+
+Tu sa však reťaz pretrhne:
+
+- Podobnosť mien nedokazuje, že ide o ten istý národ.
+- Dahovia žili juhovýchodne od Kaspického mora, v oblasti dnešného Turkménska. O ich prítomnosti v Karpatskej kotline nie je ani antický prameň, ani archeologický nález.
+- Parti bojovali s Rímom na východe, v Mezopotámii a Arménsku. Nič nenasvedčuje tomu, že by bránili Karpatskú kotlinu alebo sem niekoho usadili.
+- Zadunajsko obsadil Rím už do roku 9 n. l. Po roku 101 nasledovala len Dácia.
+
+Stručne: dácky odpor a sarmatská nížina sú skutočné dejiny; partská ochrana je prehnaným rozvinutím skutočnej hypotézy.
+
 ## Ako spoznáš takéto video
 
 Toto video nie je zlomyseľné. Skôr vzniklo rýchlo a bez overenia. Niekoľko znakov, ktoré si všimneš aj sám:
