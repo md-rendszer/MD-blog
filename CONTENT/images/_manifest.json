@@ -12963,5 +12963,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/privilegovana-planeta-a-poriadok-400x225.avif 400w, /images/2026/privilegovana-planeta-a-poriadok-768x432.avif 768w, /images/2026/privilegovana-planeta-a-poriadok.avif 1024w"
+  },
+  "/images/2026/its-a-waste-of-words-400x533.avif": {
+    "width": 400,
+    "height": 533,
+    "srcset": "/images/2026/its-a-waste-of-words-400x533.avif 400w, /images/2026/its-a-waste-of-words-768x1024.avif 768w, /images/2026/its-a-waste-of-words.avif 1024w"
+  },
+  "/images/2026/its-a-waste-of-words-768x1024.avif": {
+    "width": 768,
+    "height": 1024,
+    "srcset": "/images/2026/its-a-waste-of-words-400x533.avif 400w, /images/2026/its-a-waste-of-words-768x1024.avif 768w, /images/2026/its-a-waste-of-words.avif 1024w"
+  },
+  "/images/2026/its-a-waste-of-words.avif": {
+    "width": 1024,
+    "height": 1365,
+    "srcset": "/images/2026/its-a-waste-of-words-400x533.avif 400w, /images/2026/its-a-waste-of-words-768x1024.avif 768w, /images/2026/its-a-waste-of-words.avif 1024w"
+  },
+  "/images/2026/pacat-de-vorbe-400x533.avif": {
+    "width": 400,
+    "height": 533,
+    "srcset": "/images/2026/pacat-de-vorbe-400x533.avif 400w, /images/2026/pacat-de-vorbe-768x1024.avif 768w, /images/2026/pacat-de-vorbe.avif 1024w"
+  },
+  "/images/2026/pacat-de-vorbe-768x1024.avif": {
+    "width": 768,
+    "height": 1024,
+    "srcset": "/images/2026/pacat-de-vorbe-400x533.avif 400w, /images/2026/pacat-de-vorbe-768x1024.avif 768w, /images/2026/pacat-de-vorbe.avif 1024w"
+  },
+  "/images/2026/pacat-de-vorbe.avif": {
+    "width": 1024,
+    "height": 1365,
+    "srcset": "/images/2026/pacat-de-vorbe-400x533.avif 400w, /images/2026/pacat-de-vorbe-768x1024.avif 768w, /images/2026/pacat-de-vorbe.avif 1024w"
+  },
+  "/images/2026/skoda-slov-400x533.avif": {
+    "width": 400,
+    "height": 533,
+    "srcset": "/images/2026/skoda-slov-400x533.avif 400w, /images/2026/skoda-slov-768x1024.avif 768w, /images/2026/skoda-slov.avif 1024w"
+  },
+  "/images/2026/skoda-slov-768x1024.avif": {
+    "width": 768,
+    "height": 1024,
+    "srcset": "/images/2026/skoda-slov-400x533.avif 400w, /images/2026/skoda-slov-768x1024.avif 768w, /images/2026/skoda-slov.avif 1024w"
+  },
+  "/images/2026/skoda-slov.avif": {
+    "width": 1024,
+    "height": 1365,
+    "srcset": "/images/2026/skoda-slov-400x533.avif 400w, /images/2026/skoda-slov-768x1024.avif 768w, /images/2026/skoda-slov.avif 1024w"
   }
 }
