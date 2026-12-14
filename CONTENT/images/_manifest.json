@@ -12918,5 +12918,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/ako-sa-mas-nehovor-to-co-si-z-toho-ponecham-a-co-nie-400x225.avif 400w, /images/2026/ako-sa-mas-nehovor-to-co-si-z-toho-ponecham-a-co-nie-768x432.avif 768w, /images/2026/ako-sa-mas-nehovor-to-co-si-z-toho-ponecham-a-co-nie.avif 1024w"
+  },
+  "/images/2026/the-privileged-planet-and-the-order-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-privileged-planet-and-the-order-400x225.avif 400w, /images/2026/the-privileged-planet-and-the-order-768x432.avif 768w, /images/2026/the-privileged-planet-and-the-order.avif 1024w"
+  },
+  "/images/2026/the-privileged-planet-and-the-order-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-privileged-planet-and-the-order-400x225.avif 400w, /images/2026/the-privileged-planet-and-the-order-768x432.avif 768w, /images/2026/the-privileged-planet-and-the-order.avif 1024w"
+  },
+  "/images/2026/the-privileged-planet-and-the-order.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-privileged-planet-and-the-order-400x225.avif 400w, /images/2026/the-privileged-planet-and-the-order-768x432.avif 768w, /images/2026/the-privileged-planet-and-the-order.avif 1024w"
+  },
+  "/images/2026/planeta-privilegiata-si-ordinea-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/planeta-privilegiata-si-ordinea-400x225.avif 400w, /images/2026/planeta-privilegiata-si-ordinea-768x432.avif 768w, /images/2026/planeta-privilegiata-si-ordinea.avif 1024w"
+  },
+  "/images/2026/planeta-privilegiata-si-ordinea-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/planeta-privilegiata-si-ordinea-400x225.avif 400w, /images/2026/planeta-privilegiata-si-ordinea-768x432.avif 768w, /images/2026/planeta-privilegiata-si-ordinea.avif 1024w"
+  },
+  "/images/2026/planeta-privilegiata-si-ordinea.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/planeta-privilegiata-si-ordinea-400x225.avif 400w, /images/2026/planeta-privilegiata-si-ordinea-768x432.avif 768w, /images/2026/planeta-privilegiata-si-ordinea.avif 1024w"
+  },
+  "/images/2026/privilegovana-planeta-a-poriadok-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/privilegovana-planeta-a-poriadok-400x225.avif 400w, /images/2026/privilegovana-planeta-a-poriadok-768x432.avif 768w, /images/2026/privilegovana-planeta-a-poriadok.avif 1024w"
+  },
+  "/images/2026/privilegovana-planeta-a-poriadok-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/privilegovana-planeta-a-poriadok-400x225.avif 400w, /images/2026/privilegovana-planeta-a-poriadok-768x432.avif 768w, /images/2026/privilegovana-planeta-a-poriadok.avif 1024w"
+  },
+  "/images/2026/privilegovana-planeta-a-poriadok.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/privilegovana-planeta-a-poriadok-400x225.avif 400w, /images/2026/privilegovana-planeta-a-poriadok-768x432.avif 768w, /images/2026/privilegovana-planeta-a-poriadok.avif 1024w"
   }
 }
