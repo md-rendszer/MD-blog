@@ -8,6 +8,7 @@ kerdes: "Az életed mely területén lenne a legnagyobb szükséged helyreállí
 kinek: "tudni szeretnéd, mit ad az MD, és mit nem ígér"
 tema: md-megvalosito-rendszer
 kereses: "MD mit ad; nem csodamódszer; MD Program"
+noindex: igen
 ---
 
 Az **MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program** egy hét kötetből álló, mindennapi gyakorlatra épülő életvezetési program. Nem gyógymód, nem kúra és nem csodamódszer: abban segít, hogy az ember felismerje a valós helyzetét, és lépésről lépésre visszaigazodjon ahhoz, ami helyes – a REND-hez.

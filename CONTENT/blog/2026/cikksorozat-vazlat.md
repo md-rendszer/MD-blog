@@ -8,6 +8,7 @@ kerdes: "A négy kérdéskör közül melyikre keresnéd elsőként a választ �
 kinek: "érdekel, miért lett erény a hallgatás"
 tema: tarsadalom-penz-technologia
 kereses: "hallgatás kultúrája; figyelmeztetők; csend és igazság"
+noindex: igen
 ---
 
 ### **Csend – Igazság – Felelősség**

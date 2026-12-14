@@ -8,6 +8,7 @@ kerdes: "Milyen kérdésed lenne az MD-ről, amelyre még nem találtál válasz
 kinek: "gyorsan szeretnéd megtudni, mi az MD, ki alkotta, és hol érhető el"
 tema: md-megvalosito-rendszer
 kereses: "MD Megvalósító Rendszer; Máté Domokos program; MD hét állomás"
+noindex: igen
 ---
 
 Az **MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program** Máté Domokos (Domi) hétkötetes életvezetési programja. Abban segít, hogy az ember lépésről lépésre helyreállítsa a saját belső rendjét, és ezt a mindennapjaiban, a családjában és a közösségében is megélje.

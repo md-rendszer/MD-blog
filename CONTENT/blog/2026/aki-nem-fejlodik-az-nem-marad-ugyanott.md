@@ -8,6 +8,7 @@ kerdes: "Melyik területen veszed észre, hogy ha nem foglalkozol vele, lassan r
 kinek: "úgy érzed, egy helyben toporogsz"
 tema: felelosseg-es-napi-gyakorlat
 kereses: "önfejlesztés miért fontos; stagnálás; napi fejlődés"
+noindex: igen
 ---
 
 Olyan, felhasználók által generált tartalmat tekintesz meg, amely nem ellenőrzött vagy nem biztonságos.Jelentés

@@ -8,6 +8,7 @@ kerdes: "Mit jelent számodra az, hogy valaki „mester” – mi alapján bízo
 kinek: "röviden szeretnél megtudni a legfontosabbakat Bábádzsíról"
 tema: meditacio-es-joga
 kereses: "Mahávatár Bábádzsí; Babaji ki volt; Babaji tanításai"
+noindex: igen
 ---
 
 A jógikus hagyományban

@@ -8,6 +8,7 @@ kerdes: "Neked mi hiányzik inkább: a hosszú távú cél, vagy a ma elvégzett
 kinek: "a sóvárgásból napi cselekvést szeretnél"
 tema: magyarsag-es-tortenelem
 kereses: "hétnapos cselekvési terv; fohász és tett; Himnusz bőség"
+noindex: igen
 ---
 
 > Mit tanulhatunk két himnusz eltérő szelleméből – úgy, hogy egyikből se a félelem vagy a harc szóljon, hanem a helyes cselekvés?

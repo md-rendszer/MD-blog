@@ -8,6 +8,7 @@ kerdes: "Ki voltál, mielőtt megmondták neked, hogy ki vagy?"
 kinek: "egyetlen mély önismereti kérdésre van most szükséged"
 tema: onismeret-es-jelenlet
 kereses: "ki vagyok valójában; önismereti kérdés; ki voltál mielőtt"
+noindex: igen
 ---
 
 Ki voltál az előtt, mielőtt megmondták neked, hogy ki vagy…(?)…

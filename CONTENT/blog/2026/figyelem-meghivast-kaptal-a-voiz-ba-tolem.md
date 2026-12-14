@@ -8,6 +8,7 @@ kerdes: "Melyik hangoskönyvvel kezdenéd, ha most 30 napig ingyen hallgathatná
 kinek: "hangoskönyvet hallgatnál ingyen, előfizetés nélkül"
 tema: konyvek-es-filmek
 kereses: "VOIZ ingyen 30 nap; magyar hangoskönyv; spirituális hangoskönyv"
+noindex: igen
 ---
 
 30 napig korlátlanul és ingyen hallgathatsz több ezer magyar hangoskönyvet.

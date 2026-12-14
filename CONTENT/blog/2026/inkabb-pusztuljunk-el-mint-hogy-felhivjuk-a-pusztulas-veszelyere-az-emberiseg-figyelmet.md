@@ -8,6 +8,7 @@ kerdes: "Melyik kényelmetlen igazságot szeretnéd, ha többen meghallanának m
 kinek: "azt látod, hogy elhallgattatják azokat, akik figyelmeztetnek"
 tema: tarsadalom-penz-technologia
 kereses: "figyelmeztetés elhallgatása; igazság kimondása; közöny"
+noindex: igen
 ---
 
 Mert az általunk létrehozott kép megsértheti az erőszakra vonatkozó szabályainkat…(?)…  

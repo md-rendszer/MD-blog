@@ -149,6 +149,7 @@ class Document:
     film: str = ""
     resz: int = 0
     video: str = ""
+    noindex: bool = False
 
 
 # Nyelvi változatok (2026. november): egy magyar bejegyzés fordításai a Kárpát-medence
@@ -372,6 +373,7 @@ def load_document(path: Path) -> Document:
         film=metadata.get("film", ""),
         resz=int(metadata.get("resz", "0") or 0),
         video=metadata.get("video", ""),
+        noindex=metadata.get("noindex", "").strip().casefold() in {"igen", "yes", "true", "1"},
     )
 
 
@@ -578,7 +580,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{safe_description}">
-  <title>{safe_title} · {html.escape(SITE_NAME)}</title>
+  <title>{safe_title if len(title) + len(SITE_NAME) + 3 > TITLE_LIMIT + 5 else f"{safe_title} · {html.escape(SITE_NAME)}"}</title>
   {social_meta(meta)}
   {head_extra}
   <link rel="preload" href="{href('/assets/fonts/gelasio-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
@@ -974,14 +976,26 @@ def clean_title(title: str) -> str:
     return re.sub(r"\s+", " ", text) or title
 
 
+TITLE_LIMIT = 60  # a Google kb. 60 karakter után levágja vagy átírja a találati címet
+
+
 def search_title(post: Document) -> str:
-    """A böngészőfül és a Google-találat címe: a bejegyzés címe + a fő keresett kifejezés."""
+    """A böngészőfül és a Google-találat címe, legfeljebb ~60 karakter.
+
+    Ha belefér: a bejegyzés címe + a fő keresett kifejezés. Ha a cím maga túl hosszú,
+    a fő keresett kifejezés áll a helyén (ez az, amire az olvasó rákeres);
+    a teljes cím a H1-ben és a megosztási előnézetben változatlan marad.
+    """
     base = clean_title(post.title)
-    if post.kereses:
-        phrase = post.kereses[0]
-        if phrase.casefold() not in base.casefold():
-            return f"{base} – {phrase[0].upper()}{phrase[1:]}"
-    return base
+    phrase = post.kereses[0] if post.kereses else ""
+    phrase = f"{phrase[0].upper()}{phrase[1:]}" if phrase else ""
+    if phrase and phrase.casefold() not in base.casefold():
+        combined = f"{base} – {phrase}"
+        if len(combined) <= TITLE_LIMIT:
+            return combined
+    if len(base) <= TITLE_LIMIT or not phrase:
+        return base
+    return phrase
 
 
 def audience_box(post: Document) -> str:
@@ -1608,7 +1622,11 @@ def main() -> None:
             },
             "\n  ".join(
                 part
-                for part in (article_jsonld(post, post_url, excerpt, image_url), hreflang_links(versions))
+                for part in (
+                    '<meta name="robots" content="noindex, follow">' if post.noindex else "",
+                    article_jsonld(post, post_url, excerpt, image_url),
+                    hreflang_links(versions),
+                )
                 if part
             ),
             post.lang,
@@ -1635,6 +1653,7 @@ def main() -> None:
     sitemap += [
         (f"/blog/{urllib.parse.quote(post.slug, safe='-_.~')}/", post.date[:10])
         for post in all_posts
+        if not post.noindex
     ]
     write_sitemap(sitemap)
 

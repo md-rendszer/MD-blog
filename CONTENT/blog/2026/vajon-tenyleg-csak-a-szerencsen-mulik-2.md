@@ -8,6 +8,7 @@ kerdes: "Mit érzel, amikor úgy érzed, szétrobbansz a feszültségtől – é
 kinek: "néha úgy érzed, szétrobbansz a feszültségtől"
 tema: domi-utja
 kereses: "szerencse vagy önismeret; feszültség; szegénységből"
+noindex: igen
 ---
 
 Mert szenvedések között, boldogtalanul, pénzszűkében éltünk, 1968 – nyolc éves korom óta érdekel, hogy hogy lehetne több mint élég pénzünk, 2018 májusa óta foglalkozom napi szinten az emberi működés és az életjobbítás kérdéseivel. Azóta rengeteg tudás ment át a kezemen, de az egyik legfontosabb felismerésem az volt, hogy az életünk minősége nem a véletleneken múlik, hanem azon, mennyire ismerjük saját magunkat.
