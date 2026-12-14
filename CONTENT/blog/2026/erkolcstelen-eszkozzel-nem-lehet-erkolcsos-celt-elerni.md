@@ -7,7 +7,7 @@ lead: "Szentesíti-e a cél az eszközt? Barankovics István 120 éve született
 kerdes: "Hol próbáltál már jó célt rossz eszközzel elérni – és mi lett belőle?"
 kinek: "azt hallod, hogy a cél szentesíti az eszközt, és érzed, hogy valami nem stimmel vele"
 tema: felelosseg-es-napi-gyakorlat
-kereses: "a cél szentesíti az eszközt igaz-e; erkölcstelen eszközzel nem lehet erkölcsös célt elérni; Barankovics István idézet"
+kereses: "Szentesíti-e a cél az eszközt?; erkölcstelen eszközzel nem lehet erkölcsös célt elérni; Barankovics István idézet"
 ---
 
 *Neked szól, ha azt hallod, hogy a cél szentesíti az eszközt, és érzed, hogy valami nem stimmel vele.*

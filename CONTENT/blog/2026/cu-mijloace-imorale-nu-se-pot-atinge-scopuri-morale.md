@@ -9,7 +9,7 @@ lead: "Scopul scuză mijloacele? István Barankovics, născut acum 120 de ani, a
 kerdes: "Unde ai încercat să atingi un scop bun cu mijloace rele – și ce a ieșit din asta?"
 kinek: "tot auzi că scopul scuză mijloacele și simți că ceva nu e în regulă cu asta"
 tema: felelosseg-es-napi-gyakorlat
-kereses: "scopul scuză mijloacele este adevărat; cu mijloace imorale nu se pot atinge scopuri morale; István Barankovics citat"
+kereses: "Scopul scuză mijloacele?; cu mijloace imorale nu se pot atinge scopuri morale; István Barankovics citat"
 ---
 
 *Îți este adresat dacă tot auzi că scopul scuză mijloacele și simți că ceva nu e în regulă cu asta.*

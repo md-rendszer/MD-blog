@@ -9,7 +9,7 @@ lead: "Does the end justify the means? István Barankovics, born 120 years ago, 
 kerdes: "Where have you tried to reach a good goal by bad means – and what came of it?"
 kinek: "you keep hearing that the end justifies the means, and you sense something is wrong with it"
 tema: felelosseg-es-napi-gyakorlat
-kereses: "does the end justify the means; immoral means cannot achieve moral ends; István Barankovics quote"
+kereses: "Does the end justify the means?; immoral means cannot achieve moral ends; István Barankovics quote"
 ---
 
 *This is for you if you keep hearing that the end justifies the means, and you sense something is wrong with it.*

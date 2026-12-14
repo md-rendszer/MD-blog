@@ -9,7 +9,7 @@ lead: "Svätí účel prostriedky? István Barankovics, ktorý sa narodil pred 1
 kerdes: "Kde si sa už pokúsil dosiahnuť dobrý cieľ zlým prostriedkom – a čo z toho vzniklo?"
 kinek: "stále počúvaš, že účel svätí prostriedky, a cítiš, že s tým niečo nie je v poriadku"
 tema: felelosseg-es-napi-gyakorlat
-kereses: "svätí účel prostriedky je to pravda; nemorálnymi prostriedkami nemožno dosiahnuť morálne ciele; István Barankovics citát"
+kereses: "Svätí účel prostriedky?; nemorálnymi prostriedkami nemožno dosiahnuť morálne ciele; István Barankovics citát"
 ---
 
 *Je to pre teba, ak stále počúvaš, že účel svätí prostriedky, a cítiš, že s tým niečo nie je v poriadku.*
