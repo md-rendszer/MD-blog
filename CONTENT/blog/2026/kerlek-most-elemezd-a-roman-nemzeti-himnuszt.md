@@ -1,13 +1,13 @@
 ---
-title: Kérlek, most elemezd a román nemzeti himnuszt!
+title: A román himnusz – Deșteaptă-te, române! – magyar szemmel
 date: 2026-05-24 15:24:59
 image: 2026/kerlek-most-elemezd-a-roman-nemzeti-himnuszt.avif
-image_alt: Kérlek, most elemezd a román nemzeti himnuszt!
+image_alt: A román himnusz – Deșteaptă-te, române! – magyar szemmel
 lead: "„Ébredj, román!” – Andrei Mureșanu 1848-as verse egészen más szellemű, mint a magyar Himnusz: nem fohász, hanem cselekvésre szólító felhívás. Ez az elemzés az MD szemüvegén keresztül veti össze a két himnusz dinamikáját. Ha érdekel, mit mondanak a szomszéd népek magukról, itt egy ritka nézőpont."
 kerdes: "Mit gondolsz, egy nép himnusza mennyire formálja azt, ahogyan az emberei a nehézségekhez viszonyulnak?"
 kinek: "érdekel a román himnusz üzenete magyar szemmel"
 tema: magyarsag-es-tortenelem
-kereses: "román himnusz elemzés; Deșteaptă-te române; román és magyar himnusz"
+kereses: "román himnusz elemzése; Deșteaptă-te române jelentése; román és magyar himnusz összehasonlítása"
 ---
 
 A román nemzeti himnusz (**Deșteaptá-te, române!** – *Ébredj, román!*, Andrei Mureșanu 1848-as verse) az MD Megvalósító Rendszer szemüvegén keresztül nézve egy **radikálisan más dinamikájú és filozófiájú alapmű**, mint a magyar Himnusz.
@@ -43,7 +43,8 @@ Míg a magyar Himnusz egy transzcendens, passzív és bűnbánó fohász, addig 
 
 ---
 
-Ha szeretné, továbbvihetjük az elemzést:
+## Folytatás: jó szóval arról, ami fáj
 
-- [Fohász és tett – hogyan ötvözhető a magyar Himnusz bőségvágya a román himnusz ébresztő lendületével?](/blog/keszitsunk-e-egy-osszevont-hibrid-cselekvesi-tervet-amely-a-magyar-himnusz-ertekteremto-celjait-otvozi-a-roman-himnusz-agressziv-vegrehajtasi-dinamikajaval/)
-- Megvizsgáljuk-e, hogy a román himnusz **„Most vagy soha” (Urgency)** elve hogyan alkalmazható a 90 napos tervünk első hetében?
+Ez az elemzés a két himnusz lendületét vetette össze. Hogy a román himnusz egyes sorai miért eshetnek rosszul a Kárpát-medence más népeinek – és a magyar és a székely himnusz sorai miért a román olvasónak –, és hogyan lehet erről békésen beszélni, azt a [Himnuszok a Kárpátok között – hogyan mondjuk el jó szóval, ami fáj?](/blog/himnuszok-a-karpatok-kozott-hogyan-mondjuk-el-jo-szoval-ami-faj/) című írás bontja ki.
+
+2026.05.24. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

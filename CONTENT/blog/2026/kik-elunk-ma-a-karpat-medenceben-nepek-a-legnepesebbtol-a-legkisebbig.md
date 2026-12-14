@@ -7,7 +7,7 @@ lead: "Nagyjából 27 millió ember és legalább 22 nép él ma a Kárpát-mede
 kerdes: "Melyik Kárpát-medencei néppel van személyes kapcsolatod – és mit tanultál tőlük?"
 kinek: "jobban szeretnéd ismerni a Kárpát-medence népeit"
 tema: magyarsag-es-tortenelem
-kereses: "Kárpát-medence népei; népszámlálás; nemzetiségek"
+kereses: "Kárpát-medence népei számokban; hány magyar él a Kárpát-medencében; nemzetiségek népszámlálás szerint"
 ---
 
 ## Röviden
