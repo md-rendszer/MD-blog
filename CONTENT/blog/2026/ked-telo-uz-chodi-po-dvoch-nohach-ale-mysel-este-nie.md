@@ -72,6 +72,8 @@ Ak si rodič alebo starý rodič, varovanie Rity Pécsi hovorí dve veci:
 - **Nechajme deti hýbať sa**: liezť, udržiavať rovnováhu, skákať, behať. To nie je strata času pred „skutočným“ učením, ale jeho základ.
 - **Ak sa obávaš**, pretože dieťa nedokáže postáť na jednej nohe, skákať alebo sa ťažko sústreďuje, požiadaj o názor odborníka: detský lekár, sestra v poradni alebo špeciálny pedagóg ti povedia, či je potrebná cielená podpora. Na to nikdy nie je „príliš skoro“ a zriedka je „príliš neskoro“.
 
+**Dôležité vedieť:** Realizačný systém MD – Program znovuzrodenia a obnovy je v súčasnosti určený tým, ktorí dovŕšili 18 rokov. Dnes dieťaťu najviac dáš tým, že sám cvičíš, lebo dieťa sa učí z tvojho príkladu. Pracujeme na rodinnej verzii, ktorú možno prejsť spolu s dieťaťom pod dohľadom rodiča.
+
 A dávajme príklad aj na dráhe duše: dieťa sa rovnováhu neučí z toho, čo mu hovoríme, ale z toho, ako my sami obstojíme, keď nás niečo vyvedie z rovnováhy.
 
 ## Očami MD

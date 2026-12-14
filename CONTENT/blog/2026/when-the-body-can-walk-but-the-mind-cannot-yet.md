@@ -72,6 +72,8 @@ If you are a parent or grandparent, Rita Pécsi's warning says two things:
 - **Let children move**: climb, balance, jump, run. These are not a waste of time before "real" learning, but its foundations.
 - **If you are worried** because your child cannot stand on one leg, cannot hop, or finds it hard to concentrate, ask for a professional opinion: a health visitor, a paediatrician or a developmental educator can tell whether targeted support is needed. It is never "too early" for that, and rarely "too late".
 
+**Good to know:** the MD Implementation System – Rebirth and Restoration Programme is currently intended for those aged 18 and over. Today the most you can give your child is your own practice, because children learn from your example. A family version, done together with the child under parental supervision, is being developed.
+
 And let us set an example on the pathway of the soul as well: a child learns balance not from what we tell them, but from how we ourselves stand firm when we are thrown off.
 
 ## With the eye of MD

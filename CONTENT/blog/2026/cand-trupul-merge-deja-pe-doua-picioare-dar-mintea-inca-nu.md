@@ -72,6 +72,8 @@ Dacă ești părinte sau bunic, avertismentul Ritei Pécsi spune două lucruri:
 - **Să-i lăsăm pe copii să se miște**: să se cațăre, să-și țină echilibrul, să sară, să alerge. Acestea nu sunt timp pierdut înaintea învățării „adevărate”, ci temeliile ei.
 - **Dacă ești îngrijorat** pentru că copilul nu poate sta într-un picior, nu poate sări sau se concentrează greu, cere părerea unui specialist: medicul de familie, pediatrul sau un educator specializat în dezvoltare îți poate spune dacă e nevoie de sprijin țintit. Nu e niciodată „prea devreme” pentru asta și rareori e „prea târziu”.
 
+**De știut:** Sistemul de Realizare MD – Programul de Renaștere și Restaurare se adresează în prezent celor care au împlinit 18 ani. Azi cel mai mult îi poți da copilului prin propriul tău exercițiu, pentru că el învață din exemplul tău. Lucrăm la o variantă pentru familie, care se parcurge împreună cu copilul, sub supravegherea părintelui.
+
 Și să dăm exemplu și pe calea sufletului: copilul nu învață echilibrul din ce îi spunem, ci din felul în care noi înșine rămânem în picioare când suntem dezechilibrați.
 
 ## Cu ochiul MD

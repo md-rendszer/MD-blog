@@ -70,6 +70,8 @@ Ha szülő vagy nagyszülő vagy, Pécsi Rita figyelmeztetése két dolgot üzen
 - **Engedjük mozogni a gyerekeket**: mászni, egyensúlyozni, ugrálni, szaladni. Ezek nem időpocsékolások az „igazi” tanulás előtt, hanem az alapjai.
 - **Ha aggódsz**, mert a gyerek nem tud fél lábon megállni, szökdelni, vagy nehezen koncentrál, kérd szakember véleményét: a védőnő, a gyermekorvos vagy egy fejlesztő pedagógus meg tudja mondani, szükséges-e célzott fejlesztés. Ennek nincs „túl korán”, és ritkán van „túl későn”.
 
+**Egy fontos tudnivaló:** az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program jelenleg a 18. életévüket betöltötteknek szól. A gyereknek ma azzal adhatod a legtöbbet, ha te magad gyakorolsz, mert a gyerek a példádból tanul. Egy szülői felügyelettel, a gyerekkel közösen végezhető családi változaton dolgozunk.
+
 És mutassunk példát a lelki pályán is: a gyerek nem abból tanul egyensúlyt, amit mondunk neki, hanem abból, ahogyan mi magunk megállunk, amikor kibillenünk.
 
 ## Az MD szemével
