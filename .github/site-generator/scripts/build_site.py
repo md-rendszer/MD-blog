@@ -915,6 +915,93 @@ def image_lightbox() -> str:
 </script>"""
 
 
+# MD-ajánló doboz (2026. december 14., Domi kérése): minden bejegyzés végén – a záró kérdés
+# előtt – a bejegyzés saját „kinek” mondatából kiindulva a Programra mutat, mint lehetséges
+# megoldásra. Nem sürget és nem ígér: a REND szerint csak megmutatja az utat.
+MD_PROGRAM_URL = "https://mdmegvalositorendszer.hu/"
+MD_BOX: dict[str, dict[str, str]] = {
+    "hu": {"label": "Egy út, ami segíthet",
+           "text": "Ha {kinek}: az {program} lépésről lépésre, napi gyakorlatokkal segít abban, hogy a felismerésből tartós változás legyen. Kötelezettség nélkül megismerheted.",
+           "program": "MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program",
+           "link": "Ismerd meg a Programot →", "note": ""},
+    "en": {"label": "A path that can help",
+           "text": "If {kinek}: the {program} helps you, step by step and with daily practice, to turn insight into lasting change. You can explore it with no obligation.",
+           "program": "MD Implementation System – Rebirth and Restoration Programme",
+           "link": "Discover the Programme →", "note": "(Hungarian-language site)"},
+    "ro": {"label": "O cale care te poate ajuta",
+           "text": "Dacă {kinek}: {program} te ajută pas cu pas, cu exerciții zilnice, să transformi înțelegerea într-o schimbare durabilă. Îl poți cunoaște fără nicio obligație.",
+           "program": "Sistemul de Realizare MD – Programul de Renaștere și Restaurare",
+           "link": "Descoperă Programul →", "note": "(site în limba maghiară)"},
+    "sk": {"label": "Cesta, ktorá môže pomôcť",
+           "text": "Ak {kinek}: {program} ti krok za krokom a každodenným nácvikom pomáha premeniť poznanie na trvalú zmenu. Môžeš ho spoznať bez akéhokoľvek záväzku.",
+           "program": "Realizačný systém MD – Program znovuzrodenia a obnovy",
+           "link": "Spoznaj Program →", "note": "(stránka v maďarčine)"},
+    "cs": {"label": "Cesta, která může pomoci",
+           "text": "Pokud {kinek}: {program} ti krok za krokem a každodenním cvičením pomáhá proměnit poznání v trvalou změnu. Můžeš ho poznat bez jakéhokoli závazku.",
+           "program": "Realizační systém MD – Program znovuzrození a obnovy",
+           "link": "Poznej Program →", "note": "(stránka v maďarštině)"},
+    "pl": {"label": "Droga, która może pomóc",
+           "text": "Jeśli {kinek}: {program} krok po kroku, dzięki codziennej praktyce, pomaga zamienić zrozumienie w trwałą zmianę. Możesz go poznać bez żadnych zobowiązań.",
+           "program": "System Realizacji MD – Program Odrodzenia i Odnowy",
+           "link": "Poznaj Program →", "note": "(strona w języku węgierskim)"},
+    "sr": {"label": "Пут који може да помогне",
+           "text": "Ако {kinek}: {program} ти корак по корак, свакодневном праксом, помаже да увид претвориш у трајну промену. Можеш да га упознаш без икакве обавезе.",
+           "program": "MD систем остварења – Програм поновног рођења и обнове",
+           "link": "Упознај Програм →", "note": "(страница на мађарском)"},
+    "hr": {"label": "Put koji može pomoći",
+           "text": "Ako {kinek}: {program} ti korak po korak, svakodnevnom praksom, pomaže da uvid pretvoriš u trajnu promjenu. Možeš ga upoznati bez ikakve obveze.",
+           "program": "MD sustav ostvarenja – Program ponovnog rođenja i obnove",
+           "link": "Upoznaj Program →", "note": "(stranica na mađarskom)"},
+    "sl": {"label": "Pot, ki lahko pomaga",
+           "text": "Če {kinek}: {program} ti korak za korakom, z vsakodnevno vadbo, pomaga, da spoznanje spremeniš v trajno spremembo. Spoznaš ga lahko brez kakršne koli obveznosti.",
+           "program": "Sistem uresničevanja MD – Program ponovnega rojstva in obnove",
+           "link": "Spoznaj Program →", "note": "(stran v madžarščini)"},
+    "uk": {"label": "Шлях, який може допомогти",
+           "text": "Якщо {kinek}: {program} крок за кроком, щоденною практикою допомагає перетворити усвідомлення на тривку зміну. Ти можеш ознайомитися з нею без жодних зобов’язань.",
+           "program": "Система втілення MD – Програма відродження і відновлення",
+           "link": "Дізнайся про Програму →", "note": "(сторінка угорською)"},
+    "rue": {"label": "Путь, котрый може помочі",
+            "text": "Кедь {kinek}: {program} крок за кроком, каждоденнов практиков помагать, обы з познаня была тырвала зміна. Можеш ся з нёв познакомити без жадного обовязку.",
+            "program": "Сістема реалізації MD – Проґрама новонародженя і обновы",
+            "link": "Спознай Проґраму →", "note": "(сторінка по мадярськы)"},
+    "de": {"label": "Ein Weg, der helfen kann",
+           "text": "Wenn {kinek}: {program} hilft dir Schritt für Schritt und mit täglicher Übung, aus Einsicht eine dauerhafte Veränderung werden zu lassen. Du kannst es unverbindlich kennenlernen.",
+           "program": "Das MD-Verwirklichungssystem – Programm der Wiedergeburt und Wiederherstellung",
+           "link": "Lerne das Programm kennen →", "note": "(ungarischsprachige Seite)"},
+    "fr": {"label": "Un chemin qui peut aider",
+           "text": "Si {kinek} : le {program} t’aide, pas à pas et par une pratique quotidienne, à transformer la prise de conscience en changement durable. Tu peux le découvrir sans aucun engagement.",
+           "program": "Système de réalisation MD – Programme de renaissance et de restauration",
+           "link": "Découvre le Programme →", "note": "(site en hongrois)"},
+    "ru": {"label": "Путь, который может помочь",
+           "text": "Если {kinek}: {program} шаг за шагом, ежедневной практикой помогает превратить осознание в прочную перемену. Ты можешь познакомиться с ней без каких-либо обязательств.",
+           "program": "Система воплощения MD – Программа возрождения и восстановления",
+           "link": "Узнай о Программе →", "note": "(страница на венгерском)"},
+    "rom": {"label": "Jekh drom, so šaj te žutil",
+            "text": "Te {kinek}: {program} žutil tut pas pas, sakodivesutne butjasa, te ačhol andar o haljaripe jekh zurali paruvipe. Šaj prinžanes les bi nisavo phandlipe.",
+            "program": "O MD Sistemo – O Programo le Nevo Biandipnasqo thaj le Kerdipnasqo Pale",
+            "link": "Prinžan o Programo →", "note": "(ungrikane čhibaqi sajta)"},
+}
+
+
+def md_program_box(post: Document) -> str:
+    """A Programra mutató doboz a bejegyzés végén, a bejegyzés saját „kinek” mondatával."""
+    lab = MD_BOX.get(post.lang) or MD_BOX["en"]
+    program = f'<strong>{html.escape(lab["program"])}</strong>'
+    if post.kinek:
+        text = html.escape(lab["text"]).replace("{program}", program).replace(
+            "{kinek}", html.escape(post.kinek.rstrip(". ")))
+    else:
+        first = html.escape(lab["text"]).split(":", 1)[1].strip()
+        text = first.replace("{program}", program)
+        text = text[0].upper() + text[1:] if not text.startswith("<") else text
+    note = f' <span class="md-program-note">{html.escape(lab["note"])}</span>' if lab["note"] else ""
+    return f"""<aside class="md-program" aria-label="{html.escape(lab['label'], quote=True)}">
+  <p class="md-program-label">{html.escape(lab['label'])}</p>
+  <p class="md-program-text">{text}</p>
+  <p class="md-program-cta"><a href="{MD_PROGRAM_URL}">{html.escape(lab['link'])}</a>{note}</p>
+</aside>"""
+
+
 def closing_question(post: Document) -> str:
     if not post.kerdes:
         return ""
@@ -1596,6 +1683,7 @@ def main() -> None:
   {featured_image(post, "featured-image")}
   <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{film_watch(post)}{share_top(post_url, post.title)}{switcher}</header>
   <div class="prose">{body}</div>
+  {md_program_box(post)}
   {closing_question(post)}
   {film_box(post, posts)}
   {related_section(post, posts)}
@@ -1610,6 +1698,7 @@ def main() -> None:
   {featured_image(post, "featured-image")}
   <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{share_top(post_url, post.title, post.lang)}{switcher}</header>
   <div class="prose">{body}</div>
+  {md_program_box(post)}
   {closing_question(post)}
   {share_bar(post_url, post.title, post.lang)}
 </article>

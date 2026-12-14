@@ -53,3 +53,9 @@
 - A nyelvválasztó a cseh és a lengyel nyelvet is ismeri. Első ilyen írás: A milliónyi apró tiszteletlenség (román, szlovák, cseh, lengyel és angol fordítással).
 - Új menüpont: **Filmek** (/filmek/). A „Filmek a tisztességről” sorozatok kísérő anyagként állnak az MD Megvalósító Rendszer mellett; minden filmrészhez írás tartozik, a bejegyzések végén „A sorozat részei” doboz vezet a többi részhez. Első film: Egy csodálatos asszony (Kadın).
 - A filmes bejegyzések tetején és végén „▶ Az N. rész megtekintése a YouTube-on” gomb vezet közvetlenül az adott rész videójához (a bejegyzés `video:` sora alapján); a Filmek oldal és a sorozat-doboz a teljes lejátszási listára is mutat.
+
+## Keresőoptimalizálás és Program-ajánló (2026. december 14.)
+
+- Minden bejegyzés végén, a záró kérdés előtt új „Egy út, ami segíthet” doboz áll: a bejegyzés saját „Kinek szól?” mondatából kiindulva az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programra mutat, mint lehetséges megoldásra. Mind a 15 nyelven megjelenik; a nem magyar változatok jelzik, hogy a Program oldala magyar nyelvű.
+- A Google-találatban és a böngészőfülön látszó cím legfeljebb kb. 65 karakter: a cím lényege és a fő keresett kifejezés, ismétlés nélkül; a teljes cím a cikk fejlécében változatlan.
+- Új `noindex: igen` fejlécsor: az így jelölt írás olvasható marad, de nem kerül a Google-ba és az oldaltérképbe (duplikátumok, vázlatok, belső jegyzetek).
