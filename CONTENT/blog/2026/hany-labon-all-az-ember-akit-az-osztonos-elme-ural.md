@@ -7,7 +7,7 @@ lead: "Az ember, akit az ösztönös elme ural, látszólag két lábon áll. A 
 kerdes: "Ha ma elengedné a kezedet a helyeslés, a kényelem vagy a megszokás, a saját lábadon maradnál?"
 kinek: "érzed, hogy a hangulataid, a félelmeid és mások véleménye irányítanak, és szeretnél végre a saját lábadon megállni"
 tema: ego-es-elme
-kereses: "mit jelent ha az ösztönök irányítanak; hogyan ne a hangulatom irányítson; belső stabilitás és önállóság"
+kereses: "Mit jelent, ha az ösztönök irányítanak?; hogyan ne a hangulatom irányítson; belső stabilitás és önállóság"
 ---
 
 *Neked szól, ha érzed, hogy a hangulataid, a félelmeid és mások véleménye irányítanak, és szeretnél végre a saját lábadon megállni.*
