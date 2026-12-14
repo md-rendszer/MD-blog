@@ -13053,5 +13053,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/narodil-si-sa-v-rokoch-1945-az-1965-carl-jung-odhalil-tvoje-posledne-duchovne-poslanie-400x225.avif 400w, /images/2026/narodil-si-sa-v-rokoch-1945-az-1965-carl-jung-odhalil-tvoje-posledne-duchovne-poslanie-768x432.avif 768w, /images/2026/narodil-si-sa-v-rokoch-1945-az-1965-carl-jung-odhalil-tvoje-posledne-duchovne-poslanie.avif 1024w"
+  },
+  "/images/2026/from-the-legacy-of-those-who-went-before-us-400x533.avif": {
+    "width": 400,
+    "height": 533,
+    "srcset": "/images/2026/from-the-legacy-of-those-who-went-before-us-400x533.avif 400w, /images/2026/from-the-legacy-of-those-who-went-before-us-768x1024.avif 768w, /images/2026/from-the-legacy-of-those-who-went-before-us.avif 1024w"
+  },
+  "/images/2026/from-the-legacy-of-those-who-went-before-us-768x1024.avif": {
+    "width": 768,
+    "height": 1024,
+    "srcset": "/images/2026/from-the-legacy-of-those-who-went-before-us-400x533.avif 400w, /images/2026/from-the-legacy-of-those-who-went-before-us-768x1024.avif 768w, /images/2026/from-the-legacy-of-those-who-went-before-us.avif 1024w"
+  },
+  "/images/2026/from-the-legacy-of-those-who-went-before-us.avif": {
+    "width": 1024,
+    "height": 1365,
+    "srcset": "/images/2026/from-the-legacy-of-those-who-went-before-us-400x533.avif 400w, /images/2026/from-the-legacy-of-those-who-went-before-us-768x1024.avif 768w, /images/2026/from-the-legacy-of-those-who-went-before-us.avif 1024w"
+  },
+  "/images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra-400x533.avif": {
+    "width": 400,
+    "height": 533,
+    "srcset": "/images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra-400x533.avif 400w, /images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra-768x1024.avif 768w, /images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra.avif 1024w"
+  },
+  "/images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra-768x1024.avif": {
+    "width": 768,
+    "height": 1024,
+    "srcset": "/images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra-400x533.avif 400w, /images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra-768x1024.avif 768w, /images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra.avif 1024w"
+  },
+  "/images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra.avif": {
+    "width": 1024,
+    "height": 1365,
+    "srcset": "/images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra-400x533.avif 400w, /images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra-768x1024.avif 768w, /images/2026/din-mostenirea-celor-care-au-mers-inaintea-noastra.avif 1024w"
+  },
+  "/images/2026/z-odkazu-ludi-ktori-isli-pred-nami-400x533.avif": {
+    "width": 400,
+    "height": 533,
+    "srcset": "/images/2026/z-odkazu-ludi-ktori-isli-pred-nami-400x533.avif 400w, /images/2026/z-odkazu-ludi-ktori-isli-pred-nami-768x1024.avif 768w, /images/2026/z-odkazu-ludi-ktori-isli-pred-nami.avif 1024w"
+  },
+  "/images/2026/z-odkazu-ludi-ktori-isli-pred-nami-768x1024.avif": {
+    "width": 768,
+    "height": 1024,
+    "srcset": "/images/2026/z-odkazu-ludi-ktori-isli-pred-nami-400x533.avif 400w, /images/2026/z-odkazu-ludi-ktori-isli-pred-nami-768x1024.avif 768w, /images/2026/z-odkazu-ludi-ktori-isli-pred-nami.avif 1024w"
+  },
+  "/images/2026/z-odkazu-ludi-ktori-isli-pred-nami.avif": {
+    "width": 1024,
+    "height": 1365,
+    "srcset": "/images/2026/z-odkazu-ludi-ktori-isli-pred-nami-400x533.avif 400w, /images/2026/z-odkazu-ludi-ktori-isli-pred-nami-768x1024.avif 768w, /images/2026/z-odkazu-ludi-ktori-isli-pred-nami.avif 1024w"
   }
 }
