@@ -8,7 +8,7 @@ lead: "Testünkben és testünkön élőlények milliárdjai élnek velünk, és
 kerdes: "Mit teszel – akár aprót – a saját tested és a környezeted élővilágának egészségéért?"
 kinek: "érdekel a mikrobiom, és az, hogyan függ össze a talaj és a te egészséged"
 tema: egeszseg-es-termeszet
-kereses: "mikrobiom egyszerűen; bélflóra; talaj egészség"
+kereses: "mi a mikrobiom egyszerűen; bélflóra és talaj egészsége; ember és mikrobák együttélése"
 ---
 
 Hanem egymásba ágyazott életközösségek része  

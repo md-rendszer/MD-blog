@@ -7,7 +7,7 @@ lead: "Honnan tudom, hogy amit igaznak gondolok, valóban igaz – és nem csak 
 kerdes: "Melyik meggyőződésedről derült ki utólag, hogy inkább erős hit volt, mint bizonyosság?"
 kinek: "egy tanító vagy saját belső bizonyosságod biztosnak tűnik, de nem tudod ellenőrizni"
 tema: tanitok-es-tisztanlatas
-kereses: "önbecsülés vagy önigazolás; tévedhetetlen tanító; honnan tudom hogy igaz"
+kereses: "honnan tudom hogy igaz amit hiszek; önbecsülés vagy önigazolás; tévedhetetlen tanító veszélye"
 ---
 
 ## Van egy kényelmetlen kérdés, amelyet nemcsak másokkal, hanem **önmagunkkal szemben is fel kell tudnunk tenni**:

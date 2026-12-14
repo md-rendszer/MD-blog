@@ -7,7 +7,7 @@ lead: "Mielőtt azon dolgoznánk, hogy ne bántsunk másokat, az első lépés a
 kerdes: "Mit mondasz magadnak a leggyakrabban, amikor hibázol – és mit mondanál helyette egy barátodnak?"
 kinek: "keményebben beszélsz magaddal, mint bárki más"
 tema: meltosag-es-ujrakezdes
-kereses: "önostorozás; önmagam bántása; önszeretet"
+kereses: "hogyan hagyjam abba az önostorozást; túl kemény vagyok magammal; önszeretet tanulása"
 ---
 
 *Első lépésben, itt az ideje, hogy ne műveljünk aljas dolgokat önmagunkkal,  

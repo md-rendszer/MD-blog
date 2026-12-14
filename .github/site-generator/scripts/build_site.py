@@ -580,7 +580,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{safe_description}">
-  <title>{safe_title if len(title) + len(SITE_NAME) + 3 > TITLE_LIMIT + 5 else f"{safe_title} · {html.escape(SITE_NAME)}"}</title>
+  <title>{safe_title if len(title) + len(SITE_NAME) + 3 > TITLE_LIMIT else f"{safe_title} · {html.escape(SITE_NAME)}"}</title>
   {social_meta(meta)}
   {head_extra}
   <link rel="preload" href="{href('/assets/fonts/gelasio-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
@@ -976,24 +976,34 @@ def clean_title(title: str) -> str:
     return re.sub(r"\s+", " ", text) or title
 
 
-TITLE_LIMIT = 60  # a Google kb. 60 karakter után levágja vagy átírja a találati címet
+TITLE_LIMIT = 65  # a Google kb. 60–65 karakter után levágja vagy átírja a találati címet
 
 
 def search_title(post: Document) -> str:
-    """A böngészőfül és a Google-találat címe, legfeljebb ~60 karakter.
+    """A böngészőfül és a Google-találat címe, legfeljebb ~65 karakter.
 
-    Ha belefér: a bejegyzés címe + a fő keresett kifejezés. Ha a cím maga túl hosszú,
-    a fő keresett kifejezés áll a helyén (ez az, amire az olvasó rákeres);
-    a teljes cím a H1-ben és a megosztási előnézetben változatlan marad.
+    Sorrend: teljes cím + fő keresett kifejezés; a cím fő része (az első „ – ” előtt)
+    + kifejezés; a teljes cím; végül csak a kifejezés. A teljes cím a H1-ben és a
+    megosztási előnézetben változatlan marad.
     """
     base = clean_title(post.title)
     phrase = post.kereses[0] if post.kereses else ""
     phrase = f"{phrase[0].upper()}{phrase[1:]}" if phrase else ""
-    if phrase and phrase.casefold() not in base.casefold():
-        combined = f"{base} – {phrase}"
-        if len(combined) <= TITLE_LIMIT:
-            return combined
-    if len(base) <= TITLE_LIMIT or not phrase:
+    if not phrase or (phrase.casefold() in base.casefold() and len(base) <= TITLE_LIMIT):
+        return base
+    head = re.split(r"\s[–—-]\s|(?<=[?!])\s", base, maxsplit=1)[0].strip()
+
+    def stems(text: str) -> set[str]:
+        return {w[:5] for w in re.findall(r"\w+", text.casefold()) if len(w) > 3}
+
+    phrase_stems = stems(phrase)
+    for part, candidate in ((base, f"{base} – {phrase}"), (head, f"{head} – {phrase}")):
+        part_stems = stems(part)
+        if part_stems and len(part_stems & phrase_stems) / len(part_stems) >= 0.5:
+            continue  # a kifejezés csak megismételné a címet
+        if len(candidate) <= TITLE_LIMIT:
+            return candidate
+    if len(base) <= TITLE_LIMIT:
         return base
     return phrase
 

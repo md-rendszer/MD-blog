@@ -7,7 +7,7 @@ lead: "A gőgös ember mindent magához mér, és mindent lenéz – ezt fejezi 
 kerdes: "Mi az, amit sokáig rangodon alulinak tartottál, és később kiderült, hogy sokat tanulhattál belőle?"
 kinek: "érezted már, hogy valami „nem méltó hozzád”"
 tema: ego-es-elme
-kereses: "gőg; büszkeség; rangunkon alul"
+kereses: "gőg és büszkeség jelei; rangunkon aluli jelentése; hogyan győzzem le a büszkeséget"
 ---
 
 A gőgös ember mindent magához mér, és mindent lenéz…(?)…  

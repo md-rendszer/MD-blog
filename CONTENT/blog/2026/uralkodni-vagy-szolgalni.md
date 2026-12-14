@@ -7,7 +7,7 @@ lead: "A hatalom magához húz, a szeretet kiárad – de a határvonal nem köz
 kerdes: "Melyik eszközödet – időt, pénzt, szót, tudást – fordítanád holnaptól tudatosabban a másik javára?"
 kinek: "azt kérdezed, magadhoz kötsz-e valakit vagy talpra állítod"
 tema: kapcsolatok-es-konfliktusok
-kereses: "hatalom vagy szeretet; szolgáló vezetés; uralkodni"
+kereses: "szolgáló vezetés jelentése; hatalom vagy szeretet; hogyan ne uralkodjak másokon"
 ---
 
 > A „HATALOM” mindenkor URALKODNI akar, mindenkor és minden eszközzel meg is teszi!

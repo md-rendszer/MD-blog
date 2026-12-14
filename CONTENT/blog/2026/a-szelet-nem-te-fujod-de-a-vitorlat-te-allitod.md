@@ -7,7 +7,7 @@ lead: "Két vitorlás ugyanazon a tavon, ugyanabban a szélben: az egyik halad, 
 kerdes: "Milyen „szél” fúj most az életedben, amelyet nem te irányítasz – és hogyan állíthatnád hozzá a vitorládat?"
 kinek: "olyan körülmények között élsz, amelyeket nem te irányítasz"
 tema: felelosseg-es-napi-gyakorlat
-kereses: "amit nem irányíthatok; alkalmazkodás; irányítás elengedése"
+kereses: "mit tehetek amit nem irányíthatok; alkalmazkodás a körülményekhez; a szelet nem te fújod idézet"
 ---
 
 **Máté Domokos gondolata:**

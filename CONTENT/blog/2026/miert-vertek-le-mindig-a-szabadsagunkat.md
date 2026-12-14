@@ -7,7 +7,7 @@ lead: "1711, 1849, 1956: miért bukott el minden szabadságküzdelmünk? A vála
 kerdes: "Szerinted mi az, ami egy népet akkor is életben tart, amikor a szabadságát elveszik?"
 kinek: "érdekel, miért buktak el a magyar szabadságharcok"
 tema: magyarsag-es-tortenelem
-kereses: "1711 1849 1956; magyar szabadságharcok; miért buktunk el"
+kereses: "miért buktak el a magyar szabadságharcok; 1711 1849 1956 közös oka; magyar szabadságharcok tanulsága"
 ---
 
 > Lehetséges, hogy habár lassan, de biztosan kiderül, hogy miért volt az Első és a Második Világháború, és az is, hogy kik és miért szorgalmazzák a Harmadik Világháborút is...(?)...

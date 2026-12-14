@@ -8,7 +8,7 @@ lead: "Az ember nem sziget: családokban, iskolákban, munkahelyeken válunk azz
 kerdes: "Melyik közösségben érzed a legjobban, hogy hatással van a jóllétedre – és mit tehetnél te érte?"
 kinek: "családod, munkahelyed vagy közösséged megbetegít, és nem tudod, mit tehetsz"
 tema: kapcsolatok-es-konfliktusok
-kereses: "toxikus közösség; beteg család; közösség gyógyulása"
+kereses: "toxikus család vagy munkahely; mit tehetek egy beteg közösségben; közösség gyógyulása"
 ---
 
 # Nemcsak az embernek van szüksége helyreállításra, hanem annak a közegnek is, amelyben él

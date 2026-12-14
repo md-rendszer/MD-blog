@@ -7,7 +7,7 @@ lead: "A valóság akkor is az, ami, ha senkit sem érdekel: nem igazodik a köz
 kerdes: "Melyik az a dolog, amelyről tudod, hogy igaz, de a környezetedben kevesen fogadják el?"
 kinek: "elfáradtál a közvélemény, a divat és a lájkok zajában"
 tema: onismeret-es-jelenlet
-kereses: "valóság és közvélemény; látszat; bátorság az igazsághoz"
+kereses: "a többség véleménye nem igazság; látszat és valóság; bátorság az igazsághoz"
 ---
 
 A valóság akkor is az ami, ha az senkit sem érdekel!

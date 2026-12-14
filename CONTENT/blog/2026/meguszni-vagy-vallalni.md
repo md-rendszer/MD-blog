@@ -7,7 +7,7 @@ lead: "Elkésel, és a forgalomra fogod. Elrontasz valamit, és gyorsan találsz
 kerdes: "Mikor választottad utoljára a megúszást a vállalás helyett – és mit tennél most másképp?"
 kinek: "hajlamos vagy kifogást vagy hibást keresni"
 tema: felelosseg-es-napi-gyakorlat
-kereses: "felelősségvállalás; kifogások; megúszás"
+kereses: "hogyan vállaljak felelősséget; mindig kifogást keresek; felelősségvállalás a hétköznapokban"
 ---
 
 *Lehet, hogy eljött az ideje, hogy ne mindig a megúszásra játsszunk.*

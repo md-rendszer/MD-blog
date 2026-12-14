@@ -7,7 +7,7 @@ lead: "Ami korábban mozdulatlannak látszott, most irányt kap: semmi sem véle
 kerdes: "Mi az, amiről most úgy érzed, túl lassan halad – és mit tanulhatsz addig, amíg vársz?"
 kinek: "türelmetlen vagy a saját utaddal, és láttad a Carl Jung-os videót"
 tema: tanitok-es-tisztanlatas
-kereses: "Carl Jung minden a helyére kerül; türelem; bizalom az életben"
+kereses: "Carl Jung minden a helyére kerül; türelem a saját utammal; bízni az élet rendjében"
 ---
 
 <https://www.youtube.com/watch?v=OZRtEQ1sx7A&t=2398s>

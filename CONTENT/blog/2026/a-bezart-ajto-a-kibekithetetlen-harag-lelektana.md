@@ -7,7 +7,7 @@ lead: "Mi zajlik abban, aki éveken át nem bocsát meg egy szerettének? A kib�
 kerdes: "Van olyan ajtó az életedben, amely bezárult – és mit tehetsz a saját oldaladon, hogy nyitva maradjon a lehetőség?"
 kinek: "egy szereted évek óta haragszik rád, vagy te nem tudsz megbocsátani neki"
 tema: kapcsolatok-es-konfliktusok
-kereses: "kibékíthetetlen harag; családtag nem bocsát meg; haragtartás lélektana"
+kereses: "családtag nem bocsát meg; haragtartás lélektana; hogyan éljek együtt egy kibékíthetetlen haraggal"
 ---
 
 **Máté Domokos kérdése:**

@@ -7,7 +7,7 @@ lead: "Miért boldogul a csaló, és miért marad le a becsületes? A 37. zsolt�
 kerdes: "Kire vagy mire bosszankodtál mostanában a legtöbbet – és mit tennél, ha a bosszúság helyett igazodnál?"
 kinek: "bosszant, hogy a csaló boldogul, a becsületes lemarad"
 tema: hit-es-biblia
-kereses: "37. zsoltár; ne bosszankodj; igazságtalanság"
+kereses: "37. zsoltár magyarázata; ne bosszankodj a gonoszok miatt; miért boldogul a csaló"
 ---
 
 *Tedd meg, amit itt és most képes vagy megtenni.*

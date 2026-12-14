@@ -8,7 +8,7 @@ lead: "A kegyelmet és az irgalmat semmivel nem lehet kiérdemelni – nem jutal
 kerdes: "Mit kaptál az életben, amit nem érdemeltél ki – és hogyan válaszolsz rá?"
 kinek: "azt kérdezed, kiérdemelheted-e a kegyelmet"
 tema: hit-es-biblia
-kereses: "kegyelem nem jutalom; irgalom; hála"
+kereses: "mi a kegyelem jelentése; irgalom és kegyelem különbsége; kegyelem nem jutalom"
 ---
 
 Mert lehetetlen az irgalmat, a kegyelmet meg vagy kiérdemelni.

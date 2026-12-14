@@ -7,7 +7,7 @@ lead: "Dolgozunk, gyűjtünk, bizonyítunk – és amikor egy cél teljesül, m�
 kerdes: "Mi az, amiben a gyökereidet érzed – ami akkor is megtart, amikor minden más bizonytalan?"
 kinek: "a siker után is üresnek érzed magad"
 tema: onismeret-es-jelenlet
-kereses: "üresség siker után; boldogság keresése; gyökértelenség"
+kereses: "üresség a siker után; miért nem vagyok boldog pedig mindenem megvan; boldogság keresése"
 ---
 
 **A mai ember sok mindent képes megszerezni, miközben egyre nehezebben találja meg azt, amiben megnyugodhat.**

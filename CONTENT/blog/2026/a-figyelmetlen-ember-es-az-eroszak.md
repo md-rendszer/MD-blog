@@ -7,7 +7,7 @@ lead: "Felcsattanunk, odacsapunk az asztalra, kiabálunk a gyerekre, a társunkr
 kerdes: "Te mikor vetted észre utoljára azt a bizonyos rést egy feszült helyzetben – a jel és a tett között?"
 kinek: "hirtelen felcsattansz a gyereken, a társadon vagy a volánnál, és utána bánod"
 tema: kapcsolatok-es-konfliktusok
-kereses: "dühkitörés kezelése; kiabálok a gyerekkel; indulatkezelés"
+kereses: "hogyan kezeljem a dühkitörést; kiabálok a gyerekkel mit tegyek; indulatkezelés a gyakorlatban"
 ---
 
 *Amit mindenki természetesnek vesz – és amit senki nem tanított meg nekünk*

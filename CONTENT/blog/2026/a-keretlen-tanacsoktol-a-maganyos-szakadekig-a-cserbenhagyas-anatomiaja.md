@@ -7,7 +7,7 @@ lead: "Amíg a baj csak körvonalazódik, mindenki tanácsadóvá válik; amikor
 kerdes: "Ki állt melletted, amikor igazán nagy volt a baj – és te kinek állhatnál most mellé?"
 kinek: "nagy bajban egyedül maradtál, és a környezeted csak kéretlen tanácsokat adott"
 tema: kapcsolatok-es-konfliktusok
-kereses: "cserbenhagyás; bajban egyedül maradtam; én megmondtam"
+kereses: "cserbenhagytak a bajban; bajban egyedül maradtam; kéretlen tanácsok és én megmondtam"
 ---
 
 Az emberi tapasztalás egyik legkeserűbb, legősibb valósága fogalmazódik meg ebben a felismerésben: amíg a baj csak körvonalazódik, hirtelen mindenki szakértővé, tanácsadóvá és prófétává lép elő; amikor azonban a baj valóban lecsap és menthetetlenné válik a helyzet, a hangos tömeg csendben elpárolog, hátrahagyva a cinikus vádat: *„Én megmondtam.”*

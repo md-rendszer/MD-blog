@@ -7,7 +7,7 @@ lead: "Ha nem változtatunk a szokásainkon, a változó világ egyre inkább he
 kerdes: "Mi az, ami már most is a kezedben van – idő, tudás, kapcsolat –, és még nem használod ki?"
 kinek: "a tökéletes körülményekre vársz"
 tema: felelosseg-es-napi-gyakorlat
-kereses: "ne várj tökéletes pillanatra; kezdés most; cselekvőképesség"
+kereses: "ne várj a tökéletes pillanatra; hogyan kezdjek bele most; abból építs amid van"
 ---
 
 **Alcím:** Ha nem változtatunk a szokásainkon, a változó világ egyre inkább helyettünk alakítja az életünket. Az MD Megvalósító Rendszer arra hív, hogy a rendelkezésünkre álló időből, erőből, tudásból és emberi kapcsolatokból már ma kezdjük meg a helyreállítást.

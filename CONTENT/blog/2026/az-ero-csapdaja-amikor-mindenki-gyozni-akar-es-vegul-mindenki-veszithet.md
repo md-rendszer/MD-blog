@@ -7,7 +7,7 @@ lead: "Minél erősebbnek érzi magát az ember, annál könnyebben születik me
 kerdes: "Melyik vitádban lenne a legnagyobb erő ma az, hogy te engedsz elsőként?"
 kinek: "vitában, vezetőként vagy közösségben úgy érzed: „miért én engedjek?”"
 tema: kapcsolatok-es-konfliktusok
-kereses: "ki engedjen; győzni akarás; erő csapdája"
+kereses: "ki engedjen egy vitában; miért akar mindenki győzni; az erő csapdája"
 ---
 
 ## **Mi történik akkor, amikor fontosabbá válik az akaratunk érvényesítése, mint annak felismerése, hogy csak együtt maradhatunk biztonságban?**
