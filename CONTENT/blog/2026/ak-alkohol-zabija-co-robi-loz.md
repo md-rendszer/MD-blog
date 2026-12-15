@@ -14,6 +14,8 @@ kereses: "prečo ľudia klamú; pravda drží; následky klamstva; škodlivosť 
 
 *Je to pre teba, ak vieš, čo je pravdivé a správne, a predsa sa znova a znova pristihneš, že podľa toho nežiješ.*
 
+Skôr než budeš čítať ďalej, spomeň si na jednu vetu, ktorú si za posledný týždeň vyslovil, hoci si vedel, že nie je celkom pravdivá. Možno to bola maličkosť. Na konci textu sa ťa na ňu opýtam.
+
 ## Domiho myšlienka
 
 > „Problém nie je v tom, že ľudia nepoznajú pravdu, ale v tom, že ju poznajú, a predsa...(?)...
@@ -58,6 +60,8 @@ Podľa Domiho, ak toto všetko platí o alkohole, potom o lži, neúcte a nespr�
 
 **5. A toto je dobrá správa: správaniu sa dá vždy vyhnúť.** Závislosť od alkoholu zapúšťa korene aj v tele; kto nesie toto bremeno, často potrebuje pomoc, aby z neho vystúpil, a nie je na tom nič hanebné. Ďalšiu lož však môže ktokoľvek a kedykoľvek nevysloviť. Ďalšiu neúctivú vetu môže ktokoľvek a kedykoľvek zadržať. Neexistuje stav, v ktorom by si človek v nasledujúcej chvíli nemohol vybrať slušnosť. Preto je tu aj väčšia zodpovednosť: **za to, čomu sa dá kedykoľvek vyhnúť, kedykoľvek zodpovedáme.**
 
+*Ktorý z týchto dôvodov cítiš vo vlastnom živote najsilnejšie? Zapamätaj si jeho číslo, na konci sa k nemu vrátime.*
+
 ## Prečo to predsa prehliadame?
 
 Ak je to také jasné, prečo to nerobíme? Lebo [INŠTINKTÍVNE SEBAUVEDOMENIE](https://mdmegvalositorendszer.hu/fogalomtar/) pracuje pre okamih, nie pre následky. Lož je pohodlná teraz: vyhneme sa ňou trápnemu rozhovoru, pokarhaniu, strate. Neúcta padne dobre teraz: uvoľní napätie. Účet príde až neskôr a vtedy ho už málokedy spojíme s tým, čo ho spôsobilo.
@@ -101,7 +105,17 @@ Pravdu netreba brániť. Stačí ju neopustiť. Nechýba nám poznanie, ale pris
 
 ---
 
-Ak aj ty vidíš, že pravda drží a lož nikdy, sleduj blog a zdieľaj ho s tým, kto môže dnes túto myšlienku potrebovať. Nie je to povinnosť, ale ušľachtilá úloha prispôsobiť sa PORIADKU: každé pravdivé slovo posunuté ďalej je uzavretá trhlina.
+## Teraz si na rade ty
+
+Nechávam tu tri otázky. Stačí odpovedať na jednu.
+
+1. **Ktorý z piatich dôvodov si už videl pôsobiť vo vlastnom živote?**
+2. **Čo je tá „malá lož“, ktorú väčšina ľudí považuje za neškodnú, ty však vieš, že ničí?**
+3. **Stalo sa ti, že vyslovená pravda udržala viac, než koľko si ňou riskoval?**
+
+Napíš to do komentára pod príspevkom na Facebooku. Stačí aj číslo: ak napíšeš len „3“, budem vedieť, ktorý dôvod ťa oslovil. Každý komentár si prečítam.
+
+Ak poznáš niekoho, komu by dnes tento text naozaj pomohol, pošli mu ho. Netreba nič vysvetľovať, stačí toto: „Prečítaj si to, myslel som na teba.“ Každé pravdivé slovo posunuté ďalej je uzavretá trhlina.
 
 ---
 

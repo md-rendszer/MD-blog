@@ -12,6 +12,8 @@ kereses: "miért hazudnak az emberek; az igazság megtart; a hazugság következ
 
 *Neked szól, ha tudod, mi az igaz és a helyes, és mégis újra meg újra azon kapod magad, hogy nem aszerint élsz.*
 
+Mielőtt továbbolvasol, gondolj egy mondatra, amelyet az elmúlt héten kimondtál, pedig tudtad, hogy nem egészen igaz. Lehet, hogy apróság volt. Az írás végén megkérdezlek róla.
+
 ## Domi gondolata
 
 > „A baj nem az, hogy az emberek nem tudják az igazságot, hanem, hogy tudják, és még is...(?)...
@@ -56,6 +58,8 @@ Domi szerint, ha mindez igaz az alkoholra, akkor a hazugságra, a tiszteletlens�
 
 **5. És ez a jó hír: a viselkedés mindig elkerülhető.** Az alkoholfüggőség a testben is gyökeret ver, akinek ez a terhe, annak sokszor segítség kell a kilépéshez, és ebben nincs semmi szégyen. A következő hazugságot viszont bárki, bármikor nem mondhatja ki. A következő tiszteletlen mondatot bárki, bármikor visszatarthatja. Nincs olyan állapot, amelyben az ember ne választhatná a következő pillanatban a tisztességet. Ezért nagyobb itt a felelősség is: **ami bármikor elkerülhető, azért bármikor felelünk.**
 
+*Te melyik okot érzed a legerősebbnek a saját életedben? Jegyezd meg a számát, a végén visszatérünk rá.*
+
 ## Miért hagyjuk mégis figyelmen kívül?
 
 Ha ennyire világos, miért nem tesszük? Mert az [ÖSZTÖNÖS ÖNTUDAT](https://mdmegvalositorendszer.hu/fogalomtar/) a pillanatnak dolgozik, nem a következményeknek. A hazugság most kényelmes: megúszunk vele egy kínos beszélgetést, egy szidást, egy veszteséget. A tiszteletlenség most jólesik: kiengedi a feszültséget. A számla csak később érkezik, és akkor már ritkán kapcsoljuk össze azzal, ami okozta.
@@ -99,7 +103,17 @@ Az [MD Megvalósító Rendszer – Újjászületési és Helyreállítási Progr
 
 ---
 
-Ha te is úgy látod, hogy az igazság megtart, a hazugság soha, kövesd a blogot, és oszd meg azzal, akinek ma szüksége lehet erre a gondolatra. Nem kötelesség ez, hanem a REND-hez igazodás nemes feladata: minden továbbadott igaz szó egy bezárt rés.
+## Most te jössz
+
+Három kérdést hagyok itt. Elég egyre válaszolnod.
+
+1. **Az öt ok közül melyiket láttad már működni a saját életedben?**
+2. **Mi az a „kis hazugság”, amelyet a legtöbben ártalmatlannak tartanak, te mégis tudod, hogy rombol?**
+3. **Volt olyan, hogy egy kimondott igazság többet megtartott, mint amennyit kockáztattál vele?**
+
+Írd meg hozzászólásban a Facebook-bejegyzés alatt. Egy szám is elég: ha csak annyit írsz, hogy „3”, már tudom, melyik ok szólt hozzád. Minden hozzászólást elolvasok.
+
+Ha van valaki, akinek ma különösen jól jönne ez az írás, küldd el neki. Magyarázat sem kell hozzá, elég ennyi: „Ezt olvasd el, rád gondoltam.” Minden továbbadott igaz szó egy bezárt rés.
 
 ---
 

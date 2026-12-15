@@ -14,6 +14,8 @@ kereses: "why do people lie; the truth sustains; consequences of lying; harms of
 
 *This is for you if you know what is true and right, and yet time and again you catch yourself not living by it.*
 
+Before you read on, think of one sentence you said in the past week even though you knew it was not quite true. Perhaps it was a small thing. At the end of this piece, I will ask you about it.
+
 ## Domi's thought
 
 > "The trouble is not that people do not know the truth, but that they know it, and still...(?)...
@@ -58,6 +60,8 @@ According to Domi, if all this is true of alcohol, then it is "a billiard times 
 
 **5. And this is the good news: behaviour can always be avoided.** Alcohol dependence takes root in the body too; those who carry this burden often need help to get out, and there is no shame in that. But anyone, at any time, can choose not to say the next lie. Anyone, at any time, can hold back the next disrespectful sentence. There is no state in which a person could not choose decency in the next moment. That is why the responsibility is greater here, too: **what we can avoid at any moment, we answer for at any moment.**
 
+*Which of these reasons do you feel most strongly in your own life? Remember its number; we will come back to it at the end.*
+
 ## Why do we still ignore it?
 
 If it is so clear, why don't we act on it? Because [INSTINCTIVE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/) works for the moment, not for the consequences. A lie is convenient now: it gets us out of an awkward conversation, a scolding, a loss. Disrespect feels good now: it releases tension. The bill arrives only later, and by then we rarely connect it with what caused it.
@@ -101,7 +105,17 @@ The [MD Implementation System – Rebirth and Restoration Programme](https://mdm
 
 ---
 
-If you too see that the truth sustains and a lie never does, follow the blog and share it with someone who may need this thought today. It is not an obligation, but the noble task of aligning with the ORDER: every true word passed on is a gap closed.
+## Now it's your turn
+
+I leave three questions here. Answering one is enough.
+
+1. **Which of the five reasons have you already seen at work in your own life?**
+2. **What is the "small lie" that most people consider harmless, while you know it does damage?**
+3. **Has a truth you spoke ever held together more than you risked by saying it?**
+
+Write your answer in a comment under the Facebook post. A number is enough: if you only write "3", I will know which reason spoke to you. I read every comment.
+
+If someone could really use this piece today, send it to them. No explanation is needed, just this: "Read this, I thought of you." Every true word passed on is a gap closed.
 
 ---
 

@@ -14,6 +14,8 @@ kereses: "de ce mint oamenii; adevărul ne ține; consecințele minciunii; efect
 
 *Îți este adresat dacă știi ce este adevărat și drept, și totuși te surprinzi iar și iar că nu trăiești după asta.*
 
+Înainte să citești mai departe, gândește-te la o propoziție pe care ai rostit-o săptămâna trecută, deși știai că nu e chiar adevărată. Poate a fost un lucru mărunt. La sfârșitul textului te voi întreba despre ea.
+
 ## Gândul lui Domi
 
 > „Necazul nu este că oamenii nu cunosc adevărul, ci că îl cunosc și totuși...(?)...
@@ -58,6 +60,8 @@ După Domi, dacă toate acestea sunt adevărate despre alcool, atunci despre min
 
 **5. Și aceasta este vestea bună: comportamentul poate fi evitat întotdeauna.** Dependența de alcool prinde rădăcini și în corp; cine poartă această povară are adesea nevoie de ajutor ca să iasă, și nu e nicio rușine în asta. Următoarea minciună însă oricine, oricând, poate să nu o rostească. Următoarea propoziție lipsită de respect oricine, oricând, o poate reține. Nu există stare în care omul să nu poată alege, în clipa următoare, cinstea. De aceea și răspunderea este aici mai mare: **pentru ce poate fi evitat oricând, răspundem oricând.**
 
+*Care dintre aceste motive îl simți cel mai puternic în propria viață? Ține minte numărul lui; ne întoarcem la el la final.*
+
 ## De ce o ignorăm totuși?
 
 Dacă e atât de limpede, de ce nu facem? Pentru că [CONȘTIINȚA DE SINE INSTINCTUALĂ](https://mdmegvalositorendszer.hu/fogalomtar/) lucrează pentru clipă, nu pentru consecințe. Minciuna e comodă acum: scăpăm cu ea de o discuție jenantă, de o mustrare, de o pierdere. Lipsa de respect face bine acum: descarcă tensiunea. Nota de plată vine abia mai târziu, iar atunci rareori o mai legăm de ceea ce a provocat-o.
@@ -101,7 +105,17 @@ Adevărul nu trebuie apărat. E de ajuns să nu-l părăsești. Nu cunoașterea 
 
 ---
 
-Dacă și tu vezi că adevărul ne ține, iar minciuna niciodată, urmărește blogul și împărtășește-l cu cineva care ar putea avea nevoie azi de acest gând. Nu e o obligație, ci nobila sarcină a alinierii la ORDINE: fiecare cuvânt adevărat dat mai departe e o ruptură închisă.
+## Acum e rândul tău
+
+Las aici trei întrebări. E de ajuns să răspunzi la una.
+
+1. **Pe care dintre cele cinci motive l-ai văzut deja lucrând în propria viață?**
+2. **Care este „mica minciună” pe care cei mai mulți o consideră nevinovată, tu însă știi că distruge?**
+3. **Ți s-a întâmplat ca un adevăr rostit să țină mai mult decât ai riscat spunându-l?**
+
+Scrie-mi într-un comentariu sub postarea de pe Facebook. Ajunge și un număr: dacă scrii doar „3”, voi ști ce motiv te-a atins. Citesc fiecare comentariu.
+
+Dacă știi pe cineva căruia azi i-ar prinde bine acest text, trimite-i-l. Nu e nevoie de explicații, ajunge atât: „Citește asta, m-am gândit la tine.” Fiecare cuvânt adevărat dat mai departe e o ruptură închisă.
 
 ---
 
