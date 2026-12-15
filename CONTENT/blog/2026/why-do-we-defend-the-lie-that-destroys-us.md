@@ -18,7 +18,7 @@ Before you read on, recall the last time someone pointed out something that was 
 
 ## Domi's thought
 
-> "Why is there such a strong aversion in us that, even though lies terribly cripple and destroy all our chances of living better, we still fiercely take them under our protection, and often, when we are confronted with such and similar behaviours, we even get angry at the confrontation, and with the one who does it, who confronts us with our lies, we never speak again, even though if we took the confrontation to heart, we could raise our own lives to a far higher level of quality???"
+> "Why is there such a strong aversion in us that, although lies terribly cripple and destroy all our chances of living better, we still fiercely take them under our protection, and often, when we are confronted with such and similar behaviour of ours, we even get angry at the confrontation, and we no longer speak to the one who confronts us with our lies, even though, if we took the confrontation to heart, we could raise our own lives to a far higher level of quality?"
 
 ## Where the previous piece left off
 

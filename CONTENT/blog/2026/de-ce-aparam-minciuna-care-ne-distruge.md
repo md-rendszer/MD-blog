@@ -18,7 +18,7 @@ kereses: "de ce apără oamenii minciuna; de ce ne supărăm când suntem confru
 
 ## Gândul lui Domi
 
-> „De ce există în noi o împotrivire atât de puternică, încât, deși minciunile ne zădărnicesc îngrozitor și ne distrug toate șansele de a trăi mai bine, totuși le luăm cu înverșunare sub protecția noastră, și adesea, când suntem confruntați cu astfel de comportamente și cu altele asemănătoare, ne mai și supărăm pentru confruntare, iar cu cel care o face, care ne pune în fața minciunilor noastre, nu mai stăm nici de vorbă, deși, dacă am lua confruntarea la inimă, ne-am putea ridica propria viață la un nivel de calitate mult mai înalt???”
+> „De ce există în noi o împotrivire atât de puternică, încât, deși minciunile ne zădărnicesc îngrozitor și ne distrug toate șansele de a trăi mai bine, totuși le luăm cu înverșunare sub protecția noastră, și adesea, când suntem confruntați cu astfel de comportamente ale noastre și cu altele asemănătoare, ne mai și supărăm pentru confruntare, iar cu cel care ne pune în fața minciunilor noastre nu mai stăm de vorbă, deși, dacă am lua confruntarea la inimă, ne-am putea ridica propria viață la un nivel de calitate mult mai înalt?”
 
 ## Unde s-a oprit textul anterior
 

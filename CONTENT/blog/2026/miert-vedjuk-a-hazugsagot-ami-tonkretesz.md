@@ -16,7 +16,7 @@ Mielőtt továbbolvasol, idézd fel az utolsó alkalmat, amikor valaki szóvá t
 
 ## Domi gondolata
 
-> „Miért van erőtejes ellenérzés bennünk, hogy habár a hazugságok irtózatosan lehetetlenítik el, pusztítják az összes lehetőségünket arra, hogy jobban élhessünk, még is erőteljesen a védelmükbe vesszük, gyakran, ha ilyen és hasonló viselkedésekkel szembesülünk, még meg is haragszunk a szembesítésért, azzal aki megteszi, hogy szembesít minket a hazugságainkkal, többet szóba sem állunk, habár ha megszívlelnénk a szembesítést, a saját életüket emelhetnénk egy jóval magasabb minőségi szintre???”
+> „Miért van bennünk olyan erőteljes ellenérzés, hogy bár a hazugságok irtózatosan ellehetetlenítik és lerombolják minden lehetőségünket arra, hogy jobban élhessünk, mégis erőteljesen a védelmünkbe vesszük őket, és gyakran, ha ilyen és hasonló viselkedésünkkel szembesítenek, még meg is haragszunk a szembesítésért, azzal pedig, aki szembesít minket a hazugságainkkal, többé szóba sem állunk, holott ha megszívlelnénk a szembesítést, a saját életünket egy jóval magasabb minőségi szintre emelhetnénk?”
 
 ## Ahol az előző írás abbahagyta
 

@@ -18,7 +18,7 @@ Skôr než budeš čítať ďalej, spomeň si na poslednú chvíľu, keď ti nie
 
 ## Domiho myšlienka
 
-> „Prečo je v nás taký silný odpor, že hoci lži strašne ochromujú a ničia všetky naše možnosti žiť lepšie, predsa ich urputne berieme pod svoju ochranu, a často, keď sme konfrontovaní s takýmto a podobným správaním, sa za konfrontáciu ešte aj nahneváme, a s tým, kto to urobí, kto nás konfrontuje s našimi lžami, už ani neprehovoríme, hoci keby sme si konfrontáciu vzali k srdcu, mohli by sme svoj vlastný život pozdvihnúť na oveľa vyššiu úroveň kvality???“
+> „Prečo je v nás taký silný odpor, že hoci lži strašne ochromujú a ničia všetky naše možnosti žiť lepšie, predsa ich urputne berieme pod svoju ochranu, a často, keď nás konfrontujú s takýmto a podobným naším správaním, sa za konfrontáciu ešte aj nahneváme a s tým, kto nás konfrontuje s našimi lžami, už viac neprehovoríme, hoci keby sme si konfrontáciu vzali k srdcu, mohli by sme svoj vlastný život pozdvihnúť na oveľa vyššiu úroveň kvality?“
 
 ## Kde sa skončil predchádzajúci text
 
