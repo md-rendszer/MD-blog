@@ -13758,5 +13758,50 @@
     "width": 1024,
     "height": 572,
     "srcset": "/images/2026/od-nevyziadanych-rad-k-osamelej-priepasti-anatomia-opustenia-400x223.avif 400w, /images/2026/od-nevyziadanych-rad-k-osamelej-priepasti-anatomia-opustenia-768x429.avif 768w, /images/2026/od-nevyziadanych-rad-k-osamelej-priepasti-anatomia-opustenia.avif 1024w"
+  },
+  "/images/2026/we-consider-everything-beneath-our-rank-400x223.avif": {
+    "width": 400,
+    "height": 223,
+    "srcset": "/images/2026/we-consider-everything-beneath-our-rank-400x223.avif 400w, /images/2026/we-consider-everything-beneath-our-rank-768x429.avif 768w, /images/2026/we-consider-everything-beneath-our-rank.avif 1024w"
+  },
+  "/images/2026/we-consider-everything-beneath-our-rank-768x429.avif": {
+    "width": 768,
+    "height": 429,
+    "srcset": "/images/2026/we-consider-everything-beneath-our-rank-400x223.avif 400w, /images/2026/we-consider-everything-beneath-our-rank-768x429.avif 768w, /images/2026/we-consider-everything-beneath-our-rank.avif 1024w"
+  },
+  "/images/2026/we-consider-everything-beneath-our-rank.avif": {
+    "width": 1024,
+    "height": 572,
+    "srcset": "/images/2026/we-consider-everything-beneath-our-rank-400x223.avif 400w, /images/2026/we-consider-everything-beneath-our-rank-768x429.avif 768w, /images/2026/we-consider-everything-beneath-our-rank.avif 1024w"
+  },
+  "/images/2026/consideram-totul-sub-rangul-nostru-400x223.avif": {
+    "width": 400,
+    "height": 223,
+    "srcset": "/images/2026/consideram-totul-sub-rangul-nostru-400x223.avif 400w, /images/2026/consideram-totul-sub-rangul-nostru-768x429.avif 768w, /images/2026/consideram-totul-sub-rangul-nostru.avif 1024w"
+  },
+  "/images/2026/consideram-totul-sub-rangul-nostru-768x429.avif": {
+    "width": 768,
+    "height": 429,
+    "srcset": "/images/2026/consideram-totul-sub-rangul-nostru-400x223.avif 400w, /images/2026/consideram-totul-sub-rangul-nostru-768x429.avif 768w, /images/2026/consideram-totul-sub-rangul-nostru.avif 1024w"
+  },
+  "/images/2026/consideram-totul-sub-rangul-nostru.avif": {
+    "width": 1024,
+    "height": 572,
+    "srcset": "/images/2026/consideram-totul-sub-rangul-nostru-400x223.avif 400w, /images/2026/consideram-totul-sub-rangul-nostru-768x429.avif 768w, /images/2026/consideram-totul-sub-rangul-nostru.avif 1024w"
+  },
+  "/images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia-400x223.avif": {
+    "width": 400,
+    "height": 223,
+    "srcset": "/images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia-400x223.avif 400w, /images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia-768x429.avif 768w, /images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia.avif 1024w"
+  },
+  "/images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia-768x429.avif": {
+    "width": 768,
+    "height": 429,
+    "srcset": "/images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia-400x223.avif 400w, /images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia-768x429.avif 768w, /images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia.avif 1024w"
+  },
+  "/images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia.avif": {
+    "width": 1024,
+    "height": 572,
+    "srcset": "/images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia-400x223.avif 400w, /images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia-768x429.avif 768w, /images/2026/vsetko-pokladame-za-nehodne-nasho-postavenia.avif 1024w"
   }
 }
