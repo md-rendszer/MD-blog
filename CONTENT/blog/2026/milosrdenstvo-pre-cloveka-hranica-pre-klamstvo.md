@@ -26,6 +26,10 @@ V týchto pár riadkoch stoja vedľa seba dve veci, ktoré dnešný svet takmer 
 
 Väčšina z nás si udrží buď jedno, alebo druhé. Kto bojuje za pravdu, často sa stane krutým. Kto chce byť milosrdný, často všetko prehliada. Tento text je o tom, ako si udržať oboje naraz.
 
+## Stručne: čo to znamená?
+
+„Milosrdenstvo pre človeka, hranica pre klamstvo“: človeka, ktorý chybuje, neoznačujeme stigmou, ale klamstvo nenecháme prejsť bez slova. **Sme mierni k človeku a pevní voči správaniu.** Cesta vedie medzi dvoma priekopami: jednou je prenasledovanie (nemilosrdnosť), druhou kompromis (bezhraničnosť). V hranici sú vždy dvere: ten druhý sa môže kedykoľvek vrátiť, ak napraví, čo pokazil.
+
 ## Dve priekopy, jedna cesta
 
 ![Dve priekopy, jedna cesta: vľavo priekopa prenasledovania (zahanbuje, nálepkuje, vylučuje, nenecháva cestu späť), vpravo priekopa kompromisu (mlčí, prehliada, ospravedlňuje, sám sa pridá), uprostred udržiavajúca cesta (pomenuje to, drží hranicu, vidí človeka, necháva cestu späť, začína pri sebe)](/images/2026/milosrdenstvo-pre-cloveka-hranica-pre-klamstvo-inline-1.avif)
@@ -119,6 +123,20 @@ Mierny človek dokáže povedať, že niečo je klamstvo, a pritom nezabúda, ž
 Ak by si si to chcel nielen raz prečítať, ale cvičiť deň čo deň, počnúc vlastným brvnom, a merať, ako sa mení tvoje správanie, práve na tom je postavený [Realizačný systém MD – Program znovuzrodenia a obnovy](https://mdmegvalositorendszer.hu/). Je bezplatný a meriaš sa v ňom vždy so svojím včerajším ja, nikdy s nikým iným. (Stránka Programu je zatiaľ v maďarčine.)
 
 Viac si môžeš prečítať o tom, [prečo bránime klamstvo, ktoré nás ničí](/blog/preco-branime-loz-ktora-nas-nici/), a o tom, [ako hovoriť spolu, nie o sebe](/blog/slovo-ktore-drzi-slovo-ktore-rozptyluje-hovorme-spolu-nie-o-sebe/).
+
+## Časté otázky
+
+**Nie sú milosrdenstvo a hranica v rozpore?**  
+Nie. Milosrdenstvo sa týka človeka, hranica činu. Kto ťahá hranicu, netrestá, ale zastavuje úpadok. Kto je milosrdný, neschvaľuje klamstvo, len nezatvára cestu späť tomu, kto klamal.
+
+**Ako to povedať v praxi?**  
+Hovor o čine, nie o osobe: „To, čo si povedal, nie je pravda“, a nie „Si klamár“. Najprv sa pozri na seba, ako učí podobenstvo o smietke a brvne, a nechaj cestu späť.
+
+**Čo ak sa ten druhý nezmení?**  
+Hranica platí aj tak. Milosrdenstvo ťa nezaväzuje, aby si sa znova a znova vystavoval klamu. Dvere zostávajú otvorené, ale prejsť nimi sa dá až po náprave.
+
+**Čo to má spoločné s MD?**  
+Jedným zo základov [Realizačného systému MD – Programu znovuzrodenia a obnovy](https://mdmegvalositorendszer.hu/) je priestor dôstojnosti: miesto, kde každý môže zostať človekom, ale základná slušnosť nie je predmetom vyjednávania.
 
 ---
 

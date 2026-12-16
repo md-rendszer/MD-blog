@@ -24,6 +24,10 @@ Ebben a néhány sorban két dolog áll egymás mellett, amit a világ ma szinte
 
 A legtöbben vagy az egyiket tartjuk meg, vagy a másikat. Aki az igazságért harcol, gyakran kegyetlenné válik. Aki irgalmas akar lenni, gyakran mindent elnéz. Ez az írás arról szól, hogyan lehet a kettőt egyszerre megtartani.
 
+## Röviden: mit jelent?
+
+„Irgalom az embernek, határ a hazugságnak”: a hibázó embert nem bélyegezzük meg, de a hazugságot nem hagyjuk szó nélkül. **Szelídek vagyunk az emberrel, és határozottak a viselkedéssel.** Az út két árok között vezet: az egyik az üldözés (irgalmatlanság), a másik a megalkuvás (határtalanság). A határon mindig van ajtó: a másik bármikor visszatérhet, ha helyreállítja, amit elrontott.
+
 ## Két árok, egy út
 
 ![Két árok, egy út: balra az üldözés árka (megszégyenít, címkéz, kiközösít, nem hagy visszautat), jobbra a megalkuvás árka (elhallgat, elnéz, mentegeti, maga is beáll), középen a megtartó út (kimondja, határt tart, embert lát, visszautat hagy, magán kezdi)](/images/2026/irgalom-az-embernek-hatar-a-hazugsagnak-inline-1.avif)
@@ -117,6 +121,20 @@ A szelíd ember ki tudja mondani, hogy valami hazugság, és közben nem felejti
 Ha szeretnéd ezt nem egyszer elolvasni, hanem napról napra gyakorolni, a saját gerendáddal kezdve, és mérni, hogyan változik a viselkedésed, erre épül az [MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program](https://mdmegvalositorendszer.hu/). Díjmentes, és mindig a saját tegnapi önmagadhoz mérsz benne, soha senki máshoz.
 
 Arról, hogy [miért védjük a hazugságot, amely tönkretesz](/blog/miert-vedjuk-a-hazugsagot-ami-tonkretesz/), és hogy [hogyan beszéljünk egymással, nem egymásról](/blog/megtarto-szo-szetszoro-szo-beszeljunk-egymassal-ne-egymasrol/), itt olvashatsz bővebben.
+
+## Gyakori kérdések
+
+**Nem ellentmondás az irgalom és a határ?**  
+Nem. Az irgalom az emberre vonatkozik, a határ a tettre. Aki határt húz, nem büntet, hanem megállítja a romlást. Aki irgalmas, nem helyesli a hazugságot, csak nem zárja el a hazug elől a visszautat.
+
+**Hogyan mondjam ki a gyakorlatban?**  
+A tettről beszélj, ne a személyről: „Ez, amit mondtál, nem igaz”, és ne azt, hogy „Te egy hazug ember vagy”. Előbb nézz magadba, ahogy a szálka és a gerenda példázata tanítja, és hagyj visszautat.
+
+**Mi a teendő, ha a másik nem változik?**  
+A határ akkor is áll. Az irgalom nem kötelez arra, hogy újra és újra kitedd magad a megtévesztésnek. Az ajtó nyitva marad, de rajta csak a helyreállítás után lehet visszajönni.
+
+**Mi köze ennek az MD-hez?**  
+Az [MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program](https://mdmegvalositorendszer.hu/) egyik alapja a méltóságtér: ahol mindenki ember maradhat, de az alapvető tisztesség nem alku tárgya.
 
 ---
 

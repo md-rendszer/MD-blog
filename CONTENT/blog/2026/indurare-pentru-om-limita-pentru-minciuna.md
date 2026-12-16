@@ -26,6 +26,10 @@ kereses: "paiul și bârna; ce să fac când cineva minte; linșaj online"
 
 Cei mai mulți dintre noi păstrăm fie unul, fie celălalt. Cine luptă pentru adevăr devine adesea crud. Cine vrea să fie îndurător lasă adesea totul să treacă. Această scriere vorbește despre cum le putem păstra pe amândouă deodată.
 
+## Pe scurt: ce înseamnă?
+
+„Îndurare pentru om, limită pentru minciună”: nu stigmatizăm omul care greșește, dar nici nu lăsăm minciuna să treacă în tăcere. **Suntem blânzi cu omul și fermi cu comportamentul.** Calea trece printre două șanțuri: unul este prigoana (lipsa de îndurare), celălalt compromisul (lipsa de limite). În limită există mereu o ușă: celălalt se poate întoarce oricând, dacă repară ce a stricat.
+
 ## Două șanțuri, o cale
 
 ![Două șanțuri, o cale: în stânga șanțul prigoanei (face de rușine, pune etichete, exclude, nu lasă drum înapoi), în dreapta șanțul compromisului (tace, închide ochii, scuză, se alătură și el), la mijloc calea care susține (spune deschis, ține limita, vede omul, lasă drum înapoi, începe cu sine)](/images/2026/indurare-pentru-om-limita-pentru-minciuna-inline-1.avif)
@@ -119,6 +123,20 @@ Omul blând poate spune că ceva e minciună și, în același timp, nu uită c�
 Dacă ai vrea să nu citești asta o singură dată, ci să o exersezi zi de zi, începând cu propria bârnă, și să măsori cum se schimbă purtarea ta, pe asta este construit [Sistemul de Realizare MD – Programul de Renaștere și Restaurare](https://mdmegvalositorendszer.hu/). Este gratuit, iar în el te măsori întotdeauna cu sinele tău de ieri, niciodată cu altcineva. (Site-ul Programului este deocamdată în limba maghiară.)
 
 Poți citi mai mult despre [de ce apărăm minciuna care ne distruge](/blog/de-ce-aparam-minciuna-care-ne-distruge/) și despre [cum să vorbim unii cu alții, nu unii despre alții](/blog/cuvantul-care-tine-cuvantul-care-imprastie-sa-vorbim-unii-cu-altii-nu-unii-despre-altii/).
+
+## Întrebări frecvente
+
+**Nu se contrazic îndurarea și limita?**  
+Nu. Îndurarea privește omul, limita privește fapta. Cine trasează o limită nu pedepsește, ci oprește alunecarea. Cine e îndurător nu aprobă minciuna, doar nu închide calea de întoarcere a celui care a mințit.
+
+**Cum o spun în practică?**  
+Vorbește despre faptă, nu despre persoană: „Ce ai spus nu este adevărat”, și nu „Ești un mincinos”. Mai întâi uită-te la tine, cum învață pilda paiului și a bârnei, și lasă o cale de întoarcere.
+
+**Ce fac dacă celălalt nu se schimbă?**  
+Limita rămâne. Îndurarea nu te obligă să te expui iar și iar înșelăciunii. Ușa rămâne deschisă, dar se poate trece prin ea doar după restaurare.
+
+**Ce legătură are asta cu MD?**  
+Unul dintre fundamentele [Sistemului de Realizare MD – Programul de Renaștere și Restaurare](https://mdmegvalositorendszer.hu/) este spațiul demnității: un loc unde fiecare poate rămâne om, dar onestitatea de bază nu este negociabilă.
 
 ---
 

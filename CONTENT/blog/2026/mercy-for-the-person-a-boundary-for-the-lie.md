@@ -26,6 +26,10 @@ These few lines hold together two things that the world today almost always pull
 
 Most of us keep either one or the other. Whoever fights for the truth often becomes cruel. Whoever wants to be merciful often lets everything pass. This piece is about how to hold on to both at once.
 
+## In short: what does it mean?
+
+"Mercy for the person, a boundary for the lie": we do not brand the person who errs, but we do not let the lie pass in silence. **We are gentle with the person and firm with the behaviour.** The path runs between two ditches: one is persecution (mercilessness), the other is compromise (boundlessness). There is always a door in the boundary: the other person can come back at any time by putting right what they broke.
+
 ## Two ditches, one path
 
 ![Two ditches, one path: on the left the ditch of persecution (shames, labels, casts out, leaves no way back), on the right the ditch of compromise (keeps silent, looks away, makes excuses, joins in), in the middle the sustaining path (names it, holds the line, sees the person, leaves a way back, starts with itself)](/images/2026/mercy-for-the-person-a-boundary-for-the-lie-inline-1.avif)
@@ -119,6 +123,20 @@ The meek person can say that something is a lie, and meanwhile does not forget t
 If you would like not just to read this once but to practise it day by day, starting with your own beam, and to measure how your behaviour changes, that is what the [MD Implementation System – Rebirth and Restoration Programme](https://mdmegvalositorendszer.hu/) is built on. It is free of charge, and in it you always measure yourself against your own yesterday’s self, never against anyone else. (The Programme’s website is currently in Hungarian.)
 
 You can read more about [why we defend the lie that destroys us](/blog/why-do-we-defend-the-lie-that-destroys-us/), and about [how to talk to each other, not about each other](/blog/words-that-hold-words-that-scatter-lets-talk-to-each-other-not-about-each-other/).
+
+## Frequently asked questions
+
+**Aren't mercy and a boundary a contradiction?**  
+No. Mercy applies to the person, the boundary to the deed. Whoever draws a boundary does not punish, but stops the decline. Whoever is merciful does not approve of the lie, but does not close the way back to the one who lied.
+
+**How do I say it in practice?**  
+Speak about the deed, not the person: "What you said is not true", and not "You are a liar". First look at yourself, as the parable of the speck and the beam teaches, and leave a way back.
+
+**What if the other person does not change?**  
+The boundary still stands. Mercy does not oblige you to expose yourself to deception again and again. The door stays open, but it can only be walked through after restoration.
+
+**What does this have to do with MD?**  
+One of the foundations of the [MD Implementation System – Rebirth and Restoration Programme](https://mdmegvalositorendszer.hu/) is the dignity space: a place where everyone can remain human, but basic decency is not up for negotiation.
 
 ---
 
