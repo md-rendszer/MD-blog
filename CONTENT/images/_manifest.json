@@ -14043,5 +14043,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/preco-branime-loz-ktora-nas-nici-inline-1-400x225.avif 400w, /images/2026/preco-branime-loz-ktora-nas-nici-inline-1-768x432.avif 768w, /images/2026/preco-branime-loz-ktora-nas-nici-inline-1.avif 1024w"
+  },
+  "/images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty-400x300.avif 400w, /images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty-768x576.avif 768w, /images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty.avif 1024w"
+  },
+  "/images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty-400x300.avif 400w, /images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty-768x576.avif 768w, /images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty.avif 1024w"
+  },
+  "/images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty-400x300.avif 400w, /images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty-768x576.avif 768w, /images/2026/i-was-born-i-was-ashamed-of-myself-i-felt-guilty.avif 1024w"
+  },
+  "/images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat-400x300.avif 400w, /images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat-768x576.avif 768w, /images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat.avif 1024w"
+  },
+  "/images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat-400x300.avif 400w, /images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat-768x576.avif 768w, /images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat.avif 1024w"
+  },
+  "/images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat-400x300.avif 400w, /images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat-768x576.avif 768w, /images/2026/m-am-nascut-mi-a-fost-rusine-de-mine-m-am-simtit-vinovat.avif 1024w"
+  },
+  "/images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny-400x300.avif 400w, /images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny-768x576.avif 768w, /images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny.avif 1024w"
+  },
+  "/images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny-400x300.avif 400w, /images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny-768x576.avif 768w, /images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny.avif 1024w"
+  },
+  "/images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny-400x300.avif 400w, /images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny-768x576.avif 768w, /images/2026/narodil-som-sa-hanbil-som-sa-mal-som-pocit-viny.avif 1024w"
   }
 }
