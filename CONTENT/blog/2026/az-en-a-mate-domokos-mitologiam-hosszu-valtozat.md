@@ -22,12 +22,6 @@ Az általad megadott adatok alapján (név, születési hely, dátum, szülők n
 
 ## 📍 Születési hely mintázata: Lövéte (Lueta), Románia
 
-![https://upload.wikimedia.org/wikipedia/commons/c/cb/L%C3%B6v%C3%A9te_1.jpg](https://upload.wikimedia.org/wikipedia/commons/c/cb/L%C3%B6v%C3%A9te_1.jpg)
-![https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Lueta_jud_Harghita.png/250px-Lueta_jud_Harghita.png](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Lueta_jud_Harghita.png/250px-Lueta_jud_Harghita.png)
-![/images/image-1cd5545ec641b4ef96d5.jpg](/images/2026/az-en-a-mate-domokos-mitologiam-hosszu-valtozat-inline-3.jpg)
-
-4
-
 **Földrajzi–kulturális kontextus:**
 
 - Erdély, Hargita megye
@@ -96,12 +90,6 @@ Az összevetés nem személyes hasonlóság, hanem **strukturális mintázati ha
 
 ## 🖋️ Tamási Áron
 
-![/wp-content/uploads/sites/10/2026/03/tamasi-aron-portre.jpg](/wp-content/uploads/sites/10/2026/03/tamasi-aron-portre.jpg)
-![https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/59/32/ed/panorama-vendeghaz-kenyelmes.jpg?h=1200&s=1&w=1200](https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/59/32/ed/panorama-vendeghaz-kenyelmes.jpg?h=1200&s=1&w=1200)
-![https://upload.wikimedia.org/wikipedia/commons/4/4b/A_Sz%C3%A9kelyf%C3%B6ld_le%C3%ADr%C3%A1sa_illusztr%C3%A1ci%C3%B3.jpg](https://upload.wikimedia.org/wikipedia/commons/4/4b/A_Sz%C3%A9kelyf%C3%B6ld_le%C3%ADr%C3%A1sa_illusztr%C3%A1ci%C3%B3.jpg)
-
-4
-
 - Székelyföldi gyökerek
 - Kisebbségi magyar identitás
 - Hagyomány és modern világ közti feszültség
@@ -110,12 +98,6 @@ Az összevetés nem személyes hasonlóság, hanem **strukturális mintázati ha
 
 ## 🎼 Pál István Szalonna
 
-![https://upload.wikimedia.org/wikipedia/commons/5/5c/Istv%C3%A1n_P%C3%81L_%28Szalonna%29.jpg](https://upload.wikimedia.org/wikipedia/commons/5/5c/Istv%C3%A1n_P%C3%81L_%28Szalonna%29.jpg)
-![https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Istv%C3%A1n_P%C3%81L_%28Szalonna%29.jpg/1039px-Istv%C3%A1n_P%C3%81L_%28Szalonna%29.jpg](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Istv%C3%A1n_P%C3%81L_%28Szalonna%29.jpg/1039px-Istv%C3%A1n_P%C3%81L_%28Szalonna%29.jpg)
-![/wp-content/uploads/sites/10/2026/03/ab67616d0000b273d76ccb29bd36fa0ceec0a6e2.jpg](/wp-content/uploads/sites/10/2026/03/ab67616d0000b273d76ccb29bd36fa0ceec0a6e2.jpg)
-
-4
-
 - Erdélyi kötődés
 - Hagyomány továbbvitele modern korban
 - Kulturális identitásőrzés
@@ -123,12 +105,6 @@ Az összevetés nem személyes hasonlóság, hanem **strukturális mintázati ha
 ---
 
 ## 📚 Böjte Csaba
-
-![https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Csaba_B%C3%B6jte.jpg/960px-Csaba_B%C3%B6jte.jpg](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Csaba_B%C3%B6jte.jpg/960px-Csaba_B%C3%B6jte.jpg)
-![/wp-content/uploads/sites/10/2026/03/350px-devacity_1520586568t.jpg](/wp-content/uploads/sites/10/2026/03/350px-devacity_1520586568t.jpg)
-![https://wikitia.com/images/thumb/5/53/B%C3%B6jte_Csaba.png/300px-B%C3%B6jte_Csaba.png](https://wikitia.com/images/thumb/5/53/B%C3%B6jte_Csaba.png/300px-B%C3%B6jte_Csaba.png)
-
-4
 
 - Erdélyi magyar közeg
 - Közösségépítés
@@ -215,12 +191,6 @@ Az alábbi modell a megadott adatokból (1960.03.16., Lövéte/Lueta, erdélyi m
 
 ## 📍 Erdélyi magyar falusi közeg (1960)
 
-![https://upload.wikimedia.org/wikipedia/commons/c/cb/L%C3%B6v%C3%A9te_1.jpg](https://upload.wikimedia.org/wikipedia/commons/c/cb/L%C3%B6v%C3%A9te_1.jpg)
-![/wp-content/uploads/sites/10/2026/03/matedomokos.hu-matedomokos.hu-korispataklegi-korispataklegi-matedomokos.hu-korispataklegi-korispataklegi.exact1600w.jpg](/wp-content/uploads/sites/10/2026/03/matedomokos.hu-matedomokos.hu-korispataklegi-korispataklegi-matedomokos.hu-korispataklegi-korispataklegi.exact1600w.jpg)
-![/wp-content/uploads/sites/10/2026/03/torocko_1.jpg](/wp-content/uploads/sites/10/2026/03/torocko_1.jpg)
-
-4
-
 **Társadalmi jellemzők:**
 
 - Erős közösségi kontroll
@@ -273,12 +243,6 @@ Ez a kettős működés a „kettős tudat” klasszikus mintája kisebbségi re
 ---
 
 ## 3️⃣ Fordulópont: 1989
-
-![/wp-content/uploads/sites/10/2026/03/wfotfpdrbf0nl4p1ofhs58c820-r4o4kzeyqglotb13cztc5cr0ezxvcvwksbwr9vldyjpmwx8fljh9w1tlxmueeyjjklevn-swlwq9fkvcpurposefullsizeampv1.jpg](/wp-content/uploads/sites/10/2026/03/wfotfpdrbf0nl4p1ofhs58c820-r4o4kzeyqglotb13cztc5cr0ezxvcvwksbwr9vldyjpmwx8fljh9w1tlxmueeyjjklevn-swlwq9fkvcpurposefullsizeampv1.jpg)
-![/images/image-f40939bf25d8e6a343e3.jpg](/images/2026/az-en-a-mate-domokos-mitologiam-hosszu-valtozat-inline-17.jpg)
-![/images/image-52faf716107b89b5e18f.jpg](/images/2026/az-en-a-mate-domokos-mitologiam-hosszu-valtozat-inline-18.jpg)
-
-4
 
 **30 éves korban rendszerváltás.**
 
@@ -928,10 +892,6 @@ Most az életedben a hangsúly:
 Ha szeretnéd, készíthetek egy vizuális idővonal-diagramot is a teljes 1960–2040 közti sorsciklusodról.
 
 Készíts egy vizuális idővonal-diagramot is a teljes 1960–2040 közti sorsciklusodról.
-
-Numerológiai Sorsciklus Idővonal
-
-Már interaktív! (bétaverzió)
 
 Elkészítettem a 1960–2040 közötti teljes numerológiai sorsciklus vizuális idővonalát.
 
