@@ -14553,5 +14553,50 @@
     "width": 1024,
     "height": 768,
     "srcset": "/images/2026/z-mojej-osobnej-zainteresovanosti-prepis-videovyznania-400x300.avif 400w, /images/2026/z-mojej-osobnej-zainteresovanosti-prepis-videovyznania-768x576.avif 768w, /images/2026/z-mojej-osobnej-zainteresovanosti-prepis-videovyznania.avif 1024w"
+  },
+  "/images/2026/an-inner-compass-in-the-age-of-ai-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/an-inner-compass-in-the-age-of-ai-400x225.avif 400w, /images/2026/an-inner-compass-in-the-age-of-ai-768x432.avif 768w, /images/2026/an-inner-compass-in-the-age-of-ai.avif 1024w"
+  },
+  "/images/2026/an-inner-compass-in-the-age-of-ai-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/an-inner-compass-in-the-age-of-ai-400x225.avif 400w, /images/2026/an-inner-compass-in-the-age-of-ai-768x432.avif 768w, /images/2026/an-inner-compass-in-the-age-of-ai.avif 1024w"
+  },
+  "/images/2026/an-inner-compass-in-the-age-of-ai.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/an-inner-compass-in-the-age-of-ai-400x225.avif 400w, /images/2026/an-inner-compass-in-the-age-of-ai-768x432.avif 768w, /images/2026/an-inner-compass-in-the-age-of-ai.avif 1024w"
+  },
+  "/images/2026/busola-interioara-in-epoca-inteligentei-artificiale-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/busola-interioara-in-epoca-inteligentei-artificiale-400x225.avif 400w, /images/2026/busola-interioara-in-epoca-inteligentei-artificiale-768x432.avif 768w, /images/2026/busola-interioara-in-epoca-inteligentei-artificiale.avif 1024w"
+  },
+  "/images/2026/busola-interioara-in-epoca-inteligentei-artificiale-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/busola-interioara-in-epoca-inteligentei-artificiale-400x225.avif 400w, /images/2026/busola-interioara-in-epoca-inteligentei-artificiale-768x432.avif 768w, /images/2026/busola-interioara-in-epoca-inteligentei-artificiale.avif 1024w"
+  },
+  "/images/2026/busola-interioara-in-epoca-inteligentei-artificiale.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/busola-interioara-in-epoca-inteligentei-artificiale-400x225.avif 400w, /images/2026/busola-interioara-in-epoca-inteligentei-artificiale-768x432.avif 768w, /images/2026/busola-interioara-in-epoca-inteligentei-artificiale.avif 1024w"
+  },
+  "/images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-400x225.avif 400w, /images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-768x432.avif 768w, /images/2026/vnutorny-kompas-v-ere-umelej-inteligencie.avif 1024w"
+  },
+  "/images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-400x225.avif 400w, /images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-768x432.avif 768w, /images/2026/vnutorny-kompas-v-ere-umelej-inteligencie.avif 1024w"
+  },
+  "/images/2026/vnutorny-kompas-v-ere-umelej-inteligencie.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-400x225.avif 400w, /images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-768x432.avif 768w, /images/2026/vnutorny-kompas-v-ere-umelej-inteligencie.avif 1024w"
   }
 }
