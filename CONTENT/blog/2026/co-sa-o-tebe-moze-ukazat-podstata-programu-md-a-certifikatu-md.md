@@ -5,7 +5,7 @@ lang: sk
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
 image: 2026/co-sa-o-tebe-moze-ukazat-podstata-programu-md-a-certifikatu-md.avif
 image_alt: "Na krémovom podklade v dvojitom zlatom ráme bordový nápis: Čo sa o tebe môže ukázať. Pod ním: 15 mesiacov, dve nohy, jeden certifikát."
-lead: "Čo ti dá 15 mesiacov cvičenia v Realizačnom systéme MD – Programe znovuzrodenia a obnovy a čo potvrdzuje Certifikát MD? Z tohto článku sa dozvieš, čo sa o tebe môže ukázať na konci cesty, ako uvidíš svoj pokrok aj v číslach a prečo je učenie bezplatné, nech trvá, ako dlho chce."
+lead: "Čo ti dá 15 mesiacov cvičenia v Realizačnom systéme MD – Programe znovuzrodenia a obnovy a čo potvrdzuje Certifikát MD? Z tohto článku sa dozvieš, čo sa o tebe môže ukázať na konci cesty, ako uvidíš svoj pokrok aj v číslach a prečo je učenie bezplatné."
 kerdes: "Keby si sa o 15 mesiacov pozrel späť na dnešný deň, aká je tá jedna schopnosť, o ktorej by si najviac chcel, aby sa ukázalo, že v tebe bola vždy?"
 kinek: "cítiš, že je v tebe viac, než ukazujú tvoje všedné dni, a chcel by si cestu, po ktorej môžeš napredovať svojím tempom a merateľne"
 tema: md-megvalosito-rendszer
@@ -94,7 +94,7 @@ Na certifikáte nie je bodové hodnotenie ani poradie. Tvoje presné výsledky s
 
 ## Koľko to stojí a na čo to oprávňuje?
 
-**Učenie a cvičenie sú bezplatné, nech trvajú, ako dlho chcú.** S certifikátom aj bez neho. Neexistuje termín ani zaostávanie: kto napreduje pomalšie, iba príde neskôr.
+**Učenie a cvičenie sú bezplatné, kým ich dokážeme udržať bezplatné.** S certifikátom aj bez neho. Ak by sa to niekedy zmenilo, oznámime to otvorene a s dostatočným predstihom. Neexistuje termín ani zaostávanie: kto napreduje pomalšie, iba príde neskôr.
 
 **Kto chce slúžiť** — sprevádzať iných 15 mesiacmi a dostávať za to pravidelný príjem —, môže to robiť **iba s platným Certifikátom MD**. Dôvod je jednoduchý: kto vedie iných k tomu, aby stáli na dvoch nohách, musí najprv sám stáť na dvoch nohách. Certifikát tak chráni aj sprevádzaných.
 

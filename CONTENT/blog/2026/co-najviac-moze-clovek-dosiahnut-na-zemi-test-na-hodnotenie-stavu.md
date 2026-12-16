@@ -138,7 +138,7 @@ Bude to vidieť rovnako, ako keď sa dieťa zrazu rozbehne.
 
 Dnes nemusíš nič rozhodnúť. Vyplň dvanásťvetovú ukážku a napíš k nej dnešný dátum. To je všetko. Je to prvý pohľad na to, kde stojíš.
 
-Ak chceš vidieť, kam ideš, celý test a pravidelné spätné meranie dostaneš ako študent zadarmo – s mapou, denným krokom a malým kruhom, v ktorom nekráčaš sám. Program MD je bezplatný a takým aj zostane.
+Ak chceš vidieť, kam ideš, celý test a pravidelné spätné meranie dostaneš ako študent zadarmo – s mapou, denným krokom a malým kruhom, v ktorom nekráčaš sám. Program MD je bezplatný a takým aj zostane, kým ho dokážeme bezplatne udržiavať.
 
 [Stránka Realizačného systému MD](https://mdmegvalositorendszer.hu/)
 

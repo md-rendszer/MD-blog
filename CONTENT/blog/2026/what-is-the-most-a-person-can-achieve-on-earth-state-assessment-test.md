@@ -138,7 +138,7 @@ It will be just as visible as the moment a child suddenly sets off walking.
 
 You do not have to decide anything today. Fill in the twelve-sentence sample, and write today's date next to it. That is all. It is a first glance at where you stand.
 
-If you would like to see where you are going, as a learner you receive the full test and the periodic re-measuring for free – with a map, a daily step and a small circle where you do not walk alone. The MD Programme is free, and it will stay that way for as long as it exists.
+If you would like to see where you are going, as a learner you receive the full test and the periodic re-measuring for free – with a map, a daily step and a small circle where you do not walk alone. The MD Programme is free, and it will stay free for as long as we are able to sustain it that way.
 
 [The MD Implementation System website](https://mdmegvalositorendszer.hu/)
 

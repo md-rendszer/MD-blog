@@ -136,7 +136,7 @@ Ugyanúgy látszani fog, mint ahogy a gyerek egyszer csak elindul.
 
 Nem kell ma eldöntened semmit. Töltsd ki a tizenkét mondatos ízelítőt, és írd mellé a mai dátumot. Ennyi. Ez egy első pillantás arra, hol állsz.
 
-Ha látni szeretnéd, merre mész, a teljes tesztlapot és az időszakos visszamérést ingyen megkapod tanulóként – térképpel, napi lépéssel és egy kis körrel, ahol nem egyedül mész. Az MD Program ingyenes, és bármeddig az is marad.
+Ha látni szeretnéd, merre mész, a teljes tesztlapot és az időszakos visszamérést ingyen megkapod tanulóként – térképpel, napi lépéssel és egy kis körrel, ahol nem egyedül mész. Az MD Program ingyenes, és az is marad, amíg ingyenesen fenn tudjuk tartani.
 
 [Az MD Megvalósító Rendszer oldala](https://mdmegvalositorendszer.hu/)
 

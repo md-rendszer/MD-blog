@@ -3,7 +3,7 @@ title: Ami kiderülhet rólad – az MD Program és az MD-Tanúsítvány lényeg
 date: 2026-11-28 06:00:00
 image: 2026/ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege.avif
 image_alt: "Törtfehér alapon, dupla arany keretben bordó felirat: Ami kiderülhet rólad. Alatta: 15 hónap, két láb, egy tanúsítvány."
-lead: "Mit ad 15 hónap gyakorlás az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programban, és mit tanúsít az MD-Tanúsítvány? Ebből az írásból megtudod, mi derülhet ki rólad az út végére, hogyan látod számokban a saját haladásodat, és miért ingyenes a tanulás bármeddig."
+lead: "Mit ad 15 hónap gyakorlás az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programban, és mit tanúsít az MD-Tanúsítvány? Ebből az írásból megtudod, mi derülhet ki rólad az út végére, hogyan látod számokban a saját haladásodat, és miért ingyenes a tanulás."
 kerdes: "Ha 15 hónap múlva visszanéznél a mai napra, mi az az egy képesség, amelyről a legjobban szeretnéd, hogy kiderüljön: mindig is benned volt?"
 kinek: "érzed, hogy több van benned, mint amit a hétköznapjaid megmutatnak, és szeretnél egy utat, amelyen a saját tempódban, mérhetően haladhatsz"
 tema: md-megvalosito-rendszer
@@ -92,7 +92,7 @@ A tanúsítványon nincs pontszám és nincs rangsor. A pontos eredményeid a sa
 
 ## Mibe kerül, és mire jogosít?
 
-**A tanulás és a gyakorlás ingyenes, bármeddig.** Tanúsítvánnyal vagy anélkül. Nincs határidő és nincs lemaradás: aki lassabban halad, csak később ér be.
+**A tanulás és a gyakorlás ingyenes, amíg ingyenesen fenn tudjuk tartani.** Tanúsítvánnyal vagy anélkül. Ha ez valaha változna, jó előre és nyíltan jelezzük. Nincs határidő és nincs lemaradás: aki lassabban halad, csak később ér be.
 
 **Aki szolgálni szeretne** — másokat végigkísérni a 15 hónapon, és ebből rendszeres jövedelmet kapni —, az ezt **csak érvényes MD-Tanúsítvánnyal** teheti meg. Az oka egyszerű: aki másokat vezet a két lábra állás felé, annak előbb saját magának kell két lábon állnia. A tanúsítvány így a kísértek védelme is.
 

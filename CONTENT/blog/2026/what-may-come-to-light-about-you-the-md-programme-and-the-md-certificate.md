@@ -5,7 +5,7 @@ lang: en
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
 image: 2026/what-may-come-to-light-about-you-the-md-programme-and-the-md-certificate.avif
 image_alt: "Burgundy lettering in a double gold frame on off-white: What may come to light about you. Below: 15 months, two legs, one certificate."
-lead: "What do 15 months of practice in the MD Implementation System – Rebirth and Restoration Programme give you, and what does the MD Certificate attest? From this article you will learn what may come to light about you by the end of the road, how you can see your own progress in numbers, and why learning is free for as long as you like."
+lead: "What do 15 months of practice in the MD Implementation System – Rebirth and Restoration Programme give you, and what does the MD Certificate attest? From this article you will learn what may come to light about you by the end of the road, how you can see your own progress in numbers, and why learning is free."
 kerdes: "If you looked back on today 15 months from now, what is the one ability you would most like to discover had always been in you?"
 kinek: "you feel there is more in you than your everyday life shows, and you would like a path on which you can progress at your own pace, measurably"
 tema: md-megvalosito-rendszer
@@ -94,7 +94,7 @@ The certificate has no score and no ranking. Your exact results are on your own 
 
 ## What does it cost, and what does it entitle you to?
 
-**Learning and practice are free, for as long as you like.** With or without a certificate. There is no deadline and no falling behind: whoever progresses more slowly simply arrives later.
+**Learning and practice are free for as long as we are able to keep them free.** With or without a certificate. If this should ever change, we will say so openly and well in advance. There is no deadline and no falling behind: whoever progresses more slowly simply arrives later.
 
 **Whoever wishes to serve** — to accompany others through the 15 months and receive a regular income for it — can do so **only with a valid MD Certificate**. The reason is simple: whoever leads others towards standing on two legs must first stand on two legs themselves. In this way the certificate also protects those being accompanied.
 

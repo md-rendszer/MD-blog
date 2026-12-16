@@ -5,7 +5,7 @@ lang: ro
 eredeti: ami-kiderulhet-rolad-az-md-program-es-az-md-tanusitvany-lenyege
 image: 2026/ce-poate-iesi-la-iveala-despre-tine-esenta-programului-md-si-a-certificatului-md.avif
 image_alt: "Pe fond alb-crem, în ramă aurie dublă, inscripție vișinie: Ce poate ieși la iveală despre tine. Dedesubt: 15 luni, două picioare, un certificat."
-lead: "Ce îți dau 15 luni de exercițiu în Sistemul de Realizare MD – Programul de Renaștere și Restaurare și ce atestă Certificatul MD? Din acest articol afli ce poate ieși la iveală despre tine până la capătul drumului, cum îți vezi progresul și în cifre și de ce învățarea e gratuită oricât de mult timp."
+lead: "Ce îți dau 15 luni de exercițiu în Sistemul de Realizare MD – Programul de Renaștere și Restaurare și ce atestă Certificatul MD? Din acest articol afli ce poate ieși la iveală despre tine până la capătul drumului, cum îți vezi progresul și în cifre și de ce învățarea e gratuită."
 kerdes: "Dacă peste 15 luni ai privi înapoi la ziua de azi, care e acea capacitate despre care ai vrea cel mai mult să afli că a fost dintotdeauna în tine?"
 kinek: "simți că în tine e mai mult decât arată zilele tale obișnuite și ți-ai dori un drum pe care să înaintezi în ritmul tău, în mod măsurabil"
 tema: md-megvalosito-rendszer
@@ -94,7 +94,7 @@ Pe certificat nu există punctaj și nici clasament. Rezultatele tale exacte sta
 
 ## Cât costă și la ce te îndreptățește?
 
-**Învățarea și exercițiul sunt gratuite, oricât de mult timp.** Cu certificat sau fără. Nu există termen-limită și nici rămânere în urmă: cine înaintează mai încet doar ajunge mai târziu.
+**Învățarea și exercițiul sunt gratuite, atâta timp cât le putem menține gratuite.** Cu certificat sau fără. Dacă acest lucru s-ar schimba vreodată, vom anunța deschis și din timp. Nu există termen-limită și nici rămânere în urmă: cine înaintează mai încet doar ajunge mai târziu.
 
 **Cine vrea să slujească** — să-i însoțească pe alții de-a lungul celor 15 luni și să primească pentru asta un venit regulat — poate face asta **doar cu un Certificat MD valabil**. Motivul e simplu: cine îi conduce pe alții spre a sta pe două picioare trebuie mai întâi să stea el însuși pe două picioare. Astfel certificatul îi ocrotește și pe cei însoțiți.
 
