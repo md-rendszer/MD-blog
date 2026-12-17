@@ -18,7 +18,7 @@ A bibliai történetek és a modern önismeret dinamikáját alapul véve az új
 
 1. A „magamba szállás” és a maszkok letétele (Az igazság pillanata)
 
-A helyreállás legelső, legfájdalmasabb lépése a radikális őszinteség önmagunkkal. Ahogy a tékozló fiú a disznóvályúnál **„magába szállt”**, a mai embernek is meg kell állnia a rohanásban, és el kell ismernie a hiányait.
+A helyreállás legelső, legfájdalmasabb lépése a radikális őszinteség önmagunkkal. Ahogy a [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) a disznóvályúnál **„magába szállt”**, a mai embernek is meg kell állnia a rohanásban, és el kell ismernie a hiányait.
 
 - **A gyakorlatban:** Fel kell hagyni az önbecsapással és a kifogások gyártásával. Ki kell mondani: *„Nem vagyok jól. A pénz, a karrier, a párkapcsolatom vagy a függőségeim nem adnak valódi békét. Csak egy szerepet játszom.”* Az újjászületés ott kezdődik, ahol a büszkeség véget ér, és képessé válunk a sebezhetőségre.
 

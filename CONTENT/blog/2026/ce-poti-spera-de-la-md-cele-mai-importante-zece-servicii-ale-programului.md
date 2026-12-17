@@ -55,7 +55,7 @@ De aceea greutatea nu înseamnă care serviciu „valorează mai mult”. Însea
 
 **Ce primești:** ajutor ca să te oprești, să recunoști unde te afli cu adevărat și să te întorci în direcția bună. De oriunde, chiar și din cea mai adâncă groapă.
 
-Cartea Trezirii începe cu ceea ce amânăm cel mai des: oprirea sinceră. Arată mesajul vieții pe pilot automat, al sentimentului de lipsă și al suferinței și te conduce la prima propoziție adevărată pe care ți-o spui ție însuți. Aici își au locul întoarcerea acasă a fiului risipitor, libertatea alegerii și primul pas în direcția bună.
+Cartea Trezirii începe cu ceea ce amânăm cel mai des: oprirea sinceră. Arată mesajul vieții pe pilot automat, al sentimentului de lipsă și al suferinței și te conduce la prima propoziție adevărată pe care ți-o spui ție însuți. Aici își au locul întoarcerea acasă a [fiului risipitor](/blog/fiul-risipitor-in-md-o-lamurire-si-pentru-cei-care-nu-citesc-biblia/), libertatea alegerii și primul pas în direcția bună.
 
 **Ce poți spera:** că nu mai trebuie să trăiești la fel ca până acum. Chiar numele Programului poartă asta: renaștere și restaurare.
 

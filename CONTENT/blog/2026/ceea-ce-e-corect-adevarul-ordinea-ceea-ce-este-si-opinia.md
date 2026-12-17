@@ -66,7 +66,7 @@ Merită ascultați cei care au cunoscut acest drum nu din teorie, ci din practic
 - **Maharishi Mahesh Yogi**, învățătorul Meditației Transcendentale, a vorbit despre șapte stări de conștiință. După veghe, vis și somn profund vine conștiința transcendentală, liniștea din spatele gândurilor. Dacă aceasta rămâne și în timpul activității, aceea e conștiința cosmică; rafinarea ei e conștiința divină; iar încununarea e conștiința unității, când lumea și eul nu sunt două.
 - **Ramana Maharshi** a spus că Sinele nu e ceva de atins, pentru că n-a lipsit niciodată. Un singur lucru trebuie lăsat: credința că încă nu ești acolo.
 - **Buddha** a numit stingerea setei, nirvana, drept punct final: pacea care nu mai depinde de ce se întâmplă.
-- **Isus** a spus același lucru în limba Lui: *„Eu și Tatăl una suntem.”* Iar povestea fiului risipitor arată că întoarcerea acasă nu e răsplată, ci aducere-aminte a cui copil ești.
+- **Isus** a spus același lucru în limba Lui: *„Eu și Tatăl una suntem.”* Iar povestea [fiului risipitor](/blog/fiul-risipitor-in-md-o-lamurire-si-pentru-cei-care-nu-citesc-biblia/) arată că întoarcerea acasă nu e răsplată, ci aducere-aminte a cui copil ești.
 - **Meister Eckhart**, misticul medieval, a spus așa: ochiul cu care Îl văd pe Dumnezeu e același ochi cu care Dumnezeu mă vede pe mine.
 
 ![Șapte trepte pe drumul conștiinței: veghe, vis, somn profund, conștiință transcendentală, conștiință cosmică, conștiință divină, conștiința unității](/images/2026/a-helyes-az-igaz-a-rend-a-van-es-a-velemeny-inline-2.avif)

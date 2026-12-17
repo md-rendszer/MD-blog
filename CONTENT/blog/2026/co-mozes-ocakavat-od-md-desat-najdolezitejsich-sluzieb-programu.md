@@ -55,7 +55,7 @@ Váha preto neznamená, ktorá služba „má väčšiu hodnotu“. Znamená, na
 
 **Čo dostaneš:** pomoc, aby si sa zastavil, rozpoznal, kde naozaj si, a obrátil sa správnym smerom. Odkiaľkoľvek, aj z najhlbšej jamy.
 
-Kniha prebudenia začína tým, čo najčastejšie odkladáme: úprimným zastavením. Ukazuje posolstvo automatického života, pocitu nedostatku a utrpenia a privedie ťa k prvej pravdivej vete, ktorú povieš sám sebe. Patrí sem návrat márnotratného syna domov, sloboda voľby a prvý krok správnym smerom.
+Kniha prebudenia začína tým, čo najčastejšie odkladáme: úprimným zastavením. Ukazuje posolstvo automatického života, pocitu nedostatku a utrpenia a privedie ťa k prvej pravdivej vete, ktorú povieš sám sebe. Patrí sem návrat [márnotratného syna](/blog/marnotratny-syn-v-md-objasnenie-aj-pre-tych-ktori-necitaju-bibliu/) domov, sloboda voľby a prvý krok správnym smerom.
 
 **V čo môžeš dúfať:** že už nemusíš žiť tak ako doteraz. Nesie to aj samotný názov Programu: znovuzrodenie a obnova.
 

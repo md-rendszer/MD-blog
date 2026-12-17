@@ -101,7 +101,7 @@ Nem kell tovább ugyanúgy élni
 
 A felelősség első lépése
 
-A tékozló fiú hazafordulása
+A [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) hazafordulása
 
 A helyes irány felismerése
 

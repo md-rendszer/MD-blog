@@ -50,6 +50,6 @@ Pál apostol ezt úgy fogalmazza meg, hogy a hívő ember napról napra *„átv
 Ha szeretnéd továbbgondolni ezt a folyamatot, jelezd nekem:
 
 - Megnézhetjük, hogy a **modern pszichológia és önismeret** (pl. a sérült önbecsülés fogalma) hogyan cseng össze a Biblia által leírt belső töréssel.
-- Vagy hozhatok konkrét **bibliai történeteket** (pl. a tékozló fiú példázatát), amelyek lépésről lépésre bemutatják a méltóság elvesztését és visszaszerzését.
+- Vagy hozhatok konkrét **bibliai történeteket** (pl. a [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) példázatát), amelyek lépésről lépésre bemutatják a méltóság elvesztését és visszaszerzését.
 
 2026.10.03. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

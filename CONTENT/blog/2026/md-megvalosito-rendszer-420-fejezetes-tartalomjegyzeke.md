@@ -71,7 +71,7 @@ A saját MD-fogalmakat – például Szent Pillanat, tenyér-ébresztés, Napi V
 | 1/24. | A régi kör megszakítása |
 | 1/25. | A felelősség első lépése |
 | 1/26. | Mit tehetek meg én, még ma? |
-| 1/27. | A tékozló fiú hazafordulása |
+| 1/27. | A [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) hazafordulása |
 | 1/28. | A hazatérés belső fordulata |
 | 1/29. | A helyes irány felismerése |
 | 1/30. | Az első lépés a helyes irányba |

@@ -32,7 +32,7 @@ Nézzük meg a legfontosabb kapcsolódási pontokat, ahol a két világ találko
 
 3. A feltétel nélküli elfogadás mint a gyógyulás kulcsa
 
-- **A bibliai törés:** A bibliai restauráció lényege a **kegyelem**. A tékozló fiú történetében (Lukács 15) az apa nem akkor öleli meg a fiát, amikor az már bizonyított és jóvátette a hibáit, hanem amikor még „messziről látta őt”, büdösen, rongyosan. A méltóság visszaadása (a gyűrű, a szép ruha) megelőzi a teljesítményt.
+- **A bibliai törés:** A bibliai restauráció lényege a **kegyelem**. A [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) történetében (Lukács 15) az apa nem akkor öleli meg a fiát, amikor az már bizonyított és jóvátette a hibáit, hanem amikor még „messziről látta őt”, büdösen, rongyosan. A méltóság visszaadása (a gyűrű, a szép ruha) megelőzi a teljesítményt.
 - **A modern pszichológia:** A humanisztikus pszichológia atyja, Carl Rogers lefektette, hogy a személyiség fejlődésének és a sérült önbecsülés gyógyulásának legfőbb feltétele a **feltétel nélküli pozitív elfogadás** (unconditional positive regard). A kliens csak akkor mer lemenni a belső töréseihez, ha megtapasztalja, hogy a terapeuta (vagy egy biztonságos kapcsolat) nem ítéli el őt a hibáiért.
 - **Az összecsengés:** A pszichológiai gyógyulás és a bibliai megváltás logikája megegyezik: **a szeretet nem jutalom, hanem kiindulópont**. Nem azért vagyok értékes (méltósághordozó), mert jól teljesítek, hanem azért tudok jól működni, mert alapvetően értékesnek és elfogadottnak vagyok nyilvánítva.
 

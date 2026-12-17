@@ -66,7 +66,7 @@ It is worth listening to those who knew this path not from theory but from pract
 - **Maharishi Mahesh Yogi**, the teacher of Transcendental Meditation, spoke of seven states of consciousness. After waking, dreaming and deep sleep comes transcendental consciousness, the silence behind thoughts. When this remains during activity too, that is cosmic consciousness; its refinement is God consciousness; and the culmination is unity consciousness, when the world and the self are not two.
 - **Ramana Maharshi** said that the Self is not something to be attained, because it was never missing. Only one thing has to be dropped: the belief that you are not there yet.
 - **The Buddha** named the extinction of craving, nirvana, as the end point: a peace that no longer depends on what happens.
-- **Jesus** said the same in his own language: *"I and my Father are one."* And the story of the prodigal son shows that coming home is not a reward, but remembering whose child you are.
+- **Jesus** said the same in his own language: *"I and my Father are one."* And the story of the [prodigal son](/blog/the-prodigal-son-in-the-md-a-clarification-also-for-those-who-do-not-read-the-bible/) shows that coming home is not a reward, but remembering whose child you are.
 - **Meister Eckhart**, the medieval mystic, put it this way: the eye with which I see God is the same eye with which God sees me.
 
 ![Seven steps on the path of consciousness: waking, dreaming, deep sleep, transcendental consciousness, cosmic consciousness, God consciousness, unity consciousness](/images/2026/a-helyes-az-igaz-a-rend-a-van-es-a-velemeny-inline-2.avif)

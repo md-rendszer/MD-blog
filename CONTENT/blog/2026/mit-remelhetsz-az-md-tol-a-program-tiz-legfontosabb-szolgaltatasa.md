@@ -53,7 +53,7 @@ A súly ezért nem azt jelenti, hogy melyik szolgáltatás „ér többet”. Az
 
 **Amit kapsz:** segítséget ahhoz, hogy megállj, felismerd, hol tartasz valójában, és visszafordulj a helyes irányba. Bárhonnan, a legmélyebb gödörből is.
 
-Az Ébredés könyve azzal kezdi, amit legtöbbször halogatunk: az őszinte megállással. Megmutatja az automatikus élet, a hiányérzet és a szenvedés üzenetét, és elvezet az első igaz mondathoz, amelyet önmagadnak mondasz. Ide tartozik a tékozló fiú hazafordulása, a választás szabadsága és az első lépés a helyes irányba.
+Az Ébredés könyve azzal kezdi, amit legtöbbször halogatunk: az őszinte megállással. Megmutatja az automatikus élet, a hiányérzet és a szenvedés üzenetét, és elvezet az első igaz mondathoz, amelyet önmagadnak mondasz. Ide tartozik a [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) hazafordulása, a választás szabadsága és az első lépés a helyes irányba.
 
 **Amit remélhetsz:** azt, hogy nem kell tovább ugyanúgy élned. A Program neve is ezt hordozza: újjászületés és helyreállítás.
 

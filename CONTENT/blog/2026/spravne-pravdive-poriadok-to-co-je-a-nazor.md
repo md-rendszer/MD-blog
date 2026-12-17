@@ -66,7 +66,7 @@ Oplatí sa vypočuť tých, ktorí túto cestu nepoznali z teórie, ale z praxe.
 - **Maháriši Maheš Jógí**, učiteľ Transcendentálnej meditácie, hovoril o siedmich stavoch vedomia. Po bdení, snení a hlbokom spánku prichádza transcendentálne vedomie, ticho za myšlienkami. Ak zostane aj počas činnosti, je to kozmické vedomie; jeho zjemnením je božské vedomie; a zavŕšením je vedomie jednoty, keď svet a ja nie sú dve.
 - **Ramana Maharši** povedal, že Ja nie je niečo, čo treba dosiahnuť, lebo nikdy nechýbalo. Treba opustiť iba jedno: vieru, že tam ešte nie si.
 - **Buddha** označil za konečný bod vyhasnutie smädu, nirvánu: pokoj, ktorý už nezávisí od toho, čo sa deje.
-- **Ježiš** to isté vyslovil svojím jazykom: *„Ja a Otec sme jedno.“* A príbeh o márnotratnom synovi ukazuje, že návrat domov nie je odmena, ale rozpomenutie sa, čím dieťaťom si.
+- **Ježiš** to isté vyslovil svojím jazykom: *„Ja a Otec sme jedno.“* A príbeh o [márnotratnom synovi](/blog/marnotratny-syn-v-md-objasnenie-aj-pre-tych-ktori-necitaju-bibliu/) ukazuje, že návrat domov nie je odmena, ale rozpomenutie sa, čím dieťaťom si.
 - **Majster Eckhart**, stredoveký mystik, to povedal takto: oko, ktorým vidím Boha, je to isté oko, ktorým Boh vidí mňa.
 
 ![Sedem stupňov na ceste vedomia: bdenie, snenie, hlboký spánok, transcendentálne vedomie, kozmické vedomie, božské vedomie, vedomie jednoty](/images/2026/a-helyes-az-igaz-a-rend-a-van-es-a-velemeny-inline-2.avif)

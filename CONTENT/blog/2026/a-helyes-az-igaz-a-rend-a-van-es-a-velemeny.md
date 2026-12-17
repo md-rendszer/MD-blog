@@ -64,7 +64,7 @@ Ezért a gyakorlás nem építkezés, hanem felhőoszlatás. A nap eddig is süt
 - **Mahesi Maharisi Jógi**, a Transzcendentális Meditáció tanítója, hét tudatállapotról beszélt. Az ébrenlét, az álom és a mély alvás után jön a transzcendentális tudat, a gondolatok mögötti csend. Ha ez megmarad tevékenység közben is, az a kozmikus tudat; ennek finomodása az isteni tudat; a betetőzés pedig az egységtudat, amikor a világ és az én nem kettő.
 - **Rámana Maharsi** azt mondta: az önvaló nem elérendő, mert sosem hiányzott. Egyetlen dolgot kell elhagyni: azt a hitet, hogy még nem vagy ott.
 - **Buddha** a szomjúság kialvását, a nirvánát nevezte meg végpontként: a békét, amely már nem függ attól, mi történik.
-- **Jézus** ugyanezt a saját nyelvén mondta ki: *„Én és az Atya egy vagyunk.”* A tékozló fiú története pedig azt mutatja, hogy a hazatérés nem jutalom, hanem visszaemlékezés arra, kinek a gyermeke vagy.
+- **Jézus** ugyanezt a saját nyelvén mondta ki: *„Én és az Atya egy vagyunk.”* A [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) története pedig azt mutatja, hogy a hazatérés nem jutalom, hanem visszaemlékezés arra, kinek a gyermeke vagy.
 - **Eckhart mester**, a középkori misztikus így fogalmazott: a szem, amellyel Istent látom, ugyanaz a szem, amellyel Isten lát engem.
 
 ![Hét lépcsőfok a tudat útján: ébrenlét, álom, mély alvás, transzcendentális tudat, kozmikus tudat, isteni tudat, egységtudat](/images/2026/a-helyes-az-igaz-a-rend-a-van-es-a-velemeny-inline-2.avif)

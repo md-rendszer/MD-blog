@@ -53,7 +53,7 @@ Nincs más, ami mozdíthatná.
 
 A kegyetlennek látszó rend valójában az egyetlen irgalom: az élet nem mondja el, hanem megmutatja; nem érvel, hanem súrlódik; és nem adja fel — a visszajelzés soha nem áll le, a következő lecke mindig megérkezik, pontosan akkora erővel, amekkora még kell.
 
-A tékozló fiú nem prédikációtól fordult haza, hanem a moslékostól.
+A [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) nem prédikációtól fordult haza, hanem a moslékostól.
 
 És a történet nem azt mondja, hogy gyenge volt, amiért a moslékig kellett mennie. Azt mondja, hogy a moslék is az útja volt.
 

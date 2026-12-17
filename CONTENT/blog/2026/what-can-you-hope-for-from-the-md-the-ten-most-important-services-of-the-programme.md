@@ -55,7 +55,7 @@ So the weight does not mean which service is “worth more”. It means how foun
 
 **What you receive:** help to stop, to recognise where you really are, and to turn back in the right direction. From anywhere – even from the deepest pit.
 
-The Book of Awakening begins with what we most often put off: stopping honestly. It shows the message of the automatic life, of the sense of lack and of suffering, and leads you to the first true sentence you say to yourself. This includes the prodigal son's turning home, the freedom of choice and the first step in the right direction.
+The Book of Awakening begins with what we most often put off: stopping honestly. It shows the message of the automatic life, of the sense of lack and of suffering, and leads you to the first true sentence you say to yourself. This includes the [prodigal son](/blog/the-prodigal-son-in-the-md-a-clarification-also-for-those-who-do-not-read-the-bible/)'s turning home, the freedom of choice and the first step in the right direction.
 
 **What you can hope for:** that you no longer have to live the same way. The very name of the Programme carries this: rebirth and restoration.
 

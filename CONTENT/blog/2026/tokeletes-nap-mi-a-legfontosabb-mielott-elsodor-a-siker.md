@@ -47,7 +47,7 @@ A film nagyon pontosan megmutatja, hogyan néz ki a tiszteletlenség ott, ahol s
 
 ### A hazatérés
 
-A film szíve a hazatérés – nem egy helyre, hanem azokhoz, akiket szeretünk. Ez a tékozló fiú története mai ruhában: aki elment, az visszatérhet, ha megérti, mit hagyott el.
+A film szíve a hazatérés – nem egy helyre, hanem azokhoz, akiket szeretünk. Ez a [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) története mai ruhában: aki elment, az visszatérhet, ha megérti, mit hagyott el.
 
 ---
 

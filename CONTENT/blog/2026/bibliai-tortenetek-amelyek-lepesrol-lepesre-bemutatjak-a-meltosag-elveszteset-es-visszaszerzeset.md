@@ -12,7 +12,7 @@ kereses: "tékozló fiú Zákeus; önbecsülés visszaszerzése; bibliai törté
 
 A Biblia elbeszélései közül kettő különösen tűpontosan, **lépésről lépésre modellezi a méltóság elvesztésének és visszaszerzésének** folyamatát.
 
-Ez a két történet – a tékozló fiú és a zákeusi dráma – tökéletes térkép a sérült önbecsüléstől a helyreállított identitásig.
+Ez a két történet – a [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) és a zákeusi dráma – tökéletes térkép a sérült önbecsüléstől a helyreállított identitásig.
 
 ---
 

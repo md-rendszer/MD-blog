@@ -10,7 +10,7 @@ tema: meltosag-es-ujrakezdes
 kereses: "megbocsáthatatlan hiba; van visszaút; tékozló fiú"
 ---
 
-Jézus egyik leghíresebb története, a tékozló fiú példabeszéde pont az ellenkezőjét bizonyítja. Képzeld el a szituációt: a fiatalabb fiú kikéri az örökségét (ami akkoriban felért egy sértéssel), elköltözik, és az utolsó fillérig elveri bulikra és luxusra. 💸
+Jézus egyik leghíresebb története, a [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) példabeszéde pont az ellenkezőjét bizonyítja. Képzeld el a szituációt: a fiatalabb fiú kikéri az örökségét (ami akkoriban felért egy sértéssel), elköltözik, és az utolsó fillérig elveri bulikra és luxusra. 💸
 
 Aztán beüt a krach: éhínség jön, ő pedig ott találja magát a disznóólban, éhesen, koszosan, büszkeségét vesztve. Ekkor dönt úgy: hazamegy, és beáll a saját apjához napszámosnak. Csak a túlélésért.
 

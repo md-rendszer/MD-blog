@@ -14,7 +14,7 @@ A fiú, aki mindent elveszített, és az apa, aki mindent visszaadott
 
 Bevezetés
 
-Mindannyian követtünk már el hibákat. Van, hogy kisebbeket, és van, hogy olyanokat, amelyek után úgy érezzük, nincs visszaút. Jézus egyik legismertebb példabeszéde, a tékozló fiú története pontosan erről a mélypontról, és az azt követő, felfoghatatlan kegyelemről szól. Nézzük meg ezt a klasszikus történetet egy kicsit közelebbről, mai szemmel!
+Mindannyian követtünk már el hibákat. Van, hogy kisebbeket, és van, hogy olyanokat, amelyek után úgy érezzük, nincs visszaút. Jézus egyik legismertebb példabeszéde, a [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) története pontosan erről a mélypontról, és az azt követő, felfoghatatlan kegyelemről szól. Nézzük meg ezt a klasszikus történetet egy kicsit közelebbről, mai szemmel!
 
 A lázadás és a függetlenség ára
 
