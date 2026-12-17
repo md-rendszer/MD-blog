@@ -14598,5 +14598,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-400x225.avif 400w, /images/2026/vnutorny-kompas-v-ere-umelej-inteligencie-768x432.avif 768w, /images/2026/vnutorny-kompas-v-ere-umelej-inteligencie.avif 1024w"
+  },
+  "/images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good-400x400.avif": {
+    "width": 400,
+    "height": 400,
+    "srcset": "/images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good-400x400.avif 400w, /images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good-768x768.avif 768w, /images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good.avif 1024w"
+  },
+  "/images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good-768x768.avif": {
+    "width": 768,
+    "height": 768,
+    "srcset": "/images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good-400x400.avif 400w, /images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good-768x768.avif 768w, /images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good.avif 1024w"
+  },
+  "/images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good.avif": {
+    "width": 1024,
+    "height": 1024,
+    "srcset": "/images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good-400x400.avif 400w, /images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good-768x768.avif 768w, /images/2026/do-not-let-evil-defeat-you-but-defeat-evil-with-good.avif 1024w"
+  },
+  "/images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine-400x400.avif": {
+    "width": 400,
+    "height": 400,
+    "srcset": "/images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine-400x400.avif 400w, /images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine-768x768.avif 768w, /images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine.avif 1024w"
+  },
+  "/images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine-768x768.avif": {
+    "width": 768,
+    "height": 768,
+    "srcset": "/images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine-400x400.avif 400w, /images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine-768x768.avif 768w, /images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine.avif 1024w"
+  },
+  "/images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine.avif": {
+    "width": 1024,
+    "height": 1024,
+    "srcset": "/images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine-400x400.avif 400w, /images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine-768x768.avif 768w, /images/2026/nu-te-lasa-biruit-de-rau-ci-biruieste-raul-prin-bine.avif 1024w"
+  },
+  "/images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym-400x400.avif": {
+    "width": 400,
+    "height": 400,
+    "srcset": "/images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym-400x400.avif 400w, /images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym-768x768.avif 768w, /images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym.avif 1024w"
+  },
+  "/images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym-768x768.avif": {
+    "width": 768,
+    "height": 768,
+    "srcset": "/images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym-400x400.avif 400w, /images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym-768x768.avif 768w, /images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym.avif 1024w"
+  },
+  "/images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym.avif": {
+    "width": 1024,
+    "height": 1024,
+    "srcset": "/images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym-400x400.avif 400w, /images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym-768x768.avif 768w, /images/2026/nedaj-sa-premoct-zlemu-ale-premoz-zle-dobrym.avif 1024w"
   }
 }
