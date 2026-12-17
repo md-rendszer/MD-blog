@@ -254,3 +254,7 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
 .article[dir="rtl"] .audience,
 .article[dir="rtl"] .md-program { border-left: 1px solid var(--line); border-right: 4px solid var(--gold-deep); border-radius: 10px 0 0 10px; }
 .article[dir="rtl"] .closing-question { border-left: 0; }
+
+/* Tisztázási kérés a bejegyzések végén */
+.clarify-note { margin: 36px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); color: var(--muted, #6b6257); font-size: 16px; font-style: italic; }
+.clarify-note a { font-style: normal; white-space: nowrap; }

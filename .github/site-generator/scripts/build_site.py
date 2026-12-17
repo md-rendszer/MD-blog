@@ -1096,6 +1096,34 @@ def md_program_box(post: Document) -> str:
 </aside>"""
 
 
+# Tisztázási kérés minden bejegyzés végén (Domi kérése, 2026-12-17): ami meg nem értett
+# marad, elhomályosítja azt is, ami utána jön. A Fogalomtár magyar nyelvű.
+CLARIFY_NOTE: dict[str, tuple[str, str]] = {
+    "hu": ("Ha valamit nem értettél, ne lépj tovább rajta: tisztázd. Egy meg nem értett szó elhomályosíthatja mindazt, ami utána jön.", "MD Fogalomtár →"),
+    "en": ("If something was unclear to you, do not move on past it: clear it up. One misunderstood word can cloud everything that follows.", "MD Glossary (in Hungarian) →"),
+    "ro": ("Dacă ceva nu ți-a fost clar, nu trece mai departe: lămurește-l. Un singur cuvânt neînțeles poate întuneca tot ce urmează.", "Glosarul MD (în limba maghiară) →"),
+    "sk": ("Ak ti niečo nebolo jasné, neprechádzaj ďalej: objasni si to. Jediné nepochopené slovo môže zatemniť všetko, čo nasleduje.", "Slovník pojmov MD (v maďarčine) →"),
+    "cs": ("Pokud ti něco nebylo jasné, nepokračuj dál: vyjasni si to. Jediné nepochopené slovo může zatemnit vše, co následuje.", "Slovník pojmů MD (v maďarštině) →"),
+    "pl": ("Jeśli coś było dla ciebie niejasne, nie idź dalej: wyjaśnij to. Jedno niezrozumiane słowo może zaciemnić wszystko, co następuje.", "Słownik pojęć MD (po węgiersku) →"),
+    "de": ("Wenn dir etwas unklar war, geh nicht darüber hinweg: kläre es. Ein einziges unverstandenes Wort kann alles trüben, was danach kommt.", "MD-Glossar (auf Ungarisch) →"),
+    "fr": ("Si quelque chose n’était pas clair pour toi, ne passe pas outre : éclaircis-le. Un seul mot mal compris peut obscurcir tout ce qui suit.", "Glossaire MD (en hongrois) →"),
+    "es": ("Si algo no te quedó claro, no sigas adelante: acláralo. Una sola palabra no entendida puede nublar todo lo que viene después.", "Glosario MD (en húngaro) →"),
+    "pt": ("Se algo não ficou claro para ti, não passes à frente: esclarece-o. Uma única palavra mal compreendida pode turvar tudo o que vem depois.", "Glossário MD (em húngaro) →"),
+    "ru": ("Если тебе что-то было непонятно, не иди дальше: проясни это. Одно непонятое слово может затуманить всё, что следует за ним.", "Глоссарий MD (на венгерском) →"),
+    "uk": ("Якщо тобі щось було незрозуміло, не йди далі: проясни це. Одне незрозуміле слово може затьмарити все, що йде після нього.", "Глосарій MD (угорською) →"),
+    "zh": ("如果有什么地方你没有弄懂，不要跳过它：先把它弄清楚。一个没有理解的词，可能会让后面的一切都变得模糊。", "MD 术语表（匈牙利语）→"),
+    "ja": ("わからないところがあったら、そのまま先へ進まず、はっきりさせてください。理解されないまま残った一語が、その後に続くすべてを曇らせることがあります。", "MD用語集（ハンガリー語）→"),
+    "ar": ("إذا لم يكن شيء ما واضحًا لك، فلا تتجاوزه: وضّحه. كلمة واحدة لم تُفهم قد تحجب وضوح كل ما يأتي بعدها.", "مسرد مصطلحات MD (باللغة المجرية) ←"),
+    "hi": ("अगर कोई बात तुम्हें स्पष्ट नहीं हुई, तो उसे छोड़कर आगे मत बढ़ो: उसे स्पष्ट करो। एक भी न समझा गया शब्द उसके बाद आने वाली हर बात को धुँधला कर सकता है।", "MD शब्दावली (हंगेरियन में) →"),
+}
+
+
+def clarify_note(post: Document) -> str:
+    text, link = CLARIFY_NOTE.get(post.lang) or CLARIFY_NOTE["en"]
+    return (f'<p class="clarify-note">{html.escape(text)} '
+            f'<a href="{MAIN_SITE_URL}fogalomtar/">{html.escape(link)}</a></p>')
+
+
 def closing_question(post: Document) -> str:
     if not post.kerdes:
         return ""
@@ -1777,6 +1805,7 @@ def main() -> None:
   {featured_image(post, "featured-image")}
   <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{film_watch(post)}{share_top(post_url, post.title)}{switcher}</header>
   <div class="prose">{body}</div>
+  {clarify_note(post)}
   {md_program_box(post)}
   {closing_question(post)}
   {film_box(post, posts)}
@@ -1792,6 +1821,7 @@ def main() -> None:
   {featured_image(post, "featured-image")}
   <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{share_top(post_url, post.title, post.lang)}{switcher}</header>
   <div class="prose">{body}</div>
+  {clarify_note(post)}
   {md_program_box(post)}
   {closing_question(post)}
   {share_bar(post_url, post.title, post.lang)}
