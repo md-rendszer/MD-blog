@@ -301,6 +301,72 @@ LANGS: dict[str, dict[str, str]] = {
         "others": "Читай также на других языках:",
         "notice": "Перевод выполнил Claude (Anthropic) с венгерского оригинала. Исправления от носителей языка приветствуются.",
     },
+    "es": {
+        "name": "Español", "locale": "es_ES",
+        "kinek_label": "¿Para quién es?", "kinek_prefix": "Para ti, si",
+        "question": "Una pregunta para ti",
+        "fb": "Compartir en Facebook", "more": "Otras formas de compartir ↓",
+        "share_title": "Si este artículo tocó algo en ti…",
+        "follow": "Sigue:", "share": "Comparte:", "copy": "Copiar enlace", "copied": "Copiado ✓",
+        "fb_page": "Página de Facebook", "yt": "Canal de YouTube",
+        "others": "Léelo también en otros idiomas:",
+        "notice": "Traducido por Claude (Anthropic) del original húngaro. Las correcciones de hablantes nativos son bienvenidas.",
+    },
+    "pt": {
+        "name": "Português", "locale": "pt_PT",
+        "kinek_label": "Para quem é?", "kinek_prefix": "Para ti, se",
+        "question": "Uma pergunta para ti",
+        "fb": "Partilhar no Facebook", "more": "Outras formas de partilhar ↓",
+        "share_title": "Se este artigo tocou algo em ti…",
+        "follow": "Segue:", "share": "Partilha:", "copy": "Copiar ligação", "copied": "Copiado ✓",
+        "fb_page": "Página do Facebook", "yt": "Canal do YouTube",
+        "others": "Lê também noutras línguas:",
+        "notice": "Traduzido por Claude (Anthropic) a partir do original húngaro. Correções de falantes nativos são bem-vindas.",
+    },
+    "zh": {
+        "name": "中文", "locale": "zh_CN",
+        "kinek_label": "这篇文章写给谁？", "kinek_prefix": "写给你，如果",
+        "question": "给你的一个问题",
+        "fb": "分享到 Facebook", "more": "更多分享方式 ↓",
+        "share_title": "如果这篇文章触动了你……",
+        "follow": "关注：", "share": "分享：", "copy": "复制链接", "copied": "已复制 ✓",
+        "fb_page": "Facebook 主页", "yt": "YouTube 频道",
+        "others": "也可以用其他语言阅读：",
+        "notice": "本文由 Claude（Anthropic）根据匈牙利语原文翻译。欢迎母语读者指正。",
+    },
+    "ar": {
+        "name": "العربية", "locale": "ar_AR",
+        "kinek_label": "لمن هذا المقال؟", "kinek_prefix": "لك، إذا",
+        "question": "سؤال لك",
+        "fb": "شارك على فيسبوك", "more": "طرق أخرى للمشاركة ↓",
+        "share_title": "إذا لمس هذا المقال شيئًا فيك…",
+        "follow": "تابع:", "share": "شارك:", "copy": "انسخ الرابط", "copied": "تم النسخ ✓",
+        "fb_page": "صفحة فيسبوك", "yt": "قناة يوتيوب",
+        "others": "اقرأه أيضًا بلغات أخرى:",
+        "notice": "ترجمة Claude (Anthropic) عن الأصل المجري. نرحّب بتصحيحات الناطقين باللغة.",
+    },
+    "hi": {
+        "name": "हिन्दी", "locale": "hi_IN",
+        "kinek_label": "यह किसके लिए है?", "kinek_prefix": "तुम्हारे लिए, अगर",
+        "question": "तुमसे एक सवाल",
+        "fb": "Facebook पर साझा करो", "more": "साझा करने के और तरीके ↓",
+        "share_title": "अगर इस लेख ने तुम्हारे भीतर कुछ छुआ…",
+        "follow": "फ़ॉलो करो:", "share": "साझा करो:", "copy": "लिंक कॉपी करो", "copied": "कॉपी हो गया ✓",
+        "fb_page": "Facebook पेज", "yt": "YouTube चैनल",
+        "others": "दूसरी भाषाओं में भी पढ़ो:",
+        "notice": "हंगेरियन मूल से Claude (Anthropic) द्वारा अनूदित। मातृभाषी पाठकों के सुधारों का स्वागत है।",
+    },
+    "ja": {
+        "name": "日本語", "locale": "ja_JP",
+        "kinek_label": "誰のための記事？", "kinek_prefix": "あなたへ――もし",
+        "question": "あなたへの問い",
+        "fb": "Facebookでシェア", "more": "その他のシェア方法 ↓",
+        "share_title": "この記事が心に触れたなら…",
+        "follow": "フォロー：", "share": "シェア：", "copy": "リンクをコピー", "copied": "コピーしました ✓",
+        "fb_page": "Facebookページ", "yt": "YouTubeチャンネル",
+        "others": "他の言語でも読む：",
+        "notice": "ハンガリー語の原文から Claude（Anthropic）が翻訳しました。ネイティブの方からの修正を歓迎します。",
+    },
     "rom": {
         "name": "Romani", "locale": "hu_HU",
         "kinek_label": "Kaske si?", "kinek_prefix": "Tuke, te",
@@ -324,6 +390,10 @@ LANGS: dict[str, dict[str, str]] = {
         "notice": "Translated by Claude (Anthropic) from the Hungarian original. Corrections are welcome.",
     },
 }
+
+
+# Jobbról balra írt nyelvek: a cikk dir="rtl" jelölést kap.
+RTL_LANGS = {"ar"}
 
 
 def ui_labels(lang: str) -> dict[str, str]:
@@ -976,6 +1046,30 @@ MD_BOX: dict[str, dict[str, str]] = {
            "text": "Если {kinek}: {program} шаг за шагом, ежедневной практикой помогает превратить осознание в прочную перемену. Ты можешь познакомиться с ней без каких-либо обязательств.",
            "program": "Система воплощения MD – Программа возрождения и восстановления",
            "link": "Узнай о Программе →", "note": "(страница на венгерском)"},
+    "es": {"label": "Un camino que puede ayudar",
+           "text": "Si {kinek}: el {program} te ayuda, paso a paso y con práctica diaria, a convertir la comprensión en un cambio duradero. Puedes conocerlo sin ningún compromiso.",
+           "program": "Sistema de Realización MD – Programa de Renacimiento y Restauración",
+           "link": "Conoce el Programa →", "note": "(sitio en húngaro)"},
+    "pt": {"label": "Um caminho que pode ajudar",
+           "text": "Se {kinek}: o {program} ajuda-te, passo a passo e com prática diária, a transformar a compreensão numa mudança duradoura. Podes conhecê-lo sem qualquer compromisso.",
+           "program": "Sistema de Realização MD – Programa de Renascimento e Restauração",
+           "link": "Conhece o Programa →", "note": "(site em húngaro)"},
+    "zh": {"label": "一条可以帮助你的路",
+           "text": "如果{kinek}：{program}通过每日练习，一步一步帮助你把领悟变成持久的改变。你可以毫无负担地去了解它。",
+           "program": "MD实现体系——重生与修复计划",
+           "link": "了解这个计划 →", "note": "（匈牙利语网站）"},
+    "ar": {"label": "طريق يمكن أن يساعد",
+           "text": "إذا {kinek}: فإن {program} يساعدك خطوة بخطوة، وبممارسة يومية، على تحويل الفهم إلى تغيير دائم. يمكنك التعرّف عليه دون أي التزام.",
+           "program": "نظام التحقيق MD – برنامج الولادة الجديدة والاستعادة",
+           "link": "تعرّف على البرنامج ←", "note": "(موقع باللغة المجرية)"},
+    "hi": {"label": "एक राह जो मदद कर सकती है",
+           "text": "अगर {kinek}: तो {program} रोज़ के अभ्यास से, कदम-दर-कदम, समझ को स्थायी बदलाव में बदलने में तुम्हारी मदद करता है। तुम इसे बिना किसी बाध्यता के जान सकते हो।",
+           "program": "MD साकार प्रणाली – पुनर्जन्म और पुनर्स्थापना कार्यक्रम",
+           "link": "कार्यक्रम को जानो →", "note": "(हंगेरियन भाषा की साइट)"},
+    "ja": {"label": "助けになりうる道",
+           "text": "もし{kinek}なら――{program}は、日々の実践を通して一歩ずつ、気づきを長続きする変化へと変える手助けをします。義務なしで知ることができます。",
+           "program": "MD実現システム――再生と回復のプログラム",
+           "link": "プログラムを知る →", "note": "（ハンガリー語のサイト）"},
     "rom": {"label": "Jekh drom, so šaj te žutil",
             "text": "Te {kinek}: {program} žutil tut pas pas, sakodivesutne butjasa, te ačhol andar o haljaripe jekh zurali paruvipe. Šaj prinžanes les bi nisavo phandlipe.",
             "program": "O MD Sistemo – O Programo le Nevo Biandipnasqo thaj le Kerdipnasqo Pale",
@@ -1694,7 +1788,7 @@ def main() -> None:
 </article>
 {image_lightbox()}"""
         else:
-            content = f"""<article class="page-content article" lang="{html.escape(post.lang, quote=True)}">
+            content = f"""<article class="page-content article" lang="{html.escape(post.lang, quote=True)}"{' dir="rtl"' if post.lang in RTL_LANGS else ""}>
   {featured_image(post, "featured-image")}
   <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{share_top(post_url, post.title, post.lang)}{switcher}</header>
   <div class="prose">{body}</div>

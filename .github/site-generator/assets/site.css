@@ -247,3 +247,10 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
 .md-program-cta { margin: 0; }
 .md-program-cta a { color: var(--link); font-size: 17px; font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold-deep); text-underline-offset: 3px; }
 .md-program-note { color: var(--muted, #6b6257); font-size: 15px; }
+
+/* Jobbról balra írt fordítások (arab) */
+.article[dir="rtl"] .prose blockquote { border-left: 0; border-right: 3px solid var(--gold); }
+.article[dir="rtl"] .closing-question,
+.article[dir="rtl"] .audience,
+.article[dir="rtl"] .md-program { border-left: 1px solid var(--line); border-right: 4px solid var(--gold-deep); border-radius: 10px 0 0 10px; }
+.article[dir="rtl"] .closing-question { border-left: 0; }
