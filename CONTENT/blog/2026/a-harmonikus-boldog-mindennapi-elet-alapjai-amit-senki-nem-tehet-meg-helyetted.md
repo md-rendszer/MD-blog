@@ -48,7 +48,7 @@ Domi három rangsort kért: mi az alap, mi korlátoz ma a legjobban, és mit teh
 
 ## II. A korlátozások – mi akadályoz ma a legjobban
 
-A mai fogyasztói társadalomban sok minden arra húz, hogy egymás kárán nyerjünk, és közben mindannyian veszítsünk. A rangsor elején azok állnak, amelyek a legerősebben szakítanak el a fenti alapoktól.
+A ma fennálló, a legtöbb ember kárára, egymást kölcsönösen kifosztó fogyasztói társadalomban sok minden arra húz, hogy egymás kárán nyerjünk, és közben mindannyian veszítsünk. A rangsor elején azok állnak, amelyek a legerősebben szakítanak el a fenti alapoktól.
 
 **1. A siettetés.** „Most azonnal, különben lemaradsz.” Akit siettetnek, nem tud figyelni. Akinek nincs ideje figyelni, az nem dönt, hanem sodródik.
 
