@@ -16218,5 +16218,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/v-biblii-najdeme-o-cloveku-ze-je-bytostou-s-poslanim-nesucou-dostojnost-400x225.avif 400w, /images/2026/v-biblii-najdeme-o-cloveku-ze-je-bytostou-s-poslanim-nesucou-dostojnost-768x432.avif 768w, /images/2026/v-biblii-najdeme-o-cloveku-ze-je-bytostou-s-poslanim-nesucou-dostojnost.avif 1024w"
+  },
+  "/images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit-400x267.avif": {
+    "width": 400,
+    "height": 267,
+    "srcset": "/images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit-400x267.avif 400w, /images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit-768x512.avif 768w, /images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit.avif 1024w"
+  },
+  "/images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit-768x512.avif": {
+    "width": 768,
+    "height": 512,
+    "srcset": "/images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit-400x267.avif 400w, /images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit-768x512.avif 768w, /images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit.avif 1024w"
+  },
+  "/images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit.avif": {
+    "width": 1024,
+    "height": 683,
+    "srcset": "/images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit-400x267.avif 400w, /images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit-768x512.avif 768w, /images/2026/ako-sa-moze-clovek-znovuzrodit-obnovit.avif 1024w"
+  },
+  "/images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze-400x267.avif": {
+    "width": 400,
+    "height": 267,
+    "srcset": "/images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze-400x267.avif 400w, /images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze-768x512.avif 768w, /images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze.avif 1024w"
+  },
+  "/images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze-768x512.avif": {
+    "width": 768,
+    "height": 512,
+    "srcset": "/images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze-400x267.avif 400w, /images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze-768x512.avif 768w, /images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze.avif 1024w"
+  },
+  "/images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze.avif": {
+    "width": 1024,
+    "height": 683,
+    "srcset": "/images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze-400x267.avif 400w, /images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze-768x512.avif 768w, /images/2026/cum-poate-omul-sa-renasca-sa-se-restaureze.avif 1024w"
+  },
+  "/images/2026/how-can-a-person-be-reborn-restored-400x267.avif": {
+    "width": 400,
+    "height": 267,
+    "srcset": "/images/2026/how-can-a-person-be-reborn-restored-400x267.avif 400w, /images/2026/how-can-a-person-be-reborn-restored-768x512.avif 768w, /images/2026/how-can-a-person-be-reborn-restored.avif 1024w"
+  },
+  "/images/2026/how-can-a-person-be-reborn-restored-768x512.avif": {
+    "width": 768,
+    "height": 512,
+    "srcset": "/images/2026/how-can-a-person-be-reborn-restored-400x267.avif 400w, /images/2026/how-can-a-person-be-reborn-restored-768x512.avif 768w, /images/2026/how-can-a-person-be-reborn-restored.avif 1024w"
+  },
+  "/images/2026/how-can-a-person-be-reborn-restored.avif": {
+    "width": 1024,
+    "height": 683,
+    "srcset": "/images/2026/how-can-a-person-be-reborn-restored-400x267.avif 400w, /images/2026/how-can-a-person-be-reborn-restored-768x512.avif 768w, /images/2026/how-can-a-person-be-reborn-restored.avif 1024w"
   }
 }
