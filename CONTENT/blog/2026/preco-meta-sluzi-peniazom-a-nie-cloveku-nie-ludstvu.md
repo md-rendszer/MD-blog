@@ -203,3 +203,5 @@ Miesta, kde sa stretávajú spoločenstvá otvorenejšie voči nezávislosti, te
 3. **Mobilné aplikácie:** Keď si účet vytvoríš v prehliadači, môžeš ho používať aj z mobilu. Stiahni si oficiálnu aplikáciu **Mastodon** (pre Android alebo iOS), alebo ešte obľúbenejšie, vynikajúce nezávislé aplikácie ako **Amaroq**, **Tusky** či **Megalodon**. Pri prihlásení stačí zadať adresu zvoleného servera (napr. *mastodon.hu*) a potom svoje heslo. [[1](https://joinmastodon.org/hu/servers), [2](https://www.amerikabajottunk.hu/kapcsolat/mastadon)]
 
 17. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

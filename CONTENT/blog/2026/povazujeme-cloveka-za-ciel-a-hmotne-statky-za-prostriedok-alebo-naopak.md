@@ -108,3 +108,5 @@ Odmietame každý umelý systém, ktorý drží ľudského ducha v zraniteľnost
 *Zakladateľ* Realizačného systému MD – Programu znovuzrodenia a obnovy
 
 17. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte).
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

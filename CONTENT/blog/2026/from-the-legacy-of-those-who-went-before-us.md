@@ -23,3 +23,5 @@ Everyone, at all times, lives exactly as he is able to live, as he knows how to 
 [MD Implementation System](https://www.facebook.com/MDMegvalositoRendszer) – Rebirth and Restoration Programme  
 Personal website: [https://matedomokos.hu/blog/](https://matedomokos.hu/blog/)  
 27 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). [Máté Domokos](https://www.facebook.com/mate.domokos)
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

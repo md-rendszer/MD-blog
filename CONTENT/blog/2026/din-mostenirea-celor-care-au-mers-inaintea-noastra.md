@@ -23,3 +23,5 @@ Fiecare, întotdeauna, trăiește exact așa cum e în stare să trăiască, cum
 [Sistemul de Realizare MD](https://www.facebook.com/MDMegvalositoRendszer) – Programul de Renaștere și Restaurare  
 Site personal: [https://matedomokos.hu/blog/](https://matedomokos.hu/blog/)  
 27.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). [Máté Domokos](https://www.facebook.com/mate.domokos)
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

@@ -178,3 +178,5 @@ Thank you very much for listening.
 I am Máté Domokos, the compiler, organiser and ongoing implementer of the MD Implementation System – Rebirth and Restoration Programme. I am looking for those who would take part in implementing this programme and would help me.
 
 Thank you for listening, until next time!
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

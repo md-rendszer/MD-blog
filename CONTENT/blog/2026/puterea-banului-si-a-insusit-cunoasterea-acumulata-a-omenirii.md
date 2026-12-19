@@ -176,3 +176,5 @@ De aceea, merită să cercetăm funcționarea banului, a tehnicii și a organiz�
 
 *Máté Domokos*  
 *Sistemul de Realizare MD – Programul de Renaștere și Restaurare*
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

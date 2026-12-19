@@ -23,3 +23,5 @@ Human, never want to be in anyone else’s place, never want to swap with anyone
 Human, you have only one supreme – best thing to do: “At All Times, Pay Attention – Align Yourself with the Order Shining in Presence, so that You Never Go Astray Again!”, but if now and then you should still “forget yourself, at that very moment: “At All Times, Pay Attention – Align Yourself with the Order Shining in Presence, so that You Never Go Astray Again!”
 
 10 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

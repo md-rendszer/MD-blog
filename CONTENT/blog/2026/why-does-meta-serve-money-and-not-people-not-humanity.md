@@ -203,3 +203,5 @@ Gathering places for communities more open to independence, technology and alter
 3. **Mobile apps:** Once you have created the account in a browser, you can also use it on your phone. Download the official **Mastodon** app (for Android or iOS), or the even more popular, excellent independent apps such as **Amaroq**, **Tusky** or **Megalodon**. When logging in, you simply have to type in the address of the chosen server (e.g. *mastodon.hu*), and then your password. [[1](https://joinmastodon.org/hu/servers), [2](https://www.amerikabajottunk.hu/kapcsolat/mastadon)]
 
 17 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

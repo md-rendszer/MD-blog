@@ -203,3 +203,5 @@ Locuri de adunare ale comunităților mai deschise spre independență, tehnolog
 3. **Aplicații mobile:** După ce ți-ai creat contul în browser, îl poți folosi și de pe telefon. Descarcă aplicația oficială **Mastodon** (pentru Android sau iOS) sau aplicațiile independente excelente, și mai populare, precum **Amaroq**, **Tusky** sau **Megalodon**. La autentificare trebuie doar să tastezi adresa serverului ales (de ex. *mastodon.hu*), apoi parola. [[1](https://joinmastodon.org/hu/servers), [2](https://www.amerikabajottunk.hu/kapcsolat/mastadon)]
 
 17.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

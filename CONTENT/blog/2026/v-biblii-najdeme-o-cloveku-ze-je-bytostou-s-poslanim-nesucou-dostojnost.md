@@ -59,3 +59,5 @@ Zhrnutie
 Veda teda to isté tajomstvo nevyvracia, ale **osvetľuje ho z inej strany**: človek nie je bezduchá kopa molekúl, ale jedinečná entita vyššieho rádu obdarená slobodnou vôľou, ktorej už samotná biologická a duševná stavba vyžaduje úctu a dôstojnosť. [[1](https://academic.oup.com/isagsq/article/2/3/ksac044/6717714), [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9291326/)]
 
 3. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

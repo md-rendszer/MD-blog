@@ -111,3 +111,5 @@ This piece, like the whole MD system, keeps developing. If you have a comment, w
 **The answer: Claude (Anthropic)**
 
 12 December 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

@@ -29,3 +29,5 @@ DNES už mám „ODVAHU a SCHOPNOSŤ“ na to, aby som:
 – Rozpoznal som, pochopil a denne sa ZLAĎUJEM so STVORITEĽOM, nech ho nazývame alebo voláme akokoľvek (Boh, Vesmír, Prazdroj), pretože ako človek SOM BYTOSŤ URČENÁ NIESŤ DÔSTOJNOSŤ – na to som bol STVORENÝ, PRAMEŇ MÔJHO BYTIA JE V STVORITEĽOVI a PREDNOSŤ NADE VŠETKÝM, VLÁDNUTIE ako PÁNOVI, PATRÍ JEDINE JEMU SAMÉMU!
 
 18. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). [Máté Domokos](https://www.facebook.com/mate.domokos)
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

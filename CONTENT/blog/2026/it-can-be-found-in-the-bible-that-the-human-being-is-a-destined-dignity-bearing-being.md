@@ -59,3 +59,5 @@ Summary
 So science does not refute but **illuminates from another side** the same mystery: the human being is not a soulless heap of molecules, but a unique, higher-order entity endowed with free will, whose mere biological and mental make-up already demands respect and dignity. [[1](https://academic.oup.com/isagsq/article/2/3/ksac044/6717714), [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9291326/)]
 
 3 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

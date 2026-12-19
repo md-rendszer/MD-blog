@@ -139,3 +139,5 @@ Dacă acest articol ți-a amintit că sursa ta este acolo, urmărește blogul ș
 Gândul a apărut pentru prima dată pe pagina de Facebook [Csillagok Békéje](https://www.facebook.com/photo?fbid=122102545131363225&set=a.122102545203363225).
 
 10.12.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

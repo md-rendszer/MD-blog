@@ -25,3 +25,5 @@ True freedom begins where you are able to take responsibility for your own life.
 Seen from this perspective, it is worth reflecting on whether the income earned “comfortably” at home, from our armchair in front of the computer monitor, will bring us well-being or dependence…(?)…  
   
 4 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

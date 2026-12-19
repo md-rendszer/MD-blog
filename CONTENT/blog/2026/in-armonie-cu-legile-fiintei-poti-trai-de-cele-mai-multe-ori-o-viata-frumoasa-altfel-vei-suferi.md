@@ -20,3 +20,5 @@ Omule, de cele mai multe ori depinde de tine, adică de ceea ce cunoști – în
 Poți fi oricât de încăpățânat, de îngâmfat, de sigur pe tine, de închis în tine, unul care, după părerea ta, cunoaște – înțelege – știe absolut totul, dar dacă toate acestea nu izvorăsc din cunoașterea – înțelegerea – știința „FIINȚEI” și din faptele tale potrivite cu ea, ești în stare doar să suferi și să mori, dar NU să TRĂIEȘTI O VIAȚĂ FRUMOASĂ!
 
 01.11.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

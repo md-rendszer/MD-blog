@@ -128,3 +128,5 @@ Ak nám dobre padne, keď nám stroj odpovedá pozorne, nesme túto pozornosť �
 
 *4. októbra 2026 — Karpatská kotlina, Peštianska župa*  
 *Máté Domokos*
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

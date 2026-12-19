@@ -92,3 +92,5 @@ Dacă acest text ți-a arătat ceva, urmărește blogul și împărtășește-l 
 Sistemul de Realizare MD – Programul de Renaștere și Restaurare – [mdmegvalositorendszer.hu](https://mdmegvalositorendszer.hu)
 
 06.12.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

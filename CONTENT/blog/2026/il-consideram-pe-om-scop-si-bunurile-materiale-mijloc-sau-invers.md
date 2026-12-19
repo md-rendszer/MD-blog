@@ -108,3 +108,5 @@ Respingem orice sistem artificial care ține spiritul omului în vulnerabilitate
 *Fondatorul* Sistemului de Realizare MD – Programului de Renaștere și Restaurare
 
 17.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta).
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

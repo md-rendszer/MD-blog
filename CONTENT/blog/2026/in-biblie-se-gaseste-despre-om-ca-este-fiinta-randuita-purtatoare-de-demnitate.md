@@ -59,3 +59,5 @@ Rezumat
 Așadar, știința nu infirmă, ci **luminează din altă parte** aceeași taină: omul nu este o grămadă de molecule fără suflet, ci o entitate unică, de ordin superior, înzestrată cu liber-arbitru, a cărei simplă alcătuire biologică și mentală cere deja respect și demnitate. [[1](https://academic.oup.com/isagsq/article/2/3/ksac044/6717714), [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9291326/)]
 
 03.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

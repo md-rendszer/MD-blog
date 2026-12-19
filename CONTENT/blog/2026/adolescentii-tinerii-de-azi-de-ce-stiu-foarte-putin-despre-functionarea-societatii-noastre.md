@@ -56,3 +56,5 @@ dar nu doar ei\*: în rândul întregii populații se observă în mod pregnant 
 Este posibil, dar mai degrabă limpede, că în societatea noastră de consum de azi, în care ne exploatăm reciproc unii pe alții, aproape tot ce apare în media, în general, vorbește în primul rând despre bani, despre goana după tot mai mult profit și despre slujirea lui; despre ce este bun pentru om, ce îi este de folos, aproape că nu se vorbește deloc; omul, binele omenirii, nimeni și nimic NU-L SLUJEȘTE…(?)…   
   
 10.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

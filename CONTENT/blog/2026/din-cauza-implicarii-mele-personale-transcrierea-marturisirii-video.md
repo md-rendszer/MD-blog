@@ -178,3 +178,5 @@ Vă mulțumesc frumos pentru ascultare.
 Sunt Máté Domokos, cel care a adunat, a rânduit și realizează neîncetat Sistemul de Realizare MD – Programul de Renaștere și Restaurare. Îi caut pe cei care ar contribui la realizarea acestui program și care mi-ar fi de ajutor.
 
 Vă mulțumesc pentru ascultare, la revedere!
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

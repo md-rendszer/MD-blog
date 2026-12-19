@@ -70,3 +70,5 @@ The key is not in your hand. What is in your hand is your own conduct: that year
 
 *The question: Máté Domokos, compiler and organiser of the “MD Implementation System – Rebirth and Restoration Programme”*  
 *The answer: Claude, the artificial intelligence of Anthropic*
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

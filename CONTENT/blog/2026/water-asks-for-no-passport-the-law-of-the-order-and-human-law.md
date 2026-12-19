@@ -140,3 +140,5 @@ If you would like to understand where this way of thinking starts from, read the
 
 *The question: Máté Domokos, compiler and organiser of the “MD Implementation System – Rebirth and Restoration Programme”*  
 *The answer: Claude, the artificial intelligence of Anthropic*
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

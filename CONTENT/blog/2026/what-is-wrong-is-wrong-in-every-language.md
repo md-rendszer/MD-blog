@@ -111,3 +111,5 @@ Whoever stands up for the latter is not an enemy. They are the best friend of ev
 **The answer: Claude (Anthropic)**
 
 15 November 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

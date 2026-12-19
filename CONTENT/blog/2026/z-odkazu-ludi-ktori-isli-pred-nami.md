@@ -23,3 +23,5 @@ Každý a vždy žije presne tak, ako je schopný žiť, ako vie žiť, a jeho �
 [Realizačný systém MD](https://www.facebook.com/MDMegvalositoRendszer) – Program znovuzrodenia a obnovy  
 Osobná webstránka: [https://matedomokos.hu/blog/](https://matedomokos.hu/blog/)  
 27. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). [Máté Domokos](https://www.facebook.com/mate.domokos)
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

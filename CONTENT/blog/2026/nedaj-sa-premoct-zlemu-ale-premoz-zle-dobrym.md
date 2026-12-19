@@ -31,3 +31,5 @@ Už niet „ČASU“ na to, aby sme do MYSLÍ“ VPUSTILI čo i len tú najmenš
 UŽ NÁM ZOSTAL ČAS LEN NA TO, ABY SME ZO SEBA VYČISTILI VŠETKU SMRŤ, TÚ ŠPINU, KTORÁ SPÔSOBUJE NAŠU SMRŤ – NAŠE VYHYNUTIE!
 
 4. 1. 2026 – 11. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

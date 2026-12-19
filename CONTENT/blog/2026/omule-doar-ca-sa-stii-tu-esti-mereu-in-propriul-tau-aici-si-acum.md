@@ -23,3 +23,5 @@ Omule, nu vrea niciodată să fii în locul altcuiva, nu vrea niciodată să te 
 Omule, ai un singur lucru suprem – cel mai bun de făcut: „Mereu, Fii Atent – Aliniază-te la Ordinea care Strălucește în Prezență, ca Să Nu Te Mai Rătăcești Niciodată!”, dar dacă totuși uneori „ai uita de tine însuți, chiar în acea clipă: „Mereu, Fii Atent – Aliniază-te la Ordinea care Strălucește în Prezență, ca Să Nu Te Mai Rătăcești Niciodată!”
 
 10.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

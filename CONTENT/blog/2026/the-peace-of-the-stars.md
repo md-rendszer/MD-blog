@@ -139,3 +139,5 @@ If this piece reminded you that your source is there, follow the blog, and share
 The thought first appeared on the [Csillagok Békéje](https://www.facebook.com/photo?fbid=122102545131363225&set=a.122102545203363225) Facebook page.
 
 10 December 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

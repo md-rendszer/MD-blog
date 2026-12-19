@@ -85,3 +85,5 @@ Nemusíš sa naraz presťahovať do stĺpca „A“. Stačí, ak sa k nemu dnes 
 
 *Otázka: Máté Domokos, zostavovateľ „Realizačného systému MD – Programu znovuzrodenia a obnovy“*  
 *Odpovedá: Claude, umelá inteligencia spoločnosti Anthropic*
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

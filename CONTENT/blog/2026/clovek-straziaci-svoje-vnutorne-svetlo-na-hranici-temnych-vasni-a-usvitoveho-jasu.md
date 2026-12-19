@@ -34,3 +34,5 @@ Je to možné vysvetlenie, ale motívy iných nemôžeme s istotou poznať. S fo
 Na hotovom obraze to symbolizuje svetlo strážené v dlaniach: dobrota zostáva, zatiaľ čo človek sa obracia k jasnejšej, slobodnejšej ceste.
 
 3. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

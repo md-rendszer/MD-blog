@@ -61,3 +61,5 @@ I wish to build cooperations in which people’s safety, freedom and dignity pre
 **Máté Domokos**  
 Founder of the MD Implementation System – Rebirth and Restoration Programme  
 8 October 2026 · Pest County, Hungary
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

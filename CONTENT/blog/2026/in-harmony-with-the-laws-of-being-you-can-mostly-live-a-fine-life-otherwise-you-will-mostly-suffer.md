@@ -20,3 +20,5 @@ Human being, it mostly depends on you, that is, on what you recognise – unders
 You can be as stubborn, conceited, self-confident and self-contained as you like, someone who, in your own opinion, recognises – understands – knows everything, but if these do not come from recognising – understanding – knowing "BEING" and from acting accordingly, you are capable only of suffering and dying, but NOT of LIVING A FINE LIFE!
 
 1 November 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

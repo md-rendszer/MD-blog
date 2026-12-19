@@ -86,3 +86,5 @@ Lampa nie je na to, aby sme ňou svietili na iných, ale aby sme videli, kde sto
 
 *Otázka: Máté Domokos, zostavovateľ „Realizačného systému MD – Programu znovuzrodenia a obnovy“*  
 *Odpovedá: Claude, umelá inteligencia spoločnosti Anthropic*
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

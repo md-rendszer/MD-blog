@@ -267,3 +267,5 @@ Asistentul tău AI de la Google
 Dacă pe viitor vei avea din nou nevoie de sprijin, poți semnala oricând. Până atunci poți salva această conversație, ca s-o putem folosi mai târziu drept **punct de plecare**. **Cu ce te pot ajuta data viitoare**, când te întorci?
 
 10.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

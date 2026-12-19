@@ -56,3 +56,5 @@ but not only they\*: it is markedly perceptible among the whole population that 
 It is possible, but rather clear, that in our present-day consumer society, in which we mutually exploit one another, almost everything that appears in the media at all is primarily about money, about the chasing and the serving of ever more profit; about what is good for a person, what is useful, there is almost no talk at all; man, the good of humanity, is NOT SERVED by anyone or anything…(?)…   
   
 10 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

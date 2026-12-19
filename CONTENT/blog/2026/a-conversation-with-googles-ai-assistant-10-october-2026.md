@@ -267,3 +267,5 @@ Your Google AI assistant
 If you need support again in the future, you can let me know at any time. Until then, you can save this conversation so that we can use it later as a **starting point**. **How can I help you next time**, when you come back?
 
 10 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

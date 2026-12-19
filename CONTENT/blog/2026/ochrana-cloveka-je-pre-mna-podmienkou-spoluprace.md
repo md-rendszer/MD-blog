@@ -61,3 +61,5 @@ Chcem budovať také spolupráce, v ktorých sa bezpečnosť, sloboda a dôstojn
 **Máté Domokos**  
 Zakladateľ Realizačného systému MD – Programu znovuzrodenia a obnovy  
 8. októbra 2026 · Peštianska župa
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

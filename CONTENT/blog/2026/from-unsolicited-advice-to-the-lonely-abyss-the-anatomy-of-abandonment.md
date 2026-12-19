@@ -68,3 +68,5 @@ This mechanism is nothing new. The most accurate description of it in world lite
 I was lucky, because my family stood by me when I was at rock bottom – heartfelt thanks for that!
 
 **18 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos**
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

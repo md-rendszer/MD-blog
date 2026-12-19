@@ -31,3 +31,5 @@ Nu mai există „TIMP” ca să LĂSĂM să INTRE în MINȚI” nici cea mai mi
 NE-A MAI RĂMAS TIMP DOAR CA SĂ CURĂȚĂM DIN NOI ORICE MOARTE, MIZERIA CARE NE PRICINUIEȘTE MOARTEA – DISPARIȚIA!
 
 04.01.2026 – 11.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

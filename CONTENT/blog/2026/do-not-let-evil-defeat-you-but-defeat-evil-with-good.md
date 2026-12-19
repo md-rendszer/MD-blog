@@ -31,3 +31,5 @@ There is no more “TIME” for us to LET even the smallest lie INTO our MINDS�
 ALL THE TIME WE HAVE LEFT IS TO CLEAN OUT OF OURSELVES ALL DEATH, THE FILTH THAT CAUSES OUR DEATH – OUR EXTINCTION!
 
 4 January 2026 – 11 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

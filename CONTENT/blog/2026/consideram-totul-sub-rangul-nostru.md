@@ -81,3 +81,5 @@ Atitudinea recomandată este o îmbinare a **smereniei sănătoase** și a **aut
 **Deschiderea spre învățare:** Fii deschis la critică și la creștere. Recunoaște când ai greșit și îndrăznește să întrebi pe cel care știe mai mult decât tine.
 
 18.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

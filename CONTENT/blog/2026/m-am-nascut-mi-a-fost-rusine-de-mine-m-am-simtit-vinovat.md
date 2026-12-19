@@ -29,3 +29,5 @@ ASTĂZI am deja „CURAJUL și CAPACITATEA” ca:
 – Am recunoscut, am înțeles și mă ALINIEZ zilnic la CREATOR, oricum L-am numi sau chema (Dumnezeu, Univers, Izvorul dintâi), pentru că, ca om, SUNT O FIINȚĂ RÂNDUITĂ SĂ POARTE DEMNITATE – pentru aceasta am fost CREAT, IZVORUL EXISTENȚEI MELE ESTE ÎN CREATOR, iar ÎNTÂIETATEA MAI PRESUS DE TOATE, STĂPÂNIREA ca STĂPÂN, I SE CUVINE NUMAI LUI!
 
 18.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). [Máté Domokos](https://www.facebook.com/mate.domokos)
+
+*Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

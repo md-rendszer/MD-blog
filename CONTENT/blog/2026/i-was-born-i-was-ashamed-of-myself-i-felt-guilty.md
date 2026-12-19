@@ -29,3 +29,5 @@ TODAY I already have the “COURAGE and the ABILITY” to:
 – I have recognised, understood, and every day I ALIGN myself with the CREATOR, however we name or call Him (God, the Universe, the Primal Source), because as a human being I AM A BEING DESTINED TO BEAR DIGNITY – that is what I was CREATED to be, the SOURCE OF MY EXISTENCE IS IN THE CREATOR, and the PRIMACY ABOVE ALL THINGS, the RULE as MASTER, BELONGS TO HIM ALONE!
 
 18 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). [Máté Domokos](https://www.facebook.com/mate.domokos)
+
+*Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

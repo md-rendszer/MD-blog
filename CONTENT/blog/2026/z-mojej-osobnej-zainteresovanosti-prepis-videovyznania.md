@@ -178,3 +178,5 @@ A ak všetko, o čo sa delím, pomôže hoci len jedinému človeku, aby sa mene
 Som Máté Domokos, zostavovateľ, usporiadateľ a priebežný realizátor Realizačného systému MD – Programu znovuzrodenia a obnovy. Hľadám tých, ktorí by sa podieľali na uskutočnení tohto programu a boli by mi nápomocní.
 
 Ďakujem za vypočutie, dopočutia!
+
+*Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).
