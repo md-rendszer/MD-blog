@@ -1,15 +1,15 @@
 ---
-title: The real origin of the Székelys – what do we know for sure?
+title: "Székely origins: who are the Székelys and where are they from?"
 date: 2026-12-13 22:31:00
 lang: en
 eredeti: a-szekelyek-valodi-eredete-mit-tudunk-biztosan
 image: 2026/the-real-origin-of-the-szekelys-what-do-we-know-for-sure.avif
 image_alt: "A carved Székely gate stands before the mountains of the Eastern Carpathians – The real origin of the Székelys – what do we know for sure?"
-lead: "Descendants of Attila's Huns? A Turkic people who joined the Hungarians? Avars? Or Hungarian border guards? People have argued about the origin of the Székelys since the medieval chronicles. This piece gathers what sources, linguistics, archaeology and genetics say today – and what remains open."
+lead: "Who are the Székelys (Szekely) and where did they come from? Descendants of Attila's Huns? A Turkic people who joined the Hungarians? Avars? Or Hungarian border guards? People have argued about the origin of the Székelys since the medieval chronicles. This piece gathers what sources, linguistics, archaeology and genetics say today – and what remains open."
 kerdes: "What makes someone a Székely: where their ancestors came from, or the way they live, speak and stand firm today?"
 kinek: "you are Székely, or you love Székely Land, and you want to know what lies behind the Hun origin and the other theories"
 tema: magyarsag-es-tortenelem
-kereses: "origin of the Székelys; are the Székelys descended from the Huns; Székely DNA study"
+kereses: "Székely origins; Szekely origin; who are the Székelys; Székely people; are the Székelys descended from the Huns; Székely DNA study"
 ---
 
 ## In short

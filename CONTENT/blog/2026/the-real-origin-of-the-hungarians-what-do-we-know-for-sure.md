@@ -1,15 +1,15 @@
 ---
-title: The real origin of the Hungarians – what do we know for sure?
+title: "Hungarian origins: where did the ancient Hungarians come from?"
 date: 2026-12-13 22:01:00
 lang: en
 eredeti: a-magyarok-valodi-eredete-mit-tudunk-biztosan
 image: 2026/the-real-origin-of-the-hungarians-what-do-we-know-for-sure.avif
 image_alt: "A path of golden points leads from the Ural Mountains to the arc of the Carpathians – The real origin of the Hungarians – what do we know for sure?"
-lead: "Are we Finno-Ugric, Huns, Scythians or Sumerians? Linguistics, archaeology, written sources and the latest ancient DNA studies now point in the same direction on many things. This piece separates what is proven, what is likely, and what is only belief."
+lead: "Where did the ancient Hungarians come from, and who were their ancestors – Finno-Ugric peoples, Huns, Scythians or Sumerians? Linguistics, archaeology, written sources and the latest ancient DNA studies now point in the same direction on many things. This piece separates what is proven, what is likely, and what is only belief."
 kerdes: "What changes in you when you know that your language came from the Ural region, while most of your genes are rooted here, in the Carpathian Basin?"
 kinek: "you want to know where the Hungarians came from, and you are tired of videos that contradict each other"
 tema: magyarsag-es-tortenelem
-kereses: "origin of the Hungarians; Hungarian conquerors DNA southern Urals; Finno-Ugric or Hun origin"
+kereses: "Hungarian origins; where did the Hungarians come from; ancient Hungarians; Hungarian ancestors; Hungarians in the Carpathian Basin; Hungarian conquerors DNA southern Urals; Finno-Ugric or Hun origin"
 ---
 
 ## In short
