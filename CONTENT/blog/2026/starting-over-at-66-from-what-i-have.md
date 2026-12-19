@@ -26,7 +26,7 @@ I went to courses. I spent money on websites. I took part in several activities 
 
 Then came the big failure. Between 2018 and 2023 I started a business with a silent partner, and it went badly. So badly that I am still paying the price today: I was forced into loan repayments that end in 2038. I will be 78 by then.
 
-The primary aim of banks is that, as long as you live, you keep paying them – preferably until your last days. That is also why I say: today's social order is a consumer society in which we live at one another's expense, plundering one another mercilessly, without compassion.
+The primary aim of banks is not to help people, but that, as long as you live, you keep paying them – preferably until your last days. That is also why I say: today's social order is a consumer society in which we live at one another's expense, plundering one another mercilessly, without compassion.
 
 But in the fact that a much shorter loan turned into 2038, I have my own share of the blame as well: broken as I was, I did not make my repayments. I own that too.
 

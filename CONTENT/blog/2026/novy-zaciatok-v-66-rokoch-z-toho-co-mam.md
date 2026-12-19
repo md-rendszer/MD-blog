@@ -26,7 +26,7 @@ Chodil som na kurzy. Míňal som na webstránky. Zapojil som sa do viacerých ak
 
 Potom prišiel veľký krach. V rokoch 2018 až 2023 som začal podnikať s tichým spoločníkom a skončilo to zle. Tak zle, že ešte dnes platím cenu: musel som začať splácať úvery, ktoré sa skončia v roku 2038. Vtedy budem mať 78 rokov.
 
-Prvoradým cieľom bánk je, aby si im platil, kým žiješ – najlepšie až do posledných dní. Aj preto hovorím: dnešné spoločenské usporiadanie je konzumná spoločnosť, v ktorej žijeme jeden na úkor druhého a bez zľutovania, nemilosrdne sa navzájom okrádame.
+Prvoradým cieľom bánk nie je pomáhať ľuďom, ale to, aby si im platil, kým žiješ – najlepšie až do posledných dní. Aj preto hovorím: dnešné spoločenské usporiadanie je konzumná spoločnosť, v ktorej žijeme jeden na úkor druhého a bez zľutovania, nemilosrdne sa navzájom okrádame.
 
 No na tom, že sa z úveru s oveľa kratšou splatnosťou stal rok 2038, mám aj ja svoj diel viny: zlomený som nesplácal. Aj to beriem na seba.
 

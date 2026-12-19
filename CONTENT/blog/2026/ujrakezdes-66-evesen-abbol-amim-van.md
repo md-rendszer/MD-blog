@@ -24,7 +24,7 @@ Tanfolyamokra jártam. Weboldalakra költöttem. Részt vettem több olyan tevé
 
 Aztán jött a nagy bukás. 2018 és 2023 között egy üzletbe fogtam bele csendestárssal, és rosszul ment. Annyira rosszul, hogy ma is fizetem az árát: hiteltörlesztésekre kényszerültem, amelyeknek a vége 2038. Akkor leszek 78 éves.
 
-A bankok elsődleges célja az, hogy amíg élsz, fizess nekik – lehetőleg az utolsó napjaidig. Ezért is mondom: a mai társadalmi berendezkedés az egymás kárára, egymást könyörület nélkül, irgalmatlanul kifosztó fogyasztói társadalom, amelyben élünk.
+A bankok elsődleges célja nem az, hogy segítsenek az embereknek, hanem az, hogy amíg élsz, fizess nekik – lehetőleg az utolsó napjaidig. Ezért is mondom: a mai társadalmi berendezkedés az egymás kárára, egymást könyörület nélkül, irgalmatlanul kifosztó fogyasztói társadalom, amelyben élünk.
 
 Abban viszont, hogy egy sokkal rövidebb futamidejű kölcsönből 2038 lett, nekem is megvan a saját mulasztásom: összetörve nem törlesztettem. Ezt is vállalom.
 

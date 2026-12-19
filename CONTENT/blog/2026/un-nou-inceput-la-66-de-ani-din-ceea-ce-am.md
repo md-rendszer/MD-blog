@@ -26,7 +26,7 @@ Am mers la cursuri. Am cheltuit pe site-uri. Am participat la mai multe activit�
 
 Apoi a venit marele eșec. Între 2018 și 2023 am pornit o afacere cu un asociat tăcut și a mers prost. Atât de prost, încât și azi plătesc prețul: am fost nevoit să intru în rambursări de credite care se termină în 2038. Atunci voi avea 78 de ani.
 
-Scopul principal al băncilor este ca, atâta timp cât trăiești, să le plătești – de preferat până în ultimele tale zile. De aceea spun: rânduiala socială de azi este o societate de consum în care trăim unii în paguba celorlalți, jefuindu-ne unii pe alții fără milă, fără îndurare.
+Scopul principal al băncilor nu este să-i ajute pe oameni, ci ca, atâta timp cât trăiești, să le plătești – de preferat până în ultimele tale zile. De aceea spun: rânduiala socială de azi este o societate de consum în care trăim unii în paguba celorlalți, jefuindu-ne unii pe alții fără milă, fără îndurare.
 
 Dar în faptul că dintr-un împrumut cu o durată mult mai scurtă s-a ajuns la 2038 am și eu partea mea de vină: zdrobit cum eram, nu am plătit ratele. Îmi asum și asta.
 
