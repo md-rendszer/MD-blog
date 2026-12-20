@@ -1,8 +1,8 @@
 ---
-title: Csak rajtunk, a viselkedésünkön telik, avagy múlik...(?)
+title: Az életünk minősége, a viselkedésünkön telik, avagy múlik...(?)
 date: 2026-12-20 13:30:00
 image: 2026/csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik.avif
-image_alt: "Két nyitott tenyér fölött arany fényrombusz, egyik oldalon telő korsó, másikon szétfoszló felhő; mellette a cím: Csak rajtunk telik, avagy múlik"
+image_alt: "Ősz szakállú férfi naplementében tálba tölti a vizet egy korsóból, másik kezéből száraz levelek szállnak el; a tál mellett zöld hajtás nő"
 lead: "Az embert szeretem. A helytelen viselkedést egy kicsit sem. Ebben az írásban azt nézzük meg, mi telik és mi múlik a viselkedésünkön, és mely viselkedések takarnak el, melyek mutatnak meg teljes értékű emberként."
 kerdes: "Melyik viselkedésedet cserélnéd ma egyetlen másikra a listából – és mi lenne az első lépés?"
 kinek: "úgy érzed, hiába akarsz jó ember lenni, a viselkedésed mást mutat"

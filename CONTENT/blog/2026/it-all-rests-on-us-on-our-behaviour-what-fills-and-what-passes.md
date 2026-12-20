@@ -1,10 +1,10 @@
 ---
-title: It all rests on us, on our behaviour – what fills, and what passes...(?)
+title: The quality of our life – on our behaviour, it fills or it passes...(?)
 date: 2026-12-20 13:30:00
 lang: en
 eredeti: csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik
 image: 2026/it-all-rests-on-us-on-our-behaviour-what-fills-and-what-passes.avif
-image_alt: "A golden rhombus of light above two open palms, a filling jug on one side and a dissolving cloud on the other; beside it the title: It all rests on us"
+image_alt: "A grey-bearded man at sunset pours water from a jug into a bowl while dry leaves drift away from his other hand; a green shoot grows beside the bowl"
 lead: "I love people. Wrong behaviour, not one bit. In this piece we look at what fills and what passes through our behaviour, and which behaviours hide us and which show us as full-value human beings."
 kerdes: "Which one of your behaviours would you swap today for one from the list – and what would be the first step?"
 kinek: "you feel that however much you want to be a good person, your behaviour shows something else"

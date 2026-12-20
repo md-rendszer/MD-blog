@@ -1,10 +1,10 @@
 ---
-title: Len na nás, na našom správaní záleží, čo sa napĺňa a čo pominie...(?)
+title: Kvalita nášho života – na našom správaní záleží, či sa napĺňa, alebo pominie...(?)
 date: 2026-12-20 13:30:00
 lang: sk
 eredeti: csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik
 image: 2026/len-na-nas-na-nasom-spravani-zalezi-co-sa-naplna-a-co-pominie.avif
-image_alt: "Zlatý svetelný kosoštvorec nad dvoma otvorenými dlaňami, na jednej strane napĺňajúci sa džbán, na druhej rozplývajúci sa oblak; vedľa názov: Len na nás záleží"
+image_alt: "Šedobradý muž pri západe slnka nalieva vodu z džbánu do misky, z druhej ruky mu odlietajú suché listy; vedľa misky rastie zelený výhonok"
 lead: "Ľudí mám rád. Nesprávne správanie ani trochu. V tomto texte sa pozrieme, čo sa napĺňa a čo pominie cez naše správanie, a ktoré správanie nás zakrýva a ktoré nás ukazuje ako plnohodnotných ľudí."
 kerdes: "Ktoré svoje správanie by si dnes vymenil za jedno jediné zo zoznamu – a aký by bol prvý krok?"
 kinek: "cítiš, že akokoľvek chceš byť dobrým človekom, tvoje správanie ukazuje niečo iné"

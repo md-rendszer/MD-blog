@@ -1,10 +1,10 @@
 ---
-title: Doar de noi, de purtarea noastră depinde ce se umple și ce trece...(?)
+title: Calitatea vieții noastre – de purtarea noastră depinde dacă se umple sau trece...(?)
 date: 2026-12-20 13:30:00
 lang: ro
 eredeti: csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik
 image: 2026/doar-de-noi-de-purtarea-noastra-depinde-ce-se-umple-si-ce-trece.avif
-image_alt: "Un romb auriu de lumină deasupra a două palme deschise, de o parte un ulcior care se umple, de cealaltă un nor care se risipește; alături titlul: Doar de noi depinde"
+image_alt: "Un bărbat cu barbă căruntă, la apus, toarnă apă dintr-un ulcior într-un bol, iar din cealaltă mână zboară frunze uscate; lângă bol crește un lăstar verde"
 lead: "Îi iubesc pe oameni. Purtarea greșită, deloc. În acest text vedem ce se umple și ce trece prin purtarea noastră, ce purtări ne ascund și ce purtări ne arată ca oameni cu valoare deplină."
 kerdes: "Ce purtare de-a ta ai schimba azi cu una singură din listă – și care ar fi primul pas?"
 kinek: "simți că, oricât ai vrea să fii un om bun, purtarea ta arată altceva"
