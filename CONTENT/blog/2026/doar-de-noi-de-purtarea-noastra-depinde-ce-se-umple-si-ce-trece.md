@@ -20,6 +20,8 @@ Din cauza postărilor mele despre purtarea ființelor cu chip de om, oamenii pot
 
 Vreau însă să subliniez: pe oameni îi iubesc, dar purtările greșite deloc!
 
+Nu vorbim despre OZN-uri și nici despre altceva decât despre noi înșine: ființele cu chip de om, care cu toții dorim să și arătăm ca oameni.
+
 Ființele cu chip de om trebuie ajutate, sprijinite și iubite, ca prin purtare corectă – aliniere la [ORDINE](https://mdmegvalositorendszer.hu/ro/glosar/) – să devenim în stare să facem vizibilă în lumea creată Ființa noastră Rânduită Purtătoare de Demnitate, ca OAMENI cu Valoare Deplină.
 
 ## Două cuvinte mici, fiecare cu două fețe

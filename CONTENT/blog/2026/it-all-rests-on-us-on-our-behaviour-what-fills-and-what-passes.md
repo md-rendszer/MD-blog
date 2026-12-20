@@ -20,6 +20,8 @@ Because of my posts about the behaviour of human-shaped beings, people may belie
 
 What I do want to stress is this: I love people, but wrong behaviour not one bit!
 
+We are not talking about UFOs, nor about anything other than ourselves: the human-shaped beings, all of whom wish to appear as human beings too.
+
 Human-shaped beings need to be helped, supported and loved, so that through right behaviour – alignment with the [ORDER](https://mdmegvalositorendszer.hu/en/glossary/) – we become able to make our Destined Dignity-Bearing Being visible in the created world as Full-Value HUMAN BEINGS.
 
 ## Two small words, each with two faces

@@ -18,6 +18,8 @@ Az emberek azt hihetik az emberformájú lények viselkedéséről szóló poszt
 
 Azt viszont ki kívánom hangsúlyozni: az embereket szeretem, de a helytelen viselkedéseket egy kicsit sem!
 
+Nem ufókról, nem másról, mint magunkról, az emberformájú lényekről beszélünk, akik mindannyian embernek kívánnak látszani is.
+
 Az emberformájú lényeket segíteni, támogatni, szeretni szükséges, hogy képesek legyünk helyes viselkedéssel – igazodással a [REND](https://mdmegvalositorendszer.hu/fogalomtar/)-hez – a Rendeltetett Méltósághordozó Lényiségünket Teljes-értékű EMBEREKKÉNT tehessük láthatóvá a teremtett világban.
 
 ## Két kis szó, két arccal

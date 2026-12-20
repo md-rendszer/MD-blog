@@ -20,6 +20,8 @@ Pre moje príspevky o správaní bytostí v ľudskej podobe si ľudia môžu mys
 
 Chcem však zdôrazniť: ľudí mám rád, ale nesprávne správanie ani trochu!
 
+Nehovoríme o UFO ani o ničom inom než o sebe samých: o bytostiach v ľudskej podobe, ktorí všetci chceme aj vyzerať ako ľudia.
+
 Bytostiam v ľudskej podobe treba pomáhať, podporovať ich a mať ich rád, aby sme správnym správaním – zosúladením s [PORIADKOM](https://mdmegvalositorendszer.hu/sk/slovnik-pojmov/) – dokázali v stvorenom svete zviditeľniť svoju Určenú Bytosť Nositeľa Dôstojnosti ako Plnohodnotní ĽUDIA.
 
 ## Dve malé slová, každé s dvoma tvárami
