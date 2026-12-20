@@ -48,7 +48,7 @@ The [EXISTENTIAL GROUND](https://mdmegvalositorendszer.hu/en/glossary/). It does
 
 ### The question mark
 
-The title is a question because the answer is not on this page; it is in your next behaviour. Does it fill or does it pass? Both. What fills and what passes, you choose, anew in every moment.
+The title is a question because the answer is not on this page; it is in your next behaviour. Does it fill or does it pass? Both. What fills and what passes is always our own individual choice, anew in every moment.
 
 ## What hides us, and what shows us
 

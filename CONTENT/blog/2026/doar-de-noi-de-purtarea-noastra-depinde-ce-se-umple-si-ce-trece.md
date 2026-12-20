@@ -48,7 +48,7 @@ Depinde de noi. Nu de împrejurări, nu de alții, nu de cel care are putere asu
 
 ### Semnul întrebării
 
-Titlul este o întrebare pentru că răspunsul nu e pe această pagină, ci în următoarea ta purtare. Se umple sau trece? Amândouă. Ce se umple și ce trece alegi tu, din nou, în fiecare clipă.
+Titlul este o întrebare pentru că răspunsul nu e pe această pagină, ci în următoarea ta purtare. Se umple sau trece? Amândouă. Ce se umple și ce trece este mereu alegerea noastră personală, din nou, în fiecare clipă.
 
 ## Ce ne ascunde și ce ne arată
 

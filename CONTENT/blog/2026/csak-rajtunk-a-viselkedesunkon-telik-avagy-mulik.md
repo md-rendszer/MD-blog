@@ -46,7 +46,7 @@ A [LÉTALAP](https://mdmegvalositorendszer.hu/fogalomtar/). Nem lesz több attó
 
 ### A kérdőjel
 
-A cím azért kérdés, mert a válasz nem ezen a lapon van, hanem a következő viselkedésedben. Telik vagy múlik? Mindkettő. Hogy mi telik és mi múlik, azt te választod, minden pillanatban újra.
+A cím azért kérdés, mert a válasz nem ezen a lapon van, hanem a következő viselkedésedben. Telik vagy múlik? Mindkettő. Hogy mi telik és mi múlik, az mindig a mi egyéni választásunk, minden pillanatban újra.
 
 ## Ami eltakar, és ami megmutat
 

@@ -48,7 +48,7 @@ A pominie, čo nepramení z toho, čo JE. Hnev pominie, ak ho nekŕmime. Nadvlá
 
 ### Otáznik
 
-Názov je otázkou preto, lebo odpoveď nie je na tejto stránke, ale v tvojom ďalšom správaní. Napĺňa sa, alebo pominie? Oboje. Čo sa napĺňa a čo pominie, si vyberáš ty, v každej chvíli nanovo.
+Názov je otázkou preto, lebo odpoveď nie je na tejto stránke, ale v tvojom ďalšom správaní. Napĺňa sa, alebo pominie? Oboje. Čo sa napĺňa a čo pominie, je vždy naša osobná voľba, v každej chvíli nanovo.
 
 ## Čo nás zakrýva a čo nás ukazuje
 
