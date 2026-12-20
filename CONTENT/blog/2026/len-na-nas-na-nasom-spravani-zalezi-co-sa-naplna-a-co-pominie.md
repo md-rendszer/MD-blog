@@ -5,6 +5,7 @@ lang: sk
 eredeti: csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik
 image: 2026/len-na-nas-na-nasom-spravani-zalezi-co-sa-naplna-a-co-pominie.avif
 image_alt: "Šedobradý muž pri západe slnka nalieva vodu z džbánu do misky, z druhej ruky mu odlietajú suché listy; vedľa misky rastie zelený výhonok"
+image_caption: "Kvapka po kvapke džbán napĺňa misku – to je to, čo rozmnožujeme správnym správaním. Vedľa nej vyrastá zelený výhonok: z toho, čo sa napĺňa cvičením, vyviera život. Suché listy odlietajú – to je to, čo už nekŕmime. Slnečné svetlo je nemenný ZÁKLAD BYTIA, ku ktorému sa môžeme kedykoľvek znova prispôsobiť."
 lead: "Ľudí mám rád. Nesprávne správanie ani trochu. V tomto texte sa pozrieme, čo sa napĺňa a čo pominie cez naše správanie, a ktoré správanie nás zakrýva a ktoré nás ukazuje ako plnohodnotných ľudí."
 kerdes: "Ktoré svoje správanie by si dnes vymenil za jedno jediné zo zoznamu – a aký by bol prvý krok?"
 kinek: "cítiš, že akokoľvek chceš byť dobrým človekom, tvoje správanie ukazuje niečo iné"

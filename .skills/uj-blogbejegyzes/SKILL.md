@@ -19,6 +19,7 @@ Előbb olvasd el a repó gyökerében az `AGENTS.md`-t (formátum, nyelv, MD ter
    date: <ÉÉÉÉ-HH-NN óó:pp:mm, budapesti idő>
    image: -
    image_alt: <egy rövid mondat a képről, legfeljebb 200 karakter>
+   image_caption: <nem kötelező; képaláírás a borító alatt, csak a bejegyzés oldalán>
    lead: "<2–3 mondatos, figyelemfelkeltő bevezető: kinek szól, mit kap belőle>"
    kerdes: "<egyszerű, nyitott, személyes kérdés az olvasóhoz>"
    kinek: "<élethelyzet, ahogy az olvasó maga mondaná – a cikkben így jelenik meg: „Neked, ha …”>"

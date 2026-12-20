@@ -25,6 +25,7 @@ title: A bejegyzés címe
 date: 2026-10-19 00:35:00
 image: -
 image_alt: A borítókép rövid leírása
+image_caption: Nem kötelező képaláírás a borító alatt (csak a bejegyzés oldalán)
 ---
 
 A bejegyzés törzse magyarul.

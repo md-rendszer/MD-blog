@@ -5,6 +5,7 @@ lang: en
 eredeti: csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik
 image: 2026/it-all-rests-on-us-on-our-behaviour-what-fills-and-what-passes.avif
 image_alt: "A grey-bearded man at sunset pours water from a jug into a bowl while dry leaves drift away from his other hand; a green shoot grows beside the bowl"
+image_caption: "Drop by drop the jug fills the bowl – this is what we increase through right behaviour. Beside it a green shoot sprouts: from what fills through practice, life springs. The dry leaves drift away – this is what we no longer feed. The sunlight is the unchanging EXISTENTIAL GROUND, to which we can realign at any moment."
 lead: "I love people. Wrong behaviour, not one bit. In this piece we look at what fills and what passes through our behaviour, and which behaviours hide us and which show us as full-value human beings."
 kerdes: "Which one of your behaviours would you swap today for one from the list – and what would be the first step?"
 kinek: "you feel that however much you want to be a good person, your behaviour shows something else"

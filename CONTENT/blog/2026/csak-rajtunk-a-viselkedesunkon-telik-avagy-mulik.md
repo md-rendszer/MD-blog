@@ -3,6 +3,7 @@ title: Az életünk minősége, a viselkedésünkön telik, avagy múlik...(?)
 date: 2026-12-20 13:30:00
 image: 2026/csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik.avif
 image_alt: "Ősz szakállú férfi naplementében tálba tölti a vizet egy korsóból, másik kezéből száraz levelek szállnak el; a tál mellett zöld hajtás nő"
+image_caption: "A korsóból cseppenként telik a tál – ez az, amit helyes viselkedéssel gyarapítunk. Mellette zöld hajtás sarjad: ami gyakorlással megtelik, abból élet fakad. A száraz levelek elszállnak – ez az, amit már nem táplálunk tovább. A napfény a változatlan LÉTALAP, amelyhez bármikor visszaigazodhatunk."
 lead: "Az embert szeretem. A helytelen viselkedést egy kicsit sem. Ebben az írásban azt nézzük meg, mi telik és mi múlik a viselkedésünkön, és mely viselkedések takarnak el, melyek mutatnak meg teljes értékű emberként."
 kerdes: "Melyik viselkedésedet cserélnéd ma egyetlen másikra a listából – és mi lenne az első lépés?"
 kinek: "úgy érzed, hiába akarsz jó ember lenni, a viselkedésed mást mutat"

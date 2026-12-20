@@ -143,6 +143,7 @@ class Document:
     kerdes: str = ""
     kinek: str = ""
     tema: str = ""
+    image_caption: str = ""
     kereses: tuple[str, ...] = ()
     lang: str = "hu"
     eredeti: str = ""
@@ -429,6 +430,7 @@ def load_document(path: Path) -> Document:
         if metadata.get("image", "-") in {"-", "", "null", "None"}
         else metadata["image"],
         image_alt=metadata.get("image_alt", ""),
+        image_caption=metadata.get("image_caption", ""),
         path=path,
         alias=metadata.get("alias", ""),
         lead=metadata.get("lead", ""),
@@ -788,7 +790,13 @@ def featured_image(document: Document, class_name: str, position: int | None = N
         "eager" if class_name == "featured-image" or (position is not None and position < 3) else "lazy",
         True if class_name == "featured-image" or position == 0 else (False if position is not None else None),
     )
-    return f'<figure class="{class_name}">{image}</figure>'
+    caption = ""
+    if class_name == "featured-image" and document.image_caption:
+        # Képaláírás: csak a bejegyzés saját oldalán, a kártyákon nem.
+        caption_html = markdown.markdown(document.image_caption)
+        caption_html = re.sub(r"^<p>(.*)</p>$", r"\1", caption_html.strip(), flags=re.S)
+        caption = f"<figcaption>{caption_html}</figcaption>"
+    return f'<figure class="{class_name}">{image}{caption}</figure>'
 
 
 def post_card(post: Document, position: int | None = None) -> str:
