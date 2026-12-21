@@ -16878,5 +16878,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/clovek-nie-je-obdareny-vacsou-posobnostou-nedokaze-si-nic-zasluzit-iba-ak-400x225.avif 400w, /images/2026/clovek-nie-je-obdareny-vacsou-posobnostou-nedokaze-si-nic-zasluzit-iba-ak-768x432.avif 768w, /images/2026/clovek-nie-je-obdareny-vacsou-posobnostou-nedokaze-si-nic-zasluzit-iba-ak.avif 1024w"
+  },
+  "/images/2026/janos-arany-for-domokos-name-day-poem-400x267.avif": {
+    "width": 400,
+    "height": 267,
+    "srcset": "/images/2026/janos-arany-for-domokos-name-day-poem-400x267.avif 400w, /images/2026/janos-arany-for-domokos-name-day-poem-768x512.avif 768w, /images/2026/janos-arany-for-domokos-name-day-poem.avif 1024w"
+  },
+  "/images/2026/janos-arany-for-domokos-name-day-poem-768x512.avif": {
+    "width": 768,
+    "height": 512,
+    "srcset": "/images/2026/janos-arany-for-domokos-name-day-poem-400x267.avif 400w, /images/2026/janos-arany-for-domokos-name-day-poem-768x512.avif 768w, /images/2026/janos-arany-for-domokos-name-day-poem.avif 1024w"
+  },
+  "/images/2026/janos-arany-for-domokos-name-day-poem.avif": {
+    "width": 1024,
+    "height": 683,
+    "srcset": "/images/2026/janos-arany-for-domokos-name-day-poem-400x267.avif 400w, /images/2026/janos-arany-for-domokos-name-day-poem-768x512.avif 768w, /images/2026/janos-arany-for-domokos-name-day-poem.avif 1024w"
+  },
+  "/images/2026/arany-janos-de-ziua-lui-domokos-poezie-400x267.avif": {
+    "width": 400,
+    "height": 267,
+    "srcset": "/images/2026/arany-janos-de-ziua-lui-domokos-poezie-400x267.avif 400w, /images/2026/arany-janos-de-ziua-lui-domokos-poezie-768x512.avif 768w, /images/2026/arany-janos-de-ziua-lui-domokos-poezie.avif 1024w"
+  },
+  "/images/2026/arany-janos-de-ziua-lui-domokos-poezie-768x512.avif": {
+    "width": 768,
+    "height": 512,
+    "srcset": "/images/2026/arany-janos-de-ziua-lui-domokos-poezie-400x267.avif 400w, /images/2026/arany-janos-de-ziua-lui-domokos-poezie-768x512.avif 768w, /images/2026/arany-janos-de-ziua-lui-domokos-poezie.avif 1024w"
+  },
+  "/images/2026/arany-janos-de-ziua-lui-domokos-poezie.avif": {
+    "width": 1024,
+    "height": 683,
+    "srcset": "/images/2026/arany-janos-de-ziua-lui-domokos-poezie-400x267.avif 400w, /images/2026/arany-janos-de-ziua-lui-domokos-poezie-768x512.avif 768w, /images/2026/arany-janos-de-ziua-lui-domokos-poezie.avif 1024w"
+  },
+  "/images/2026/janos-arany-na-domokosove-meniny-basen-400x267.avif": {
+    "width": 400,
+    "height": 267,
+    "srcset": "/images/2026/janos-arany-na-domokosove-meniny-basen-400x267.avif 400w, /images/2026/janos-arany-na-domokosove-meniny-basen-768x512.avif 768w, /images/2026/janos-arany-na-domokosove-meniny-basen.avif 1024w"
+  },
+  "/images/2026/janos-arany-na-domokosove-meniny-basen-768x512.avif": {
+    "width": 768,
+    "height": 512,
+    "srcset": "/images/2026/janos-arany-na-domokosove-meniny-basen-400x267.avif 400w, /images/2026/janos-arany-na-domokosove-meniny-basen-768x512.avif 768w, /images/2026/janos-arany-na-domokosove-meniny-basen.avif 1024w"
+  },
+  "/images/2026/janos-arany-na-domokosove-meniny-basen.avif": {
+    "width": 1024,
+    "height": 683,
+    "srcset": "/images/2026/janos-arany-na-domokosove-meniny-basen-400x267.avif 400w, /images/2026/janos-arany-na-domokosove-meniny-basen-768x512.avif 768w, /images/2026/janos-arany-na-domokosove-meniny-basen.avif 1024w"
   }
 }
