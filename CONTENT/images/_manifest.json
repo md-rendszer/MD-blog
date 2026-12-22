@@ -17223,5 +17223,50 @@
     "width": 1024,
     "height": 768,
     "srcset": "/images/2026/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument-400x300.avif 400w, /images/2026/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument-768x576.avif 768w, /images/2026/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument.avif 1024w"
+  },
+  "/images/2026/with-full-respect-i-come-before-you-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/with-full-respect-i-come-before-you-400x300.avif 400w, /images/2026/with-full-respect-i-come-before-you-768x576.avif 768w, /images/2026/with-full-respect-i-come-before-you.avif 1024w"
+  },
+  "/images/2026/with-full-respect-i-come-before-you-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/with-full-respect-i-come-before-you-400x300.avif 400w, /images/2026/with-full-respect-i-come-before-you-768x576.avif 768w, /images/2026/with-full-respect-i-come-before-you.avif 1024w"
+  },
+  "/images/2026/with-full-respect-i-come-before-you.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/with-full-respect-i-come-before-you-400x300.avif 400w, /images/2026/with-full-respect-i-come-before-you-768x576.avif 768w, /images/2026/with-full-respect-i-come-before-you.avif 1024w"
+  },
+  "/images/2026/cu-tot-respectul-va-stau-in-fata-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/cu-tot-respectul-va-stau-in-fata-400x300.avif 400w, /images/2026/cu-tot-respectul-va-stau-in-fata-768x576.avif 768w, /images/2026/cu-tot-respectul-va-stau-in-fata.avif 1024w"
+  },
+  "/images/2026/cu-tot-respectul-va-stau-in-fata-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/cu-tot-respectul-va-stau-in-fata-400x300.avif 400w, /images/2026/cu-tot-respectul-va-stau-in-fata-768x576.avif 768w, /images/2026/cu-tot-respectul-va-stau-in-fata.avif 1024w"
+  },
+  "/images/2026/cu-tot-respectul-va-stau-in-fata.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/cu-tot-respectul-va-stau-in-fata-400x300.avif 400w, /images/2026/cu-tot-respectul-va-stau-in-fata-768x576.avif 768w, /images/2026/cu-tot-respectul-va-stau-in-fata.avif 1024w"
+  },
+  "/images/2026/s-plnou-uctou-stojim-pred-vami-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/s-plnou-uctou-stojim-pred-vami-400x300.avif 400w, /images/2026/s-plnou-uctou-stojim-pred-vami-768x576.avif 768w, /images/2026/s-plnou-uctou-stojim-pred-vami.avif 1024w"
+  },
+  "/images/2026/s-plnou-uctou-stojim-pred-vami-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/s-plnou-uctou-stojim-pred-vami-400x300.avif 400w, /images/2026/s-plnou-uctou-stojim-pred-vami-768x576.avif 768w, /images/2026/s-plnou-uctou-stojim-pred-vami.avif 1024w"
+  },
+  "/images/2026/s-plnou-uctou-stojim-pred-vami.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/s-plnou-uctou-stojim-pred-vami-400x300.avif 400w, /images/2026/s-plnou-uctou-stojim-pred-vami-768x576.avif 768w, /images/2026/s-plnou-uctou-stojim-pred-vami.avif 1024w"
   }
 }
