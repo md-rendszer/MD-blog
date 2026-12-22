@@ -1,7 +1,3 @@
-
-gsc_export.py
-
-100%
 """Napi Search Console-export az Omnibusz Naptárhoz (matedomokos.hu, mdmegvalositorendszer.hu).
 
 GitHub Actionsben fut naponta egyszer. Szolgáltatásfiókkal olvassa a Search Console-t:
@@ -129,4 +125,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-gsc_export.py megjelenítése.

@@ -1,7 +1,3 @@
-
-gsc-export.yml
-
-100%
 # Helye a repóban: .github/workflows/gsc-export.yml
 # Naponta 04:10 UTC-kor (05:10 budapesti idő szerint) fut, hogy a 6:41-es Omnibusz-futás már friss adatot lásson.
 name: GSC napi export (Omnibusz)
@@ -27,4 +23,3 @@ jobs:
       - run: python scripts/gsc_export.py
         env:
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
-gsc-export.yml megjelenítése.
