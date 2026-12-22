@@ -1,0 +1,30 @@
+
+gsc-export.yml
+
+100%
+# Helye a repóban: .github/workflows/gsc-export.yml
+# Naponta 04:10 UTC-kor (05:10 budapesti idő szerint) fut, hogy a 6:41-es Omnibusz-futás már friss adatot lásson.
+name: GSC napi export (Omnibusz)
+
+on:
+  schedule:
+    - cron: "10 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-api-python-client google-auth
+      - run: python scripts/gsc_export.py
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+gsc-export.yml megjelenítése.
