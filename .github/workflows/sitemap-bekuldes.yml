@@ -1,0 +1,27 @@
+# Naponta háromszor beküldi a sitemap.xml-t a Google Search Console-ba (néhány másodperc).
+# Télen kb. 6:23, 13:23 és 20:23 (budapesti idő); nyáron egy órával később.
+name: Sitemap beküldése a Google-nek
+
+on:
+  schedule:
+    - cron: "23 5,12,19 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  bekuldes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-api-python-client google-auth
+      - run: python scripts/sitemap_bekuldes.py
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
