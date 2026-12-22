@@ -20,6 +20,10 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          # Teljes előzmény (fájltartalom nélkül): ebből jön az oldaltérkép módosítási dátuma.
+          fetch-depth: 0
+          filter: blob:none
       - name: Set up Python
         uses: actions/setup-python@v5
         with:

@@ -6,6 +6,7 @@ import math
 import os
 import re
 import shutil
+import subprocess
 import unicodedata
 import urllib.parse
 from dataclasses import dataclass
@@ -1449,11 +1450,43 @@ def write_topic_pages(posts: list[Document]) -> list[str]:
     return urls
 
 
+def modification_dates() -> dict[Path, str]:
+    """A tartalomfájlok utolsó módosítási napja a git-előzményekből (ÉÉÉÉ-HH-NN).
+
+    Sekély klónban minden fájl a legutóbbi mentés napját kapná, ezért ott (és git nélkül)
+    üres; ilyenkor a fejléc dátuma marad az oldaltérképben.
+    """
+    def git(*args: str) -> str:
+        return subprocess.run(
+            ["git", "-c", "core.quotePath=false", *args],
+            cwd=CONTENT, capture_output=True, text=True, encoding="utf-8", check=True,
+        ).stdout
+
+    try:
+        if git("rev-parse", "--is-shallow-repository").strip() == "true":
+            print("Figyelem: sekély git-klón, az oldaltérkép a fejlécek dátumát használja.")
+            return {}
+        root = Path(git("rev-parse", "--show-toplevel").strip()).resolve()
+        log = git("log", "--format=@%cs", "--name-only", "--no-renames", "--", ".")
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+    dates: dict[Path, str] = {}
+    day = ""
+    for line in log.splitlines():
+        if line.startswith("@"):
+            day = line[1:]
+        elif line:
+            dates.setdefault(root / line, day)
+    return dates
+
+
 def write_sitemap(paths: list[tuple[str, str]]) -> None:
+    missing = [path for path, lastmod in paths if not lastmod]
+    if missing:
+        raise ValueError(f"Sitemap entries without modification date: {missing}")
     rows = "".join(
         f"  <url><loc>{html.escape(SITE_URL + href(path))}</loc>"
-        + (f"<lastmod>{html.escape(lastmod)}</lastmod>" if lastmod else "")
-        + "</url>\n"
+        + f"<lastmod>{html.escape(lastmod)}</lastmod></url>\n"
         for path, lastmod in paths
     )
     filesystem_path(OUTPUT / "sitemap.xml").write_text(
@@ -1874,15 +1907,29 @@ def main() -> None:
     topic_urls += write_film_pages(posts)
     # A lapozóoldalak (/blog/page/N/) nem kerülnek az oldaltérképbe: a bejegyzések
     # és a témaoldalak közvetlenül szerepelnek, a lapozók csak ismétlik őket.
-    sitemap = [("/", posts[0].date[:10])]
-    sitemap += [(url, "") for url in topic_urls]
+    # Minden cím módosítási dátumot kap: az írások és oldalak a fájl utolsó módosításáét,
+    # a gyűjtőoldalak a rajtuk szereplő írások közül a legfrissebbét.
+    changed = modification_dates()
+
+    def modified(document: Document) -> str:
+        return changed.get(document.path.resolve(), document.date[:10])
+
+    def newest(documents: list[Document]) -> str:
+        return max(modified(document) for document in documents)
+
+    listed = {
+        f"/tema/{slug}/": [p for p in posts if p.tema == slug and not p.film] for slug in TOPICS
+    }
+    listed["/filmek/"] = [p for p in posts if p.film]
+    sitemap = [("/", newest(posts))]
+    sitemap += [(url, newest(listed.get(url) or posts)) for url in topic_urls]
     sitemap += [
-        (f"/{urllib.parse.quote(page.slug, safe='-_.~')}/", "")
+        (f"/{urllib.parse.quote(page.slug, safe='-_.~')}/", modified(page))
         for page in pages
         if page.slug != "blog"
     ]
     sitemap += [
-        (f"/blog/{urllib.parse.quote(post.slug, safe='-_.~')}/", post.date[:10])
+        (f"/blog/{urllib.parse.quote(post.slug, safe='-_.~')}/", modified(post))
         for post in all_posts
         if not post.noindex
     ]
