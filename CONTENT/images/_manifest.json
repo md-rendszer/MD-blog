@@ -17313,5 +17313,50 @@
     "width": 1024,
     "height": 768,
     "srcset": "/images/2026/carl-jung-vsetko-si-najde-svoje-miesto-kvoli-tebe-len-chvilu-pockaj-400x300.avif 400w, /images/2026/carl-jung-vsetko-si-najde-svoje-miesto-kvoli-tebe-len-chvilu-pockaj-768x576.avif 768w, /images/2026/carl-jung-vsetko-si-najde-svoje-miesto-kvoli-tebe-len-chvilu-pockaj.avif 1024w"
+  },
+  "/images/2026/a-step-towards-clarity-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/a-step-towards-clarity-400x300.avif 400w, /images/2026/a-step-towards-clarity-768x576.avif 768w, /images/2026/a-step-towards-clarity.avif 1024w"
+  },
+  "/images/2026/a-step-towards-clarity-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/a-step-towards-clarity-400x300.avif 400w, /images/2026/a-step-towards-clarity-768x576.avif 768w, /images/2026/a-step-towards-clarity.avif 1024w"
+  },
+  "/images/2026/a-step-towards-clarity.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/a-step-towards-clarity-400x300.avif 400w, /images/2026/a-step-towards-clarity-768x576.avif 768w, /images/2026/a-step-towards-clarity.avif 1024w"
+  },
+  "/images/2026/o-treapta-spre-limpezime-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/o-treapta-spre-limpezime-400x300.avif 400w, /images/2026/o-treapta-spre-limpezime-768x576.avif 768w, /images/2026/o-treapta-spre-limpezime.avif 1024w"
+  },
+  "/images/2026/o-treapta-spre-limpezime-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/o-treapta-spre-limpezime-400x300.avif 400w, /images/2026/o-treapta-spre-limpezime-768x576.avif 768w, /images/2026/o-treapta-spre-limpezime.avif 1024w"
+  },
+  "/images/2026/o-treapta-spre-limpezime.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/o-treapta-spre-limpezime-400x300.avif 400w, /images/2026/o-treapta-spre-limpezime-768x576.avif 768w, /images/2026/o-treapta-spre-limpezime.avif 1024w"
+  },
+  "/images/2026/schod-k-jasnemu-videniu-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/schod-k-jasnemu-videniu-400x300.avif 400w, /images/2026/schod-k-jasnemu-videniu-768x576.avif 768w, /images/2026/schod-k-jasnemu-videniu.avif 1024w"
+  },
+  "/images/2026/schod-k-jasnemu-videniu-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/schod-k-jasnemu-videniu-400x300.avif 400w, /images/2026/schod-k-jasnemu-videniu-768x576.avif 768w, /images/2026/schod-k-jasnemu-videniu.avif 1024w"
+  },
+  "/images/2026/schod-k-jasnemu-videniu.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/schod-k-jasnemu-videniu-400x300.avif 400w, /images/2026/schod-k-jasnemu-videniu-768x576.avif 768w, /images/2026/schod-k-jasnemu-videniu.avif 1024w"
   }
 }
