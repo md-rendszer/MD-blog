@@ -17373,5 +17373,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/eszkozok-a-merlegen-erenyek-es-erenytelensegek-400x225.avif 400w, /images/2026/eszkozok-a-merlegen-erenyek-es-erenytelensegek-768x432.avif 768w, /images/2026/eszkozok-a-merlegen-erenyek-es-erenytelensegek.avif 1024w"
+  },
+  "/images/2026/the-means-on-the-scales-virtues-and-vices-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-means-on-the-scales-virtues-and-vices-400x225.avif 400w, /images/2026/the-means-on-the-scales-virtues-and-vices-768x432.avif 768w, /images/2026/the-means-on-the-scales-virtues-and-vices.avif 1024w"
+  },
+  "/images/2026/the-means-on-the-scales-virtues-and-vices-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-means-on-the-scales-virtues-and-vices-400x225.avif 400w, /images/2026/the-means-on-the-scales-virtues-and-vices-768x432.avif 768w, /images/2026/the-means-on-the-scales-virtues-and-vices.avif 1024w"
+  },
+  "/images/2026/the-means-on-the-scales-virtues-and-vices.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-means-on-the-scales-virtues-and-vices-400x225.avif 400w, /images/2026/the-means-on-the-scales-virtues-and-vices-768x432.avif 768w, /images/2026/the-means-on-the-scales-virtues-and-vices.avif 1024w"
+  },
+  "/images/2026/mijloacele-pe-cantar-virtuti-si-vicii-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/mijloacele-pe-cantar-virtuti-si-vicii-400x225.avif 400w, /images/2026/mijloacele-pe-cantar-virtuti-si-vicii-768x432.avif 768w, /images/2026/mijloacele-pe-cantar-virtuti-si-vicii.avif 1024w"
+  },
+  "/images/2026/mijloacele-pe-cantar-virtuti-si-vicii-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/mijloacele-pe-cantar-virtuti-si-vicii-400x225.avif 400w, /images/2026/mijloacele-pe-cantar-virtuti-si-vicii-768x432.avif 768w, /images/2026/mijloacele-pe-cantar-virtuti-si-vicii.avif 1024w"
+  },
+  "/images/2026/mijloacele-pe-cantar-virtuti-si-vicii.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/mijloacele-pe-cantar-virtuti-si-vicii-400x225.avif 400w, /images/2026/mijloacele-pe-cantar-virtuti-si-vicii-768x432.avif 768w, /images/2026/mijloacele-pe-cantar-virtuti-si-vicii.avif 1024w"
+  },
+  "/images/2026/prostriedky-na-vahe-cnosti-a-necnosti-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/prostriedky-na-vahe-cnosti-a-necnosti-400x225.avif 400w, /images/2026/prostriedky-na-vahe-cnosti-a-necnosti-768x432.avif 768w, /images/2026/prostriedky-na-vahe-cnosti-a-necnosti.avif 1024w"
+  },
+  "/images/2026/prostriedky-na-vahe-cnosti-a-necnosti-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/prostriedky-na-vahe-cnosti-a-necnosti-400x225.avif 400w, /images/2026/prostriedky-na-vahe-cnosti-a-necnosti-768x432.avif 768w, /images/2026/prostriedky-na-vahe-cnosti-a-necnosti.avif 1024w"
+  },
+  "/images/2026/prostriedky-na-vahe-cnosti-a-necnosti.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/prostriedky-na-vahe-cnosti-a-necnosti-400x225.avif 400w, /images/2026/prostriedky-na-vahe-cnosti-a-necnosti-768x432.avif 768w, /images/2026/prostriedky-na-vahe-cnosti-a-necnosti.avif 1024w"
   }
 }
