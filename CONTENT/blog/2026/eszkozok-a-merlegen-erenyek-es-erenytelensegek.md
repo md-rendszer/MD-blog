@@ -2,15 +2,15 @@
 title: Erkölcstelen eszközzel nem lehet erkölcsös célt elérni – erények és erénytelenségek a mérlegen
 date: 2026-12-22 11:15:00
 image: 2026/eszkozok-a-merlegen-erenyek-es-erenytelensegek.avif
-image_alt: "Középen felirat: Erkölcstelen eszközzel nem lehet erkölcsös célt elérni. Körülötte négy rajz: egymás alá szervezett emberek hálózata, dobókockák, érme százalékjellel, üres talapzat koronával"
-lead: "MLM, szerencsejáték, kamatra nyújtott pénz, személyi kultusz, és nyolc csendesebb eszköz, amely nap mint nap mérgezi az életünket. Ez az írás megnézi, mit jelentenek, mit tesznek az emberrel, és melyik erény tart meg velük szemben."
+image_alt: "Középen felirat: Erkölcstelen eszközzel nem lehet erkölcsös célt elérni. Körülötte négy rajz: emberekből álló piramis, dobókockák, érme százalékjellel, üres talapzat koronával"
+lead: "Piramisjáték, szerencsejáték, kamatra nyújtott pénz, személyi kultusz, és nyolc csendesebb eszköz, amely nap mint nap mérgezi az életünket. Ez az írás megnézi, mit jelentenek, mit tesznek az emberrel, és melyik erény tart meg velük szemben."
 kerdes: "Melyik eszközt használják veled szemben a leggyakrabban, és melyikhez nyúlsz te magad, amikor fáradt vagy vagy félsz?"
-kinek: "hívtak már hálózatba, játszottál a nagy nyereményért, fizetsz kölcsönt, vagy követtél valakit, akit nem volt szabad kérdezni, és tisztán szeretnél látni"
+kinek: "hívtak már gyors pénzt ígérő körbe, játszottál a nagy nyereményért, fizetsz kölcsönt, vagy követtél valakit, akit nem volt szabad kérdezni, és tisztán szeretnél látni"
 tema: tarsadalom-penz-technologia
-kereses: "MLM erkölcsös-e; szerencsejáték erkölcsi megítélése; kamat és uzsora jelentése; személyi kultusz jelentése; erény és erénytelenség példák"
+kereses: "piramisjáték jelentése; piramisjáték és MLM különbség; szerencsejáték erkölcsi megítélése; kamat és uzsora jelentése; személyi kultusz jelentése; erény és erénytelenség példák"
 ---
 
-**Máté Domokos gondolata:** ERKÖLCS…(?)… Erkölcstelen eszközzel nem lehet erkölcsös célt elérni. Mit jelent betű szerint az MLM, a szerencsejáték, a kamatra nyújtott pénz és a személyi kultusz? Mit tesznek az emberrel, és mennyire etikusak, mennyire erkölcsösek ezek az eszközként használt dolgok? És melyek azok az erények és erénytelenségek, amelyek megtartják, illetve megmérgezik, ellehetetlenítik a mindennapi harmonikus életünket?
+**Máté Domokos gondolata:** ERKÖLCS…(?)… Erkölcstelen eszközzel nem lehet erkölcsös célt elérni. Mit jelent betű szerint a piramisjáték, a szerencsejáték, a kamatra nyújtott pénz és a személyi kultusz? Mit tesznek az emberrel, és mennyire etikusak, mennyire erkölcsösek ezek az eszközként használt dolgok? És melyek azok az erények és erénytelenségek, amelyek megtartják, illetve megmérgezik, ellehetetlenítik a mindennapi harmonikus életünket?
 
 **Claude (Anthropic) válasza:**
 
@@ -26,25 +26,31 @@ Az **erény** görögül *areté*, vagyis kiválóság, latinul *virtus*, vagyis
 
 Az **erénytelenség** ugyanígy nő. Az is gyakorlás, csak a másik irányba.
 
-## 1. MLM
+## 1. Piramisjáték
 
 ### Mit jelent betű szerint?
 
-Az MLM a *multi-level marketing* rövidítése, magyarul **többszintű értékesítés**. A tag terméket ad el, és közben új tagokat hoz maga alá. A saját eladása után is kap pénzt, és azok forgalma után is, akik alatta vannak.
+A **piramisjáték** az alakjáról kapta a nevét: fent egy csúcs, alatta egyre szélesebb sorok, és minden kő az alatta lévőkön nyugszik. Itt a kövek emberek. Aki belép, befizet, és a pénze a fölötte állókhoz megy. A sajátját csak akkor látja viszont, ha maga alá is hoz befizetőket.
 
-A törvényes MLM és a piramisjáték két külön dolog. A piramisjátékban a pénz az újonnan belépők befizetéséből jön, és a szervezése Magyarországon bűncselekmény. Az MLM-ben valódi termék és valódi vevő is van, legalábbis a szabály szerint.
+A „játék” szó csalóka benne. Eladott áru, elvégzett munka nem áll a pénz mögött, legfeljebb díszletnek. Magyarországon a szervezése bűncselekmény.
 
 ### Mit tesz az emberrel?
 
-Számoljunk egyet. Ha mindenki csak öt embert hoz maga alá, a tizedik szinten már 9 765 625 emberre volna szükség. Ez több, mint Magyarország teljes lakossága. A „bárkinek sikerülhet” tehát már papíron sem igaz: a legtöbben szükségszerűen az alsó szinteken maradnak.
+Számoljunk egyet. Ha mindenkinek öt embert kell maga alá hoznia, a tizedik sorban már 9 765 625 emberre volna szükség. Ez több, mint Magyarország teljes lakossága. A piramis tehát mindig összeomlik, és amikor összeomlik, a résztvevők nagyjából négyötöde éppen a legalsó sorban áll. Ők azok, akik csak fizettek.
 
-A valóság ugyanezt mutatja. Az amerikai fogyasztóvédelmi hatóság munkatársai 2024-ben hetven MLM-cég saját jövedelmi kimutatását nézték át. A résztvevők túlnyomó többsége évi ezer dollárt vagy annál kevesebbet kapott, és ebből a kiadásaikat többnyire le sem vonták. Legalább tizenhét cégnél a tagok többsége semmit sem keresett.
+Erdélyben sokan emlékeznek a Caritasra. Kolozsváron az 1990-es évek elején a befizetett pénz nyolcszorosát ígérték három hónap múlva. Az elsők meg is kapták, és ez volt a legerősebb reklám. Volt, aki a lakását adta el, hogy beszállhasson. A rendszer 1994-ben összeomlott, a károsultak számát milliókra becsülik.
 
-A nagyobb veszteség mégis a kapcsolatokban keletkezik. A tag névsort ír a rokonairól és a barátairól, és onnantól másként néz rájuk. Az unokatestvérből „jelölt” lesz, a kávézásból bemutató. Akinek nem sikerül, annak gyakran azt mondják, hogy nem akarta eléggé, így a rendszer hibáját a saját kudarcaként viszi haza.
+A pénznél is nagyobb a kár a kapcsolatokban. Az ember azokat hívja be, akik bíznak benne: a testvérét, a szomszédját, a munkatársát. Amikor a pénz eltűnik, ő áll előttük, és nem a csúcson ülő szervező. Így lesz a becsapottból akarata ellenére becsapó.
 
 ### Erkölcsös-e?
 
-Terméket tisztességes áron eladni becsületes munka, és aki betanít egy másik eladót, a munkájáért megérdemelhet díjat. Az átfordulás ott van, ahol **az új ember belépése többet ér, mint a vevő elégedettsége**. Onnantól az ember a termék. Ahol pedig a jövedelem lehetőségét úgy kínálják, hogy a valódi számokat elhallgatják, ott az igazmondás sérül, és ez az eszköz erkölcstelen.
+Nem, és itt nincs mit mérlegelni. A piramisjátékban **valakinek a nyeresége csak egy később jövő ember veszteségéből származhat**, és ezt a később jövőnek nem mondják el. Hazugságra épül, és a bizalmat használja üzemanyagnak. Nem menti az sem, ha a szervezője jótékony célra hivatkozik.
+
+### És az MLM?
+
+Az MLM, vagyis a **többszintű értékesítés** más, és a kettőt nem szabad összemosni. Az MLM lehet tisztességes: valódi terméket ad valódi vevőnek, tisztességes áron, és aki másokat betanít, a munkájáért kap díjat.
+
+A határt egyetlen kérdés megmutatja: **megélne-e a rendszer, ha holnaptól senki új nem lépne be?** Ha a vevők a termékért akkor is fizetnének, az kereskedelem. Ha a pénz elapadna, akkor piramis, akármilyen szép doboz van a csúcsán.
 
 ## 2. Szerencsejáték
 
@@ -102,7 +108,7 @@ A vezetővel is baj történik. Akinek senki nem mond ellent, az elveszíti a vi
 
 ### Erkölcsös-e?
 
-Hálásnak lenni egy tanítónak, tisztelni valakit a tetteiért: ez emberi és szép. A tisztelet kérdezhet, és szabadon elmehet. **A kultusz egyiket sem engedi.** Ezért a négy közül ennél a legrövidebb a válasz: a személyi kultusznak nincs erkölcsös változata, mert elveszi az embertől azt, amivel jó és rossz között választani tudna.
+Hálásnak lenni egy tanítónak, tisztelni valakit a tetteiért: ez emberi és szép. A tisztelet kérdezhet, és szabadon elmehet. **A kultusz egyiket sem engedi.** Ezért a személyi kultusznak, akárcsak a piramisjátéknak, nincs erkölcsös változata, mert elveszi az embertől azt, amivel jó és rossz között választani tudna.
 
 ## Nyolc csendes méreg a hétköznapokban
 
@@ -207,7 +213,7 @@ Az MD Program ehhez a tisztánlátáshoz ad lépcsőfokokat: [igazodást](https:
 
 ---
 
-Ha ismersz valakit, aki most dönt egy hálózatról, egy kölcsönről vagy egy vezetőről, vagy akinek az otthonából mostanában hiányzik a béke, oszd meg vele ezt az írást, és kövesd a blogot. Nem kötelesség, inkább a REND-hez igazodás nemes feladata: egy lámpa a jó pillanatban sok évet megspórolhat valakinek.
+Ha ismersz valakit, aki most dönt egy gyors pénzt ígérő meghívásról, egy kölcsönről vagy egy vezetőről, vagy akinek az otthonából mostanában hiányzik a béke, oszd meg vele ezt az írást, és kövesd a blogot. Nem kötelesség, inkább a REND-hez igazodás nemes feladata: egy lámpa a jó pillanatban sok évet megspórolhat valakinek.
 
 ---
 
