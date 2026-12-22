@@ -38,6 +38,10 @@ jobs:
           HYVOR_WEBSITE_ID: ${{ vars.HYVOR_WEBSITE_ID }}
       - name: Check built site (stylesheet and local assets)
         run: python .github/site-generator/scripts/check-dist.py
+      - name: Add Google Search Console verification file
+        run: |
+          # A napi Search Console-export fiókjának igazolása; törlés esetén az export leáll.
+          printf 'google-site-verification: %s' googlef04ec1d8a24d91e8.html > dist/googlef04ec1d8a24d91e8.html
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

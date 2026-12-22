@@ -25,7 +25,7 @@ from googleapiclient.http import MediaIoBaseUpload
 TULAJDONOK = [
     {
         "nev": "matedomokos.hu",
-        "site_url": "sc-domain:matedomokos.hu",
+        "site_url": "https://matedomokos.hu/",
         "sitemap": "https://matedomokos.hu/sitemap.xml",
         "drive_file_id": "1y7M6kB4pPNKvjSEhuT9oh3XvuhE2cUMz",
     },
