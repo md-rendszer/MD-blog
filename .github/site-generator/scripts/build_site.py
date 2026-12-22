@@ -10,6 +10,7 @@ import subprocess
 import unicodedata
 import urllib.parse
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 
 import markdown
@@ -1451,9 +1452,10 @@ def write_topic_pages(posts: list[Document]) -> list[str]:
 
 
 def modification_dates() -> dict[Path, str]:
-    """A tartalomfájlok utolsó módosítási napja a git-előzményekből (ÉÉÉÉ-HH-NN).
+    """A tartalomfájlok utolsó módosítási ideje a git-előzményekből, budapesti idő szerint
+    (pl. 2026-12-17T15:57:15+01:00, ahogy a WordPress oldaltérképe is írja).
 
-    Sekély klónban minden fájl a legutóbbi mentés napját kapná, ezért ott (és git nélkül)
+    Sekély klónban minden fájl a legutóbbi mentés idejét kapná, ezért ott (és git nélkül)
     üres; ilyenkor a fejléc dátuma marad az oldaltérképben.
     """
     def git(*args: str) -> str:
@@ -1467,16 +1469,16 @@ def modification_dates() -> dict[Path, str]:
             print("Figyelem: sekély git-klón, az oldaltérkép a fejlécek dátumát használja.")
             return {}
         root = Path(git("rev-parse", "--show-toplevel").strip()).resolve()
-        log = git("log", "--format=@%cs", "--name-only", "--no-renames", "--", ".")
+        log = git("log", "--format=@%ct", "--name-only", "--no-renames", "--", ".")
     except (OSError, subprocess.CalledProcessError):
         return {}
     dates: dict[Path, str] = {}
-    day = ""
+    stamp = ""
     for line in log.splitlines():
         if line.startswith("@"):
-            day = line[1:]
+            stamp = datetime.fromtimestamp(int(line[1:]), ZoneInfo("Europe/Budapest")).isoformat()
         elif line:
-            dates.setdefault(root / line, day)
+            dates.setdefault(root / line, stamp)
     return dates
 
 
@@ -1912,7 +1914,9 @@ def main() -> None:
     changed = modification_dates()
 
     def modified(document: Document) -> str:
-        return changed.get(document.path.resolve(), document.date[:10])
+        return changed.get(document.path.resolve()) or datetime.fromisoformat(
+            document.date[:19]
+        ).replace(tzinfo=ZoneInfo("Europe/Budapest")).isoformat()
 
     def newest(documents: list[Document]) -> str:
         return max(modified(document) for document in documents)
