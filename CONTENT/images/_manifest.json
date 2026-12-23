@@ -17553,5 +17553,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/ponuka-hodnototvornej-zivotnej-drahy-v-novom-vydani-400x225.avif 400w, /images/2026/ponuka-hodnototvornej-zivotnej-drahy-v-novom-vydani-768x432.avif 768w, /images/2026/ponuka-hodnototvornej-zivotnej-drahy-v-novom-vydani.avif 1024w"
+  },
+  "/images/2026/those-who-restrict-free-development-400x400.avif": {
+    "width": 400,
+    "height": 400,
+    "srcset": "/images/2026/those-who-restrict-free-development-400x400.avif 400w, /images/2026/those-who-restrict-free-development-768x768.avif 768w, /images/2026/those-who-restrict-free-development.avif 1024w"
+  },
+  "/images/2026/those-who-restrict-free-development-768x768.avif": {
+    "width": 768,
+    "height": 768,
+    "srcset": "/images/2026/those-who-restrict-free-development-400x400.avif 400w, /images/2026/those-who-restrict-free-development-768x768.avif 768w, /images/2026/those-who-restrict-free-development.avif 1024w"
+  },
+  "/images/2026/those-who-restrict-free-development.avif": {
+    "width": 1024,
+    "height": 1024,
+    "srcset": "/images/2026/those-who-restrict-free-development-400x400.avif 400w, /images/2026/those-who-restrict-free-development-768x768.avif 768w, /images/2026/those-who-restrict-free-development.avif 1024w"
+  },
+  "/images/2026/cei-care-ingradesc-dezvoltarea-libera-400x400.avif": {
+    "width": 400,
+    "height": 400,
+    "srcset": "/images/2026/cei-care-ingradesc-dezvoltarea-libera-400x400.avif 400w, /images/2026/cei-care-ingradesc-dezvoltarea-libera-768x768.avif 768w, /images/2026/cei-care-ingradesc-dezvoltarea-libera.avif 1024w"
+  },
+  "/images/2026/cei-care-ingradesc-dezvoltarea-libera-768x768.avif": {
+    "width": 768,
+    "height": 768,
+    "srcset": "/images/2026/cei-care-ingradesc-dezvoltarea-libera-400x400.avif 400w, /images/2026/cei-care-ingradesc-dezvoltarea-libera-768x768.avif 768w, /images/2026/cei-care-ingradesc-dezvoltarea-libera.avif 1024w"
+  },
+  "/images/2026/cei-care-ingradesc-dezvoltarea-libera.avif": {
+    "width": 1024,
+    "height": 1024,
+    "srcset": "/images/2026/cei-care-ingradesc-dezvoltarea-libera-400x400.avif 400w, /images/2026/cei-care-ingradesc-dezvoltarea-libera-768x768.avif 768w, /images/2026/cei-care-ingradesc-dezvoltarea-libera.avif 1024w"
+  },
+  "/images/2026/ti-co-obmedzuju-slobodny-rozvoj-400x400.avif": {
+    "width": 400,
+    "height": 400,
+    "srcset": "/images/2026/ti-co-obmedzuju-slobodny-rozvoj-400x400.avif 400w, /images/2026/ti-co-obmedzuju-slobodny-rozvoj-768x768.avif 768w, /images/2026/ti-co-obmedzuju-slobodny-rozvoj.avif 1024w"
+  },
+  "/images/2026/ti-co-obmedzuju-slobodny-rozvoj-768x768.avif": {
+    "width": 768,
+    "height": 768,
+    "srcset": "/images/2026/ti-co-obmedzuju-slobodny-rozvoj-400x400.avif 400w, /images/2026/ti-co-obmedzuju-slobodny-rozvoj-768x768.avif 768w, /images/2026/ti-co-obmedzuju-slobodny-rozvoj.avif 1024w"
+  },
+  "/images/2026/ti-co-obmedzuju-slobodny-rozvoj.avif": {
+    "width": 1024,
+    "height": 1024,
+    "srcset": "/images/2026/ti-co-obmedzuju-slobodny-rozvoj-400x400.avif 400w, /images/2026/ti-co-obmedzuju-slobodny-rozvoj-768x768.avif 768w, /images/2026/ti-co-obmedzuju-slobodny-rozvoj.avif 1024w"
   }
 }
