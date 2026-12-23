@@ -17418,5 +17418,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/prostriedky-na-vahe-cnosti-a-necnosti-400x225.avif 400w, /images/2026/prostriedky-na-vahe-cnosti-a-necnosti-768x432.avif 768w, /images/2026/prostriedky-na-vahe-cnosti-a-necnosti.avif 1024w"
+  },
+  "/images/2026/what-runs-unseen-is-in-control-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-runs-unseen-is-in-control-400x225.avif 400w, /images/2026/what-runs-unseen-is-in-control-768x432.avif 768w, /images/2026/what-runs-unseen-is-in-control.avif 1024w"
+  },
+  "/images/2026/what-runs-unseen-is-in-control-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-runs-unseen-is-in-control-400x225.avif 400w, /images/2026/what-runs-unseen-is-in-control-768x432.avif 768w, /images/2026/what-runs-unseen-is-in-control.avif 1024w"
+  },
+  "/images/2026/what-runs-unseen-is-in-control.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-runs-unseen-is-in-control-400x225.avif 400w, /images/2026/what-runs-unseen-is-in-control-768x432.avif 768w, /images/2026/what-runs-unseen-is-in-control.avif 1024w"
+  },
+  "/images/2026/ce-ruleaza-nevazut-acela-conduce-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ce-ruleaza-nevazut-acela-conduce-400x225.avif 400w, /images/2026/ce-ruleaza-nevazut-acela-conduce-768x432.avif 768w, /images/2026/ce-ruleaza-nevazut-acela-conduce.avif 1024w"
+  },
+  "/images/2026/ce-ruleaza-nevazut-acela-conduce-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ce-ruleaza-nevazut-acela-conduce-400x225.avif 400w, /images/2026/ce-ruleaza-nevazut-acela-conduce-768x432.avif 768w, /images/2026/ce-ruleaza-nevazut-acela-conduce.avif 1024w"
+  },
+  "/images/2026/ce-ruleaza-nevazut-acela-conduce.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ce-ruleaza-nevazut-acela-conduce-400x225.avif 400w, /images/2026/ce-ruleaza-nevazut-acela-conduce-768x432.avif 768w, /images/2026/ce-ruleaza-nevazut-acela-conduce.avif 1024w"
+  },
+  "/images/2026/co-bezi-neviditelne-to-riadi-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-bezi-neviditelne-to-riadi-400x225.avif 400w, /images/2026/co-bezi-neviditelne-to-riadi-768x432.avif 768w, /images/2026/co-bezi-neviditelne-to-riadi.avif 1024w"
+  },
+  "/images/2026/co-bezi-neviditelne-to-riadi-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-bezi-neviditelne-to-riadi-400x225.avif 400w, /images/2026/co-bezi-neviditelne-to-riadi-768x432.avif 768w, /images/2026/co-bezi-neviditelne-to-riadi.avif 1024w"
+  },
+  "/images/2026/co-bezi-neviditelne-to-riadi.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-bezi-neviditelne-to-riadi-400x225.avif 400w, /images/2026/co-bezi-neviditelne-to-riadi-768x432.avif 768w, /images/2026/co-bezi-neviditelne-to-riadi.avif 1024w"
   }
 }
