@@ -83,6 +83,6 @@ Ak poznáš niekoho, koho práve teraz bije lož, pošli mu tento text. Ak sledu
 
 Otázka: Máté Domokos, zostavovateľ Programu MD. Odpovedá: Claude (Anthropic).
 
-24. 12. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+24.12.2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).
