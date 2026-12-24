@@ -27,10 +27,10 @@ SITE_URL = os.environ.get("SITE_URL", "https://matedomokos.hu").rstrip("/")
 MAIN_SITE_URL = "https://mdmegvalositorendszer.hu/"
 # A felső sáv szövege nyelvenként: cím, bevezető szöveg, a gomb felirata.
 MAIN_SITE_BAR = {
-    "hu": (MAIN_SITE_URL, "Az általam alkotott rendszer:", "MD Megvalósító Rendszer"),
-    "ro": (f"{MAIN_SITE_URL}ro/", "Sistemul creat de mine:", "Sistemul de Realizare MD"),
-    "sk": (f"{MAIN_SITE_URL}sk/", "Systém, ktorý som vytvoril:", "Realizačný systém MD"),
-    "en": (f"{MAIN_SITE_URL}en/", "The system I created:", "MD Implementation System"),
+    "hu": (MAIN_SITE_URL, "Az általam összegyűjtött és rendszerezett út:", "MD Megvalósító Rendszer"),
+    "ro": (f"{MAIN_SITE_URL}ro/", "Calea adunată și rânduită de mine:", "Sistemul de Realizare MD"),
+    "sk": (f"{MAIN_SITE_URL}sk/", "Cesta, ktorú som zostavil a usporiadal:", "Realizačný systém MD"),
+    "en": (f"{MAIN_SITE_URL}en/", "The path I gathered and organised:", "MD Implementation System"),
 }
 SITE_NAME = "Máté Domokos"
 # Az Írások (kezdőlap és lapozóoldalak) keresőtalálat-leírása.
