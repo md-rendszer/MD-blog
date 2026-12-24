@@ -5,7 +5,12 @@ name: Jelzés a keresőknek
 on:
   schedule:
     - cron: "23 5,12,19 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      csak:
+        description: "Kézi próba csak erre az oldalra (üresen: mindkettő)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -24,4 +29,5 @@ jobs:
       - run: pip install google-api-python-client google-auth
       - run: python scripts/kereso_jelzes.py
         env:
+          CSAK: ${{ inputs.csak }}
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}

@@ -39,7 +39,11 @@ def friss_cimek(oldalterkep: str) -> tuple[list[str], int]:
     if gyoker.tag.endswith("sitemapindex"):
         friss, ossz = [], 0
         for loc in gyoker.findall("s:sitemap/s:loc", NS):
-            f, o = friss_cimek(loc.text.strip())
+            try:
+                f, o = friss_cimek(loc.text.strip())
+            except (urllib.error.URLError, ET.ParseError) as hiba:
+                print(f"  Figyelem: hibás oldaltérkép-rész: {loc.text.strip()} ({hiba})")
+                continue
             friss, ossz = friss + f, ossz + o
         return friss, ossz
     hatar, friss, cimek = dt.datetime.now(dt.timezone.utc) - IDOABLAK, [], gyoker.findall("s:url", NS)
@@ -104,7 +108,10 @@ def tobbi_kereso(oldal: str, oldalterkep: str) -> bool:
 
 
 hibas = False
+csak = os.environ.get("CSAK", "").strip()  # kézi próbánál egyetlen oldalra szűkíthető
 for oldal, oldalterkep in OLDALAK:
+    if csak and csak not in oldal:
+        continue
     print(oldal)
     for lepes in (google, tobbi_kereso):
         try:
