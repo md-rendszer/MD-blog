@@ -11,6 +11,10 @@ on:
         description: "Kézi próba csak erre az oldalra (üresen: mindkettő)"
         required: false
         default: ""
+      mind:
+        description: "igen = egyszer minden címet elküld, nem csak a frisseket"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -30,4 +34,5 @@ jobs:
       - run: python scripts/kereso_jelzes.py
         env:
           CSAK: ${{ inputs.csak }}
+          MIND: ${{ inputs.mind }}
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}

@@ -25,6 +25,9 @@ OLDALAK = [
 ]
 # Két futás között legfeljebb 10 óra telik el; a ráhagyás a késve induló futásokat fedi le.
 IDOABLAK = dt.timedelta(hours=12)
+# Egyszeri, kézi indításnál minden cím elküldhető (pl. ha új oldalak kerültek a térképre).
+if os.environ.get("MIND", "") == "igen":
+    IDOABLAK = dt.timedelta(days=36500)
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 
 
