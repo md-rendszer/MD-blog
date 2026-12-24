@@ -33,14 +33,14 @@ img { max-width: 100%; }
 /* Fejléc */
 .topbar { padding: 11px 5%; background: #07020A; border-bottom: 1px solid var(--gold-deep); text-align: center; }
 .topbar a { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px; color: var(--cream); font-size: 17px; line-height: 1.3; text-decoration: none; }
-.topbar-btn { padding: 8px 18px; background: var(--gold); color: var(--night); font-weight: 700; border-radius: 4px; }
-.topbar a:hover .topbar-btn, .topbar a:focus-visible .topbar-btn { background: var(--gold-glow); }
+.topbar-btn { padding: 6px 16px; border: 2px solid var(--gold); color: var(--gold-glow); font-weight: 700; border-radius: 4px; }
+.topbar a:hover .topbar-btn, .topbar a:focus-visible .topbar-btn { background: var(--gold); color: var(--night); }
 @media (max-width: 599px) { .topbar a { font-size: 16px; } }
 .site-header { position: relative; display: flex; flex-direction: column; gap: 14px; padding: 22px 5% 24px; background: radial-gradient(ellipse at 50% -40%, #2A1424 0%, var(--night) 70%); color: var(--cream); border-bottom: 1px solid var(--gold-deep); }
 .site-header::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 10px; height: 10px; background: var(--gold); transform: translateX(-50%) rotate(45deg); box-shadow: 0 0 0 3px var(--paper); }
 .brand { display: flex; flex-direction: column; gap: 2px; color: var(--gold); text-decoration: none; }
-.brand-name { font-family: var(--display); font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: .01em; }
-.brand-sub { color: var(--cream-muted); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.brand-name { font-family: var(--display); font-size: clamp(32px, 3.2vw, 40px); font-weight: 700; line-height: 1.15; letter-spacing: .01em; }
+.brand-sub { color: var(--cream-muted); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; }
 .site-header nav a { color: var(--cream); font-size: 16px; text-decoration: none; border-bottom: 1px solid transparent; padding: 2px 0; }
 .site-header nav a:hover { color: var(--gold-glow); border-bottom-color: var(--gold-deep); }
@@ -129,8 +129,8 @@ main { min-height: 70vh; }
 }
 @media (max-width: 599px) {
   body { font-size: 17px; }
-  .brand-name { font-size: 20px; }
-  .brand-sub { font-size: 10px; }
+  .brand-name { font-size: 32px; }
+  .brand-sub { font-size: 11px; }
   .site-header nav { gap: 6px 20px; }
   .site-header nav a { font-size: 15px; }
   .page-content { padding: 36px 16px 56px; }
