@@ -7,7 +7,7 @@ image: 2026/kazde-odtrhnutie-od-sily-sa-zacina-malilinkymi-klamstvami.avif
 image_alt: "Skrútený kábel vedie od zlatého svetla k lampášu, niekoľko vlákien prasklo. Nápis: Každé odtrhnutie od sily sa začína malilinkými klamstvami a neúctivosťami"
 lead: "Tvoja sila je tu aj vtedy, keď na ňu nedočiahneš. Ukážeme ti, ako drobné klamstvá a neúctivosti trhajú vlákna, ktoré ťa s ňou spájajú, a ako môžeš prvé z nich zviazať ešte dnes večer."
 kerdes: "Aké bolo tvoje najmenšie dnešné klamstvo alebo neúctivosť a komu patrili?"
-kinek: "cítiš sa bez sily a nechápeš, kam sa podelo to, čo ťa kedysi nieslo vpred"
+kinek: "sa cítiš bez sily a nechápeš, kam sa podelo to, čo ťa kedysi nieslo vpred"
 tema: felelosseg-es-napi-gyakorlat
 kereses: "prečo sa cítim bez sily; milosrdná lož; drobné klamstvá vo vzťahu; neúcta v rodine; ako byť úprimný sám k sebe"
 ---
