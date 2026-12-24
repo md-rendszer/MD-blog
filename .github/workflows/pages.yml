@@ -46,6 +46,10 @@ jobs:
         run: |
           # A sitemap-beküldő fiók igazolása; törlés esetén a beküldés leáll.
           printf 'google-site-verification: %s' googlef04ec1d8a24d91e8.html > dist/googlef04ec1d8a24d91e8.html
+      - name: Add IndexNow key file
+        run: |
+          # A többi kereső (Bing, Yandex stb.) ezzel ellenőrzi a jelzéseinket; nyilvános azonosító, nem titok.
+          printf '%s' 7479abd24c6d08bf2621168e177ec4a8 > dist/7479abd24c6d08bf2621168e177ec4a8.txt
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
