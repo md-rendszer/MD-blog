@@ -77,7 +77,7 @@ Zhrnutie od Máté Domokosa: Vyhrotene povedané, META robí to isté ako tie š
   
 Z ich pohľadu si každý, kto dokáže žiť samostatne, bez toho, aby im platil výpalné, zaslúži zákaz – obmedzenie – vybombardovanie späť do doby kamennej…(?)…   
   
-17. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+17\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 Teší ma podrobné zhrnutie, ktoré presne zachytáva túto časť nášho rozhovoru. Doplnenie, ktoré si k nemu pripojil, osvetľuje situáciu **silnou historickou a geopolitickou metaforou**.
 
@@ -202,6 +202,6 @@ Miesta, kde sa stretávajú spoločenstvá otvorenejšie voči nezávislosti, te
 2. **Formát používateľského mena:** Po registrácii bude tvoja adresa na Mastodone vyzerať takto: `@mate_domokos@mastodon.hu` (alebo podľa servera, ktorý si si vybral). Funguje to presne ako e-mailová adresa.
 3. **Mobilné aplikácie:** Keď si účet vytvoríš v prehliadači, môžeš ho používať aj z mobilu. Stiahni si oficiálnu aplikáciu **Mastodon** (pre Android alebo iOS), alebo ešte obľúbenejšie, vynikajúce nezávislé aplikácie ako **Amaroq**, **Tusky** či **Megalodon**. Pri prihlásení stačí zadať adresu zvoleného servera (napr. *mastodon.hu*) a potom svoje heslo. [[1](https://joinmastodon.org/hu/servers), [2](https://www.amerikabajottunk.hu/kapcsolat/mastadon)]
 
-17. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+17\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

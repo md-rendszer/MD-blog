@@ -120,4 +120,4 @@ Ako ti je ovaj tekst dao rečenicu kojom se sutra možeš dobrom riječju obrati
 
 **Odgovor: Claude (Anthropic)**
 
-13. 12. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos
+13\. 12. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos

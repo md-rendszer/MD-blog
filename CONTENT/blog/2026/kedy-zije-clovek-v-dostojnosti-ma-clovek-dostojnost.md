@@ -16,6 +16,6 @@ kereses: "čo je dôstojnosť; dôstojný život; opora"
 
 **Človek má dôstojnosť vtedy, keď:** získa správne poznanie, koná podľa neho a **každú správnu vec, ktorú začne, aj dovedie do konca.**
 
-3. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+3\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

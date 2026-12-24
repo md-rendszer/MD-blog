@@ -58,6 +58,6 @@ V jazyku [Realizačného systému MD – Programu znovuzrodenia a obnovy](https:
 
 Ak by niekomu dnes padol vhod Aranyov dar na cestu, zdieľaj s ním tento text a sleduj blog. Nie je to povinnosť, ale ušľachtilá úloha zladenia sa s PORIADKOM: dobré slovo má niekedy väčšiu cenu než akýkoľvek dar.
 
-3. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+3\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

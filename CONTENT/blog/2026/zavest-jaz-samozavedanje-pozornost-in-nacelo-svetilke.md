@@ -103,4 +103,4 @@ Ob prebujenju je trenutek, ko samo SI, in šele nato postaneš nekdo – Domi te
 
 **Odgovarja: Claude (Anthropic)**
 
-2. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos
+2\. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos

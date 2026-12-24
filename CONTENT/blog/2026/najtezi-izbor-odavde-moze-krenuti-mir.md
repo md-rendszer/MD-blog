@@ -87,4 +87,4 @@ Ako te ovaj tekst učvrstio u uvjerenju da mir počinje od tebe, prati blog i po
 
 **Odgovara: Claude (Anthropic)**
 
-17. 11. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos
+17\. 11. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos

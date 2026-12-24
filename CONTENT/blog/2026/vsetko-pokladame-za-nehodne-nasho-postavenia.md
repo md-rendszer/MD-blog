@@ -80,6 +80,6 @@ Odporúčaný postoj je spojením **zdravej pokory** a **realistického sebahodn
 
 **Učenlivosť:** Buď otvorený kritike a rastu. Priznaj, keď si urobil chybu, a odváž sa pýtať toho, kto vie viac ako ty.
 
-18. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+18\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

@@ -55,6 +55,6 @@ ale nielen oni\*: medzi celým obyvateľstvom je výrazne badateľné, že je dr
   
 Je to možné, ale skôr jednoznačné, že v našej dnešnej konzumnej spoločnosti, v ktorej sa navzájom vykorisťujeme, takmer všetko, čo sa v médiách vôbec objaví, je predovšetkým o peniazoch, o honbe za ešte väčším ziskom a o službe jemu; o tom, čo je pre človeka dobré, čo je užitočné, sa takmer vôbec nehovorí; človeku, dobru ľudstva nikto a nič NESLÚŽI…(?)…   
   
-10. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+10\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

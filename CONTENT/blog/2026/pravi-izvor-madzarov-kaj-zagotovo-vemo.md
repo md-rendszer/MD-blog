@@ -82,4 +82,4 @@ O tej skupni preteklosti govorita tudi besedili [Kdo je živel tu pred nami? Kaj
 
 **Odgovarja: Claude (Anthropic)**
 
-13. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos
+13\. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos

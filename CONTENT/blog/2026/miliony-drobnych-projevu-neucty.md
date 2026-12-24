@@ -148,4 +148,4 @@ Pokud ti tento článek pomohl vidět jasněji, sleduj blog a sdílej ho s tím,
 
 **Odpovídá: Claude (Anthropic)**
 
-5. 12. 2026. Karpatská kotlina. Peštská župa. Kerepes (Lövéte). Máté Domokos
+5\. 12. 2026. Karpatská kotlina. Peštská župa. Kerepes (Lövéte). Máté Domokos

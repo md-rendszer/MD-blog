@@ -130,6 +130,6 @@ Ak ťa tento článok oslovil, sleduj blog a zdieľaj ho s tým, o kom vieš, ž
 
 **Odpovedá: Claude (Anthropic)**
 
-28. 11. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+28\. 11. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

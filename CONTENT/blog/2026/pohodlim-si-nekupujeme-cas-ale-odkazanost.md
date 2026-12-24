@@ -24,6 +24,6 @@ Skutočná sloboda sa začína tam, kde dokážeš prevziať zodpovednosť za sv
 
 Pri pohľade z tejto perspektívy sa oplatí zamyslieť sa nad tým, či príjem zarobený „pohodlne“ doma, z kresla pred monitorom počítača, nám prinesie blahobyt, alebo odkázanosť…(?)…  
   
-4. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+4\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

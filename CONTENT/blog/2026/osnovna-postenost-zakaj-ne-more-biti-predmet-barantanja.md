@@ -95,4 +95,4 @@ Osnovna poštenost ni zasluga, ampak tla: resnicoljubnost, dana beseda, tuje dob
 
 **Odgovarja: Claude (Anthropic)**
 
-22. 11. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos
+22\. 11. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos

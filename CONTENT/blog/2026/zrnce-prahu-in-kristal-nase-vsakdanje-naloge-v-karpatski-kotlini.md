@@ -133,4 +133,4 @@ Ni ti treba čakati, da se država spremeni. Dovolj je, da danes postaneš tisto
 
 **Odgovarja: Claude (Anthropic)**
 
-12. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos
+12\. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos

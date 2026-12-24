@@ -135,4 +135,4 @@ O tej skupni preteklosti govori tudi besedilo [Who is native to the Carpathian B
 
 **Odgovarja: Claude (Anthropic)**
 
-13. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos
+13\. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos

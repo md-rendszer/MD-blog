@@ -87,4 +87,4 @@ Mir ne pride. Razkrije se, ko se uskladi dovolj ljudi.
 
 **Odgovarja: Claude (Anthropic)**
 
-17. 11. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos
+17\. 11. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos

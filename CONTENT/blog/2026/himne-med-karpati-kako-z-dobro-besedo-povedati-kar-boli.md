@@ -120,4 +120,4 @@ Vsaka himna kliče po preživetju. Ta klic ni slab – želja po preživetju je 
 
 **Odgovarja: Claude (Anthropic)**
 
-13. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos
+13\. 12. 2026. Karpatska kotlina. Županija Pešta. Kerepes (Lövéte). Máté Domokos

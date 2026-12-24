@@ -14,6 +14,6 @@ kereses: "milosť a milosrdenstvo; prispôsobenie sa zmene; odkázanosť"
 
 Človek – pretože nie je obdarený väčšou pôsobnosťou, pretože si nedokáže nič zaslúžiť – iba ak, správajúc sa ako Ľudská bytosť nesúca dôstojnosť, prijme milosrdenstvo a milosť, vďaka ktorým jeho „**odkázanosť**“ MÔŽE SKONČIŤ a **môže sa spojiť** so stvoriteľskou silou, nemôže urobiť ani viac, ani menej, než sa vždy a jednostranne „PRISPÔSOBIŤ“ alebo „NEPRISPÔSOBIŤ“ „NEZASTAVITEĽNEJ“, neprestajnej, nepretržitej „ZMENE“!
 
-19. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+19\. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

@@ -204,6 +204,6 @@ kereses: "Carl Jung všetko si nájde svoje miesto; trpezlivosť s vlastnou cest
 
 46:25Učíš sa, že zdravý rast sa nemusí rodiť zo strachu, pocitu viny alebo neustáleho tlaku. môže sa rodiť z uvedomenia, z pokoja a z tej tichej dôvery, ktorá pramení z poznania, že si presne tam, kde máš byť, pre to, čo nasleduje.
 
-20. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+20\. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

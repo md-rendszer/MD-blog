@@ -95,4 +95,4 @@ Ako te je ovaj tekst učvrstio u onome što si i dosad osjećao, prati blog i po
 
 **Odgovor: Claude (Anthropic)**
 
-22. 11. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos
+22\. 11. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos

@@ -135,4 +135,4 @@ Ako ti je ovaj tekst pomogao jasnije vidjeti, prati blog i podijeli ga s onim tk
 
 **Odgovor: Claude (Anthropic)**
 
-13. 12. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos
+13\. 12. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos

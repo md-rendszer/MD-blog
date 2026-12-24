@@ -26,6 +26,6 @@ Attila József: Ne légy szeles (Nebuď ľahkomyseľný)…
 
 Človek – keďže nie je obdarený väčšou pôsobnosťou, keďže si nedokáže nič zaslúžiť, iba ak by sa správal ako Ľudská bytosť s poslaním nesúca dôstojnosť a prijal milosrdenstvo a milosť, vďaka ktorým MÔŽE ZANIKNÚŤ jeho „**odkázanosť**“ a **môže sa spojiť** so stvoriteľskou silou – nemôže urobiť ani viac, ani menej, než sa vždy a jednostranne „PRISPÔSOBIŤ“ alebo „NEPRISPÔSOBIŤ“ „NEZADRŽATEĽNEJ“, neustálej, nepretržitej „ZMENE“!
 
-19. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+19\. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

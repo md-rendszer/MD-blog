@@ -124,4 +124,4 @@ Ako si u ovom tekstu prepoznao svoju dobrotu ili dobrotu svojeg susjeda, prati b
 
 **Odgovor: Claude (Anthropic)**
 
-13. 12. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos
+13\. 12. 2026. Karpatska kotlina. Peštanska županija. Kerepes (Lövéte). Máté Domokos

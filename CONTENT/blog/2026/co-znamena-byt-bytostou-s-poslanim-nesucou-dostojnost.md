@@ -36,6 +36,6 @@ Zhrnutie
 
 Ak ti niekto povie, že si *bytosť s poslaním nesúca dôstojnosť*, pripomína ti, že **tvoj život má váhu, hodnotu a vznešený cieľ**. Narodil si sa preto, aby si túto vnútornú, čistú dôstojnosť prežíval, uchoval a jej prostredníctvom pôsobil na svet.
 
-3. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
+3\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).
