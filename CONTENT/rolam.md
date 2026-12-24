@@ -38,7 +38,7 @@ A célom egyszerű, mégis mély:
 
 Hiszem, hogy amikor egy ember elkezd tudatosan élni, az hatással van mindenre és mindenkire körülötte. Egy tudatos ember inspirál, felemel, és új valóságot teremt – önmagának és a világnak is.
 
-## Amit alkottam
+## Amit összegyűjtöttem és rendszereztem
 
 **MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program**
 
