@@ -17598,5 +17598,50 @@
     "width": 1024,
     "height": 1024,
     "srcset": "/images/2026/ti-co-obmedzuju-slobodny-rozvoj-400x400.avif 400w, /images/2026/ti-co-obmedzuju-slobodny-rozvoj-768x768.avif 768w, /images/2026/ti-co-obmedzuju-slobodny-rozvoj.avif 1024w"
+  },
+  "/images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own-400x225.avif 400w, /images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own-768x432.avif 768w, /images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own.avif 1024w"
+  },
+  "/images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own-400x225.avif 400w, /images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own-768x432.avif 768w, /images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own.avif 1024w"
+  },
+  "/images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own-400x225.avif 400w, /images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own-768x432.avif 768w, /images/2026/the-human-being-is-not-a-sterile-organism-functioning-on-its-own.avif 1024w"
+  },
+  "/images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur-400x225.avif 400w, /images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur-768x432.avif 768w, /images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur.avif 1024w"
+  },
+  "/images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur-400x225.avif 400w, /images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur-768x432.avif 768w, /images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur.avif 1024w"
+  },
+  "/images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur-400x225.avif 400w, /images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur-768x432.avif 768w, /images/2026/omul-nu-este-un-organism-steril-care-functioneaza-de-unul-singur.avif 1024w"
+  },
+  "/images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe-400x225.avif 400w, /images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe-768x432.avif 768w, /images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe.avif 1024w"
+  },
+  "/images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe-400x225.avif 400w, /images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe-768x432.avif 768w, /images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe.avif 1024w"
+  },
+  "/images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe-400x225.avif 400w, /images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe-768x432.avif 768w, /images/2026/clovek-nie-je-sterilny-organizmus-fungujuci-sam-osebe.avif 1024w"
   }
 }
