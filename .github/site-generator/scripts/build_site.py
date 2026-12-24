@@ -25,6 +25,13 @@ BASE_PATH = os.environ.get("SITE_BASE_PATH", "").rstrip("/")
 SITE_URL = os.environ.get("SITE_URL", "https://matedomokos.hu").rstrip("/")
 # Az általam alkotott rendszer (WordPress) – a felső sáv és a lábléc linkje ide mutat.
 MAIN_SITE_URL = "https://mdmegvalositorendszer.hu/"
+# A felső sáv szövege nyelvenként: cím, bevezető szöveg, a gomb felirata.
+MAIN_SITE_BAR = {
+    "hu": (MAIN_SITE_URL, "Az általam alkotott rendszer:", "MD Megvalósító Rendszer"),
+    "ro": (f"{MAIN_SITE_URL}ro/", "Sistemul creat de mine:", "Sistemul de Realizare MD"),
+    "sk": (f"{MAIN_SITE_URL}sk/", "Systém, ktorý som vytvoril:", "Realizačný systém MD"),
+    "en": (f"{MAIN_SITE_URL}en/", "The system I created:", "MD Implementation System"),
+}
 SITE_NAME = "Máté Domokos"
 # Az Írások (kezdőlap és lapozóoldalak) keresőtalálat-leírása.
 ARCHIVE_DESCRIPTION = (
@@ -647,6 +654,7 @@ def meta_description(text: str, limit: int = 155) -> str:
 
 
 def layout(title: str, content: str, description: str = "", meta: dict | None = None, head_extra: str = "", lang: str = "hu") -> str:
+    main_site = MAIN_SITE_BAR.get(lang, MAIN_SITE_BAR["hu"])
     safe_title = html.escape(title)
     safe_description = html.escape(meta_description(description or title), quote=True)
     return f"""<!doctype html>
@@ -667,7 +675,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
 </head>
 <body>
   <div class="topbar">
-    <a href="{MAIN_SITE_URL}">Az általam alkotott rendszer: MD Megvalósító Rendszer →</a>
+    <a href="{main_site[0]}"><span class="topbar-lead">{main_site[1]}</span> <span class="topbar-btn">{main_site[2]} →</span></a>
   </div>
   <header class="site-header">
     <a class="brand" href="{href('/')}">
