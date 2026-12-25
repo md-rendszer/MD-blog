@@ -1,0 +1,75 @@
+{
+ "fejezetek": {
+  "2/29": {
+   "cim": "Önszabotázs",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iii-resz-belso-mintak/#f2-29",
+   "mondat": "Az ego az ismerős rosszat biztonságnak érzi. Te dönthetsz másképp."
+  },
+  "4/23": {
+   "cim": "Komfortzónán túl",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iii-resz-fegyelem/#f4-23",
+   "mondat": "Nem minden kényelmetlenség növekedés. De minden növekedés kényelmetlen egy kicsit."
+  },
+  "2/22": {
+   "cim": "Cselekvés a félelem jelenlétében",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iii-resz-belso-mintak/#f2-22",
+   "mondat": "Ne várd, hogy elmúljon a félelem. Indulj el mellette."
+  },
+  "1/2": {
+   "cim": "A halogatás valódi ára",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/i-resz-megallas/#f1-2",
+   "mondat": "Amit halogatsz, azt minden nap újra cipeled."
+  },
+  "2/27": {
+   "cim": "Halogatás",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iii-resz-belso-mintak/#f2-27",
+   "mondat": "Nem a feladat elől menekülsz, hanem egy érzés elől."
+  },
+  "2/28": {
+   "cim": "Az ötperces kezdés",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iii-resz-belso-mintak/#f2-28",
+   "mondat": "Nem kell befejezned. Elég öt percre elkezdened."
+  },
+  "2/17": {
+   "cim": "Sértettség és védekezés",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/ii-resz-az-ego-mukodese/#f2-17",
+   "mondat": "A méltóságodat nem lehet megsérteni. Csak az ego képét önmagáról."
+  },
+  "2/18": {
+   "cim": "A sértettség mögötti szükséglet",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/ii-resz-az-ego-mukodese/#f2-18",
+   "mondat": "A sértettség üzenet. Arról szól, mire volna szükséged."
+  },
+  "2/37": {
+   "cim": "Megbocsátás és tanulság",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iv-resz-kapcsolati-tukrok/#f2-37",
+   "mondat": "A megbocsátás a szívedet szabadítja fel. A tanulság a jövődet védi."
+  }
+ },
+ "irasok": {
+  "miert-felunk-a-sajat-eronktol": [
+   "2/29",
+   "4/23",
+   "2/22"
+  ],
+  "az-ember-mindig-talal-valami-kreativ-modot-arra-hogy-hiabavalosagokra-pazarolja-a-veges-eletidejet": [
+   "1/2",
+   "2/27",
+   "2/28"
+  ],
+  "a-bezart-ajto-a-kibekithetetlen-harag-lelektana": [
+   "2/17",
+   "2/18",
+   "2/37"
+  ]
+ }
+}

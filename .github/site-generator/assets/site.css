@@ -266,3 +266,17 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
 .site-header .header-langs { gap: 4px; margin: 4px 0 0 -8px; }
 .site-header .header-langs a { padding: 6px 8px; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; border-bottom: 0; }
 .site-header .header-langs a[aria-current] { color: var(--gold-glow); font-weight: 700; }
+
+/* „A könyvekből ehhez” doboz a magyar írások végén (konyv_doboz.py) */
+.book-box { margin: 48px 0 0; padding: 26px 28px 24px; background: var(--night); border: 1px solid var(--gold-deep); border-radius: 10px; color: var(--cream); }
+.book-box p { margin: 0; }
+.book-box .book-box-label { margin-bottom: 14px; font: 600 14px/1.3 var(--serif); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
+.book-box .book-box-title { font-family: var(--display); font-size: 27px; line-height: 1.25; }
+.book-box a { color: var(--gold-glow); text-decoration: underline; text-decoration-color: var(--gold-deep); text-underline-offset: 4px; }
+.book-box .book-box-book { margin-top: 6px; font-size: 17px; color: var(--cream-muted); }
+.book-box blockquote { margin: 18px 0 20px; padding: 2px 0 2px 18px; border-left: 3px solid var(--gold); font-size: 20px; line-height: 1.5; font-style: italic; }
+.book-box .book-box-more { margin-bottom: 6px; font-size: 17px; }
+.book-box ul { margin: 0 0 16px; padding: 0; list-style: none; }
+.book-box li { padding: 9px 0; border-top: 1px solid rgba(224, 180, 85, .28); font-size: 18px; line-height: 1.4; }
+.book-box li span { color: var(--cream-muted); font-size: 16px; white-space: nowrap; }
+.book-box .book-box-note { font-size: 16px; color: var(--cream-muted); }

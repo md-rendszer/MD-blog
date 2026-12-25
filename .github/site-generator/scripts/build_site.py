@@ -19,6 +19,7 @@ import markdown
 from PIL import Image
 
 import kezdolap
+import konyv_doboz
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -1890,6 +1891,7 @@ def main() -> None:
   {featured_image(post, "featured-image")}
   <header class="article-header"><h1>{html.escape(post.title)}</h1>{audience_box(post)}{film_watch(post)}{share_top(post_url, post.title)}{switcher}</header>
   <div class="prose">{body}</div>
+  {konyv_doboz.doboz(post.slug)}
   {clarify_note(post)}
   {md_program_box(post)}
   {closing_question(post)}
