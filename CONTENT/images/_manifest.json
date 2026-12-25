@@ -17898,5 +17898,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/kazde-odtrhnutie-od-sily-sa-zacina-malilinkymi-klamstvami-400x225.avif 400w, /images/2026/kazde-odtrhnutie-od-sily-sa-zacina-malilinkymi-klamstvami-768x432.avif 768w, /images/2026/kazde-odtrhnutie-od-sily-sa-zacina-malilinkymi-klamstvami.avif 1024w"
+  },
+  "/images/2026/it-is-not-too-late-to-live-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/it-is-not-too-late-to-live-400x225.avif 400w, /images/2026/it-is-not-too-late-to-live-768x432.avif 768w, /images/2026/it-is-not-too-late-to-live.avif 1024w"
+  },
+  "/images/2026/it-is-not-too-late-to-live-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/it-is-not-too-late-to-live-400x225.avif 400w, /images/2026/it-is-not-too-late-to-live-768x432.avif 768w, /images/2026/it-is-not-too-late-to-live.avif 1024w"
+  },
+  "/images/2026/it-is-not-too-late-to-live.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/it-is-not-too-late-to-live-400x225.avif 400w, /images/2026/it-is-not-too-late-to-live-768x432.avif 768w, /images/2026/it-is-not-too-late-to-live.avif 1024w"
+  },
+  "/images/2026/inca-nu-e-prea-tarziu-sa-traim-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/inca-nu-e-prea-tarziu-sa-traim-400x225.avif 400w, /images/2026/inca-nu-e-prea-tarziu-sa-traim-768x432.avif 768w, /images/2026/inca-nu-e-prea-tarziu-sa-traim.avif 1024w"
+  },
+  "/images/2026/inca-nu-e-prea-tarziu-sa-traim-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/inca-nu-e-prea-tarziu-sa-traim-400x225.avif 400w, /images/2026/inca-nu-e-prea-tarziu-sa-traim-768x432.avif 768w, /images/2026/inca-nu-e-prea-tarziu-sa-traim.avif 1024w"
+  },
+  "/images/2026/inca-nu-e-prea-tarziu-sa-traim.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/inca-nu-e-prea-tarziu-sa-traim-400x225.avif 400w, /images/2026/inca-nu-e-prea-tarziu-sa-traim-768x432.avif 768w, /images/2026/inca-nu-e-prea-tarziu-sa-traim.avif 1024w"
+  },
+  "/images/2026/este-nie-je-neskoro-zit-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/este-nie-je-neskoro-zit-400x225.avif 400w, /images/2026/este-nie-je-neskoro-zit-768x432.avif 768w, /images/2026/este-nie-je-neskoro-zit.avif 1024w"
+  },
+  "/images/2026/este-nie-je-neskoro-zit-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/este-nie-je-neskoro-zit-400x225.avif 400w, /images/2026/este-nie-je-neskoro-zit-768x432.avif 768w, /images/2026/este-nie-je-neskoro-zit.avif 1024w"
+  },
+  "/images/2026/este-nie-je-neskoro-zit.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/este-nie-je-neskoro-zit-400x225.avif 400w, /images/2026/este-nie-je-neskoro-zit-768x432.avif 768w, /images/2026/este-nie-je-neskoro-zit.avif 1024w"
   }
 }
