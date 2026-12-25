@@ -26,7 +26,7 @@ Podľa mňa je „PRVÝM KROKOM“, na ktorom môžeme postaviť svoj „ŽIVOT�
 
 Väčšina ľudí na Zemi je „POD VLÁDOU OSOBNÉHO VEDOMIA EGA“. „VLASTNOSTI“ tohto stavu vedomia poznáme presne: popri mnohých dobrých má aj veľmi veľa zlých. Kým ľudstvo nie je schopné „PREBUDIŤ SA KU KOZMICKÉMU VEDOMIU – K SVOJMU PÔVODNÉMU (božskému) JA“, nie sme schopní pozdvihnúť na vyššiu úroveň ani „KVALITU SVOJHO ŽIVOTA“.
 
-> Prvým krokom teda musí byť, aby sme dosiahli kozmické VEDOMIE, ÚROVEŇ VEDOMIA, akú mal človek PRI STVORENÍ.
+> Prvým krokom je teda spoznať to KOZMICKÉ VEDOMIE Z ČIAS STVORENIA, ktoré v nás odjakživa JE, a vrátiť sa k nemu.
 
 Naše „osobné vedomie ega“ je ako nástroj zďaleka našou najlepšou oporou. Niet takej „UMELEJ INTELIGENCIE“ ani iného nástroja, ktorý by sa čo i len priblížil k tomu, čo môžeme urobiť s jeho pomocou. Ako VLÁDCA však ČLOVEKU oveľa viac škodí, než pomáha.
 

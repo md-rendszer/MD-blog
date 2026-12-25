@@ -26,7 +26,7 @@ In my view, the “VERY FIRST STEP” on which we can build our “LIFE” is th
 
 Most people on Earth live “UNDER THE RULE OF THE PERSONAL EGO-CONSCIOUSNESS”. We know the “TRAITS” of this state of consciousness precisely: beside its many good traits, it also has a great many bad ones. Until humanity is able “TO AWAKEN TO COSMIC CONSCIOUSNESS – TO ITS OWN ORIGINAL (divine) SELF”, we are not able to raise the “QUALITY OF OUR LIFE” to a higher level either.
 
-> So, as the Very First Step, we must reach Cosmic CONSCIOUSNESS, the LEVEL OF CONSCIOUSNESS that human beings had AT CREATION.
+> So the Very First Step is to recognise that COSMIC CONSCIOUSNESS FROM THE TIME OF CREATION which always IS within us, and to return to it.
 
 As a tool, our “personal ego-consciousness” is by far our best support. There is no “ARTIFICIAL INTELLIGENCE”, and no other tool of ours, that could even come close to what we can do with its help. As a RULER, however, it does HUMAN BEINGS far more harm than good.
 

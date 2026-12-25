@@ -24,7 +24,7 @@ Szerintem a “LEGELSŐ LÉPÉS”, amire az “ÉLETÜNKET” felépíthetjük,
 
 A Földön a legtöbb ember “a SZEMÉLYES EGOS TUDAT URALMA ALATT VAN”, amely tudatállapotnak pontosan ismerjük a “TULAJDONSÁGAIT”, és mely tulajdonságai a rengeteg sok jó mellett, nagyon sok rossz tulajdonságai is ott vannak, és amíg az emberiség nem képes “KOZMIKUS TUDATRA ÉBREDNI – FELÉBREDNI A SAJÁT EREDETI (isteni) ÖNVALÓJÁRA”, addig az “ÉLETÜNK MINŐSÉGÉT SEM VAGYUNK KÉPESEK MAGASABB MINŐSÉGI SZINTRE EMELNI,
 
-> Tehát Legelső Lépésben El kell Tudnunk Érni a Kozmikus TUDATOT, az ember TEREMTÉSKORI TUDATSZINTJÉT.
+> Tehát a Legelső Lépés: ráismerni arra a TEREMTÉSKORI, KOZMIKUS TUDATRA, amely mindig is bennünk VAN, és visszatérni hozzá.
 
 A “személyes egos tudatunk” eszközként kimagaslóan a legjobb támaszunk. Nincs olyan “MESTERSÉGES INTELLIGENCIA”, de semmi más eszközünk, ami akárcsak megközelíthetné azt, amit a személyes egos tudatunk birtokában megtehetünk, de URALKODÓKÉNT az EMBERNEK sokkal többet árt, mint amennyit használ.
 

@@ -26,7 +26,7 @@ După părerea mea, „PRIMUL PAS” pe care ne putem clădi „VIAȚA” este �
 
 Pe Pământ, cei mai mulți oameni se află „SUB STĂPÂNIREA CONȘTIINȚEI PERSONALE A EGO-ului”. Cunoaștem exact „ÎNSUȘIRILE” acestei stări de conștiință: pe lângă multe însușiri bune, are și foarte multe însușiri rele. Câtă vreme omenirea nu este în stare „SĂ SE TREZEASCĂ LA CONȘTIINȚA COSMICĂ – LA SINELE EI ORIGINAR (divin)”, nu suntem în stare nici să ridicăm „CALITATEA VIEȚII NOASTRE” la un nivel mai înalt.
 
-> Așadar, ca Prim Pas trebuie să ajungem la CONȘTIINȚA Cosmică, la NIVELUL DE CONȘTIINȚĂ pe care omul îl avea LA CREAȚIE.
+> Așadar, Primul Pas este să recunoaștem acea CONȘTIINȚĂ COSMICĂ, DE LA CREAȚIE, care ESTE dintotdeauna în noi, și să ne întoarcem la ea.
 
 Ca unealtă, „conștiința noastră personală, a ego-ului” este de departe cel mai bun sprijin al nostru. Nu există „INTELIGENȚĂ ARTIFICIALĂ” și nicio altă unealtă care să se apropie măcar de ceea ce putem face cu ajutorul ei. Ca STĂPÂN însă, îi face OMULUI mult mai mult rău decât bine.
 
