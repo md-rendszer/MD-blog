@@ -18033,5 +18033,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/preco-vznikol-realizacny-system-md-program-obnovy-400x225.avif 400w, /images/2026/preco-vznikol-realizacny-system-md-program-obnovy-768x432.avif 768w, /images/2026/preco-vznikol-realizacny-system-md-program-obnovy.avif 1024w"
+  },
+  "/images/2026/counting-the-votes-is-not-enough-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/counting-the-votes-is-not-enough-400x225.avif 400w, /images/2026/counting-the-votes-is-not-enough-768x432.avif 768w, /images/2026/counting-the-votes-is-not-enough.avif 1024w"
+  },
+  "/images/2026/counting-the-votes-is-not-enough-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/counting-the-votes-is-not-enough-400x225.avif 400w, /images/2026/counting-the-votes-is-not-enough-768x432.avif 768w, /images/2026/counting-the-votes-is-not-enough.avif 1024w"
+  },
+  "/images/2026/counting-the-votes-is-not-enough.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/counting-the-votes-is-not-enough-400x225.avif 400w, /images/2026/counting-the-votes-is-not-enough-768x432.avif 768w, /images/2026/counting-the-votes-is-not-enough.avif 1024w"
+  },
+  "/images/2026/nu-e-de-ajuns-sa-numaram-voturile-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nu-e-de-ajuns-sa-numaram-voturile-400x225.avif 400w, /images/2026/nu-e-de-ajuns-sa-numaram-voturile-768x432.avif 768w, /images/2026/nu-e-de-ajuns-sa-numaram-voturile.avif 1024w"
+  },
+  "/images/2026/nu-e-de-ajuns-sa-numaram-voturile-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nu-e-de-ajuns-sa-numaram-voturile-400x225.avif 400w, /images/2026/nu-e-de-ajuns-sa-numaram-voturile-768x432.avif 768w, /images/2026/nu-e-de-ajuns-sa-numaram-voturile.avif 1024w"
+  },
+  "/images/2026/nu-e-de-ajuns-sa-numaram-voturile.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nu-e-de-ajuns-sa-numaram-voturile-400x225.avif 400w, /images/2026/nu-e-de-ajuns-sa-numaram-voturile-768x432.avif 768w, /images/2026/nu-e-de-ajuns-sa-numaram-voturile.avif 1024w"
+  },
+  "/images/2026/nestaci-spocitat-hlasy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nestaci-spocitat-hlasy-400x225.avif 400w, /images/2026/nestaci-spocitat-hlasy-768x432.avif 768w, /images/2026/nestaci-spocitat-hlasy.avif 1024w"
+  },
+  "/images/2026/nestaci-spocitat-hlasy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nestaci-spocitat-hlasy-400x225.avif 400w, /images/2026/nestaci-spocitat-hlasy-768x432.avif 768w, /images/2026/nestaci-spocitat-hlasy.avif 1024w"
+  },
+  "/images/2026/nestaci-spocitat-hlasy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nestaci-spocitat-hlasy-400x225.avif 400w, /images/2026/nestaci-spocitat-hlasy-768x432.avif 768w, /images/2026/nestaci-spocitat-hlasy.avif 1024w"
   }
 }
