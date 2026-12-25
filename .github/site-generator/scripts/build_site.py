@@ -7,6 +7,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import unicodedata
 import urllib.parse
 from dataclasses import dataclass
@@ -16,6 +17,8 @@ from zoneinfo import ZoneInfo
 
 import markdown
 from PIL import Image
+
+import kezdolap
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -667,7 +670,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
   {social_meta(meta)}
   {head_extra}
   <link rel="preload" href="{href('/assets/fonts/gelasio-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="{href('/assets/fonts/gelasio-ext-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{href('/assets/fonts/gelasio-latin-ext-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{href('/assets/fonts/playfair-display-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{href('/assets/site.css')}">
   <link rel="icon" href="{href('/assets/favicon.svg')}" type="image/svg+xml">
@@ -683,7 +686,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
       <span class="brand-sub">Személyes oldal · Írások</span>
     </a>
     <nav aria-label="Fő navigáció">
-      <a href="{href('/')}">Írások</a>
+      <a href="{href('/blog/')}">Írások</a>
       <a href="{href('/temak/')}">Témák</a>
       <a href="{href('/filmek/')}">Filmek</a>
       <a href="{href('/rolam/')}">Rólam</a>
@@ -1550,7 +1553,7 @@ def pagination(current_page: int, total_pages: int) -> str:
         return ""
     links = []
     for number in range(1, total_pages + 1):
-        target = "/" if number == 1 else f"/blog/page/{number}/"
+        target = "/blog/" if number == 1 else f"/blog/page/{number}/"
         if number == current_page:
             links.append(
                 f'<span class="current-page" aria-current="page">{number}</span>'
@@ -1559,7 +1562,7 @@ def pagination(current_page: int, total_pages: int) -> str:
             links.append(f'<a href="{href(target)}">{number}</a>')
     previous = ""
     if current_page > 1:
-        target = "/" if current_page == 2 else f"/blog/page/{current_page - 1}/"
+        target = "/blog/" if current_page == 2 else f"/blog/page/{current_page - 1}/"
         previous = f'<a class="page-direction" rel="prev" href="{href(target)}">← Újabb bejegyzések</a>'
     following = ""
     if current_page < total_pages:
@@ -1812,8 +1815,8 @@ def main() -> None:
         )
         archive_title = "Írások" if current_page == 1 else f"Írások – {current_page}. oldal"
         write_page(archive_path, archive_title, archive, ARCHIVE_DESCRIPTION)
-        if current_page == 1:
-            write_page(OUTPUT / "index.html", archive_title, archive, ARCHIVE_DESCRIPTION)
+    # A kezdőoldal négy nyelven, valamint a román, szlovák és angol írások listái.
+    home_urls, home_count = kezdolap.write_all(sys.modules[__name__], all_posts)
     write_feed(OUTPUT / "feed.xml", posts[:FEED_SIZE])
 
     for page in pages:
@@ -1832,11 +1835,11 @@ def main() -> None:
             )
 
     # A CONTENT/archivum/ alatti írások nem jelennek meg (pl. a visszavont régi írások,
-    # 2026. október); a régi címük az Írások kezdőlapjára visz.
+    # 2026. október); a régi címük az Írások oldalára visz.
     for archived in sorted((CONTENT / "archivum").rglob("*.md")):
         if archived.stem.casefold() in BLOG_SLUGS:
             raise ValueError(f"Archived post slug is also published: {archived.stem}")
-        write_redirect(OUTPUT / "blog" / archived.stem / "index.html", "Archivált írás", "/")
+        write_redirect(OUTPUT / "blog" / archived.stem / "index.html", "Archivált írás", "/blog/")
 
     for old_slug, target in MOVED_PAGES.items():
         if old_slug.casefold() in BLOG_SLUGS:
@@ -1934,7 +1937,7 @@ def main() -> None:
         f"/tema/{slug}/": [p for p in posts if p.tema == slug and not p.film] for slug in TOPICS
     }
     listed["/filmek/"] = [p for p in posts if p.film]
-    sitemap = [("/", newest(posts))]
+    sitemap = [(url, newest(listed_posts)) for url, listed_posts in home_urls]
     sitemap += [(url, newest(listed.get(url) or posts)) for url in topic_urls]
     sitemap += [
         (f"/{urllib.parse.quote(page.slug, safe='-_.~')}/", modified(page))
@@ -1949,7 +1952,7 @@ def main() -> None:
     write_sitemap(sitemap)
 
     page_count = (
-        1
+        home_count
         + total_pages
         + len(pages)
         - 1

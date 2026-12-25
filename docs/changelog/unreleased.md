@@ -2,6 +2,8 @@
 
 ## Tartalom
 
+- Új kezdőoldal négy nyelven (/, /ro/, /sk/, /en/), az mdmegvalositorendszer.hu kezdőoldalának kinézetével: nyelvválasztó, nyelvi tájékoztató, bemutatkozás, a hat legfrissebb írás, témák, filmek és az MD Rendszer. A román, szlovák és angol írásoknak saját listájuk van (/ro/scrieri/, /sk/texty/, /en/writings/), a magyar lista a /blog/ címen marad.
+- A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.
 - Az adatkezelési tájékoztató a ténylegesen működő oldalhoz igazodó, kitöltött változatot kapott (adatkezelő: Máté Domokos), a kitöltetlen sablonmezők megszűntek.

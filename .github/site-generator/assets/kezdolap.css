@@ -1,0 +1,34 @@
+/* A négy nyelvű kezdőoldal és az idegen nyelvű listák (2026. december). A site.css után töltődik be. */
+.kezdo{--night:#0E0412;--raised:#1A0C18;--gold:#E0B455;--glow:#FBDE78;--deep:#9D7335;--cream:#F3ECD9;--muted:#C9C0AA;--paper:#FAF6EF;--sand:#F3EBDD;--ink:#2B2118;--link:#7A5A1E}
+.kezdo [hidden]{display:none!important}
+.kezdo{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 Gelasio,Georgia,serif;overflow-x:clip}
+.kezdo img{max-width:100%;height:auto}.kezdo a{color:var(--link);text-underline-offset:3px}.kezdo a:focus-visible,.kezdo button:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+.kezdo .topbar{padding:11px 20px;background:#07020A;border-bottom:1px solid var(--deep);text-align:center}
+.kezdo .topbar a{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;color:var(--cream);font-size:17px;line-height:1.3;text-decoration:none}
+.kezdo .tb{padding:6px 22px;border:2px solid var(--gold);border-radius:4px;color:var(--glow);font-weight:700}
+.kezdo header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding:20px max(20px,calc(50% - 620px));background:var(--night);border-bottom:1px solid var(--deep)}
+.kezdo .fej{display:flex;flex-direction:column}.kezdo .name{color:var(--gold);font:700 34px/1.15 "Playfair Display",Georgia,serif;text-decoration:none}
+.kezdo .sub{color:var(--muted);font-size:14px;margin-top:4px}
+.kezdo .langs{display:flex;gap:4px;margin:4px 0 0 -8px}.kezdo .langs a{padding:6px 8px;color:var(--cream);font-size:15px}.kezdo .langs a[aria-current]{color:var(--glow);font-weight:700;text-decoration-thickness:2px}
+.kezdo .menu{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px 24px}.kezdo .menu a{color:var(--cream);font-size:16.5px;text-decoration:none}.kezdo .menu a:hover{color:var(--glow)}
+.kezdo .mb{display:none;min-height:44px;padding:8px 18px;background:none;border:1px solid var(--gold);border-radius:4px;color:var(--glow);font:700 16px Gelasio,Georgia,serif}
+.kezdo a.gold,.kezdo a.line,.kezdo a.dark{display:inline-block;padding:15px 36px;border:1px solid var(--gold);border-radius:4px;font-weight:700;line-height:1.6;text-decoration:none}
+.kezdo a.gold{background:var(--gold);color:var(--night)}.kezdo a.gold:hover{background:var(--glow);color:var(--night)}.kezdo a.line{color:var(--gold)}.kezdo a.line:hover{border-color:var(--glow);color:var(--glow)}.kezdo a.dark{background:var(--night);border-color:var(--night);color:var(--gold)}
+.kezdo .menu a.gold{padding:9px 20px;color:var(--night)}
+.kezdo .hero,.kezdo .note,.kezdo .quote{padding:96px 20px 88px;background:var(--night);color:var(--cream);text-align:center}
+.kezdo .eye{margin:0 0 20px;color:var(--gold);font-size:15px;letter-spacing:.2em}
+.kezdo h1,.kezdo h2{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.2;text-wrap:balance}
+.kezdo h1{margin:0;color:var(--glow);font-size:clamp(40px,5.4vw,60px)}.kezdo .tag{margin:18px 0 44px;font-size:22px;font-style:italic}
+.kezdo .note{padding:52px 20px;background:var(--raised);border-block:1px solid var(--deep)}.kezdo .note p:not(.eye){max-width:700px;margin:0 auto 10px}.kezdo .note .cnt{color:var(--muted);padding-bottom:18px}
+.kezdo .text{max-width:800px;margin:auto;padding:44px 20px 64px}.kezdo h2{margin:44px 0 16px;color:#80601F;font-size:clamp(29px,3.6vw,36px)}.kezdo .text p{margin:0 0 18px}.kezdo .text li{margin-bottom:8px}.kezdo .text ul{padding-left:24px}
+.kezdo .who{display:grid;grid-template-columns:180px 1fr;gap:32px;align-items:start}.kezdo .who img{border-radius:50%;border:3px solid var(--gold);padding:5px;object-fit:cover;aspect-ratio:1}
+.kezdo .quote{padding:64px 20px}.kezdo .quote p{margin:22px auto;max-width:800px;color:var(--glow);font-size:clamp(23px,3vw,29px);font-style:italic;line-height:1.4;text-wrap:balance}.kezdo .quote i{display:block;color:var(--gold);font-style:normal}.kezdo .quote a+i{margin-top:44px}
+.kezdo .fresh{padding:24px max(20px,calc(50% - 600px)) 72px;background:var(--sand)}.kezdo .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin:28px 0 40px}
+.kezdo .card{background:#fff;border:1px solid #E6DCC8;border-radius:4px;overflow:hidden}.kezdo .card a{color:var(--night);text-decoration:none}.kezdo .card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.kezdo h3{margin:18px 20px 8px;font:600 21px/1.3 "Playfair Display",Georgia,serif}.kezdo .card p{margin:0 20px 10px;color:#6B5E4E;font-size:16px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.kezdo time{display:block;margin:0 20px 20px;color:#6B5E4E;font-size:15px}
+.kezdo footer{padding:44px max(20px,calc(50% - 620px)) 28px;background:var(--night);color:var(--cream);border-top:1px solid var(--deep);font-size:16px}.kezdo footer a{color:var(--gold)}.kezdo footer p{margin:0 0 8px}.kezdo .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 60px}.kezdo .fn{color:var(--gold);font:700 22px "Playfair Display",Georgia,serif}.kezdo hr{border:0;border-top:1px solid var(--deep);margin:24px 0}.kezdo .c{text-align:center;color:var(--muted);font-size:15px}
+@media(max-width:1000px){.kezdo .mb{display:block}.kezdo .menu{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0}.kezdo .menu.open{display:flex}.kezdo .menu a{padding:10px 0;border-top:1px solid #33202f}.kezdo .menu a.gold{margin-top:10px;text-align:center}}
+@media(max-width:900px){.kezdo .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.kezdo{font-size:17px}.kezdo .name{font-size:28px}.kezdo .hero{padding:64px 20px}.kezdo .eye{letter-spacing:.12em}.kezdo .grid{grid-template-columns:1fr}.kezdo .who{grid-template-columns:1fr}.kezdo .who img{margin:auto;width:160px;height:160px}.kezdo a.gold,.kezdo a.line,.kezdo a.dark{padding:14px 22px}}
+.kezdo main{min-height:0}.kezdo nav.langs{gap:4px}.kezdo .card figure{margin:0}
+.kezdo .lista{padding-top:52px}.kezdo .lista h1{margin:0 0 16px;color:#80601F;font-size:clamp(32px,4.4vw,46px)}.kezdo .lista>p{max-width:760px}
