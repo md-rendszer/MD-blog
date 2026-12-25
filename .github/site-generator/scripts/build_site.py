@@ -1868,6 +1868,11 @@ def main() -> None:
     render_list += [(-1, post) for post in all_posts if post.lang != "hu"]
     for index, post in render_list:
         body = document_body(post)
+        if post.lang != "hu":
+            # A Rólam és a Kapcsolat linkje a fordításokban a saját nyelvű oldalra visz.
+            for path, versions_of_page in kezdolap.OLDALAK.items():
+                if post.lang in versions_of_page:
+                    body = body.replace(f'href="{href(path)}"', f'href="{href(versions_of_page[post.lang])}"')
         post_url = f"{SITE_URL}{BASE_PATH}/blog/{urllib.parse.quote(post.slug, safe='-_.~')}/"
         image_url, image_width, image_height = share_image(post, body)
         excerpt = post.lead or share_excerpt(body) or post.title
