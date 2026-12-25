@@ -13,7 +13,7 @@ kereses: "szavazás és felelősség; demokrácia minősége; közös döntés"
 
 **Felelős, közös megoldásra van szükség…(?)…**
 
-*Ha ma a többség a felelőtlen, az eszetlen, a felelőtlen, a mély-tudatlan, gyűlölködő, őrült többség a többség, addig “szavazgatunk”, míg mindennek vége…(?)…*
+*Ha ma a többség a felelőtlen, az esztelen, a mélytudatlan, gyűlölködő, őrült többség a többség, addig “szavazgatunk”, míg mindennek vége…(?)…*
 
 *Kell, hogy legyen, létszükséglet, hogy a felelőtlen, az esztelen, a gyűlölködő, az őrült “SZAVAZGATÁS” helyett, mindannyiunk számára jó “MEGOLDÁST” találjunk!!!*
 

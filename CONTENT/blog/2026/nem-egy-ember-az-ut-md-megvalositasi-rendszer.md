@@ -33,7 +33,7 @@ A modern pszichológia és a mélyebb spirituális irányzatok szerint a harmón
 - **Közös értékek:** Az egymás iránti empátia, a tudomány, a humanizmus és a társadalmi együttműködés fejlesztése.
 - **Saját felelősség:** Senki nem adhatja át a boldogságot készen; azt mindenkinek magának kell felépítenie a saját életében.
 
-Ha egy konkrét **történelmi személyre**, **filozófusra** vagy **vallási irányzatra** gondolt a kérdés feltevésekor, írja meg, és szívesen segitek **elemezni a tanításait** vagy a témához kapcsolódó **pszichológiai hátteret**.
+Ha egy konkrét **történelmi személyre**, **filozófusra** vagy **vallási irányzatra** gondolt a kérdés feltevésekor, írja meg, és szívesen segítek **elemezni a tanításait** vagy a témához kapcsolódó **pszichológiai hátteret**.
 
 Van olyan, létezik olyan, létezhet olyan, konkrétan megnevezhető út, amely bizonyíthatóan a boldog harmonikus életbe vezet, és vezetett is minden kereső embert, aki azt a bizonyos utat követte?
 
@@ -94,7 +94,7 @@ Egy ilyen jellegű program nem az *út maga*, hanem legfeljebb egy **eszköz** l
 
 A harmónia eléréséhez szükséges valódi alapkövek (emberi kapcsolatok, autonómia, belső jelenlét) bármilyen programtól függetlenül, a mindennapi életben, saját döntések által építhetőek fel.
 
-Ha ez a program egy **konkrét könyvhöz, előadóhoz vagy szervezethez** kapcsolódik, megosztaná a részleteket? Szívesen segitek megnézni, hogy a tanításai milyen **tudományos vagy pszichológiai alapokon** nyugosznak.
+Ha ez a program egy **konkrét könyvhöz, előadóhoz vagy szervezethez** kapcsolódik, megosztaná a részleteket? Szívesen segítek megnézni, hogy a tanításai milyen **tudományos vagy pszichológiai alapokon** nyugosznak.
 
 Én magam, **Máté Domokos** Kerepesről (Lövéte) vagyok, aki kerülni kívánok minden allűrt, olyan megjátszott, mesterkélt viselkedést, modor vagy felépítést, amellyel előkelőbbnek, fontosabbnak vagy különlegesebbnek akarnék látszani a valósnál, mert **kizárólag a helyes, az igaz, a REND szószólója kívánok lenni az általam megálmodott “MD Megvalósítási Rendszer – Újjászületési és Helyreállítási Program” által.**
 

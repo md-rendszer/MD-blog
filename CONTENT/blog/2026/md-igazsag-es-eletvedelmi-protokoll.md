@@ -97,6 +97,4 @@ A protokoll központi pecsétmondata:
 
 > **Az MD nem azzal őrzi meg a hitelességét, hogy tévedhetetlennek nyilvánítja magát, hanem azzal, hogy minden állítását vizsgálhatóvá, minden tévedését felismerhetővé és minden hibáját kijavíthatóvá teszi.**
 
-A nyitókép középpontjában az emberi életet és méltóságot védő áttetsző pajzs áll. A hét arany jelképkör a protokoll hét területét, a háttérben álló közösség pedig az átlátható, vezetői kiváltságoktól mentes működést jeleníti meg. A mérleg és a nagyító az igazságvizsgálatot, az arany út a felelős, javítható haladást jelképezi.  
-  
 2026.08.15. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

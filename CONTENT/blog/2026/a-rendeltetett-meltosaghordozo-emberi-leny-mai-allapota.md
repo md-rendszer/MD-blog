@@ -31,11 +31,11 @@ Az ember valódi állapota a gyümölcseiből ismerhető meg: több igazságot v
 
 **NEM ELÉG JOBBNAK LÁTSZANI: VISSZA KELL TÉRNI AZ IGAZ RENDBE, KÜLÖNBEN AZ EMBER ÚJRATERMELI A SZENVEDÉST.**
 
-Ezért birtokában a lelkiismeretünknek, az ítélőképességünknek és a döntéseinkért viselt felelősségünknek, szükséges lelkiismeretesen, az ítélő képességünk és a döntéseinkért viselt felelősségünk teljes tudatában tenni a mindennapi dolgainkat.
+Ezért birtokában a lelkiismeretünknek, az ítélőképességünknek és a döntéseinkért viselt felelősségünknek, szükséges lelkiismeretesen, az ítélőképességünk és a döntéseinkért viselt felelősségünk teljes tudatában tenni a mindennapi dolgainkat.
 
-Az, hogy nem ismerjük a lelkiismeretünket, nincs helyén az ítélő képességünk, és képtelenek vagyunk helyes döntéseket hozni, a felelősség egyedül a miénk.
+Az, hogy nem ismerjük a lelkiismeretünket, nincs helyén az ítélőképességünk, és képtelenek vagyunk helyes döntéseket hozni, a felelősség egyedül a miénk.
 
-**Tetszik – nem tetszik, nincs senki és semmi, akire a lelkiismeretlenül, az ítélő képességünk hiányában hozott rossz döntésekért a felelősséget átháríthatnánk!**  
+**Tetszik – nem tetszik, nincs senki és semmi, akire a lelkiismeretlenül, az ítélőképességünk hiányában hozott rossz döntésekért a felelősséget átháríthatnánk!**  
   
 „Az ember kilép a felhalmozott rendetlenségből, és elindul a világosság, a felelősség és a rendezett élet felé – még nincs késő, de nincs mire várni.”
 

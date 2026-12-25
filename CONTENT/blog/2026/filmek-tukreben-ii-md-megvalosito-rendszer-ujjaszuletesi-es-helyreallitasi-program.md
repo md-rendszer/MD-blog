@@ -45,4 +45,4 @@ Olyan drámák, ahol a karakterek nem külső csodára várnak, hanem a mindenna
 
 Ha Máté Domokos elméletét vetítjük le a filmekre, **A békés harcos útja** és az **Ízek, imák, szerelmek** indiai fejezete hordozza a legtisztább párhuzamot. Mindkettő azt az üzenetet közvetíti, hogy a valódi megvalósításhoz vezető egyetlen út a belső zaj lecsendesítésén és a Forrással való tudatos összehangolódáson keresztül vezet.
 
-2026.08.29. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.08.29. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

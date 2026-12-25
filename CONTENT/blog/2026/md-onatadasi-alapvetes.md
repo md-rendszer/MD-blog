@@ -419,5 +419,3 @@ Mert bárminek neveztük is,
 **2026.08.23.**  
 **Kárpát-medence · Pest vármegye · Kerepes (Lövéte)**  
 **Máté Domokos**
-
-Ezt a fejezetet én **alapdokumentumnak** tekinteném, nem egyszerű kiegészítő tanításnak: az *Egyértelműsítő Alapvetés*, a *Pragmatikus Alapelv* és az *Igazság- és Életvédelmi Protokoll* mellé helyezném. Együtt azt biztosítják, hogy az MD-ben az „önátadás” soha ne válhasson **embernek való behódolás, személyi kultusz vagy felelősségről való lemondás igazolásává**.

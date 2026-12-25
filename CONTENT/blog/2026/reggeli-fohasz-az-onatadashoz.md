@@ -10,7 +10,7 @@ tema: hit-es-biblia
 kereses: "reggeli ima; reggeli fohász; nap indítása"
 ---
 
-Megjegyzés: az, aki más szellemi vezetőhöz, például a Jóistenhez, Jézushoz, Szűzmáriához, Nagy-boldog asszonyhoz, Budhához, vagy egyszerűen az Univerzumhoz kíván fohászkodni, egyszerűen azzal a “névvel” kezdje – gyakorolja a reggeli fohászkodását!
+Megjegyzés: az, aki más szellemi vezetőhöz, például a Jóistenhez, Jézushoz, Szűz Máriához, Nagyboldogasszonyhoz, Buddhához, vagy egyszerűen az Univerzumhoz kíván fohászkodni, egyszerűen azzal a “névvel” kezdje – gyakorolja a reggeli fohászkodását!
 
 Íme egy reggeli fohász az önátadáshoz, amely tiszteletben tartja a megadott személyes és földrajzi gyökereket, miközben nyitva hagyja a kaput a szabadon választott szellemi vezető felé.
 

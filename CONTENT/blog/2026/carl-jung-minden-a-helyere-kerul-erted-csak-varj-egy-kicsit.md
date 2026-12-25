@@ -1,5 +1,5 @@
 ---
-title: Carl jung — minden a helyére kerül érted — csak várj egy kicsit! ✨
+title: Carl Jung — minden a helyére kerül érted — csak várj egy kicsit! ✨
 date: 2026-09-20 09:29:57
 image: 2026/carl-jung-minden-a-helyere-kerul-erted-csak-varj-egy-kicsit.avif
 image_alt: A belső rend csendes fénye

@@ -48,7 +48,7 @@ Az életedet nem kell száz adatban mérned. A túl sok mérés elfáraszt, és 
 
 **4. Felismerés** *Észrevettem-e, amikor a régi reflex át akarta venni az irányítást?* Az MD ezt a személyes egós elme működésének hívja: a berögzült félelem, düh, sértődés, menekülés. Nem kell legyőznöd. Elég észrevenned. A felismert reflex már nem ugyanúgy uralkodik rajtad.
 
-**5. Cselekvés** *Tettem-e ma egy konkrét, felelős lépést?* Nem tízet. Egyet. Egy elintézett telefont. Egy séta. Egy kimondott bocsánatkérés. Egy befizetett számla.
+**5. Cselekvés** *Tettem-e ma egy konkrét, felelős lépést?* Nem tízet. Egyet. Egy elintézett telefont. Egy sétát. Egy kimondott bocsánatkérést. Egy befizetett számlát.
 
 Mindegyikre elég egy igen vagy nem. Ha szeretnéd, adhatsz 1-től 10-ig pontot is. De nem a szám a lényeg, hanem az, hogy **ránézel**.
 
@@ -115,7 +115,7 @@ A helyes válasz egyszerű: megállni, belenézni, és egyetlen konkrét lépés
 
 Őszinte leszek veled: **nem minden holnap lesz jobb, mint a tegnap.** Lesznek rossz napjaid, visszaeséseid. A fejlődés nem egyenes vonal, hanem irány.
 
-Ezért nem a napi szám dönti el, hogy haladsz-e, hanem a heti és a havi kép. Nincs sürgetés. Nincs olyan kiesés, ahonnan ne lehetne visszatérni. Az ember nem attól lesz rendeltetett méltóság hordozó, hogy soha nincs gyenge napja, hanem attól, hogy a gyenge napból is tanul, és a hibából is visszatér.
+Ezért nem a napi szám dönti el, hogy haladsz-e, hanem a heti és a havi kép. Nincs sürgetés. Nincs olyan kiesés, ahonnan ne lehetne visszatérni. Az ember nem attól lesz Rendeltetett Méltósághordozó, hogy soha nincs gyenge napja, hanem attól, hogy a gyenge napból is tanul, és a hibából is visszatér.
 
 **„A méltóság nem tökéletesség, hanem következetesség.”**
 
@@ -147,4 +147,4 @@ Ha ráismertél magadra ebben az írásban, ott folytathatod. Ha nem, vidd magad
 
 *Máté Domokos – MD Megvalósító Rendszer*
 
-2026.09.16. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.09.16. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

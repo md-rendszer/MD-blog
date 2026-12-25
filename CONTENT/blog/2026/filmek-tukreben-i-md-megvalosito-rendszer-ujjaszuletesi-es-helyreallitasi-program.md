@@ -37,4 +37,4 @@ Ha a program a szervezet fizikai megtisztítására és a káros hatások vissza
 
 - **Super Size Me (2004)**: Kiváló példa arra, hogy a romboló hatások (gyorsételek) után milyen drasztikus orvosi és táplálkozási helyreállításra van szüksége a szervezetnek
 
-2026.08.29. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.08.29. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

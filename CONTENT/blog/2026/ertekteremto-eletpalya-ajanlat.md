@@ -107,10 +107,6 @@ Innen született az Értékteremtő Életpálya egyik központi felismerése:
 
 ---
 
-## [IDE KERÜL A JAVÍTOTT „15 HÓNAP – TANULJ MEG ÚJRA A SAJÁT LÁBADON ÁLLNI!” MD ÉLETPÁLYA-VIZUÁL]
-
----
-
 ## Nem azt kérdezzük először, hogy hol tartasz
 
 Sok ember úgy tekint saját jelenlegi helyzetére, mintha az végleges ítélet volna.
@@ -645,7 +641,7 @@ A kérdés az, hogy amikor eltelik, ugyanott állsz-e majd, ahol ma…
 
 **JELENLÉTBEN RAGYOGÓ REND**
 
-**Rendeltetett Méltóság Hordozó**
+**Rendeltetett Méltósághordozó**
 
 **Máté Domokos**  
 *az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program összegyűjtője és rendszerezője*

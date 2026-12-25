@@ -10,9 +10,9 @@ tema: tanitok-es-tisztanlatas
 kereses: "tanító megítélése; hiteles forrás; mérce"
 ---
 
-> # \*\*NEM A TANÍTÓ IGAZOLJA A HELYEST.
+> # NEM A TANÍTÓ IGAZOLJA A HELYEST.
 >
-> A HELYES IGAZOLJA A TANÍTÓT.\*\*
+> A HELYES IGAZOLJA A TANÍTÓT.
 
 Ez mostantól az **MD tanítók, mesterek, vezetők és felhasznált források vizsgálatának alapelve**. Nem a tekintély, cím, népszerűség, követők száma vagy állítólagos „felsőbb forrás” dönt, hanem a tanítás megalapozhatósága, a tanító tetteivel való összhang, a következmények, a kritika elviselése, a tévedések korrigálása, valamint az élet, emberi méltóság, szabadság és felelősség tényleges szolgálata.
 

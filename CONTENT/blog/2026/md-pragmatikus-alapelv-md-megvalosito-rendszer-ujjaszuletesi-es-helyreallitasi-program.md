@@ -53,10 +53,4 @@ A program integrálja a modern önismereti eszközöket és az ősi keleti/nyuga
 
 A program hangsúlyozza, hogy ez egy **életvezési keretrendszer**, nem pedig orvosi vagy pszichoterápiás kezelés. [[1](https://www.youtube.com/watch?v=OyiT0uqANJ0)]
 
-Ha szeretnél mélyebben elmerülni a rendszerben, jelezd, hogy:
-
-- A **8 lépéses út** melyik fázisa érdekel részletesebben?
-- A **mindennapi meditációs és jelenlét-gyakorlatok** pontos menetét szeretnéd megismerni?
-- Vagy a **bőséges csere** etikai és üzleti alkalmazása érdekel?  
-    
-  2026.08.22. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.08.22. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

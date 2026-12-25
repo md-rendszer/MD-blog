@@ -71,7 +71,7 @@ Nem tudsz felgyorsulni a görbéhez. Soha nem fogsz. Egyetlen hely van, ahol nem
 
 A LÁMPA-elv egyszerű: a TISZTA ÖNTUDAT nem ítélkezik, csak megvilágít. Nem harcol a félelmeddel, csak ráirányítja a fényt. És ott kezdődik a szabadság, ahol a félelem láthatóvá válik.
 
-Ezért nem díszmondat a pendulum alatti sor. Ami látatlanul fut benned — a bizonyítási kényszer, a lemaradástól való rettegés, a görcs, amit szorgalomnak hívsz —, az irányít. Amint megnézed, veszít az erejéből. Nem azért, mert legyőzted. Azért, mert kiderült.
+Ezért nem díszmondat a pendulum alatti sor. Ami láthatatlanul fut benned — a bizonyítási kényszer, a lemaradástól való rettegés, a görcs, amit szorgalomnak hívsz —, az irányít. Amint megnézed, veszít az erejéből. Nem azért, mert legyőzted. Azért, mert kiderült.
 
 > A REND nem közeledik — kiderül.
 
@@ -107,5 +107,3 @@ De az a hely benned, ahonnan mindezt nyugodtan nézni lehet, mindig is ott volt.
 
 6 technológia, ami miatt 10 év múlva teljesen más lesz minden  
 <https://www.youtube.com/watch?v=7zSIPRuAv8k>
-
-A Főkép magyarázata: A hideg, exponenciálisan gyorsuló technológiai világot a robot és a kék fénygörbe jelképezi, míg az aranyló fény a JELENLÉTET és a láthatatlanul működő erők felismerését mutatja. A középpontban nem a gép, hanem a tudatosan szemlélő ember áll.

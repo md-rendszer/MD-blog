@@ -19,7 +19,7 @@ kereses: "Egyértelműsítő Alapvetés teljes; mi az MD és mi nem; MD kezdés"
 
 |  |
 | --- |
-| **ÁLLJ MEG EGY PILLANATRA!****Mielőtt tovább olvasol, gyakorlatot végzel, közösséghez csatlakozol vagy döntést hozol az MD Megvalósító Rendszerről, először ezt az alapvetést szükséges megismerned. Minden további tanítás, gyakorlat és közösségi forma ebből indul ki.** |
+| **ÁLLJ MEG EGY PILLANATRA!** **Mielőtt tovább olvasol, gyakorlatot végzel, közösséghez csatlakozol vagy döntést hozol az MD Megvalósító Rendszerről, először ezt az alapvetést szükséges megismerned. Minden további tanítás, gyakorlat és közösségi forma ebből indul ki.** |
 
 **Ez nem előszó, hanem a bejárat**
 
@@ -67,7 +67,7 @@ A REND, amelyhez folyamatos igazodás szükséges, nem egyszerre és nem kész e
 
 Ezt a következő lépcsőfokot senki és semmi nem adhatja oda készen egyetlen embernek sem, mert az csak az adott ember önmagából – saját felismerésén, tapasztalatán és megvalósításán keresztül – bontakozhat ki.
 
-Az emberi lény megteheti – és meg is teszi -, hogy nem igazodik a RENDHEZ. Mivel az idő végtelen, az út igazodással és igazodás nélkül is végtelen; a döntő különbség a folyamatosan megélt élet minőségében van. A RENDTŐL való eltérés többnyire szenvedést, a RENDHEZ való igazodás többnyire harmóniát eredményez. Sem a szenvedés, sem a harmónia nem vegytiszta, változatlan és a végtelenségig tartó állapot.
+Az emberi lény megteheti – és meg is teszi –, hogy nem igazodik a RENDHEZ. Mivel az idő végtelen, az út igazodással és igazodás nélkül is végtelen; a döntő különbség a folyamatosan megélt élet minőségében van. A RENDTŐL való eltérés többnyire szenvedést, a RENDHEZ való igazodás többnyire harmóniát eredményez. Sem a szenvedés, sem a harmónia nem vegytiszta, változatlan és a végtelenségig tartó állapot.
 
 **A HARMÓNIA A RENDHEZ VALÓ FOLYAMATOS IGAZODÁS EREDMÉNYE.**
 
@@ -117,11 +117,11 @@ Az Egyértelműsítő Alapvetés ezért nem lábjegyzet, nem elrejthető menüpo
 
 |  |
 | --- |
-| **AZ ELSŐ LÉPÉS:****OLVASD EL. ÁLLJ MEG. VIZSGÁLD MEG. CSAK EZUTÁN LÉPJ TOVÁBB.** |
+| **AZ ELSŐ LÉPÉS:** **OLVASD EL. ÁLLJ MEG. VIZSGÁLD MEG. CSAK EZUTÁN LÉPJ TOVÁBB.** |
 
 *Máté Domokos  
 Az MD Megvalósító Rendszer összegyűjtője és rendszerezője*
 
-Újjászületési és Helyreállítási Program |
+Újjászületési és Helyreállítási Program
 
-2026.09.19. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.09.19. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

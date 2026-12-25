@@ -10,7 +10,7 @@ tema: tarsadalom-penz-technologia
 kereses: "tömeges kiállás az igazság mellett; történelmi tiltakozások; erőszakmentes ellenállás"
 ---
 
-Kérlek, nézz utána a netten, hogy igaz ügy mellet kik, mikor és hányan álltak ki következetesen a történelem során!
+Kérlek, nézz utána a netten, hogy igaz ügy mellett kik, mikor és hányan álltak ki következetesen a történelem során!
 
 A történelem során számtalan olyan kiemelkedő pillanat volt, amikor egyének vagy csoportok morális, emberjogi vagy tudományos **„igaz ügy” mellett következetesen, sokszor életüket kockáztatva álltak ki**. Mivel az „igaz ügy” fogalma szubjektív, a történettudomány azokat a mozgalmakat tekinti ide, amelyek az egyetemes emberi jogok, a szabadság vagy a tudományos igazság védelmében léptek fel a többségi elnyomással szemben.
 
@@ -37,6 +37,6 @@ Az alábbiakban a történelem leginkább dokumentált, következetes kiállása
 - **Növekvő társadalmi bázis:** Ha az ügy valóban egyetemes igazságon alapul, az idő múlásával a támogatók száma exponenciálisan növekszik (a polgárjogi mozgalom pár fős bojkottból milliós tömeggé vált).
 - **Következetesség ára:** A felsorolt történelmi szereplők közös jellemzője, hogy a politikai nyomás, a börtön vagy a halálos fenyegetés ellenére sem változtatták meg az álláspontjukat.  
     
-  Soha nem volt olyan a történelem során, hogy az emberiség többsége kiáll volna az igazság mellett, talán ma, a gyors információ áramlás világában jött el a globális kiállás az igazság mellett ideje…(?)…
+  Soha nem volt olyan a történelem során, hogy az emberiség többsége kiállt volna az igazság mellett, talán ma, a gyors információáramlás világában jött el a globális kiállás az igazság mellett ideje…(?)…
 
 2026.08.22. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

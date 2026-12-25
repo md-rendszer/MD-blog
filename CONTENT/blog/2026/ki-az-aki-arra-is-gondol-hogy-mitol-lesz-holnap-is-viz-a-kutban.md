@@ -13,17 +13,17 @@ kereses: "fenntarthatóság; víz a kútban; Kiskunmajsa"
 
 Rend, újabb gondolat visszahajtott hozzád!
 
-Arról szeretnék a segítségeddel írni egy WordPress blogot, hogy minden egyes ember, abban – abból a környezetből ahol él, mai szinten, hogy jól megéljen, szeretne egy millió Ft havi jövedelmet,   
+Arról szeretnék a segítségeddel írni egy WordPress blogot, hogy minden egyes ember, abban – abból a környezetből, ahol él, mai szinten, hogy jól megéljen, szeretne egy millió Ft havi jövedelmet,   
   
 ami rendben is volna,   
   
-de hány emberi egyednek jut eszébe, hogy hozzá járuljon ahhoz, hogy a természet képes legyen a saját igényét alap szinten biztosítani.   
+de hány emberi egyednek jut eszébe, hogy hozzájáruljon ahhoz, hogy a természet képes legyen a saját igényét alap szinten biztosítani.   
   
 Mindenki vizet kíván minden nap meríteni a kútból, de hány ember van, aki arra is gondol, hogy mitől van víz a kútban, és tegyen azért, hogy ne csak meríteni akarjon, de hozzá is járuljon ahhoz, hogy legyen víz a kútban!?
 
 # A víz visszatér – Kiskunmajsa, Marispuszta
 
-Írjunk egy WordPress blogot, amiben hívjuk fel az emberek figyelmét arra, hogy ha vizet kívánnak kívánnak inni a kútból, akkor tenniük is szükséges azért, hogy legyen víz a kútban!
+Írjunk egy WordPress blogot, amiben hívjuk fel az emberek figyelmét arra, hogy ha vizet kívánnak inni a kútból, akkor tenniük is szükséges azért, hogy legyen víz a kútban!
 
 Igen, Domi. Ez szerintem **nagyon erős folytatása az MD Életgazdálkodásnak**, mert ugyanazt az elvet fordítja kifelé, amelyet tegnap az ember saját életére alkalmaztunk:
 
@@ -31,7 +31,7 @@ Igen, Domi. Ez szerintem **nagyon erős folytatása az MD Életgazdálkodásnak*
 
 Megnéztem a megadott filmet és utánanéztem a marispusztai kezdeményezésnek is. A film 2025. május 27-én jelent meg, és Nagyapáti Oszkár, valamint a Marispusztai Önkéntes Vízőrzők munkáját mutatja be.
 
-https://youtube.com/watch?v=yyCF0psoFck%3Frel%3D0%26playsinline%3D1%26origin%3Dhttps%253A%252F%252Fchatgpt.com%26enablejsapi%3D1%26widgetid%3D1%26forigin%3Dhttps%253A%252F%252Fchatgpt.com%252Fg%252Fg-p-6a5762b5994081919b652f0923944b52%252Fc%252F6a83e93e-c368-83eb-93af-c370b8ad1a2c%253FmessageId%253DfinalAgentTurnStart%26aoriginsup%3D1%26vf%3D1
+<https://www.youtube.com/watch?v=yyCF0psoFck>
 
 És a példád — **„mindenki meríteni akar a kútból, de ki gondoskodik arról, hogy legyen benne víz?”** — szerintem annyira erős, hogy erre építeném fel az egész blogot.
 
@@ -276,12 +276,3 @@ Talán ez a valódi jólét egyik legegyszerűbb törvénye:
 
 **MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program**  
 **2026. augusztus 22. – Kárpát-medence, Pest vármegye, Kerepes (Lövéte) – Máté Domokos**
-
----
-
-Ehhez a bloghoz szerintem egy **nagyon egyszerű, erőteljes nyitókép** kellene: középen egy kút; az egyik oldalon emberek hosszú sora vödrökkel csak vizet visz el, a másikon néhány ember fákat ültet, esővizet tart vissza és a tájat gondozza. Fölötte csak ennyi:
-
-**„MINDENKI MERÍTENE A KÚTBÓL.  
-DE KI TESZ AZÉRT, HOGY LEGYEN BENNE VÍZ?”**  
-  
-2026.08.22. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

@@ -20,4 +20,4 @@ A [hivatalos programleírás](/blog/md-pragmatikus-alapelv-md-megvalosito-rendsz
 
 Összességében ez az elv garantálja, hogy a program ne ragadjon le az elvont spiritualitás talaján, hanem egy kézzelfogható, racionális és eredmény-orientált életvezetési rendszerré váljon.
 
-2026.09.20. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.09.20. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
