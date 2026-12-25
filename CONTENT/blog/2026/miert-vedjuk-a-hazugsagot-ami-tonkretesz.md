@@ -92,7 +92,7 @@ Három kérdést hagyok itt. Elég egyre válaszolnod.
 2. **Mi segített neked, amikor egyszer mégis meg tudtad hallgatni a szembesítést?**
 3. **Hogyan szeretnéd, hogy szóljanak neked, ha hibázol?**
 
-Írd meg hozzászólásban a Facebook-bejegyzés alatt. Egy szám is elég: ha csak annyit írsz, hogy „3”, már tudom, melyik ok szólt hozzád. Minden hozzászólást elolvasok.
+Írd meg hozzászólásban a Facebook-bejegyzés alatt. Egy szám is elég: ha csak annyit írsz, hogy „3”, már tudom, melyik kérdés szólt hozzád. Minden hozzászólást elolvasok.
 
 Ha van valaki, akinek ma különösen jól jönne ez az írás, küldd el neki. Magyarázat sem kell hozzá, elég ennyi: „Ezt olvasd el, rád gondoltam.” Minden továbbadott igaz szó egy bezárt rés.
 

@@ -18,7 +18,7 @@ Mielőtt továbbolvasol, gondolj egy mondatra, amelyet az elmúlt héten kimondt
 
 > „A baj nem az, hogy az emberek nem tudják az igazságot, hanem, hogy tudják, és még is...(?)...
 > Pedig az igazság mindig MEGTART, de a hazugság SOHA, mert a hazug ember hamarább utol érik, mint a sánta kutyát.
-> Ha az alkohol, és igen, öl, butít, nyomorba dönt, elpusztít, akkor az a helytelenségre, a tiszteletlenségre, a hazugságra, mint elkerülhető, egyértelműen rossz »viselkedésekre«, viselkedésekre, amiket bármely ember elkerülhet, ha akar, halmozottan, billiárdszor nagyobb mértékben igaz!"
+> Ha az alkohol, és igen, öl, butít, nyomorba dönt, elpusztít, akkor az a helytelenségre, a tiszteletlenségre, a hazugságra, mint elkerülhető, egyértelműen rossz »viselkedésekre«, viselkedésekre, amiket bármely ember elkerülhet, ha akar, halmozottan, billiárdszor nagyobb mértékben igaz!”
 
 ## Előbb egy őszinte megjegyzés
 
@@ -111,7 +111,7 @@ Három kérdést hagyok itt. Elég egyre válaszolnod.
 2. **Mi az a „kis hazugság”, amelyet a legtöbben ártalmatlannak tartanak, te mégis tudod, hogy rombol?**
 3. **Volt olyan, hogy egy kimondott igazság többet megtartott, mint amennyit kockáztattál vele?**
 
-Írd meg hozzászólásban a Facebook-bejegyzés alatt. Egy szám is elég: ha csak annyit írsz, hogy „3”, már tudom, melyik ok szólt hozzád. Minden hozzászólást elolvasok.
+Írd meg hozzászólásban a Facebook-bejegyzés alatt. Egy szám is elég: ha csak annyit írsz, hogy „3”, már tudom, melyik kérdés szólt hozzád. Minden hozzászólást elolvasok.
 
 Ha van valaki, akinek ma különösen jól jönne ez az írás, küldd el neki. Magyarázat sem kell hozzá, elég ennyi: „Ezt olvasd el, rád gondoltam.” Minden továbbadott igaz szó egy bezárt rés.
 

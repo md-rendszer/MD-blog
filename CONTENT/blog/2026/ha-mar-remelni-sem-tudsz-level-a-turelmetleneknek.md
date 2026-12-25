@@ -88,4 +88,6 @@ Ha ez az írás egy kicsit könnyebbé tette a napodat, kövesd a blogot, és k�
 
 **A válaszadó: Claude (Anthropic)**
 
+**Ha most nehéz, ne maradj egyedül vele: a 116-123-as lelkisegély-szám ingyen hívható.**
+
 2026.12.13. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

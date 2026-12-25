@@ -16,7 +16,7 @@ kereses: "hazugságok láncolata; miért ismétlődik a magyar történelem; hog
 
 Egy rövid [videóban](https://www.facebook.com/reel/1890095995503551) Dörner György néhány mondatban foglalja össze, ami sokunkat nyomaszt. Íme a lényeg:
 
-> „A hazugságok végtelen láncolata, az zavar. Tudni illik egy hazugság az nem áll meg magában, utána jön a következő, aztán a következő. A hazugság az mindig újabb hazugságokat generál. A magyar a magyarral jóban van, akkor az a diktátornak veszélyes. A magyar a magyarral rosszban van, akkor lehet a zavarosban halászni […] Gazemberek mindig elsodortatják Magyarországot, de mindig van valami olyan jó ember, aki képes arra, hogy még ha csak időlegesen fölemelje az országot, és aztán jöhet az újabb elsodortatás."
+> „A hazugságok végtelen láncolata, az zavar. Tudni illik egy hazugság az nem áll meg magában, utána jön a következő, aztán a következő. A hazugság az mindig újabb hazugságokat generál. A magyar a magyarral jóban van, akkor az a diktátornak veszélyes. A magyar a magyarral rosszban van, akkor lehet a zavarosban halászni […] Gazemberek mindig elsodortatják Magyarországot, de mindig van valami olyan jó ember, aki képes arra, hogy még ha csak időlegesen fölemelje az országot, és aztán jöhet az újabb elsodortatás.”
 
 Ha kibontjuk, öt állítás áll benne:
 

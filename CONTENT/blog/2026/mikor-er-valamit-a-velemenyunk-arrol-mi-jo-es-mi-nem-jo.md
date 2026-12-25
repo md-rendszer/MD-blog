@@ -10,7 +10,7 @@ tema: felelosseg-es-napi-gyakorlat
 kereses: "mi a jó viselkedés; mitől értékes egy vélemény; hogyan éljek harmonikus boldog életet"
 ---
 
-> „Millió és millió ember szenved más emberek gonoszsága, ostobasága és helytelen viselkedése miatt. Ez a szenvedés a megfelelő viselkedéssel elkerülhető lenne, de a valóban megfelelő viselkedés csak a Legfelsőbb törvényeinek követéséből származik. Az emberek véleménye arról, hogy mi jó és mi nem jó, igazából csak akkor értékes és csak akkor vezet a megfelelő irányba, ha összhangban van a Legfelsőbb törvényeivel."
+> „Millió és millió ember szenved más emberek gonoszsága, ostobasága és helytelen viselkedése miatt. Ez a szenvedés a megfelelő viselkedéssel elkerülhető lenne, de a valóban megfelelő viselkedés csak a Legfelsőbb törvényeinek követéséből származik. Az emberek véleménye arról, hogy mi jó és mi nem jó, igazából csak akkor értékes és csak akkor vezet a megfelelő irányba, ha összhangban van a Legfelsőbb törvényeivel.”
 >
 > – Sivarama Swami
 

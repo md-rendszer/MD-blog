@@ -419,6 +419,408 @@
    "konyv": "A Felelősség könyve",
    "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/v-resz-gondoskodo-felelosseg/#f4-41",
    "mondat": "Az erőnlét nem hiúság. Annak a képessége, hogy el tudjam látni, amit az élet tőlem kér."
+  },
+  "4/13": {
+   "cim": "Igazmondás",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/ii-resz-jellem/#f4-13",
+   "mondat": "Aki igazat mond, annak csak a valóságra kell emlékeznie."
+  },
+  "1/17": {
+   "cim": "Hazugságok, amelyekben élünk",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/ii-resz-felismeres/#f1-17",
+   "mondat": "A kényelmes hazugság ma megvéd, holnap bezár."
+  },
+  "3/43": {
+   "cim": "Szó és tett egysége",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-43",
+   "mondat": "Egy tiszta nem többet ér, mint egy megszegett igen."
+  },
+  "1/18": {
+   "cim": "Az első igaz mondat önmagunkhoz",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/ii-resz-felismeres/#f1-18",
+   "mondat": "Egy igaz mondat több erőt ad, mint száz szép fogadalom."
+  },
+  "2/34": {
+   "cim": "Tényellenőrzés és egészséges távolság",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iv-resz-kapcsolati-tukrok/#f2-34",
+   "mondat": "A leírt tény nem hagyja magát elferdíteni."
+  },
+  "1/55": {
+   "cim": "A horog nélküli ajánlat",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/vi-resz-az-md-utja-a-vilagban/#f1-55",
+   "mondat": "A horog nélküli ajánlat nem tart vissza. Szabadon engedi, hogy maradj."
+  },
+  "2/19": {
+   "cim": "A személyi kultusz veszélye",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/ii-resz-az-ego-mukodese/#f2-19",
+   "mondat": "Kultusz ott születik, ahol valaki átadja, ami az övé: a saját felelősségét."
+  },
+  "2/45": {
+   "cim": "A belső indíték felismerése",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/v-resz-tiszta-onvizsgalat/#f2-45",
+   "mondat": "Az egónak nagyon jól áll a szeretet ruhája."
+  },
+  "3/11": {
+   "cim": "Lelkiismeret",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/ii-resz-belso-iranytu/#f3-11",
+   "mondat": "A lelkiismeret nem gyaláz, hanem jelez. Nem a múltba ragad, hanem a következő lépést mutatja."
+  },
+  "2/41": {
+   "cim": "Tény, történet, érzés",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/v-resz-tiszta-onvizsgalat/#f2-41",
+   "mondat": "Ritkán a valósággal küzdesz. Többnyire a történettel, amelyet köré építettél."
+  },
+  "2/21": {
+   "cim": "Félelem",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iii-resz-belso-mintak/#f2-21",
+   "mondat": "A félelem jó őr, de rossz király."
+  },
+  "2/39": {
+   "cim": "Bizalom és ellenőrzés",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iv-resz-kapcsolati-tukrok/#f2-39",
+   "mondat": "Méltóság mindenkinek, bizalom a tettek nyomán."
+  },
+  "5/57": {
+   "cim": "Példává váló tett",
+   "konyv": "A Cselekvés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/vi-resz-megvalosito-elet/#f5-57",
+   "mondat": "Nem azt tanulják tőlem, amit mondok. Azt, amit teszek."
+  },
+  "4/47": {
+   "cim": "Családi felelősség",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/v-resz-gondoskodo-felelosseg/#f4-47",
+   "mondat": "A család az a hely, ahol a felelősség a legkézzelfoghatóbb, és a legkönnyebb elfelejteni."
+  },
+  "3/35": {
+   "cim": "Otthon és környezet",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/iv-resz-az-elet-teruletei/#f3-35",
+   "mondat": "Az otthon nem kiállítás. Az a kérdés, hogy szolgál-e téged."
+  },
+  "4/12": {
+   "cim": "Helyesen akkor is, amikor senki sem látja",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/ii-resz-jellem/#f4-12",
+   "mondat": "Akkor is én vagyok, amikor senki sem lát. Talán akkor vagyok a leginkább."
+  },
+  "1/22": {
+   "cim": "A következő választás ereje",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/iii-resz-visszafordulas/#f1-22",
+   "mondat": "Az életet nem egyszerre választod meg, hanem választásról választásra."
+  },
+  "4/11": {
+   "cim": "Becsület",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/ii-resz-jellem/#f4-11",
+   "mondat": "A becsület nem a nagy pillanatokban születik. Ott csak megmutatkozik."
+  },
+  "6/11": {
+   "cim": "Minden ember méltósága",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/ii-resz-meltosagter/#f6-11",
+   "mondat": "A méltóság nem érdem. Mindenkit megillet: a legerősebbet és a leggyengébbet is."
+  },
+  "3/45": {
+   "cim": "Erőszakmentes működés",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-45",
+   "mondat": "A szelíd nem gyenge. Csak nem kell uralkodnia."
+  },
+  "4/19": {
+   "cim": "Méltóság",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/ii-resz-jellem/#f4-19",
+   "mondat": "A méltóságom alapja adott. Hogy mi épül rá, azt én döntöm el."
+  },
+  "1/27": {
+   "cim": "A tékozló fiú hazafordulása",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/iii-resz-visszafordulas/#f1-27",
+   "mondat": "A hazaút nem ott kezdődik, ahol megérkezel, hanem ott, ahol felkelsz."
+  },
+  "1/28": {
+   "cim": "A hazatérés belső fordulata",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/iii-resz-visszafordulas/#f1-28",
+   "mondat": "Nem kell méltónak lenned a hazatéréshez. A méltóságod otthon várt."
+  },
+  "1/57": {
+   "cim": "A visszatérés a Rendeltetett Méltóságba",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/vi-resz-az-md-utja-a-vilagban/#f1-57",
+   "mondat": "A méltóságod nem jutalom a hazaút végén. Az útravalód."
+  },
+  "3/4": {
+   "cim": "Három kérdés döntés előtt",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/i-resz-mi-a-rend/#f3-4",
+   "mondat": "Igaz-e? Helyes-e? Valós-e? A három kérdés rést nyit a minta és a tett között."
+  },
+  "1/8": {
+   "cim": "A fájdalomtól a felismerésig",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/i-resz-megallas/#f1-8",
+   "mondat": "A fájdalom kérdez. A felismerés válaszol."
+  },
+  "6/42": {
+   "cim": "Nem engem kövess",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/v-resz-peldamutatas/#f6-42",
+   "mondat": "A jó példa nem magára mutat, hanem azon túl. Nem engem kövess, hanem lásd, hogy lehet."
+  },
+  "6/30": {
+   "cim": "Tiszta megállapodások",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iii-resz-tiszta-kommunikacio/#f6-30",
+   "mondat": "A homályos megállapodás csalódást szül. A tiszta megállapodás bizalmat."
+  },
+  "5/44": {
+   "cim": "Kölcsönösen tiszta megállapodás",
+   "konyv": "A Cselekvés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/v-resz-ertek-es-penz/#f5-44",
+   "mondat": "A legtöbb konfliktus nem rosszindulatból születik. Kimondatlan feltételezésekből."
+  },
+  "3/47": {
+   "cim": "A határ megtartása",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-47",
+   "mondat": "A határ, amelyet nem tartasz meg, azt tanítja, hogy a szavad nem számít."
+  },
+  "6/23": {
+   "cim": "Tény és minősítés",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iii-resz-tiszta-kommunikacio/#f6-23",
+   "mondat": "A tény megvilágít. A minősítés ítél."
+  },
+  "6/37": {
+   "cim": "Számonkérés megszégyenítés nélkül",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iv-resz-egyuttmukodes/#f6-37",
+   "mondat": "A mulasztás nem bűn, hanem információ. Kérdezz, ne ítélj."
+  },
+  "4/33": {
+   "cim": "Vágy és függőség",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iv-resz-onuralom/#f4-33",
+   "mondat": "Vágyni nem bűn. A kérdés az, hogy ki dönt: én, vagy a vágy."
+  },
+  "1/20": {
+   "cim": "Tényekkel szemben, menekülés nélkül",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/ii-resz-felismeres/#f1-20",
+   "mondat": "A REND nem közeledik — kiderül."
+  },
+  "2/33": {
+   "cim": "Manipuláció és megtévesztés",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iv-resz-kapcsolati-tukrok/#f2-33",
+   "mondat": "Aki egyenesen kér, az a szabadságodra épít. Aki manipulál, a gyenge pontjaidra."
+  },
+  "2/20": {
+   "cim": "Viszonyítási pont helyett önálló igazodás",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/ii-resz-az-ego-mukodese/#f2-20",
+   "mondat": "Kérdezhetsz bárkit. A végső mérce mégis az, amit a REND mutat."
+  },
+  "3/55": {
+   "cim": "Középpont viharban",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/vi-resz-stabil-igazodas/#f3-55",
+   "mondat": "A kerék széle pörög. A közepe áll."
+  },
+  "6/17": {
+   "cim": "Kényszer nélkül",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/ii-resz-meltosagter/#f6-17",
+   "mondat": "Aki nem mehet el szabadon, az nem tartozik igazán. Csak bent ragadt."
+  },
+  "1/24": {
+   "cim": "A régi kör megszakítása",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/iii-resz-visszafordulas/#f1-24",
+   "mondat": "A kört nem kell egyszerre lebontani. Elég egyetlen szemet kivenni a láncból."
+  },
+  "3/14": {
+   "cim": "Tény, vágy és helyesség szétválasztása",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/ii-resz-belso-iranytu/#f3-14",
+   "mondat": "A tény megmutatja, mi van. A vágy, mit szeretnél. A helyes, merre menj."
+  },
+  "3/3": {
+   "cim": "Igazság, helyesség, valóság",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/i-resz-mi-a-rend/#f3-3",
+   "mondat": "Az igaz a tényeknél lakik, a helyes a REND-nél, a valós a mostani lépésnél."
+  },
+  "3/17": {
+   "cim": "A helyes következő lépés",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/ii-resz-belso-iranytu/#f3-17",
+   "mondat": "Nem kell az egész utat látnod. Elég a következő száz méter."
+  },
+  "4/6": {
+   "cim": "A befolyásolható rész megkeresése",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/i-resz-az-elet-kormanya/#f4-6",
+   "mondat": "A belső köröm sosem üres. Ott kezdődik minden, amit tehetek."
+  },
+  "3/13": {
+   "cim": "Megkülönböztetés",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/ii-resz-belso-iranytu/#f3-13",
+   "mondat": "Sok hang szól benned. A lelkiismeret az, amelyik után béke marad."
+  },
+  "6/22": {
+   "cim": "Meghallgatni, hogy megértsd",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iii-resz-tiszta-kommunikacio/#f6-22",
+   "mondat": "Nem elég megérteni. A másiknak éreznie kell, hogy megértetted."
+  },
+  "6/24": {
+   "cim": "Érzés és igény kimondása",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iii-resz-tiszta-kommunikacio/#f6-24",
+   "mondat": "Az érzésem az enyém. Ha kimondom, és mellé teszem, mire van szükségem, a másik tudja, mit tehet."
+  },
+  "4/53": {
+   "cim": "Napi hozzájárulás",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/vi-resz-megbizhato-ember/#f4-53",
+   "mondat": "A világ nagy része a kis hozzájárulásokból áll össze, amelyeket senki sem lát."
+  },
+  "6/31": {
+   "cim": "Együtt többet",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iv-resz-egyuttmukodes/#f6-31",
+   "mondat": "Nem kell mindenben jónak lennem. Elég, ha tudom, miben vagyok jó, és miben számíthatok másra."
+  },
+  "4/54": {
+   "cim": "Mit adtam hozzá tegnap a világhoz?",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/vi-resz-megbizhato-ember/#f4-54",
+   "mondat": "Nem az a kérdés, mit értem el tegnap. Hanem hogy mi lett jobb attól, hogy éltem."
+  },
+  "1/26": {
+   "cim": "Mit tehetek meg én, még ma?",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/iii-resz-visszafordulas/#f1-26",
+   "mondat": "A ma megtett kis lépés erősebb a holnapra tervezett nagynál."
+  },
+  "2/13": {
+   "cim": "Összehasonlítás és versengés",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/ii-resz-az-ego-mukodese/#f2-13",
+   "mondat": "Aki mások létráján mér, az sosem érkezik meg."
+  },
+  "1/21": {
+   "cim": "A választás szabadsága",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/iii-resz-visszafordulas/#f1-21",
+   "mondat": "Nem mindig választhatod meg, mi történik veled. Azt mindig, merre fordulsz utána."
+  },
+  "2/23": {
+   "cim": "Harag",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iii-resz-belso-mintak/#f2-23",
+   "mondat": "A harag határt jelez. Ne ő húzza meg helyetted."
+  },
+  "3/38": {
+   "cim": "Egy kapcsolat tiszta rendezése",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/iv-resz-az-elet-teruletei/#f3-38",
+   "mondat": "Egy kimondott mondat néha éveknyi csendet old fel."
+  },
+  "2/25": {
+   "cim": "Szégyen és bűntudat",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/iii-resz-belso-mintak/#f2-25",
+   "mondat": "A bűntudat azt mondja: rosszat tettél. A szégyen azt hazudja: rossz vagy."
+  },
+  "4/25": {
+   "cim": "A nem félmunka elve",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iii-resz-fegyelem/#f4-25",
+   "mondat": "Amit elvállalok, azt egészen végzem el, vagy tisztán leteszem."
+  },
+  "4/3": {
+   "cim": "Kifogás és magyarázkodás",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/i-resz-az-elet-kormanya/#f4-3",
+   "mondat": "A kifogás félig igaz. A másik felében van a kormány."
+  },
+  "3/20": {
+   "cim": "Kiállás a felismert helyes mellett",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/ii-resz-belso-iranytu/#f3-20",
+   "mondat": "A belső iránytű mindig mutat. A te dolgod, hogy ránézz, és lépj."
+  },
+  "3/19": {
+   "cim": "Bátorság az igazodáshoz",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/ii-resz-belso-iranytu/#f3-19",
+   "mondat": "A bátorság nem a félelem hiánya. Az, amikor a félelem ott van, de nem ő dönt."
+  },
+  "1/3": {
+   "cim": "Az automatikus élet felismerése",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/i-resz-megallas/#f1-3",
+   "mondat": "Aki észreveszi a robotpilótát, már nem egészen robotpilótán él."
+  },
+  "4/48": {
+   "cim": "Jelenlét és kötelesség az otthonban",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/v-resz-gondoskodo-felelosseg/#f4-48",
+   "mondat": "Az otthon a közös teherből és a közös figyelemből épül. Mindkettőből kiveszem a részem."
+  },
+  "3/37": {
+   "cim": "Kapcsolatok",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/iv-resz-az-elet-teruletei/#f3-37",
+   "mondat": "A kapcsolatok nem tökéletesek. De lehetnek tiszták."
+  },
+  "5/23": {
+   "cim": "A lényegre figyelni",
+   "konyv": "A Cselekvés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/iii-resz-vegrehajtas/#f5-23",
+   "mondat": "A figyelmem a legértékesebb erőforrásom. Amíg dolgozom, a feladatomé."
+  },
+  "4/15": {
+   "cim": "Megbízhatóság",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/ii-resz-jellem/#f4-15",
+   "mondat": "Egy megtartott kis igen többet ér, mint három elfelejtett nagy."
+  },
+  "4/27": {
+   "cim": "Következetesség",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iii-resz-fegyelem/#f4-27",
+   "mondat": "Egy jó nap nem változtat meg egy életet. Száz következetes nap igen."
+  },
+  "2/15": {
+   "cim": "Igazam legyen vagy REND legyen?",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/ii-resz-az-ego-mukodese/#f2-15",
+   "mondat": "Nem az a kérdés, kinek van igaza, hanem az, hogy mi igaz."
+  },
+  "2/16": {
+   "cim": "Az igazam elengedésének próbája",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/ii-resz-az-ego-mukodese/#f2-16",
+   "mondat": "Aki el tudja engedni az igazát, annak a szavára jobban lehet adni."
   }
  },
  "irasok": {
@@ -557,6 +959,201 @@
   "ha-nem-akarod-hogy-az-oregkor-szenvedes-legyen-ezt-a-4-dolgot-meg-idoben-tedd-meg": [
    "3/31",
    "4/41"
+  ],
+  "ici-pici-hazugsagokkal-indul-minden-elszakadas-az-erotol": [
+   "4/13",
+   "1/17",
+   "3/43"
+  ],
+  "a-hazugsag-addig-veri-az-embert": [
+   "1/18",
+   "4/13",
+   "2/34"
+  ],
+  "eszkozok-a-merlegen-erenyek-es-erenytelensegek": [
+   "5/43",
+   "1/55",
+   "2/19"
+  ],
+  "mi-lakik-a-szivben-moricz-zsigmond-gondolata": [
+   "2/45",
+   "3/11"
+  ],
+  "miert-rongaljak-egymast-az-emberek": [
+   "2/41",
+   "2/21",
+   "2/39"
+  ],
+  "elobb-embert-nevelni-amit-a-japan-iskolaktol-tanulhatunk": [
+   "5/57",
+   "4/47",
+   "3/35"
+  ],
+  "csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik": [
+   "4/1",
+   "4/2"
+  ],
+  "az-emberformaju-lenyrol-akibol-ember-lehet": [
+   "2/10",
+   "4/12",
+   "1/22"
+  ],
+  "lehet-e-tartosan-sikeres-aki-tiszteletlen": [
+   "4/11",
+   "6/11",
+   "3/45"
+  ],
+  "aki-embernek-hitvany-egyetlen-nemzet-tagjanak-sem-alkalmas": [
+   "6/11",
+   "4/19",
+   "4/12"
+  ],
+  "a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat": [
+   "1/27",
+   "1/28",
+   "1/57"
+  ],
+  "belso-iranytu-az-mi-koraban": [
+   "3/11",
+   "3/4",
+   "4/37"
+  ],
+  "szemelyes-erintettsegem-okan-a-videos-vallomas-leirata": [
+   "4/29",
+   "1/8",
+   "6/42"
+  ],
+  "engedely-nelkul-nem-valtoztatunk-a-tiszta-egyezseg-szabalya": [
+   "6/30",
+   "5/44",
+   "3/43"
+  ],
+  "irgalom-az-embernek-hatar-a-hazugsagnak": [
+   "3/47",
+   "6/23",
+   "6/37"
+  ],
+  "miert-vedjuk-a-hazugsagot-ami-tonkretesz": [
+   "2/17",
+   "2/47",
+   "2/49"
+  ],
+  "ha-az-alkohol-ol-mit-tesz-a-hazugsag": [
+   "1/17",
+   "4/33",
+   "1/20"
+  ],
+  "honnan-tudhatod-hogy-mi-mozgat-egy-embert": [
+   "2/33",
+   "2/34",
+   "2/39"
+  ],
+  "hany-labon-all-az-ember-akit-az-osztonos-elme-ural": [
+   "2/20",
+   "2/7",
+   "4/2"
+  ],
+  "amikor-a-test-mar-ket-labon-jar-de-az-elme-meg-nem": [
+   "3/55",
+   "1/34",
+   "4/2"
+  ],
+  "erkolcstelen-eszkozzel-nem-lehet-erkolcsos-celt-elerni": [
+   "3/45",
+   "6/17"
+  ],
+  "a-hazugsagok-vegtelen-lancolata-es-ami-megszakitja": [
+   "4/13",
+   "1/24",
+   "1/18"
+  ],
+  "mikor-er-valamit-a-velemenyunk-arrol-mi-jo-es-mi-nem-jo": [
+   "3/14",
+   "3/3",
+   "2/20"
+  ],
+  "ha-mar-remelni-sem-tudsz-level-a-turelmetleneknek": [
+   "3/17",
+   "4/45",
+   "4/6"
+  ],
+  "ki-donti-el-mi-igaz-az-emberiseg-osisegerol": [
+   "2/34",
+   "3/13",
+   "3/3"
+  ],
+  "himnuszok-a-karpatok-kozott-hogyan-mondjuk-el-jo-szoval-ami-faj": [
+   "6/22",
+   "6/24",
+   "6/11"
+  ],
+  "a-karpat-medence-lathatatlan-aranya-a-josagunk": [
+   "4/53",
+   "6/31",
+   "4/54"
+  ],
+  "a-porszem-es-a-kristaly-napi-tennivaloink-a-karpat-medenceben": [
+   "1/43",
+   "1/26",
+   "4/53"
+  ],
+  "miert-nem-ertettek-meg-jezust-a-sajat-tanitvanyai": [
+   "2/31",
+   "2/13",
+   "6/22"
+  ],
+  "az-osiek-feltortek-a-valosag-kodjat": [
+   "2/34",
+   "2/21",
+   "3/3"
+  ],
+  "szabadsag-az-hogy-nincs-diktator-folotted-mas-csak-a-teremto-rend": [
+   "1/21",
+   "2/23",
+   "4/32"
+  ],
+  "nyisd-ki-a-szived-ablakait-karacsonyi-felhivas": [
+   "2/37",
+   "3/38",
+   "2/53"
+  ],
+  "jo-ember-rossz-ember": [
+   "6/23",
+   "2/25",
+   "2/32"
+  ],
+  "ugyeskedes-avagy-valodi-beleallas": [
+   "4/25",
+   "4/12",
+   "4/3"
+  ],
+  "egy-rejtett-elet-amikor-a-tisztesseg-nem-alku-targya": [
+   "3/20",
+   "3/19"
+  ],
+  "idetlen-idokig-ugyanaz-a-nap-amig-meg-nem-valtozol": [
+   "1/3",
+   "1/47",
+   "1/24"
+  ],
+  "a-remeny-rabjai-a-belso-szabadsag-amit-senki-sem-vehet-el": [
+   "2/9",
+   "4/6"
+  ],
+  "tokeletes-nap-mi-a-legfontosabb-mielott-elsodor-a-siker": [
+   "4/48",
+   "3/37",
+   "5/23"
+  ],
+  "forrest-gump-a-megtarto-viselkedes-egyszerusege": [
+   "3/43",
+   "4/15",
+   "4/27"
+  ],
+  "valojaban-a-legtobb-ember-mit-keres": [
+   "2/15",
+   "2/51",
+   "2/16"
   ]
  }
 }
