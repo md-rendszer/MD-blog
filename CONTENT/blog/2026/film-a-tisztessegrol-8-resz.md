@@ -59,9 +59,9 @@ Ez apró jelenet, de sokan ismerjük. **Aki mindenki másról gondoskodik, az a 
 
 ## 5. Sarp levele
 
-Topraklıban Bahtiyar, a boltos, átadja Bahárnak a levelet. Sarp a halála napján hagyta nála, és azt kérte, majd együtt olvassák el, amikor elhozza ide a feleségét. Bahtiyar évekig őrizte. Ki akarta dobni, de nem volt rá képes: hátha egyszer eljön érte valaki.
+Topraklıban Bahtiyar, a boltos, átadja Baharnak a levelet. Sarp a halála napján hagyta nála, és azt kérte, majd együtt olvassák el, amikor elhozza ide a feleségét. Bahtiyar évekig őrizte. Ki akarta dobni, de nem volt rá képes: hátha egyszer eljön érte valaki.
 
-A levélben Sarp elmondja, amit soha nem mondott el Bahárnak. **Tizenegy éves volt, amikor az anyja magára hagyta.** Két évig egyedül élt. Az anyja csak vasárnaponként jött haza, adott egy kis pénzt, kitakarított, és sétált vele a faluban, hogy azt higgyék, még otthon él. Sarp egyedül mosott, egyedül vágta a haját és a körmét, hogy ne lássák rajta, hogy nincs, aki gondoskodjon róla. Az anyja azt mondta neki: ha kiderül, börtönbe zárják őt, és soha többé nem látják egymást. Ezért Sarp hazudott mindenkinek, és minden este kiakasztotta az anyja egyik ruháját a tornácra.
+A levélben Sarp elmondja, amit soha nem mondott el Baharnak. **Tizenegy éves volt, amikor az anyja magára hagyta.** Két évig egyedül élt. Az anyja csak vasárnaponként jött haza, adott egy kis pénzt, kitakarított, és sétált vele a faluban, hogy azt higgyék, még otthon él. Sarp egyedül mosott, egyedül vágta a haját és a körmét, hogy ne lássák rajta, hogy nincs, aki gondoskodjon róla. Az anyja azt mondta neki: ha kiderül, börtönbe zárják őt, és soha többé nem látják egymást. Ezért Sarp hazudott mindenkinek, és minden este kiakasztotta az anyja egyik ruháját a tornácra.
 
 Amíg egy szomszéd rá nem jött az igazságra, és Sarp árvaházba került. Felnőttként egyszer még felkereste az anyját. Az anya pénzt kért tőle, egy televíziót, és azt vágta a fejéhez, hogy az életét pazarolta rá. Azt jósolta: Sarp is el fogja hagyni a feleségét, ahogy vele is történt.
 
@@ -73,7 +73,7 @@ Ez a levél a rész szíve, és két nagyon fontos dolgot mutat meg.
 
 **Ami nálunk megáll, azt már nem adjuk tovább.** Ez az MD [REND](https://mdmegvalositorendszer.hu/fogalomtar/) egyik legmélyebb gondolata: a sérelem nem végzet, hanem döntés elé állít. Sarp a legrosszabb anyai örökségből a legjobb apai örökséget csinálta.
 
-Doruk egyszer azt mondta, hogy az apja soha nem látta őt. A levélből kiderül, hogy Sarp már a születése előtt izgatottan várta. És Nisan a rész végén kimondja, amire Bahárnak a legnagyobb szüksége volt: **„Anyu, apu nagyon szeretett téged.”**
+Doruk egyszer azt mondta, hogy az apja soha nem látta őt. A levélből kiderül, hogy Sarp már a születése előtt izgatottan várta. És Nisan a rész végén kimondja, amire Baharnak a legnagyobb szüksége volt: **„Anyu, apu nagyon szeretett téged.”**
 
 ## 6. A lány, aki biztosra akar menni
 

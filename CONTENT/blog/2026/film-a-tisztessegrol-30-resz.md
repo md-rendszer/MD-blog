@@ -29,7 +29,7 @@ Közben Hatice megtalálja Bahar féltestvérét, a gyerekek megalapítják a �
 
 ## 1. Egy kisfiú, aki mindent odaad
 
-Musza kisfia, Bora, mindegyik játékát elveszítette egy félreértés miatt. Amikor Doruk és Nisan meglátogatja, Doruk megkérdezi: **neki van egy csomó játéka otthon, Bora megkaphatja őket.**
+Musa kisfia, Bora, mindegyik játékát elveszítette egy félreértés miatt. Amikor Doruk és Nisan meglátogatja, Doruk megkérdezi: **neki van egy csomó játéka otthon, Bora megkaphatja őket.**
 
 Este Bahar észreveszi, hogy hiányoznak a játékok. Kiderül, hogy Doruk mindet odaadta Borának. Doruk fél: dühös-e az anyja?
 

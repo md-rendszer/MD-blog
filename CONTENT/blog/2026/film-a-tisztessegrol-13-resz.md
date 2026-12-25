@@ -97,7 +97,7 @@ Nem az tartja meg a másikat, ha számonkérjük, hanem az, ha jó hazajönni.
 
 A rész végén Bahar elviszi Sarp telefonját egy szervizbe, mert nem kapcsol be. Kiderül, hogy csak lemerült. A szerelő elmondja: Enver bácsinak is ilyen töltőt adott egyszer ehhez a telefonhoz.
 
-Bahar ebből már tudja: a telefont az apja küldte el neki. Az igazság darabjai lassan összeállnak.
+Bahar ebből már tudja: a telefont Enver küldte el neki. Az igazság darabjai lassan összeállnak.
 
 ## A rész mondatai
 

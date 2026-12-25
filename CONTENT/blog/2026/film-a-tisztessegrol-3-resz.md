@@ -82,7 +82,7 @@ Domi egyik alapszabálya pontosan erre a helyzetre való: *amiről nem tudjuk eg
 ## 7. Apró tisztességek és tiszteletlenségek
 
 - **Hikmet** szörnyű fenyegetéssel kényszeríti Bahart, hogy kémkedjen a párja után. A félelemre épülő „szövetség” az egyik legrombolóbb tiszteletlenség.
-- **Ceyla**, Bora anyja, kimondja, hogy nem akar sem feleség, sem anya lenni, és válni akar. A kérdése, hogy miért ítélik meg másként azt a nőt, aki elhagyja a családját, mint azt a férfit, aki ugyanezt teszi, jogos. A fia viszont közben a szeretet hiányától lesz dühös és verekedő.
+- **Jale**, Bora anyja, kimondja, hogy nem akar sem feleség, sem anya lenni, és válni akar. A kérdése, hogy miért ítélik meg másként azt a nőt, aki elhagyja a családját, mint azt a férfit, aki ugyanezt teszi, jogos. A fia viszont közben a szeretet hiányától lesz dühös és verekedő.
 - **Bahar** a lányának azt mondja: nincsenek rossz gyerekek, csak dühösek, mert még nem tudják, hogyan bánjanak az érzéseikkel. Ez a [LÁMPA-elv](https://mdmegvalositorendszer.hu/fogalomtar/) gyerekeknek: a tettet látjuk, az embert nem ítéljük el.
 - **Enver** a vacsora alatt a gyerekek kedvéért pudingot hoz, és elviszi őket a szobából, hogy ne hallják a veszekedést. Ő az egyetlen, aki a vita közepén a gyerekekre gondol.
 

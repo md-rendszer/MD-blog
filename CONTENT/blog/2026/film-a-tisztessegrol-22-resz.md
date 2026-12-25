@@ -85,9 +85,9 @@ A film ezt a jelenetet komikusan mutatja be, de érdemes komolyan venni: **a bos
 
 ## 7. Egy munkáltató, akiből hiányzik az emberség
 
-Bahart a varrodában közli a főnöke, Szema asszony, hogy kirúgja. Túl sokat hiányzik a betegsége és a gyerekei miatt. Bahar elmondja, hogy az állapota ellenére is bejárt dolgozni, és kockáztatta az életét, hogy időben elkészüljenek a munkák.
+Bahart a varrodában közli a főnöke, Şeyma asszony, hogy kirúgja. Túl sokat hiányzik a betegsége és a gyerekei miatt. Bahar elmondja, hogy az állapota ellenére is bejárt dolgozni, és kockáztatta az életét, hogy időben elkészüljenek a munkák.
 
-Szema asszony kegyetlenül válaszol: **anyjának nézi talán, hogy gondoskodjon róla?** Hamarosan dolgozni sem fog tudni, és még fizessen is érte, hogy otthon pihen?
+Şeyma asszony kegyetlenül válaszol: **anyjának nézi talán, hogy gondoskodjon róla?** Hamarosan dolgozni sem fog tudni, és még fizessen is érte, hogy otthon pihen?
 
 Bahar így felel: **ha valaki nem képes gondoskodni a dolgozóiról, ne kezdjen vállalkozást. Nem lehet embereket csak úgy a szemétbe dobni.**
 

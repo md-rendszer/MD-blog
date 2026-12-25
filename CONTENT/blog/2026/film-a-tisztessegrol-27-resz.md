@@ -111,7 +111,7 @@ Fontos tudni: **a valóságban fenyegetés és zsarolás esetén mindig segíts�
 
 A filmben sok olyan mondat hangzik el, amelyet érdemes megjegyezni. Az alábbiakat a magyar leirat alapján idézem, kisebb nyelvi simítással.
 
-> „Ember bácsi, maga egy csodálatos ember. Egyesek még a saját gyerekükkel sem törődnek ennyire.”
+> „Enver bácsi, maga egy csodálatos ember. Egyesek még a saját gyerekükkel sem törődnek ennyire.”
 >
 > – Bahar Envernek
 

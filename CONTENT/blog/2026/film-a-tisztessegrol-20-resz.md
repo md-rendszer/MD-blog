@@ -101,7 +101,7 @@ Alp közben elmondja a feleségének, hogy a múltja az övé, és azt nem adja 
 
 ## 9. Egy rossz szám, amely igazat mond
 
-A gyerekek véletlenül felhívják azt a titokzatos számot, amelynek a gazdáját Bahar régóta keresi. Az új tulajdonos szerint a számot nemrég kapta, és naponta hívják rajta egy Sirin nevű nőt.
+A gyerekek véletlenül felhívják azt a titokzatos számot, amelynek a gazdáját Bahar régóta keresi. Az új tulajdonos szerint a számot nemrég kapta, és naponta hívják rajta egy Şirin nevű nőt.
 
 Bahar szembesül azzal, ami eddig elképzelhetetlen volt. Envert kérdezi, és már nem engedi, hogy kitérjen: **meg akarja tudni az igazságot, és Envernek mindent el kell mondania.**
 

@@ -56,7 +56,7 @@ A látszat attól még fájhat, és nagy kárt tehet. Éppen ezért kell néven 
 
 > **A LÁTSZAT mindig múló állapot, a VAN örök, múlhatatlan.**
 
-> **A VAN-nak végtelensok arca, formája, ruhája van, a NINCS-nek semmilye nincs…(?)…**
+> **A VAN-nak végtelen sok arca, formája, ruhája van, a NINCS-nek semmilye nincs…(?)…**
 
 ---
 

@@ -41,7 +41,7 @@ Bahar tiltakozik: Şirin őrjítette meg őket. Enver válasza a rész legfontos
 
 Bahar elgondolkodik Enver szavain. Később odamegy hozzá, és bocsánatot kér. Igazságtalanul bánt vele, azok után, amit értük tett.
 
-Aztán kimondja, amire rájött: **Enver igaza volt. Nem hagyhatja, hogy Şirin megváltoztassa. Nem hagyhatja, hogy ő győzzön. Nem akar gonosz, zsémbes, haragtartó ember lenni, és nem akar folyton rosszat mondani Şirinről. Elvégre Enver lánya.**
+Aztán kimondja, amire rájött: **Envernek igaza volt. Nem hagyhatja, hogy Şirin megváltoztassa. Nem hagyhatja, hogy ő győzzön. Nem akar gonosz, zsémbes, haragtartó ember lenni, és nem akar folyton rosszat mondani Şirinről. Elvégre Enver lánya.**
 
 Enver így felel: **Bahar is az ő lánya. Ezt soha ne felejtse el.**
 
@@ -69,11 +69,11 @@ Este Doruk felébred, és megkérdezi, mi az a lap. Bahar elmagyarázza: azok a 
 
 ## 5. Huszonkilenc nő egy mellett
 
-Bahar bemegy a varrodába, mert nem fogadja el, hogy kirúgták. A főnöke, Szema asszony, ki akarja küldeni, de a munkatársnői felállnak: **ők sem fogadják el. Ma Bahart teszi ki, holnap őket.**
+Bahar bemegy a varrodába, mert nem fogadja el, hogy kirúgták. A főnöke, Şeyma asszony, ki akarja küldeni, de a munkatársnői felállnak: **ők sem fogadják el. Ma Bahart teszi ki, holnap őket.**
 
-Szema asszony kineveti őket: perelni csak harminc fő feletti cégnél lehet, és ők huszonkilencen vannak. Bahar ekkor megállítja a kolléganőit. Nem akarja, hogy bajba kerüljenek miatta, hiszen már két barátnője is bajba került. **Bocsánatot kér Ferdanétől, akire korábban megharagudott.**
+Şeyma asszony kineveti őket: perelni csak harminc fő feletti cégnél lehet, és ők huszonkilencen vannak. Bahar ekkor megállítja a kolléganőit. Nem akarja, hogy bajba kerüljenek miatta, hiszen már két barátnője is bajba került. **Bocsánatot kér Ferdanétől, akire korábban megharagudott.**
 
-A nők azonban nem hagyják annyiban. Másnap mind lassan dolgoznak, és késve érkeznek. Szema asszony végül kénytelen felhívni Bahart, **bocsánatot kér, és visszahívja dolgozni.**
+A nők azonban nem hagyják annyiban. Másnap mind lassan dolgoznak, és késve érkeznek. Şeyma asszony végül kénytelen felhívni Bahart, **bocsánatot kér, és visszahívja dolgozni.**
 
 **Az összefogás ereje nem a hangosságban, hanem a kitartásban van.** A varrónők nem verekedtek, nem törtek be sehova. Csak együtt maradtak. Ez a rész szép ellenpontja annak, amit Ceyda és Jeliz tett: a bosszú bajt hozott, a békés kiállás igazságot.
 
@@ -153,7 +153,7 @@ A rész legfontosabb mondata.
 
 > „Ma még Bahart teszed ki, holnap pedig már minket.”
 >
-> – a varroda munkatársnői Szema asszonynak
+> – a varroda munkatársnői Şeyma asszonynak
 
 > „Bárki elkaphatja a hajtetűt, és bármikor, mindenkivel megeshet.”
 >

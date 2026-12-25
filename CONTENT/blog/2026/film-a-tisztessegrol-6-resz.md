@@ -47,7 +47,7 @@ Ahogy a [4. részről szóló írás](/blog/film-a-tisztessegrol-4-resz/) mondta
 
 ## 3. „Ha nem szeretsz is, szükségem van rád”
 
-Bahar végül egy orvos, Ceyla segítségével mégis bejut az anyjához, aki eszméletlenül fekszik. Leül mellé, és elmondja neki azt, amit húsz éve nem tudott:
+Bahar végül egy orvos, Jale segítségével mégis bejut az anyjához, aki eszméletlenül fekszik. Leül mellé, és elmondja neki azt, amit húsz éve nem tudott:
 
 Akkor is szüksége van rá, ha nem szereti, ha kitagadja, ha nem törődik vele, ha kiabál a gyerekeivel. Akkor is, ha soha nem bocsát meg neki. Csak ne haljon meg.
 
@@ -68,7 +68,7 @@ Bahar is fél: attól, hogy a lánya csalódik. Ez a pillanat megmutatja, milyen
 - **Bahar és a „magánnyomozó”:** a munkatársa, Ferdane azt tervezi, hogy a munkanélküli bátyját „magánnyomozóként” ajánlja egy féltékeny asszonynak, pénzért. Bahar csendben megmondja: ő a helyében nem csinálná, mert nem szép dolog. A tisztesség néha csak ennyi: nem bólintunk rá.
 - **A mosoly:** Doruk szomorú, és Bahar megtanítja neki, amit Sarptól tanult: ha mosolyog az arcod, a szíved is mosolyogni kezd. A mosolyt nem a jókedv hozza, hanem a mosoly hozza a jókedvet.
 - **A félreértett szomszéd:** Hikmet felesége tévesen Bahart vádolja azzal, hogy a férje szeretője. Bahar határozottan kiáll magáért és a gyerekeiért. Aztán, amikor kiderül, hogy a feleség a házban leleplezheti Hikmet valódi titkát, és ezzel Ceyda élete is veszélybe kerülhet, Bahar leleményesen elsimítja a helyzetet. Hikmet hálából bármit megígér neki, és Bahar csak annyit kér: hadd maradhassanak a lakásban. A főbérlő ezután meggondolja magát.
-- **Ceyla** csak a szabályok szerint jár el: Bahar Hatice lánya, közeli rokon, ezért beengedi. A tisztesség itt egyszerűen annyi, hogy a jogos dolgot nem tagadják meg tőle.
+- **Jale** csak a szabályok szerint jár el: Bahar Hatice lánya, közeli rokon, ezért beengedi. A tisztesség itt egyszerűen annyi, hogy a jogos dolgot nem tagadják meg tőle.
 
 ## A rész mondatai
 

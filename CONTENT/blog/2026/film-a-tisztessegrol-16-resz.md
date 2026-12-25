@@ -51,7 +51,7 @@ A rész legmegrendítőbb jelenete egy vacsoránál történik. Şirin kérdező
 
 Ekkor Nisan sírni kezd. Mint kiderül: **aznap volt a születésnapja, és senki nem emlékezett rá.**
 
-Bahar összetörik. Bocsánatot kér, magát okolja. Nisan pedig, a maga hétéves bölcsességével, megvigasztalja az anyját: **tudja, miért felejtette el. Sok minden történt: Sirin néni eltűnt, az anyja kórházba került. Nem haragszik. Tudja, hogy az anyja soha nem felejti el.**
+Bahar összetörik. Bocsánatot kér, magát okolja. Nisan pedig, a maga hétéves bölcsességével, megvigasztalja az anyját: **tudja, miért felejtette el. Sok minden történt: Şirin néni eltűnt, az anyja kórházba került. Nem haragszik. Tudja, hogy az anyja soha nem felejti el.**
 
 Ez a mondat egyszerre szívmelengető és fájdalmas. **Nisan olyan érettséggel bocsát meg, amely egy felnőttnek is becsületére válna.** Ugyanakkor ismét egy gyerek az, aki a felnőttek terhét viszi. A [13. részben](/blog/film-a-tisztessegrol-13-resz/) Bahar azt tanította neki, hogy a felejtés nem a szeretet hiánya. Most Nisan tanítja ugyanezt vissza az anyjának.
 

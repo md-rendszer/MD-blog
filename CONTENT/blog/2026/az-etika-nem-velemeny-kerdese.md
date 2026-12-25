@@ -18,9 +18,9 @@ kereses: "mi az etika; etikai alapelvek; etika nem lehet alku tárgya; univerzá
 
 Figyeld meg, hogyan beszél az etikáról ugyanaz az ember különböző állapotokban.
 
-Amikor dühös, az etika azt jelenti neki: *„Megérdemli."* Amikor fél: *„Ebben a helyzetben ez belefér."* Amikor nyerni akar: *„Mindenki így csinálja."* Amikor bántották: *„Most én jövök."* A szavak ugyanazok maradnak – helyes, igazságos, jogos –, csak a tartalmuk csúszik el arra, amerre a pillanatnyi állapot húzza.
+Amikor dühös, az etika azt jelenti neki: *„Megérdemli.”* Amikor fél: *„Ebben a helyzetben ez belefér.”* Amikor nyerni akar: *„Mindenki így csinálja.”* Amikor bántották: *„Most én jövök.”* A szavak ugyanazok maradnak – helyes, igazságos, jogos –, csak a tartalmuk csúszik el arra, amerre a pillanatnyi állapot húzza.
 
-Ez az [ÖSZTÖNÖS ÖNTUDAT](https://mdmegvalositorendszer.hu/fogalomtar/) működése. Az ösztönös én nem az igazat keresi, hanem azt, ami most megvédi. És ehhez ügyesen kölcsönveszi az erkölcs szókincsét. A legtöbb igazságtalanságot nem úgy követik el, hogy kimondják: „most rosszat teszek". Hanem úgy, hogy előtte meggyőzik magukat: ez most a helyes.
+Ez az [ÖSZTÖNÖS ÖNTUDAT](https://mdmegvalositorendszer.hu/fogalomtar/) működése. Az ösztönös én nem az igazat keresi, hanem azt, ami most megvédi. És ehhez ügyesen kölcsönveszi az erkölcs szókincsét. A legtöbb igazságtalanságot nem úgy követik el, hogy kimondják: „most rosszat teszek”. Hanem úgy, hogy előtte meggyőzik magukat: ez most a helyes.
 
 Ezért van az, hogy egy dühös, félő vagy mohó elme kezében az etika nem mérce, hanem fegyver vagy kifogás.
 
@@ -71,7 +71,7 @@ Ezek az alapok minden nagy hagyományban, minden kultúrában visszatérnek, má
 
 **4. Méltóság.** Az ember cél, nem eszköz. Senkit nem használhatsz fel úgy, mintha tárgy volna – akkor sem, ha jót akarsz vele elérni. A másik méltósága nem attól függ, mit tett, mennyit ér, vagy hasznos-e neked.
 
-**5. Méltányosság.** Ugyanazzal a mércével mérj magadra és másra. Amit a magad hibájánál „érthetőnek" tartasz, azt a másikénál se nevezd „megbocsáthatatlannak". Aki két mércével mér, annak nincs mércéje.
+**5. Méltányosság.** Ugyanazzal a mércével mérj magadra és másra. Amit a magad hibájánál „érthetőnek” tartasz, azt a másikénál se nevezd „megbocsáthatatlannak”. Aki két mércével mér, annak nincs mércéje.
 
 **6. Gondoskodás.** A gyengébbet, a kiszolgáltatottat, a gyermeket, az öreget, a beteget védeni kell, nem kihasználni. Egy ember és egy közösség etikáját az mutatja meg a legtisztábban, hogyan bánik azokkal, akik nem tudnak visszaütni.
 
@@ -85,7 +85,7 @@ Ez a hét együtt a padló. Nem a mennyezet, ahová fel kell nőni – hanem az 
 
 Mert aminek ára van, azt a magasabb ajánlat elviszi.
 
-Ha az igazmondásod alku tárgya, akkor csak az a kérdés, mennyiért hazudsz. Ha a nem-ártás alku tárgya, akkor csak az, mekkora haszonért ártasz. Az alku nem egyszer, nagyban történik, hanem apránként: „csak most", „csak egy kicsit", „ebben a helyzetben más a helyzet". Minden egyes alku egy kicsit megdönti a zsinórt. Aztán egyszer azt veszed észre, hogy már nem is látod, mi a függőleges.
+Ha az igazmondásod alku tárgya, akkor csak az a kérdés, mennyiért hazudsz. Ha a nem-ártás alku tárgya, akkor csak az, mekkora haszonért ártasz. Az alku nem egyszer, nagyban történik, hanem apránként: „csak most”, „csak egy kicsit”, „ebben a helyzetben más a helyzet”. Minden egyes alku egy kicsit megdönti a zsinórt. Aztán egyszer azt veszed észre, hogy már nem is látod, mi a függőleges.
 
 Az etika éppen attól etika, hogy nem mozdul, amikor te mozdulnál. Ha a helyzettel együtt változna, nem volna rá szükség – elég volna a hangulat.
 
@@ -107,7 +107,7 @@ Ha bármelyikre a válasz *nem*, akkor ott nem az etika beszél, hanem valami m�
 
 1. **Figyeld meg a hangulatodat, mielőtt etikáról beszélsz.** Ha dühös, félő vagy sértett vagy, előbb csillapodj le. A függőónt nyugodt kézzel kell tartani.
 2. **Válassz ki egyet a hét közül.** Ma csak arra az egyre figyelj. Holnap a következőre.
-3. **Keresd meg, hol hajlítottad a zsinórt.** Hol mondtad mostanában: „ebben a helyzetben ez belefér"? Csak vedd észre.
+3. **Keresd meg, hol hajlítottad a zsinórt.** Hol mondtad mostanában: „ebben a helyzetben ez belefér”? Csak vedd észre.
 4. **Mérd vissza magad este.** Nem másokhoz, hanem a tegnapi önmagadhoz: ma egyenesebb volt-e a falam? Ez a [visszamérés](https://mdmegvalositorendszer.hu/fogalomtar/).
 
 > Tedd meg, amit itt és most képes vagy megtenni.

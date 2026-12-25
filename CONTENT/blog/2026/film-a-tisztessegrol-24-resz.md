@@ -39,7 +39,7 @@ Bahar közben semmit sem tud erről. Az ő napjai a szegénységgel, a betegség
 
 ## 2. „Ha bízol az emberekben, mi a legrosszabb, ami történhet?”
 
-Bahar elmondja Envernek, hogyan kapta vissza a munkáját: a kolléganői annyira lelassultak, hogy Szema asszony kénytelen volt visszahívni. Bahar csalódottan megjegyzi, hogy azt hitte, Szema asszony megsajnálta. **Naiv volt.**
+Bahar elmondja Envernek, hogyan kapta vissza a munkáját: a kolléganői annyira lelassultak, hogy Şeyma asszony kénytelen volt visszahívni. Bahar csalódottan megjegyzi, hogy azt hitte, Şeyma asszony megsajnálta. **Naiv volt.**
 
 Enver erre azt mondja: **nem igaz, hogy naiv. A világot az viszi előre, ha jót feltételezünk másokról, nem pedig rosszat. Ha bízunk az emberekben, mi a legrosszabb, ami történhet? Ha tévedünk, csalódunk egyet, és továbbállunk. Ennyi.**
 
@@ -77,23 +77,23 @@ Később Doruk újra a kukákba néz. Bahar nem nevet ki senkit és nem szid meg
 
 ## 6. Válás, amely nem rombolja le a gyereket
 
-Musza és Jale válása végleges lesz. Musza azt mondja, mindenük megvan, nem érti, mit akar még Jale. Jale így felel: **van hűtőjük, lakásuk, autójuk, mosógépük, de ez nem jelenti azt, hogy mindenük megvan. Azt akarja, hogy jól érezze magát az otthonában.**
+Musa és Jale válása végleges lesz. Musa azt mondja, mindenük megvan, nem érti, mit akar még Jale. Jale így felel: **van hűtőjük, lakásuk, autójuk, mosógépük, de ez nem jelenti azt, hogy mindenük megvan. Azt akarja, hogy jól érezze magát az otthonában.**
 
 A vita elmérgesedik, de Jale végül kimondja: **nem kellene veszekedniük. Elválhatnak békésen is. Ne legyenek ellenségek.**
 
 A szülők aztán elmagyarázzák a kisfiuknak, Borának: **anyu és apu szereti, és mindig vigyázni fognak rá. Mostantól két otthona lesz.**
 
-**A válás a felnőttek döntése, nem a gyereké.** Musza és Jale nem tudtak együtt maradni, de abban egyetértenek, hogy a fiuk ne érezze magát elhagyottnak. Ez a legkevesebb, amit szülők a válás közepén megtehetnek, és mégis milyen ritka.
+**A válás a felnőttek döntése, nem a gyereké.** Musa és Jale nem tudtak együtt maradni, de abban egyetértenek, hogy a fiuk ne érezze magát elhagyottnak. Ez a legkevesebb, amit szülők a válás közepén megtehetnek, és mégis milyen ritka.
 
 ## 7. Negyvenöt líra és egy fazék leves
 
-Musza Bahar szomszédságába költözik. Enver azonnal meghívja vacsorára, aztán rájön, hogy alig van pénzük. Baharnak negyvenöt lírája maradt a hónap végéig, és nem akar az anyjától kérni, mert az csak púpnak tartja.
+Musa Bahar szomszédságába költözik. Enver azonnal meghívja vacsorára, aztán rájön, hogy alig van pénzük. Baharnak negyvenöt lírája maradt a hónap végéig, és nem akar az anyjától kérni, mert az csak púpnak tartja.
 
 Enver és Bahar kitalálják: vesznek egy egész csirkét, kifőzik levesnek, a húsát rizzsel tálalják. Ennyiből lesz egy tisztességes vacsora.
 
-Vacsora közben Doruk megkérdezi, miért nem vágták félbe a szalvétákat. Bahar elárulja: **spórolásból félbe szokta vágni őket.** Musza nem szégyelli el őket, hanem azt mondja: **ezt a kis trükköt ő is eltanulja.**
+Vacsora közben Doruk megkérdezi, miért nem vágták félbe a szalvétákat. Bahar elárulja: **spórolásból félbe szokta vágni őket.** Musa nem szégyelli el őket, hanem azt mondja: **ezt a kis trükköt ő is eltanulja.**
 
-Másnap Bahar és Jeliz átmegy segíteni Muszának kipakolni.
+Másnap Bahar és Jeliz átmegy segíteni Musának kipakolni.
 
 **A vendégszeretet nem a pénztárcán múlik, hanem a szíven.** Bahar nem szégyelli a szegénységét, és nem is engedi, hogy megakadályozza abban, hogy adjon. Egy fazék leves és két félbevágott szalvéta több méltóságot hordoz, mint bármilyen díszvacsora.
 
@@ -103,7 +103,7 @@ Enver elmondja Baharnak, hogy Arif szerelmes egy lányba, aki nem viszonozza az 
 
 Bahar azt feleli: **talán a lánynak más gondjai vannak, és most nincs ideje egy komoly kapcsolatra. Nem tudhatják. Nem kell rögtön ítélkezni mások felett.**
 
-Ugyanezt mondja Jeliznek is, aki azt képzeli, hogy Musza beleszeretett: **ne feltételezzen rögtön ilyesmit. Musza egyszerűen kedves ember.**
+Ugyanezt mondja Jeliznek is, aki azt képzeli, hogy Musa beleszeretett: **ne feltételezzen rögtön ilyesmit. Musa egyszerűen kedves ember.**
 
 **Mások szívét nem ismerhetjük, ezért ne ítéljük meg őket elhamarkodottan.** Bahar mondata szelíd, és talán többet árul el róla, mint amennyit ő maga gondolna.
 
@@ -133,11 +133,11 @@ A rész legfontosabb mondata.
 
 > „Van egy hűtőnk, egy lakásunk, egy autónk, egy mosógépünk, de ez nem azt jelenti, hogy mindenünk megvan. Azt akarom, hogy jól érezzem magam az otthonomban.”
 >
-> – Jale Muszának
+> – Jale Musának
 
 > „Nem kéne veszekednünk. Elválhatnánk békésen is. Ne legyünk ellenségek.”
 >
-> – Jale Muszának
+> – Jale Musának
 
 > „Anyu és apu szeretnek, és mindig vigyáznak rád. Mostantól két otthonod is van.”
 >
@@ -155,7 +155,7 @@ Egy kis humor a komoly pillanatban.
 
 > „Ezt a kis trükköt én is eltanulom.”
 >
-> – Musza a félbevágott szalvétákról
+> – Musa a félbevágott szalvétákról
 
 ## Mit vihetsz magaddal a huszonnegyedik részből?
 

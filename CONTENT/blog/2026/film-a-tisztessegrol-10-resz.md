@@ -173,7 +173,7 @@ Egy orvos, aki nemcsak a betegséget látja, hanem az embert is.
 
 ## Röviden
 
-Az *Egy csodálatos asszony* tizedik része a harcról szól, amelyet az ember azokért vív, akiket szeret. Bahar súlyos betegségéről értesül, és először tagadja, elhallgatja, játéknak álcázza. A névtelen hívónak bosszú helyett megbocsátást ígér, mert Sarp egykor azt mondta neki: erős vagy, mert Bahar vagy. Határt húz az apjának, aki csak süteményt hoz a gyerekeinek, de a nehéz napokban nem vette fel a telefont, és Enver ettől a bűntudattól végre elindul a jóvátétel útján. A rész végén Bahar beismeri, hogy tévedett, és vállalja a kezelést, mert anya, és élnie kell. A lánya közben az anyukák mosolyáról írt fogalmazással nyeri meg az iskolai versenyt.
+Az *Egy csodálatos asszony* tizedik része a harcról szól, amelyet az ember azokért vív, akiket szeret. Bahar súlyos betegségéről értesül, és először tagadja, elhallgatja, játéknak álcázza. A névtelen hívónak bosszú helyett megbocsátást ígér, mert Sarp egykor azt mondta neki: erős vagy, mert Bahar vagy. Határt húz Envernek, aki csak süteményt hoz a gyerekeinek, de a nehéz napokban nem vette fel a telefont, és Enver ettől a bűntudattól végre elindul a jóvátétel útján. A rész végén Bahar beismeri, hogy tévedett, és vállalja a kezelést, mert anya, és élnie kell. A lánya közben az anyukák mosolyáról írt fogalmazással nyeri meg az iskolai versenyt.
 
 Ha szereted az ilyen filmeket, kövesd a blogot, mert a sorozat következő részeiről is lesz írás, és oszd meg azzal, akinek erőt adhat Bahar története. Nem kötelesség ez, hanem egy csendes szolgálat a REND felé: minden jó példa, amely eljut valakihez, egy kicsit könnyebbé teszi neki a tisztességet.
 

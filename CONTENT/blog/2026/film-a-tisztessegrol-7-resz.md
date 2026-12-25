@@ -55,11 +55,11 @@ Ez szépen kapcsolódik az [5. rész](/blog/film-a-tisztessegrol-5-resz/) ígér
 
 ## 3. Két apa, két kegyes hazugság
 
-Ugyanerre a vásárra Bora, Musa fia is visz süteményt. Az anyja, Ceyla, nem akart sütni, mert úgy érzi, az iskola elvárja, hogy az anyák „háztartási gépek” legyenek. Musa egész éjjel süt helyette, és reggel azt mondja a fiának: el fogja mondani, hogy anya sütötte.
+Ugyanerre a vásárra Bora, Musa fia is visz süteményt. Az anyja, Jale, nem akart sütni, mert úgy érzi, az iskola elvárja, hogy az anyák „háztartási gépek” legyenek. Musa egész éjjel süt helyette, és reggel azt mondja a fiának: el fogja mondani, hogy anya sütötte.
 
 Ez szeretetből fakadó kegyes hazugság, hogy a kisfiú büszke lehessen az anyjára. De ugyanaz a kérdés merül fel, mint a [6. résznél](/blog/film-a-tisztessegrol-6-resz/): mennyit véd meg, és mennyit takar el? Bora nem az anyja figyelmét kapja meg, csak annak a látszatát.
 
-Ceylának közben van egy fontos felismerése is. Egy régi ismerőse azt mondja neki: ha úgy érzi, valamit elront, próbálja kijavítani, de ne hagyja, hogy más mondja meg neki, hogy rossz anya. Ez az MD [visszamérés](https://mdmegvalositorendszer.hu/fogalomtar/) elve: nem mások ítélete a mérce, hanem az, hogy a tegnapi önmagunkhoz képest jobbak vagyunk-e.
+Jalénak közben van egy fontos felismerése is. Egy régi ismerőse azt mondja neki: ha úgy érzi, valamit elront, próbálja kijavítani, de ne hagyja, hogy más mondja meg neki, hogy rossz anya. Ez az MD [visszamérés](https://mdmegvalositorendszer.hu/fogalomtar/) elve: nem mások ítélete a mérce, hanem az, hogy a tegnapi önmagunkhoz képest jobbak vagyunk-e.
 
 ## 4. A hazugság, amelyet egy anya segít kitalálni
 
