@@ -7,7 +7,7 @@ image: 2026/basic-decency-why-it-cannot-be-bargained.avif
 image_alt: "A house on four burgundy foundation stones (Truthfulness, Your word, What is theirs, Owning up), beneath them: Respect for the other's dignity. A tag on the house: Price: not for sale"
 lead: "Lying \"just a little\", breaking your word \"just this once\", \"everyone does it\" – basic decency is not lost where we cheat big, but in the small bargains. This article shows why decency cannot be bargained with, and what to do when others don't keep it."
 kerdes: "Where have you recently struck a small bargain with your own decency – and what would you do differently today?"
-kinek: "have been let down by someone who didn't keep their word, or caught yourself giving up \"just a little\" of your decency"
+kinek: "you have been let down by someone who didn't keep their word, or caught yourself giving up \"just a little\" of your decency"
 tema: felelosseg-es-napi-gyakorlat
 kereses: "basic decency; decency is not negotiable; why honesty matters"
 ---
