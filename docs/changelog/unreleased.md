@@ -7,6 +7,7 @@
 - A román, szlovák és angol írások végén a Fogalomtár és a Program hivatkozása a központi oldal azonos nyelvű részére visz.
 - A Rólam és a Kapcsolat oldal románul, szlovákul és angolul is olvasható; a menük, a láblécek és a lefordított írások linkjei a saját nyelvű oldalra visznek.
 - A Témák oldal és mind a 14 témaoldal románul, szlovákul és angolul is elérhető, a lefordított írásokkal.
+- A Filmek oldal és az adatkezelési tájékoztató románul, szlovákul és angolul is olvasható; a láblécek a központi oldal azonos nyelvű Gyakori kérdéseire visznek.
 - A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.

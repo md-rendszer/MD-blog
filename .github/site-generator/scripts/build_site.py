@@ -1392,6 +1392,7 @@ def write_film_pages(posts: list[Document]) -> list[str]:
         "Filmek – sorozatok és egyedi filmek",
         content,
         "Filmek a tisztességről: sorozatok epizódonként és egyedi filmek ajánlói, amelyek élő példákon mutatják meg a tisztesség és a tiszteletlenség hatását – kísérő anyag az MD Megvalósító Rendszer mellé.",
+        head_extra=page_alternates("/filmek/"),
     )
     return ["/filmek/"]
 

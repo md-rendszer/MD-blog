@@ -35,3 +35,4 @@
 .kezdo .kis{padding:56px 20px}.kezdo .oldal{padding-top:40px}.kezdo .oldal blockquote{margin:24px 0;padding:14px 22px;border-left:4px solid var(--gold);background:var(--sand);font-style:italic}.kezdo .oldal blockquote p{margin:0}.kezdo .oldal a{overflow-wrap:anywhere}
 .kezdo .kis .tag{max-width:680px;margin:18px auto 0;font-size:20px}.kezdo .topic-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}.kezdo .topic-list a{text-decoration:none}.kezdo .jegyzet{margin-top:34px;font-style:italic}
 .kezdo .topic-list span{color:#6B5E4E}.kezdo .topic-list em{color:#7A5A1E}
+.kezdo .filmek h3{margin:34px 0 10px;font-size:23px;color:var(--night)}.kezdo .oldal h3{margin-inline:0}.kezdo .filmek ul{margin:-10px 0 18px}
