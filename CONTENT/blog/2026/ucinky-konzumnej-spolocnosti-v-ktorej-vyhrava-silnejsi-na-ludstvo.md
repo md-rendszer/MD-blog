@@ -7,7 +7,7 @@ image: 2026/ucinky-konzumnej-spolocnosti-v-ktorej-vyhrava-silnejsi-na-ludstvo.av
 image_alt: "Váhy: na jednej miske jediný človek pri kope zlata, na druhej deväťdesiatpäť malých postáv. Zlato ťahá váhy nadol. Nápis: Zákon silnejšieho psa"
 lead: "Najbohatšie 1 % má väčší majetok než spodných 95 % dokopy. Čo dobré a čo zlé priniesol tento svet a môže v ňom celé ľudstvo žiť v mieri? A kde sme v tomto obraze my sami?"
 kerdes: "Mal si v poslednom čase výmenu, z ktorej ste obaja vyšli lepšie? Čím to bolo?"
-kinek: "svet sa ti zdá nespravodlivý a nevieš, čo s tým môžeš urobiť ty"
+kinek: "sa ti svet zdá nespravodlivý a nevieš, čo s tým môžeš urobiť ty"
 tema: tarsadalom-penz-technologia
 kereses: "dôsledky majetkovej nerovnosti; konzumná spoločnosť; najbohatšie 1 percento; je možný svetový mier"
 ---
