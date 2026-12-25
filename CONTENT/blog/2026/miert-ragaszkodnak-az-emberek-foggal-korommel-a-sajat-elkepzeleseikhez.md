@@ -10,11 +10,11 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "meddő viták; ragaszkodás véleményhez; miért nem hallgat meg"
 ---
 
-Az emberek azért ragaszkodik a saját elképzeléseikhez, mert az elképzeléseik nem egyszerűen gondolatok a világról — hanem az a szövet, amiből az “én” – jük áll.   
+Az emberek azért ragaszkodnak a saját elképzeléseikhez, mert az elképzeléseik nem egyszerűen gondolatok a világról — hanem az a szövet, amiből az “én” – jük áll.   
   
 Minden elképzelésben ott van egy néző, egy középpont, egy mérce, akihez a kép viszonyul. Amikor az ember egy elképzelését védi, valójában nem egy állítást véd, hanem azt a valakit, aki az állítás mögött állni látszik.
 
-A mai ember, mert úgy tudja, hiszi, hogy Ő maga egy külön létező “én” a saját életében, “alapból”, mindig az általa érzékelt – tapasztalt életnek a főszereplője” kíván lenni…(?)…
+A mai ember, mert úgy tudja, hiszi, hogy Ő maga egy külön létező “én” a saját életében, “alapból”, mindig az általa érzékelt – tapasztalt életnek a főszereplője kíván lenni…(?)…
 
 Ezért nem működik az érv a ragaszkodás ellen: az érv a képet támadja, de a ragaszkodás nem a képnek szól, hanem a kép hordozójának. Elengedni egy elképzelést a felszínen annyit jelent, mint tévedni — a mélyben viszont annyit, mint egy pillanatra talaj nélkül maradni. És az énfikció pontosan ezt nem engedheti meg, mert a talajtalanság az ő számára nem kellemetlenség, hanem megszűnés.
 

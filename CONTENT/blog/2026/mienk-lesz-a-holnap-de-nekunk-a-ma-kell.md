@@ -88,8 +88,8 @@ Aki így él, annak valóban lesz holnapja – de már ma is győztesként él.
 
 **És a ma? – Az egyetlen, ami valóban a tiéd.**
 
-Miénk lesz a holnap – Paola Cortellesi filmje: – <https://indavideo.hu/video/Mienk_lesz_a_holnap_-_elozetes_16>
+Miénk lesz a holnap – Paola Cortellesi filmje: <https://indavideo.hu/video/Mienk_lesz_a_holnap_-_elozetes_16>
 
 A teljes filmet itt találtam meg, igaz nem magyarul: <https://ok.ru/video/7343409072738>
 
-2026.07.18. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.07.18. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

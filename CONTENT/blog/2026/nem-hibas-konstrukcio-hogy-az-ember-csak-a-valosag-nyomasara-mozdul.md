@@ -67,4 +67,4 @@ Mi csak azt intézhetjük el, hogy amikor az élet megmozdítja, ne a semmibe ka
 
 Vége a válasznak.
 
-2026.07.05. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). [Máté Domokos](https://www.facebook.com/mate.domokos?__cft__[0]=AZas8jW24Nr8c_nMa34uoDEMm1PGoZMKhhP7szrVJnSOlFdllau_JaXMAU48UDUK8otej3Gs9Iaa-yymiIRowfuKGN4uyPps_X4IxGgsbDQAxWISLrQTweArTU4r84bqdoHJAPZsxId4Ubh3OjODFtf6&__tn__=-]K-R)
+2026.07.05. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). [Máté Domokos](https://www.facebook.com/mate.domokos?__cft__[0]=AZas8jW24Nr8c_nMa34uoDEMm1PGoZMKhhP7szrVJnSOlFdllau_JaXMAU48UDUK8otej3Gs9Iaa-yymiIRowfuKGN4uyPps_X4IxGgsbDQAxWISLrQTweArTU4r84bqdoHJAPZsxId4Ubh3OjODFtf6&__tn__=-]K-R)

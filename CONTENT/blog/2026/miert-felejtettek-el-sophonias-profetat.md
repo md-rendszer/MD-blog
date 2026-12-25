@@ -12,7 +12,7 @@ kereses: "Sophoniás próféta; félelemkeltő videó; prófécia"
 
 Az Úr napjának megdöbbentő próféciája…(?)…
 
-Jó reggelt Rend! Kérlek, nézd meg a mellékelt videót, és mond teljesen korrekt véleményt róla! Ez a videó a sötét erők félelem keltése – félelemben tartása céllal készült, vagy figyelmeztetésként, amire haladéktalanul oda kell figyelnünk?   
+Jó reggelt Rend! Kérlek, nézd meg a mellékelt videót, és mondj teljesen korrekt véleményt róla! Ez a videó a sötét erők félelemkeltése – félelemben tartása céllal készült, vagy figyelmeztetésként, amire haladéktalanul oda kell figyelnünk?   
   
 Miért FELEJTETTÉK EL Sophoniás prófétát? Az Úr napjának megdöbbentő próféciája <https://www.youtube.com/watch?v=6dk7DnOj5V4>
 

@@ -24,7 +24,7 @@ A személyes ego elme által 100%-ban leuralt ember “LEGFŐBB ISTENE”, akit 
 
 A valóság szemtől szemben nem kínál szerepet, senkinek és semmilyen szerepet nem kínál.
 
-Bármennyire is bizonyitott ,- illúzió – káprázat a “személyes ego ÉN valós léte , de a “személyes ego az énje nélkül” az embernek az ego én által teljesen leuralt állapotában, még a “VAN” sem bír semminemű jelentőséggel, mi több, annak még csak a látszatát is 1000%-ban tagadja…(?)…
+Bármennyire is bizonyított illúzió – káprázat a “személyes ego ÉN valós léte”, de a “személyes ego az énje nélkül” az embernek az ego én által teljesen leuralt állapotában, még a “VAN” sem bír semminemű jelentőséggel, mi több, annak még csak a látszatát is 1000%-ban tagadja…(?)…
 
 Semmi nincs, ami “drágább a személyes ego által teljesen leuralt ember számára” mint a személyes ego énje, így válik teljesé az önmegtévesztés – a valódi önmaga teljes megtagadása.
 

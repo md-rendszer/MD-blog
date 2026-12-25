@@ -10,7 +10,7 @@ tema: onismeret-es-jelenlet
 kereses: "a többség véleménye nem igazság; látszat és valóság; bátorság az igazsághoz"
 ---
 
-A valóság akkor is az ami, ha az senkit sem érdekel!
+A valóság akkor is az, ami, ha az senkit sem érdekel!
 
 A valóság nem attól válik valósággá, hogy hányan hisznek benne, hányan beszélnek róla, vagy hány embernek tetszik. Nem igazodik a közvélemény-kutatásokhoz, a divathoz, a politikai érdekekhez, a nézettségi adatokhoz vagy a közösségi oldalak kedveléseihez.
 

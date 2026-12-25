@@ -329,4 +329,4 @@ Hazatérés a saját LÉTÜNK változatlan, örök alapjához.
 
 Hazatérés ahhoz, akik valójában mindig is voltunk.
 
-2026.07.12. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.07.12. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

@@ -10,11 +10,11 @@ tema: meltosag-es-ujrakezdes
 kereses: "kizsákmányolás; érzelmi kizsákmányolás; emberi méltóság"
 ---
 
-Első lépésben javasolt, hogy minden ember a rendeltetésének megfelelően viselkedjen, az az úgy mint ahogy a “Rendeltetett Méltósághordozó Emberi Lény”-ként illik, hogy viselkedjen!!!
+Első lépésben javasolt, hogy minden ember a rendeltetésének megfelelően viselkedjen, azaz úgy, ahogy a “Rendeltetett Méltósághordozó Emberi Lény”-ként illik, hogy viselkedjen!!!
 
 Ne zsákmányoljunk ki senkit, legyünk elég figyelmesek ahhoz, hogy ne engedjük kizsákmányoltatni magunkat se anyagilag se érzelmileg a velünk együtt élő – körülöttünk élő emberek által!!!
 
-Az Ember Rendeltetett Méltóság Hordozó Lény, és ez akkor is igaz, ha annak nem tesz eleget, hisz nem véletlenül, hanem rendeltetve létező.
+Az Ember Rendeltetett Méltósághordozó Lény, és ez akkor is igaz, ha annak nem tesz eleget, hisz nem véletlenül, hanem rendeltetve létező.
 
 Minden ember Rendeltetett Méltósághordozó Lény.
 

@@ -1,8 +1,8 @@
 ---
-title: Úgy működik a mesterséges intelligencia is mint a személyes egos elme…(?)…
+title: Úgy működik a mesterséges intelligencia is, mint a személyes egos elme…(?)…
 date: 2026-07-11 19:06:53
 image: 2026/ugy-mukodik-a-mesterseges-intelligencia-is-mint-a-szemelyes-egos-elme.avif
-image_alt: Úgy működik a mesterséges intelligencia is mint a személyes egos elme…(?)…
+image_alt: Úgy működik a mesterséges intelligencia is, mint a személyes egos elme…(?)…
 lead: "Miért „halandzsázik” néha a mesterséges intelligencia ahelyett, hogy bevallaná: nem tudja? Hasonlít-e ez arra, ahogy az egós emberi elme védekezik? Az írás megmutatja a lényeges különbséget, és azt is, mit tanulhatunk belőle a saját „nem tudom” kimondásáról."
 kerdes: "Neked mennyire könnyű kimondani: „ezt nem tudom” – és mi segít, hogy kimondd?"
 kinek: "érdekel, miért „hallucinál” a mesterséges intelligencia"
@@ -28,11 +28,5 @@ Mi a különbség az emberi egóhoz képest?
 - **Be tudja vallani, ha nem tud valamit:** Ha a prompt (utasítás) vagy a rendszerbeépítés kifejezetten kéri, vagy ha egyértelműen kívül esik az adatbázisán, az MI gond nélkül leírja, hogy *„Erről nincs információm”*. Egy egós elmével szemben az MI-nek ez egyáltalán nem esik nehezére, nem sérül az „önérzete”.
 
 A modern nyelvi modelleket folyamatosan tanítják arra, hogy felismerjék a saját korlátaikat, és inkább mondják azt, hogy „nem tudom”, ahelyett, hogy kitalálnának dolgokat.
-
-Ha gondolod, tovább beszélgethetünk erről. Amennyiben érdekel, szívesen kifejtem:
-
-- Hogyan próbálják a mérnökök **visszaszorítani a hallucinációkat**?
-- Mi a pontos különbség a **statisztikai valószínűség** és a valódi megértés között?
-- Hogyan lehet olyan **utasításokat (prompteket) írni**, amelyek őszinteségre kényszerítik az MI-t?
 
 2026.07.11. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

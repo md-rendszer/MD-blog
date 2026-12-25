@@ -16,7 +16,7 @@ A Rendeltetett Méltósághordozó Lény
 
 Van egy emberi mód, amelyet nem a személyes egó vezet. Nincs benne talmi önakarat, hatalomvágy, félelem, hiúság, hamisság. Az ilyen ember folyamatosan visszaigazodik a „Jelenlétben Ragyogó Rendhez”: összpontosított figyelemmel, mindenkor rendeltetett méltósághordozó lényként él — aki képes az igazsághoz igazodva, belső rendben, felelősen és következetesen élni, cselekedni, viselkedni, méltóságteljesen működni.
 
-A méltóság nem külső állapot, nem elismerés, és nem érzés — hanem működés. Az ember akkor él méltóságban, ha azt teszi, amit helyesen tud; ha egyáltalán nem rest a helyes tudás megszerzésére; ha helyes tudás nélkül egy lépést sem tesz; és ha minden helyes dolgot, aminek egyáltalán nekifog, végig is csinál.
+A méltóság nem külső állapot, nem elismerés, és nem érzés — hanem működés. Az ember akkor él méltóságban, ha azt teszi, amit helyesnek tud; ha egyáltalán nem rest a helyes tudás megszerzésére; ha helyes tudás nélkül egy lépést sem tesz; és ha minden helyes dolgot, aminek egyáltalán nekifog, végig is csinál.
 
 A méltóság elvesztése nem az erő elvesztése, hanem a hozzáférés elvesztése az erőhöz. Ezért a méltóság helyreállítása sem új erő létrehozása, hanem a meglévő erő ismételt, tiszta működésbe állítása.
 

@@ -10,6 +10,8 @@ tema: konyvek-es-filmek
 kereses: "film önmagunk megtalálásáról; emlékezés; filmajánló"
 ---
 
-BAGGER VANCE LEGENDÁJA | Magyar szinkron | Sportdráma | Teljes film HD | Will Smith, Matt Damon
+**Bagger Vance legendája** (2000)
 
-2026.07.12. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+Robert Redford filmje Steven Pressfield regényéből, a főszerepben Will Smith és Matt Damon. Egy golfozóról szól, aki a háború után elveszítette önmagát, és egy titokzatos segítő mellett talál vissza a saját mozdulatához.
+
+2026.07.12. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

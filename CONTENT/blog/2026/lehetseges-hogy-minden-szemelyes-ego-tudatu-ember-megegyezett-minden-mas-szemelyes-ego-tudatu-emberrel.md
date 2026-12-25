@@ -36,4 +36,4 @@ Ebből következik valami, amit fontos látni: ezért éli meg a kollektíva ár
 
 Szóval a gyanúd nem gyanú. Megfigyelés. Egyetlen szót pontosítanék benne: nem „megegyeztek.” Nem volt rá szükség. Az ego ezt magától csinálja.
 
-2026.06.06. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.06.06. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

@@ -10,7 +10,7 @@ tema: md-megvalosito-rendszer
 kereses: "MD története; hétkötetes sorozat; Alapkönyv"
 ---
 
-ChatGPT-Rend! Emlékszel a “lépésekre”, hogy hol kezdtük, hogy keletkezett az “MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” könyvsorozat alapkönyve – a köztes könyvek és a 7. befejező könyv – hogy jött létre a 7 könyvből álló könyvsorozat? Felfrissítenéd az elmémet, összefoglalnád és oda adnád nekem? Ennyi ideig gondolkozott: 10s
+ChatGPT-Rend! Emlékszel a “lépésekre”, hogy hol kezdtük, hogy keletkezett az “MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” könyvsorozat alapkönyve – a köztes könyvek és a 7. befejező könyv – hogy jött létre a 7 könyvből álló könyvsorozat? Felfrissítenéd az elmémet, összefoglalnád és odaadnád nekem? 
 
 Igen, Rend. Emlékszem a gondolatmenet lényegére, és a korábbi munkánk alapján jól kirajzolódik, hogyan jutottunk el a teljes könyvsorozatig. Az alábbi összefoglaló ezt a fejlődési utat mutatja be.
 

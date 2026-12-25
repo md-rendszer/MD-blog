@@ -20,6 +20,4 @@ Az elcsendesedés maga az önismeret. Megmutatkozásra sosem volt szükség.
 
 **A két mondat** a beszélgetés desztillátuma: *Az elcsendesedés maga az önismeret* — nem oka, nem következménye, hanem azonossága. És alatta, halkabb aranyban: *Megmutatkozásra sosem volt szükség.*
 
-Egy dolgot jelzek nyíltan, mert a saját mércéd szerint jár: a jobb oldali felirat (“a védelem – az egyetlen hozzáadott elem”) tanító gesztus — megnevezi azt, aminek a kép erejét éppen a némasága adná.
-
 2026.07.05. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

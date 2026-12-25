@@ -234,7 +234,7 @@ Nem értéktelen.
 
 Nem arra rendeltetett, hogy végleg szétesve maradjon.
 
-Az ember rendeltetett méltóság hordozója.
+Az ember Rendeltetett Méltósághordozó.
 
 Ezt a méltóságot azonban nem elég elméletben kijelenteni. Úgy kell élni, hogy az fokozatosan láthatóvá váljon gondolkodásunkban, döntéseinkben, kapcsolatainkban, munkánkban és szolgálatunkban.
 

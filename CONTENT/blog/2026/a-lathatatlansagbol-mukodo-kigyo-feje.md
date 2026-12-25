@@ -18,7 +18,7 @@ Minden “viselkedés” annak a lénynek a “megnyilvánítója”, aminek a �
 
 Az alábbi táblázat összefoglalja a bűnöket és az ellenük ható erényeket a klasszikus latin megnevezésekkel együtt: [[1](https://karizmatikus.hu/hitvedelem/tanitas/3099-az-erenyek-summaja/), [2](https://magalaszlo.freewb.hu/a-7-fobun-es-a-7-mennyei-ereny/)]
 
-| Főbűn (Vítium) | Orvosló erény (Virtus) | A párharc lényege |
+| Főbűn (Vitium) | Orvosló erény (Virtus) | A párharc lényege |
 | --- | --- | --- |
 | **Kevélység** *(Superbia)* | **Alázatosság** *(Humilitas)* | Az öncélú büszkeséggel szemben a saját korlátaink és hibáink elismerése. |
 | **Fösvénység** *(Avaritia)* | **Adakozás / Nagylelkűség** *(Caritas)* | Az anyagiakhoz való görcsös ragaszkodás helyett a javak megosztása másokkal. |
@@ -38,4 +38,4 @@ AKCIÓFILM ▶️ Egy legendás harcos királynő története! Tomürisz | Telje
   
 Tomürisz, **masszagéta törzsszövetség legendás ászi királynője** volt az i. e. 6. században. Hérodotosz szerint **legyőzte II. (Nagy) Kürosz perzsa királyt**, aki elesett a csatában, azután pedig levágta a világára törő kígyó fejét!
 
-2026.07.11. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.07.11. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

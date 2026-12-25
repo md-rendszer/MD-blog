@@ -12,18 +12,6 @@ kereses: "illúzió és valóság; vélemény vs igazság; tisztánlátás"
 
 Miért nem azt látja a mai ember, ami pőrén előtte VAN?
 
-A központi üzenete:
-
-> **Nem azt látjuk, ami van, hanem gyakran azt, amit hinni akarunk. A valóság közben türelmesen ott marad előttünk.**
-
-A blog bemutatja:
-
-- miként választja külön az agy az érzékelést és az értelmezést;
-- miért ragaszkodunk a számunkra kényelmes káprázathoz;
-- hogyan emeljük saját véleményünket az igazság helyére;
-- miként erősíti ezt fel a közösségi és ideológiai tükörterem;
-- milyen három kérdéssel és hét gyakorlati lépéssel térhetünk vissza ahhoz, ami tényszerűen **VAN**.
-
 „**Nem azt látjuk, ami van, hanem gyakran azt, amit hinni akarunk. A valóság közben türelmesen ott marad előttünk.”**
 
 # A valóság nem rejtőzik – mi takarjuk el

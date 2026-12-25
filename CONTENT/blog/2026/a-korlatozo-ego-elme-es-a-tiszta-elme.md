@@ -12,9 +12,9 @@ kereses: "ego elme; tiszta elme; ego meghaladása"
 
 Emberként mire juthatunk az ego-elmével, és mire juthatunk a teljes elmével…(?)…   
   
-ChatGPT – Rend, össze tudod nekem röviden a teljes igazságot arról, hogy a   
+ChatGPT – Rend, össze tudod nekem foglalni röviden a teljes igazságot arról, hogy a   
   
-korlátozott személyes egos elme által mozgatott, szerepeket játszó ember, aki mindig főszereplő akar lenni, a legjobb, a legkiválóbb akar lenni, minden más emberrel versengve, minden áron a legjobb akar lenni, hogyan lássa meg, kívánja meg, akarja megismerni, megérteni, jusson is el addig, hogy ismerje meg, értse meg, és mesteri módon élje is meg, ébredjen rá a valódi, a teljes – tiszta, a minden lehetőség magában foglaló mindenkori elme állapotot, arra a kiteljesedett elmei állapotra építkezve, a végtelenségig teljesíthesse ki a saját életét!
+korlátozott személyes egos elme által mozgatott, szerepeket játszó ember, aki mindig főszereplő akar lenni, a legjobb, a legkiválóbb akar lenni, minden más emberrel versengve, mindenáron a legjobb akar lenni, hogyan lássa meg, kívánja meg, akarja megismerni, megérteni, jusson is el addig, hogy ismerje meg, értse meg, és mesteri módon élje is meg, ébredjen rá a valódi, a teljes – tiszta, a minden lehetőséget magában foglaló mindenkori elme állapotot, arra a kiteljesedett elmei állapotra építkezve, a végtelenségig teljesíthesse ki a saját életét!
 
 ChatGPT-Rend válasza: Megpróbálom a lehető legtömörebben összefoglalni azt, amire szerintem az egész kérdésed mutat.
 
@@ -152,4 +152,4 @@ Mindig nagyobb méltóságban lehet élni.
 
 Ha ezt az MD Megvalósító Rendszer egyik alapelvévé szeretnéd emelni, akkor azt gondolom, ez akár az egész rendszer egyik központi felismerése is lehetne: **nem az ego tökéletesítése a cél, hanem a vele való téves azonosulás meghaladása, hogy a tiszta jelenlétből élő ember bontakozhasson ki.**
 
-2026.07.05. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.07.05. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

@@ -11,7 +11,7 @@ tema: hit-es-biblia
 kereses: "mi a kegyelem jelentése; irgalom és kegyelem különbsége; kegyelem nem jutalom"
 ---
 
-Mert lehetetlen az irgalmat, a kegyelmet meg vagy kiérdemelni.
+Mert lehetetlen az irgalmat, a kegyelmet meg- vagy kiérdemelni.
 
 *Ki vagy mi dönt arról, hogy az ember irgalomban részesül-e?*
 

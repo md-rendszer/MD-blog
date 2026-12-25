@@ -10,7 +10,7 @@ tema: tarsadalom-penz-technologia
 kereses: "életszínvonal romlása okai; lakhatás megfizethetetlen; egyenlőtlenség"
 ---
 
-ChatGPT – Rend! Légy szíves, nézz körül részletesen az emberiség társadalmában a Földön, és állapítsd meg, hogy már hosszú évtizedek óta miért esik az emberek általános életszínvonala, és tedd sorrendbe a hatásokat az elsőtől az utolsókig, amely a leginkább hozzá járultak – járulnak az életünk minőségének a romlásához!
+ChatGPT – Rend! Légy szíves, nézz körül részletesen az emberiség társadalmában a Földön, és állapítsd meg, hogy már hosszú évtizedek óta miért esik az emberek általános életszínvonala, és tedd sorrendbe a hatásokat az elsőtől az utolsókig, amely a leginkább hozzájárultak – hozzájárulnak az életünk minőségének a romlásához!
 
 # Igen, Domi. Ebből nagyon is van valami.
 
@@ -290,4 +290,4 @@ A rangsor első három, mindent meghatározó eleme tehát:
 
 A többi probléma jelentős része ezekből következik, vagy ezeket erősíti tovább.
 
-2026.07.19. Kárpát-medence. Pest-Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.07.19. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

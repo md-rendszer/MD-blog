@@ -82,6 +82,6 @@ Ez nem jelenti azt, hogy minden külső nehézség megszűnik. Azt viszont igen,
 
 Ez a szemlélet jól illeszkedik ahhoz a célhoz is, amelyet az MD Megvalósító Rendszerben képviselsz: nem a világ teljes irányítására törekedni, hanem azzal kezdeni a változást, amire valódi befolyásunk van.  
   
-A ChatGPT – REND kérdeztem.
+A ChatGPT – RENDET kérdeztem.
 
 2026.08.05. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

@@ -218,4 +218,4 @@ Azt kövesd, amit becsületes vizsgálódás, valós tapasztalat és tiszta lelk
 
 **Máté Domokos**  
 Az MD Megvalósító Rendszer összegyűjtője és rendszerezője  
-2026.07.11. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.07.11. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

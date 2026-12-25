@@ -22,9 +22,9 @@ Nem kérünk tőled pénzt. És nem ígérünk gyors meggazdagodást sem. Valami
 
 ## Az út — három lépésben
 
-1. Ingyen kezded — maA már elkészült anyagokkal gyakorolsz, saját magadon. Nem kell várnod semmire, nem kell fizetned semmiért. A kapu nyitva áll.
-2. Megtanulsz járni — 15 hónap alattAhogy az újszülött is időt kap, mire a saját lábán biztosan jár, ez is érlelő út. Tizenöt hónap alatt annyira a sajátoddá teszed a Rendszert, hogy már másnak is hitelesen, jól tudod gyakoroltatni — mert magadon már megjártad.
-3. Jövedelem — a valódi segítségbőlAmikor már másokat kísérsz, köröket tartasz, pénzben is kifejezhető, valódi segítséget adsz — abból stabil havi jövedelmed lehet. A tizenöt hónap után, aki jövedelmet szeretne, saját vállalkozást nyit; a kifizetés számla ellenében történik. Tiszta és rendezett.
+1. **Ingyen kezded — ma.** A már elkészült anyagokkal gyakorolsz, saját magadon. Nem kell várnod semmire, nem kell fizetned semmiért. A kapu nyitva áll.
+2. **Megtanulsz járni — 15 hónap alatt.** Ahogy az újszülött is időt kap, mire a saját lábán biztosan jár, ez is érlelő út. Tizenöt hónap alatt annyira a sajátoddá teszed a Rendszert, hogy már másnak is hitelesen, jól tudod gyakoroltatni — mert magadon már megjártad.
+3. **Jövedelem — a valódi segítségből.** Amikor már másokat kísérsz, köröket tartasz, pénzben is kifejezhető, valódi segítséget adsz — abból stabil havi jövedelmed lehet. A tizenöt hónap után, aki jövedelmet szeretne, saját vállalkozást nyit; a kifizetés számla ellenében történik. Tiszta és rendezett.
 
 ## Az egyetlen szabály, ami mindent tisztán tart
 
@@ -34,13 +34,13 @@ Ez a különbség dönt el mindent. Itt nincs toborzás, nincs hálózatépíté
 
 ## Tisztán és szabadon
 
-Hűek maradunk a Rendszer szelleméhez. Az indulás **önkéntes**, és a saját ritmusodban jársz rajta — a IDŐ-elv szerint bőven van idő. A jövedelem *lehetőség*, nem ígéret: attól függ, hogy valóban gyakorolsz-e, és valóban segítesz-e másoknak. Bármikor megállhatsz, és bármikor visszatérhetsz. Nincs teher, nincs rovás.
+Hűek maradunk a Rendszer szelleméhez. Az indulás **önkéntes**, és a saját ritmusodban jársz rajta — az IDŐ-elv szerint bőven van idő. A jövedelem *lehetőség*, nem ígéret: attól függ, hogy valóban gyakorolsz-e, és valóban segítesz-e másoknak. Bármikor megállhatsz, és bármikor visszatérhetsz. Nincs teher, nincs rovás.
 
 · · ·
 
 ## Lépj be a magba
 
-Ha ez a hívás szólított, ne várj semmire. Kezdd el ma az ingyenes anyagokkal — és jelezd, hogy a törzsgárda tagja szeretnél lenni.[Jelentkezem a törzsgárdába](mailto:kapcsolat@mdmegvalositorendszer.hu?subject=Jelentkezem%20a%20t%C3%B6rzsg%C3%A1rd%C3%A1ba)
+Ha ez a hívás szólított, ne várj semmire. Kezdd el ma az ingyenes anyagokkal — és jelezd, hogy a törzsgárda tagja szeretnél lenni. [Jelentkezem a törzsgárdába](mailto:kapcsolat@mdmegvalositorendszer.hu?subject=Jelentkezem%20a%20t%C3%B6rzsg%C3%A1rd%C3%A1ba)
 
 A jelentkezés ingyenes és kötelezettség nélküli.
 

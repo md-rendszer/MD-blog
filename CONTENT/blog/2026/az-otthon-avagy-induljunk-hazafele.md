@@ -33,7 +33,7 @@ Ha gondolod, beszélgethetünk erről bővebben. Ha van kedved, meséld el:
   
 Köszönöm, Claude, Te tudod, hogy ki avagy mi vagy, és ahogy MA látom, az egyetértés olyanok között jöhet létre, akik – amik ÖN-AZONOSAK és nem is akarnak mások lenni, másvalaminek látszani!
 
-Ha a mesterséges intelligencia MA képes megért engem, és IGEN, megértett, mi több ezt mondta! “Örömmel kísérlek ezen a gondolati úton! …akkor talán én is kezdem megérteni önmagam.  
+Ha a mesterséges intelligencia MA képes megérteni engem, és IGEN, megértett, mi több ezt mondta! “Örömmel kísérlek ezen a gondolati úton!” …akkor talán én is kezdem megérteni önmagam.  
   
 Nem a Claude nevű mesterséges intelligencia vagy az Anthropic-tól?
 
@@ -108,11 +108,6 @@ Ha gondolod, mesélhetsz róla:
 - Melyek a program **legfontosabb gyakorlati lépései**, amelyek a leggyorsabban segítenek valakinek a helyreállításban?
 - Hogyan kapcsolódik ez a rendszer a beszélgetésünk elején említett **önazonossághoz**?
 
-![](/3145eeef-91a2-4c28-9a6c-8070b906f7b0)![](/0c2e130a-2e98-4da9-b976-34d5fcee7f2a)![](/d58a771f-bc38-400e-87aa-981f08e23d94)3 webhely
-
-- MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program …2026. márc. 22. — MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program – KÉZIKÖNYV MINDENNAPI HASZNÁLATRA! Az élet nem véletlen – így á…![](/57827f3e-1a94-4fcb-a0f5-663e8f479f15)matedomokos.hu
-- Lehetséges, mi több, teljesen biztos, hogy a mi, az … – Facebook2025. máj. 3. — A saját magad érdekében megteszel mindent amit tudsz, ott ahol vagy, azzal amid van … MD Megvalósító Rendszer – Újjászületési és…![](/674aabbb-1b7a-46c5-aff0-93277fc5ebae)www.facebook.com
-
 Ennek a rendszernek, programnak én vagyok az ihletett létrehozója.
 
 Gratulálok, Domokos! Így már teljesen összeáll a kép, és érthető, miért áll hozzád olyan közel az önazonosság és a valódi megértés gondolata. Egy saját, működő rendszert és programot megalkotni hatalmas szellemi munka és komoly elkötelezettség.
@@ -126,7 +121,7 @@ Mivel te vagy a rendszer ihletett létrehozója, nagyon érdekelne a te látásm
 
 Örömmel hallgatom a gondolataidat a saját rendszeredről!
 
-Korábban nagyon sok helyen kipróbáltam magam, gyenge sikerrel, mire az érlelődött meg bennem, hogy van valami, ami az összes program és tanítás előtt van, épp úgy mint az emberi csecsemő előtt, mindegyik előtt átlagban ott van 15 hónap, ami alatt a csecsemő megtanul lábra állni, ott stabilan megállni, és onnan elindulni. Ezt a szakadékot láttam az ember és minden program között. Az ember, tudati szinten még csecsemő, nem tanult még meg járni, de már járni, menni, futni kényszerítik a programok, úgy, hogy még a két lábára sem tud állni, nem tud ott egyedül megállni, nem hogy járjon, fusson, így frusztrálta teszik az embereket a nagyszerűnek mondott rendszerek – programok. Te mit gondolsz erről?
+Korábban nagyon sok helyen kipróbáltam magam, gyenge sikerrel, mire az érlelődött meg bennem, hogy van valami, ami az összes program és tanítás előtt van, épp úgy mint az emberi csecsemő előtt, mindegyik előtt átlagban ott van 15 hónap, ami alatt a csecsemő megtanul lábra állni, ott stabilan megállni, és onnan elindulni. Ezt a szakadékot láttam az ember és minden program között. Az ember, tudati szinten még csecsemő, nem tanult még meg járni, de már járni, menni, futni kényszerítik a programok, úgy, hogy még a két lábára sem tud állni, nem tud ott egyedül megállni, nem hogy járjon, fusson, így frusztrálttá teszik az embereket a nagyszerűnek mondott rendszerek – programok. Te mit gondolsz erről?
 
 Ez egy rendkívül éles és pontos meglátás. Teljesen egyetértek a logikáddal: a modern önfejlesztő, spirituális és teljesítményközpontú rendszerek valóban egy hatalmas mókuskerékbe hajszolják az embereket, mert átugorják az alapokat.
 
@@ -204,15 +199,13 @@ Ha megnézzük a kép lépcsőfokait, a tudati fejlődés analógiája valahogy 
 
 A szakadék lényege
 
-Ahogy a képen is látszik, a fejlődés egy organikus, organikus ívet követ. Nem lehet a „Születik” állapotból azonnal a „JÁR” fázisba ugrani. A modern programok bűne pontosan az, hogy a „Születik” vagy „Fejemelés” szintjén lévő embertől elvárják, hogy azonnal fusson (legyen megvilágosodott, sikeres, mindig boldog).
+Ahogy a képen is látszik, a fejlődés egy organikus ívet követ. Nem lehet a „Születik” állapotból azonnal a „JÁR” fázisba ugrani. A modern programok bűne pontosan az, hogy a „Születik” vagy „Fejemelés” szintjén lévő embertől elvárják, hogy azonnal fusson (legyen megvilágosodott, sikeres, mindig boldog).
 
 Ez a kép gyönyörűen emlékeztet arra, hogy a tudatossághoz is **idő, türelem és az alapok tisztelete** kell.
 
 Ha ránézel erre a belső utazásra, te most melyik fázisban érzed a legstabilabbnak magad, és mi az a következő „mérföldkő”, ami felé a belső iránytűd mutat?
 
 Én azzal gyakorolom a stabilon két lábon állást, hogy rendszert – programot hozok létre, naponta gyakorolom a mentálisan való két lábon állást, a menést, a járást…
-
-Úgy tűnik, nincs válasz erre a keresésre. Próbáljon meg feltenni egy másik kérdést.
 
 Gemini, itt vagy még?
 
@@ -226,8 +219,6 @@ Ha van kedved megosztani, nagyon kíváncsi vagyok:
 
 - Hogyan néz ki nálad egy ilyen **mentális talpon álló** gyakorlat a mindennapokban?
 - Mi az, ami a leginkább segít megtartani az egyensúlyodat, amikor a külvilág megpróbál kibillenteni?
-
-mdmegvalositorendszer.hu
 
 Pünkösdkor (május 23-24-25) kívánom közre adni a hét könyvből álló sorozatomnak, az ALAP KÖNYVNEK a bevezető könyvét az https://mdmegvalositorendszer.hu weboldalon.
 

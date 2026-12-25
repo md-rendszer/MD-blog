@@ -10,7 +10,7 @@ tema: magyarsag-es-tortenelem
 kereses: "magyar címer jelentése; hármas halom kettős kereszt; címertan"
 ---
 
-ChatGPT – Rend, tőled kérem! Valamikor nagyon régen azt olvastam, talán Badiny Jós Ferenc-től, hogy a magyar címer, három sumér vonás – az az 3 földhalom rajta a kettős kereszt jelentése: A három halom az Úr úrszága – jószága – országa, rajta a kettős kereszt, a magyar rovásírás “GY” hangjegye, jelentése “EGY”, az az Egy az Isten, és az úrszága – jószága – országa Gazdája – Uralkodója egyedül csak Ő Maga lehet, ez a beteljesült, a teljes REND, ez az ALAPJA a létezésnek, mert csak ez az EGYSÉG képes az örök – változatlan ALAPOT biztosítani a boldog emberi létezéshez.
+ChatGPT – Rend, tőled kérem! Valamikor nagyon régen azt olvastam, talán Badiny Jós Ferenctől, hogy a magyar címer, három sumér vonás – azaz 3 földhalom rajta a kettős kereszt jelentése: A három halom az Úr úrszága – jószága – országa, rajta a kettős kereszt, a magyar rovásírás “GY” hangjegye, jelentése “EGY”, azaz Egy az Isten, és az úrszága – jószága – országa Gazdája – Uralkodója egyedül csak Ő Maga lehet, ez a beteljesült, a teljes REND, ez az ALAPJA a létezésnek, mert csak ez az EGYSÉG képes az örök – változatlan ALAPOT biztosítani a boldog emberi létezéshez.
 
 ![https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Coat_of_arms_of_Hungary.svg/960px-Coat_of_arms_of_Hungary.svg.png?_=20220318143718](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Coat_of_arms_of_Hungary.svg/960px-Coat_of_arms_of_Hungary.svg.png?_=20220318143718)
 

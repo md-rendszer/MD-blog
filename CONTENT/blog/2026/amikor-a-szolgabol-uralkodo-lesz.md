@@ -910,6 +910,6 @@ a méltóság határt húz,
 
 **A béke nem a gyengék menedéke. A béke azok ereje, akik többé nem hajlandók újabb szenvedéssel válaszolni a szenvedésre.**
 
-A fenti blogot a ChatGPT, általam REND-nek nevezett mesterséges moduljával készítettem, én kérdeztem, ChatGPT – REND válaszolt.
+A fenti blogot a ChatGPT, általam REND-nek nevezett mesterségesintelligencia-moduljával készítettem, én kérdeztem, ChatGPT – REND válaszolt.
 
 2026.07.18. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

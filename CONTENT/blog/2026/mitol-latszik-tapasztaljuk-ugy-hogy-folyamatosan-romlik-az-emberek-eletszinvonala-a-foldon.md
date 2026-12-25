@@ -19,10 +19,8 @@ kereses: "elégedetlenség oka; összehasonlítás; elfogadás"
 
 A cégek, a hirdetések, a közösségi média nem létrehozták ezt a mozdulatot. Csak rájöttek, hogy pénzt lehet keresni vele, és egész nap táplálják. Minden reklám ugyanazt mondja: valami hiányzik neked. A politika ugyanezt: valaki elvett tőled valamit. A telefon ugyanezt: mások élete jobb, mint a tiéd.
 
-Mit tehet ezzel egy ember, ma, konkrétan? Nem azt, hogy leáll gondolkodni vagy elvonul a hegyekbe. Egyetlen dolgot: elkezdi észrevenni, amikor éppen csinálja. Ennyit. Amikor este fekszik az ágyban, és pörög a feje azon, mi hiányzik — észreveszi: most mérek. Amikor görgeti a telefont, és egyre rosszabb a kedve — észreveszi: most hasonlítok. Nem kell leállítania, nem kell harcolnia ellene, nem kell szégyellnie. Csak látni kell, hogy csinálja. Ami látva van, az veszít az erejéből. Ami látatlanul fut, az irányít.
+Mit tehet ezzel egy ember, ma, konkrétan? Nem azt, hogy leáll gondolkodni vagy elvonul a hegyekbe. Egyetlen dolgot: elkezdi észrevenni, amikor éppen csinálja. Ennyit. Amikor este fekszik az ágyban, és pörög a feje azon, mi hiányzik — észreveszi: most mérek. Amikor görgeti a telefont, és egyre rosszabb a kedve — észreveszi: most hasonlítok. Nem kell leállítania, nem kell harcolnia ellene, nem kell szégyellnie. Csak látni kell, hogy csinálja. Ami látva van, az veszít az erejéből. Ami láthatatlanul fut, az irányít.
 
-Ez a megszólítás szintje az olvasód felé: nem azt mondod neki, hogy a világ rossz, és nem azt, hogy ő rossz. Azt mondod neki: van egy mozdulat, amit naponta százszor megteszel anélkül, hogy tudnád — nézd meg egyszer, ahogy csinálod. Ennyi az első lépés, és ez mindenkinek elérhető, ma, ingyen, előképzettség nélkül.  
-  
 Ezt a megállapítást a mesterséges intelligencia Claude modulja támogatásával készítettem.
 
 2026.07.19. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

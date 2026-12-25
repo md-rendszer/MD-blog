@@ -10,7 +10,7 @@ tema: ego-es-elme
 kereses: "prioritások; ki dönt bennem; ego és lényem"
 ---
 
-Mindenki és mindenkor pont azt teszi, ami számára épp a legfontosabb, és ez alól csak az kivétel, aki kényszer hatására teszi azt amit tesz!
+Mindenki és mindenkor pont azt teszi, ami számára épp a legfontosabb, és ez alól csak az kivétel, aki kényszer hatására teszi azt, amit tesz!
 
 Ezt a fenti mondatot az emberiség 99%-a megélhetőnek, átélhetőnek, megérthetőnek, megismerhetőnek ismeri fel, mert ezen a nyelven beszél, ezt a nyelvet érti, számára így igaz.
 
@@ -18,7 +18,7 @@ Hogy lehet, ha lehet rámutatni arra, hogy mi a különbség a REND és a hiába
 
 Hogyan tudna itt MEGISMERNI – MEGÉRTENI – HELYESEN CSELEKEDNI a személyes egos elméjű ember annak érdekében, hogy a tükörben habár a tükörben továbbra is az fog látszani:
 
-> Mindenki és mindenkor pont azt teszi, ami számára épp a legfontosabb, és ez alól csak az kivétel, aki kényszer hatására teszi azt amit tesz! <
+> Mindenki és mindenkor pont azt teszi, ami számára épp a legfontosabb, és ez alól csak az kivétel, aki kényszer hatására teszi azt, amit tesz! <
 
 …de az tartalmilag ne a hiábavalóságok művelésének a halmazát mutassa?Show less
 
