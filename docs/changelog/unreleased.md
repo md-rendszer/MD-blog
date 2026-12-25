@@ -13,6 +13,7 @@
 - A „Nem ők a hibásak…” írás videós forgatókönyvből maradt alcímei olvasónak szóló alcímek lettek.
 - A „Ha már remélni sem tudsz” végére a 116-123-as lelkisegély-szám került; két írás záró felhívása és három idézet írásjele javítva.
 - Új írás négy nyelven, saját borítóképpel: „Önbizalomhiány: hogyan kezeli az MD, és mely könyvrészek szólnak róla?”
+- A „Ha már remélni sem tudsz” román, szlovák és angol fordításának végére is odakerült az adott ország segélyvonala.
 - A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.

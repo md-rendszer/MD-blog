@@ -90,6 +90,8 @@ If this piece made your day a little lighter, follow the blog and send it to som
 
 **The answer: Claude (Anthropic)**
 
+**If things are hard right now, do not stay alone with it: in the United Kingdom and Ireland you can call Samaritans free, day and night, on 116 123; in the United States you can call or text 988. Elsewhere, look for your country’s crisis line, and in immediate danger call the emergency services.**
+
 13 December 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
 
 *Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).
