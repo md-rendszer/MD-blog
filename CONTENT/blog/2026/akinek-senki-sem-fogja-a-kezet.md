@@ -23,7 +23,7 @@ Ilyen nagyon mély szomorúságban élő ember volt Robin Williams is…(?)…
 
 Én magam, Máté Domokos, habár úgy hiszem, hogy tudva – tudom, hogy mit és hogyan kellene tennem, hogy harmonikus életet éljek, de még a tudva – tudástól is nagyon messzire van az az emberi képesség, hogy tudjunk azzal élni, amit tudva – tudunk!
 
-Ezért (is) hoztam létre az [“MD Megvalósító Rendszert – Újjászületési és Helyreállítási Program”](https://mdmegvalositorendszer.hu/) -ot, hogy amit külön – külön képtelenek vagyunk megoldani, az együtt hátha sikerülni fog…(?!?)…
+Ezért (is) gyűjtöttem össze és rendszereztem az [“MD Megvalósító Rendszert – Újjászületési és Helyreállítási Programot”](https://mdmegvalositorendszer.hu/), hogy amit külön – külön képtelenek vagyunk megoldani, az együtt hátha sikerülni fog…(?!?)…
 
 Én teszem, amit tudok, de kérlek, te is tedd hozzá, amit tudsz, hogy ne szomorúan haljunk meg!  
   
@@ -43,7 +43,7 @@ A 2014-ben bekövetkezett tragédia után a boncolási jegyzőkönyv kimutatta, 
 
 Mit mondott a felesége?
 
-Özvegye, Susan Schneider Williams a [Robin’s Wish](https://lbda.org/robins-wish) című dokumentumfilmben és több nyilatkozatában is tisztázta a helyzetet. Kijelentette: *„Nem a depresszió ölte meg Robint. A depresszió csupán egyike volt a nagyjából 50 tünetnek, és ráadásul egy kis tünet volt.”* Williams nem az életét unta meg, hanem az elméje és a teste feletti kontroll teljes elvesztése elől menekült, miközben maga sem értette, mi történik vele. [[1](https://abcnews.com/Health/robin-williams-widow-talks-devastating-effects-lewy-body/story?id=34937555), [2](https://lbda.org/robins-wish), [3](https://www.alzsd.org/robins-wish-recap-lewy-body-dementia-robin-williams-legacy/), [4](https://fherehab.com/learning/robin-williams-risk-factors)]
+Özvegye, Susan Schneider Williams a [Robin’s Wish](https://lbda.org/robins-wish) című dokumentumfilmben és több nyilatkozatában is tisztázta a helyzetet. Kijelentette: *„Nem a depresszió ölte meg Robint. A depresszió csupán egyike volt a nagyjából 50 tünetnek, és ráadásul egy kis tünet volt.”* [[1](https://abcnews.com/Health/robin-williams-widow-talks-devastating-effects-lewy-body/story?id=34937555), [2](https://lbda.org/robins-wish), [3](https://www.alzsd.org/robins-wish-recap-lewy-body-dementia-robin-williams-legacy/), [4](https://fherehab.com/learning/robin-williams-risk-factors)]
 
 A „szomorú bohóc” mítosza
 

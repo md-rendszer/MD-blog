@@ -37,6 +37,6 @@ Egyes elméletek szerint a szervezetünk „koherenciája” (összehangoltsága
 
 **Összegzés:** Ebben a keretrendszerben a betegség nem egy „hiba”, hanem egy **visszacsatolás**, amely arra emlékeztet, hogy valahol megszakadt a kapcsolatunk az Egésszel. A gyógyulás tehát nemcsak a tünetek kezelése, hanem a tudatunk visszavezetése az eredeti forráshoz.
 
-Érdekelne, hogy te a **gyógyulást** inkább egyfajta technikai folyamatnak látod, vagy inkább egy **tudati ébredésnek**, ami helyreállítja ezt az egységet?
+A betegség nem bizonyítja, hogy valaki rosszul élt, és ez a gondolat nem helyettesíti az orvosi kezelést.
 
-2026.02.15. Kárpát- medence. Pest Vármegye. Kerepes. Máté Domokos
+2026.02.15. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

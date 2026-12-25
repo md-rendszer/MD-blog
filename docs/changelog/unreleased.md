@@ -32,6 +32,7 @@
 - Kilenc tartalmi rendezés: közösségi leírás munkaterv nélkül, Jung-videó leirata helyett összefoglaló (4 nyelv), az Alapvetés egyetlen teljes példánya, 15 hónapos Program, méltóság-megfogalmazás.
 - „A könyvekből ehhez” doboz az utolsó 29 magyar írás végén is (összesen 337), szövegjavításokkal; munkaszövegek, ajánlói meghívók és országok összehasonlítása kivéve.
 - A bőséges csere döntési térképe új címképet kapott; a VOIZ-írás elején jelölve, hogy ajánlói linkeket tartalmaz.
+- „A könyvekből ehhez” doboz további öt magyar írás végén (összesen 342), pontosításokkal.
 - A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.
