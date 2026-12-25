@@ -5,7 +5,7 @@ lang: ro
 eredeti: az-erosebb-kutya-elven-mukodo-egymast-kolcsonosen-kifoszto-fogyasztoi-tarsadalmunk-hatasai-az-emberisegre
 image: 2026/efectele-asupra-omenirii-ale-societatii-de-consum-in-care-cel-mai-tare-castiga.avif
 image_alt: "O balanță: pe un taler un singur om lângă o grămadă de aur, pe celălalt nouăzeci și cinci de siluete mici. Aurul trage balanța în jos. Inscripția: Legea câinelui mai puternic"
-lead: "Cei mai bogați 1% au mai multă avere decât cei 95% de la bază la un loc. Poate trăi astfel omenirea în pace și cum se poate schimba asta fără violență? Șase pași, dintre care pe primul îl poți face chiar azi."
+lead: "Cei mai bogați 1% au mai multă avere decât cei 95% de la bază la un loc. Poate trăi astfel omenirea în pace și cum se poate schimba asta fără violență? O condiție de bază și șase pași, dintre care pe primul îl poți face chiar azi."
 kerdes: "Ai avut de curând un schimb din care ați ieșit amândoi mai câștigați? Ce l-a făcut astfel?"
 kinek: "simți că lumea e nedreaptă și nu știi ce poți face tu"
 tema: tarsadalom-penz-technologia
@@ -71,7 +71,25 @@ Este cinstit să spunem și partea grea. Potrivit istoricului Walter Scheidel, m
 - În anii 2000, în 16 din 17 țări ale Americii Latine diferențele de venit au scăzut, fără război. Au fost două cauze principale: salariile mici au recuperat din urmă, iar ajutorul a ajuns mai bine la cei săraci. Mai târziu ritmul a încetinit, deci ceea ce am obținut trebuie și păstrat.
 - Doi cercetători au comparat 323 de mari mișcări dintre 1900 și 2006. Dintre cele nonviolente, 53 la sută și-au atins scopul, dintre cele violente, 26 la sută.
 
-Din acestea și din cărțile MD se conturează șase pași. Pornesc dinăuntru și merg spre exterior.
+### Condiția de bază: fiecare să poată da
+
+**Máté Domokos adaugă:**
+
+> Fiecare, absolut fiecare om trebuie să aibă acces la posibilitatea de a lua parte la societate ca un creator de valoare și să o și facă, fără constrângere și cu bucurie!?
+
+Aceasta este temelia, tot restul se clădește pe ea. Celui care nu poate da îi rămân două roluri: să ia sau să ceară. „De tine nu e nevoie” este unul dintre cele mai tăcute jafuri, pentru că îi ia omului locul dintre ceilalți.
+
+- **Acces.** Cunoaștere, unelte, sănătate, încredere și o primă șansă. De la cel căruia îi lipsesc acestea așteptăm în zadar să creeze.
+- **Fără constrângere.** Omul nu valorează ceva pentru că aduce folos. [Demnitatea Rânduită](https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/i-resz-ki-vagyok-en/#f2-9) (în maghiară) este și a sugarului, și a bolnavului, și a bătrânului obosit. Cine nu poate da acum nu datorează nimănui nimic pentru asta.
+- **Cu bucurie.** Bucuria nu poate fi impusă prin regulament. Se pot crea însă condiții pentru ea: să ai un cuvânt de spus, să faci ceva la care te pricepi și să existe oameni pentru care contează.
+
+Există un exemplu viu. În Gramatneusiedl, în Austria, din toamna lui 2020 fiecărui om rămas mult timp fără loc de muncă i s-a oferit o muncă plătită, potrivită lui. Nimeni nu a fost obligat și nimeni nu a fost pedepsit pentru un refuz. Potrivit cercetătorilor, totuși nimeni nu a refuzat. Șomajul de lungă durată aproape a dispărut, iar participanții s-au simțit mai în siguranță și mai prețuiți. Este un singur orășel, deci nu dovedește că ar fi la fel peste tot. Arată însă că acolo oamenii au vrut să dea, de îndată ce au avut unde.
+
+Crearea de valoare înseamnă, de altfel, mult mai mult decât munca plătită. Creează valoare și cine crește un copil, îngrijește un bolnav sau repară gardul vecinului în vârstă: [Crearea de valoare](https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/v-resz-ertek-es-penz/#f5-41) (în maghiară).
+
+### Cei șase pași
+
+Pe această temelie se clădesc șase pași. Pornesc dinăuntru și merg spre exterior.
 
 **1. Încetăm cu partea noastră.** Fiecare are o jumătate pentru care răspunde. Cât timp iau și eu de unde pot, mă deosebesc doar prin mărime de cel pe care îl critic. Este singurul pas pentru care nu ai nevoie de permisiunea nimănui.
 
@@ -96,6 +114,7 @@ Averea lumii nu o poți reîmpărți. Propriile schimburi le poți însă pune �
 1. **O probă înainte de fiecare cumpărătură sau înțelegere mai mare:** ieșim amândoi mai câștigați? Dacă nu, ce lipsește?
 2. **O întrebare în fața coșului:** am nevoie de asta sau doar am fost făcut să simt o lipsă? Te ajută capitolul [Consumul conștient](https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iv-resz-onuralom/#f4-39) (în maghiară).
 3. **O datorie.** Există cineva căruia îi datorezi bani, o mulțumire sau o vorbă sinceră? Rezolv-o până duminică.
+4. **O invitație.** Există în jurul tău cineva pe care nimeni nu îl întreabă la ce se pricepe? Cere-i ceva ce el poate da.
 
 Nu va fi mâine pace pe Pământ din asta. În jurul tău însă, forța va hotărî într-un loc mai puțin.
 

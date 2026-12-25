@@ -5,7 +5,7 @@ lang: sk
 eredeti: az-erosebb-kutya-elven-mukodo-egymast-kolcsonosen-kifoszto-fogyasztoi-tarsadalmunk-hatasai-az-emberisegre
 image: 2026/ucinky-konzumnej-spolocnosti-v-ktorej-vyhrava-silnejsi-na-ludstvo.avif
 image_alt: "Váhy: na jednej miske jediný človek pri kope zlata, na druhej deväťdesiatpäť malých postáv. Zlato ťahá váhy nadol. Nápis: Zákon silnejšieho psa"
-lead: "Najbohatšie 1 % má väčší majetok než spodných 95 % dokopy. Môže takto ľudstvo žiť v mieri a ako sa to dá zmeniť bez násilia? Šesť krokov, z ktorých prvý môžeš urobiť ešte dnes."
+lead: "Najbohatšie 1 % má väčší majetok než spodných 95 % dokopy. Môže takto ľudstvo žiť v mieri a ako sa to dá zmeniť bez násilia? Jedna základná podmienka a šesť krokov, z ktorých prvý môžeš urobiť ešte dnes."
 kerdes: "Mal si v poslednom čase výmenu, z ktorej ste obaja vyšli lepšie? Čím to bolo?"
 kinek: "sa ti svet zdá nespravodlivý a nevieš, čo s tým môžeš urobiť ty"
 tema: tarsadalom-penz-technologia
@@ -71,7 +71,25 @@ Je poctivé povedať aj to ťažké. Podľa historika Waltera Scheidela priniesl
 - V prvom desaťročí 21. storočia klesli príjmové rozdiely v 16 zo 17 krajín Latinskej Ameriky, bez vojny. Hlavné príčiny boli dve: nízke mzdy dobiehali vyššie a podpora sa lepšie dostávala k chudobným. Neskôr sa to spomalilo, takže dosiahnuté treba aj udržať.
 - Dvojica výskumníkov porovnala 323 veľkých hnutí z rokov 1900 až 2006. Z nenásilných dosiahlo cieľ 53 percent, z násilných 26 percent.
 
-Z toho a z kníh MD sa rysuje šesť krokov. Začínajú sa vnútri a smerujú von.
+### Základná podmienka: aby každý mohol dávať
+
+**Máté Domokos dodáva:**
+
+> Každý, úplne každý človek musí mať prístup k tomu, aby sa mohol zúčastňovať na živote spoločnosti ako tvorca hodnôt, a aby to aj robil bez prinútenia a s radosťou!?
+
+Toto je základ, všetko ostatné stojí na ňom. Kto nemôže dávať, tomu zostávajú dve úlohy: brať alebo prosiť. „Teba netreba“ je jedno z najtichších okrádaní, lebo človeku berie miesto medzi ostatnými.
+
+- **Prístup.** Vedomosti, nástroje, zdravie, dôvera a prvá šanca. Od toho, komu chýbajú, márne čakáme, že bude tvoriť.
+- **Bez prinútenia.** Človek nemá hodnotu preto, že prináša úžitok. [Ustanovená Dôstojnosť](https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/i-resz-ki-vagyok-en/#f2-9) (v maďarčine) patrí aj dojčaťu, chorému a unavenému starému človeku. Kto teraz nemôže dávať, nikomu za to nič nedlhuje.
+- **S radosťou.** Radosť sa nedá nariadiť. Dajú sa však pre ňu vytvoriť podmienky: aby si mohol spolurozhodovať, aby si robil to, čomu rozumieš, a aby boli ľudia, ktorým na tom záleží.
+
+Existuje živý príklad, a nie je ďaleko. V rakúskom Gramatneusiedli od jesene 2020 ponúkli každému dlhodobo nezamestnanému platenú prácu šitú na mieru. Nikoho nenútili a nikoho za odmietnutie netrestali. Podľa výskumníkov ju napriek tomu neodmietol nikto. Dlhodobá nezamestnanosť takmer zmizla a účastníci sa cítili bezpečnejšie a viac si ich vážili. Je to jediné mestečko, takže to nedokazuje, že by to tak bolo všade. Ukazuje však, že tam ľudia chceli dávať, len čo mali kde.
+
+Tvorba hodnôt je navyše oveľa viac než platená práca. Hodnotu tvorí aj ten, kto vychováva dieťa, opatruje chorého alebo opraví plot staršiemu susedovi: [Tvorba hodnôt](https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/v-resz-ertek-es-penz/#f5-41) (v maďarčine).
+
+### Šesť krokov
+
+Na tomto základe stojí šesť krokov. Začínajú sa vnútri a smerujú von.
 
 **1. Prestaneme so svojím dielom.** Každý má polovicu, za ktorú zodpovedá. Kým aj ja beriem, kde môžem, líšim sa od toho, koho kritizujem, len veľkosťou. Je to jediný krok, na ktorý netreba nikoho povolenie.
 
@@ -96,6 +114,7 @@ Majetok sveta neprerozdelíš. Vlastné výmeny si však do poriadku dať môže
 1. **Jedna skúška pred každým väčším nákupom alebo dohodou:** vyjdeme z toho obaja lepšie? Ak nie, čo tomu chýba?
 2. **Jedna otázka pred košíkom:** potrebujem to, alebo ma len presvedčili, že mi niečo chýba? Pomôže kapitola [Vedomá spotreba](https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iv-resz-onuralom/#f4-39) (v maďarčine).
 3. **Jeden dlh.** Je niekto, komu dlhuješ peniaze, poďakovanie alebo úprimnú vetu? Vyrovnaj to do nedele.
+4. **Jedno pozvanie.** Je okolo teba niekto, koho sa nikto nepýta, v čom je dobrý? Popros ho o niečo, čo vie dať on.
 
 Zajtra z toho mier na Zemi nebude. Okolo teba však bude sila rozhodovať o jedno miesto menej.
 

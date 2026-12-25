@@ -5,7 +5,7 @@ lang: en
 eredeti: az-erosebb-kutya-elven-mukodo-egymast-kolcsonosen-kifoszto-fogyasztoi-tarsadalmunk-hatasai-az-emberisegre
 image: 2026/the-effects-on-humanity-of-a-consumer-society-where-the-stronger-dog-wins.avif
 image_alt: "A pair of scales: in one pan a single person beside a heap of gold, in the other ninety-five small figures. The gold pulls the scales down. Caption: The law of the stronger dog"
-lead: "The richest 1% hold more wealth than the bottom 95% put together. Can humanity live in peace like this, and how can it be changed without violence? Six steps, the first of which you can take today."
+lead: "The richest 1% hold more wealth than the bottom 95% put together. Can humanity live in peace like this, and how can it be changed without violence? One basic condition and six steps, the first of which you can take today."
 kerdes: "Have you recently had an exchange that left you both better off? What made it so?"
 kinek: "the world feels unjust to you, and you do not know what you can do about it"
 tema: tarsadalom-penz-technologia
@@ -71,7 +71,25 @@ It is only fair to tell the hard part too. According to the historian Walter Sch
 - In the 2000s, income differences fell in 16 of 17 Latin American countries, without a war. There were two main reasons: low wages caught up, and support reached the poor better. Later this slowed down, so what has been gained also has to be kept.
 - Two researchers compared 323 major movements between 1900 and 2006. Of the nonviolent ones 53 per cent reached their goal, of the violent ones 26 per cent.
 
-From these, and from the books of the MD, six steps emerge. They start within and move outwards.
+### The basic condition: that everyone can give
+
+**Máté Domokos adds:**
+
+> Everyone, every single human being, must have access to taking part in society as a creator of value, and must be able to do so without compulsion and gladly!?
+
+This is the foundation; everything else is built on it. Someone who cannot give is left with two roles: to take or to ask. "You are not needed" is one of the quietest kinds of plunder, because it takes away a person's place among the others.
+
+- **Access.** Knowledge, tools, health, trust and a first chance. From someone who lacks these we wait in vain for creation.
+- **Without compulsion.** People do not have worth because they bring a profit. [Destined Dignity](https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/i-resz-ki-vagyok-en/#f2-9) (in Hungarian) belongs to the infant, the sick and the weary old as well. Whoever cannot give now owes no one anything for it.
+- **Gladly.** Joy cannot be prescribed. Conditions for it can be created, though: that you have a say, that you do something you are good at, and that there are people to whom it matters.
+
+There is a living example. In Gramatneusiedl, Austria, from the autumn of 2020 every long-term unemployed person was offered paid work tailored to them. No one was obliged, and no one was penalised for saying no. According to the researchers, still no one turned it down. Long-term unemployment almost disappeared, and those taking part felt more secure and more valued. This is a single small town, so it does not prove that it would be the same everywhere. It does show that people there wanted to give, as soon as they had somewhere to do it.
+
+Creating value is, besides, far more than paid work. Someone who raises a child, cares for the sick or mends an elderly neighbour's fence creates value too: [Creating value](https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/v-resz-ertek-es-penz/#f5-41) (in Hungarian).
+
+### The six steps
+
+Six steps are built on this foundation. They start within and move outwards.
 
 **1. We stop doing our own part of it.** Everyone has a half for which they answer. As long as I too take wherever I can, only size sets me apart from the one I criticise. This is the only step that needs no one's permission.
 
@@ -96,6 +114,7 @@ You cannot redistribute the world's wealth. You can put your own exchanges in or
 1. **One test before every larger purchase or agreement:** will we both be better off afterwards? If not, what is missing?
 2. **One question before the basket:** do I need this, or was I only made to feel a lack? The chapter [Conscious consumption](https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iv-resz-onuralom/#f4-39) (in Hungarian) can help.
 3. **One debt.** Is there someone to whom you owe money, thanks or an honest sentence? Settle it by Sunday.
+4. **One invitation.** Is there someone around you whom no one ever asks what they are good at? Ask them for something they can give.
 
 This will not bring peace on Earth tomorrow. Around you, though, strength will decide in one place fewer.
 

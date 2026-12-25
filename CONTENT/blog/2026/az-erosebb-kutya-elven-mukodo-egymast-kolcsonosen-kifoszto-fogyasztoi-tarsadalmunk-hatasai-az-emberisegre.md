@@ -3,7 +3,7 @@ title: Az erősebb kutya elvén működő, egymást kölcsönösen kifosztó fog
 date: 2026-12-25 13:45:11
 image: 2026/az-erosebb-kutya-elven-mukodo-egymast-kolcsonosen-kifoszto-fogyasztoi-tarsadalmunk-hatasai-az-emberisegre.avif
 image_alt: "Mérleg: az egyik serpenyőben egyetlen ember egy halom arany mellett, a másikban kilencvenöt apró emberalak. Az arany lehúzza a mérleget. Felirat: Az erősebb kutya elvén"
-lead: "A leggazdagabb 1% vagyona nagyobb, mint az alsó 95%-é együtt. Élhet-e így békében az emberiség, és hogyan lehet ezen erőszak nélkül változtatni? Hat lépés, amelyből az elsőt már ma megteheted."
+lead: "A leggazdagabb 1% vagyona nagyobb, mint az alsó 95%-é együtt. Élhet-e így békében az emberiség, és hogyan lehet ezen erőszak nélkül változtatni? Egy alapfeltétel és hat lépés, amelyből az elsőt már ma megteheted."
 kerdes: "Volt mostanában olyan cseréd, amelyből mindketten jobban jöttetek ki? Mitől lett olyan?"
 kinek: "igazságtalannak érzed a világot, és nem tudod, mit kezdhetsz vele te"
 tema: tarsadalom-penz-technologia
@@ -69,7 +69,25 @@ Tisztességes elmondani a nehezét is. Walter Scheidel történész szerint a na
 - A 2000-es években 17 latin-amerikai ország közül 16-ban csökkent a jövedelmi különbség, háború nélkül. Két fő oka volt: felzárkóztak az alacsony bérek, és a támogatás jobban eljutott a szegényekhez. Később ez lelassult, tehát tartani is kell, amit elértünk.
 - Két kutató 323 nagy mozgalmat hasonlított össze 1900 és 2006 között. Az erőszakmentesek 53, az erőszakosak 26 százaléka ért célt.
 
-Ezekből és az MD könyveiből hat lépés rajzolódik ki. Belülről indul, és kifelé tart.
+### Az alapfeltétel: mindenki adhasson
+
+**Máté Domokos hozzáteszi:**
+
+> Mindenkinek, minden egyes embernek hozzáférése kell legyen ahhoz, hogy értékteremtőként vehessen részt a társadalomban, és azt kényszer nélkül, és boldogan meg is tegye!?
+
+Ez az alap, minden más erre épül. Aki nem adhat, annak két szerep marad: elvesz, vagy kér. A „rád nincs szükség” az egyik legcsendesebb kifosztás, mert az ember helyét veszi el a többiek között.
+
+- **Hozzáférés.** Tudás, eszköz, egészség, bizalom és egy első esély. Akitől ezek hiányoznak, attól hiába várjuk, hogy teremtsen.
+- **Kényszer nélkül.** Az ember nem azért ér valamit, mert hasznot hajt. [A Rendeltetett Méltóság](https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/i-resz-ki-vagyok-en/#f2-9) a csecsemőé, a betegé és az elfáradt öregé is. Aki most nem tud adni, az nem tartozik érte senkinek.
+- **Boldogan.** Örömöt nem lehet előírni. Feltételeket viszont lehet teremteni hozzá: hogy beleszólhass, hogy olyat csinálj, amihez értesz, és hogy legyenek emberek, akiknek számít.
+
+Van rá élő példa, nem is messze. Az ausztriai Gramatneusiedlben 2020 őszétől minden tartósan munka nélkül lévő embernek személyre szabott, fizetett munkát ajánlottak. Senkit nem köteleztek, és senkit nem büntettek volna azért, ha nemet mond. A kutatók szerint mégsem utasította vissza senki. A tartós munkanélküliség szinte eltűnt, a résztvevők nagyobb biztonságban és megbecsültebbnek érezték magukat. Ez egyetlen kisváros, tehát nem bizonyítja, hogy mindenhol így lenne. Azt viszont megmutatja, hogy ott az emberek adni akartak, amint volt hol.
+
+Az értékteremtés ráadásul jóval több a fizetett munkánál. Értéket teremt, aki gyereket nevel, beteget ápol, vagy megjavítja az idős szomszéd kerítését: [Értékteremtés](https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/v-resz-ertek-es-penz/#f5-41).
+
+### A hat lépés
+
+Erre az alapra hat lépés épül. Belülről indul, és kifelé tart.
 
 **1. Abbahagyjuk a magunk részét.** Mindenkinek van egy fele, amelyért ő felel. Amíg én is elveszek, ahol tehetem, addig csak a méretben különbözöm attól, akit bírálok. Ez az egyetlen lépés, amelyhez senki engedélye nem kell.
 
@@ -94,6 +112,7 @@ A világ vagyonát nem tudod újraosztani. A saját cseréidet viszont rendbe te
 1. **Egy próba minden nagyobb vásárlás vagy megállapodás előtt:** mindketten jobban járunk utána? Ha nem, mi hiányzik belőle?
 2. **Egy kérdés a kosár előtt:** ez kell nekem, vagy csak hiányt éreztettek velem? Ebben segít a [Tudatos fogyasztás](https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iv-resz-onuralom/#f4-39).
 3. **Egy tartozás.** Van valaki, akinek pénzzel, köszönettel vagy egy őszinte mondattal tartozol? Rendezd vasárnapig.
+4. **Egy meghívás.** Van körülötted valaki, akitől senki nem kérdezi meg, miben jó? Kérj tőle valamit, amit ő tud adni.
 
 Ettől holnap nem lesz béke a Földön. Körülötted viszont eggyel kevesebb helyen dönt az erő.
 

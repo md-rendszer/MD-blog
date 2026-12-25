@@ -35,6 +35,7 @@
 - „A könyvekből ehhez” doboz további öt magyar írás végén (összesen 342), pontosításokkal.
 - Új bejegyzés négy nyelven: az erősebb kutya elvén működő fogyasztói társadalom hatásai, saját címképpel.
 - Az erősebb kutya elvéről szóló írás új központi része négy nyelven: hogyan oldható meg erőszak nélkül, hat lépésben.
+- Az erősebb kutya elvéről szóló írás új alapfeltétele négy nyelven: mindenki részt vehessen értékteremtőként.
 - A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.
