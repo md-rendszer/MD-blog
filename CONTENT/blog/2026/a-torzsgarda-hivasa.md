@@ -40,7 +40,7 @@ Hűek maradunk a Rendszer szelleméhez. Az indulás **önkéntes**, és a sajá
 
 ## Lépj be a magba
 
-Ha ez a hívás szólított, ne várj semmire. Kezdd el ma az ingyenes anyagokkal — és jelezd, hogy a törzsgárda tagja szeretnél lenni.[Jelentkezem a törzsgárdába](mailto:jelentkezes@mdmegvalositorendszer.hu?subject=Jelentkezem%20a%20t%C3%B6rzsg%C3%A1rd%C3%A1ba)
+Ha ez a hívás szólított, ne várj semmire. Kezdd el ma az ingyenes anyagokkal — és jelezd, hogy a törzsgárda tagja szeretnél lenni.[Jelentkezem a törzsgárdába](mailto:kapcsolat@mdmegvalositorendszer.hu?subject=Jelentkezem%20a%20t%C3%B6rzsg%C3%A1rd%C3%A1ba)
 
 A jelentkezés ingyenes és kötelezettség nélküli.
 
