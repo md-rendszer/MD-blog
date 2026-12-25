@@ -45,6 +45,7 @@ Neexistuje historické obdobie, v ktorom by Nagyvárad pokladali za stred sveta 
 Skutočné jadro: Ján Vitéz bol v rokoch 1445 až 1465 varadínskym biskupom, jedným z najväčších maďarských humanistov svojej doby. Známy viedenský astronóm Georg Peuerbach mu venoval svoje tabuľky zatmení, ktoré boli vypracované pre varadínsky poludník. Nazývajú sa varadínske tabuľky. Neskôr Ján Vitéz pozval do Uhorska aj Regiomontana, ktorý pôsobil v Ostrihome.
 
 Čo nie je pravda:
+
 - Varadínsky poludník neurčili astronomickým meraním, ale odhadom, pravdepodobne z mapy.
 - Vzťažný poludník tabuľky nie je totožný s „nultým poludníkom sveta“. V tej dobe sa používalo mnoho miestnych poludníkov.
 - V moreplavbe sa nerozšíril varadínsky poludník. O jednotnom nultom poludníku rozhodli až v roku 1884 vo Washingtone: stal sa ním Greenwich.

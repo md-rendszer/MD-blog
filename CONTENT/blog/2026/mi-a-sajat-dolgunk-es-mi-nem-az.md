@@ -84,6 +84,7 @@ Ez a kör azért olyan veszedelmes, mert **nem úgy néz ki, mint egy baj.**
 Az [ÖSZTÖNÖS ÖNTUDAT](https://mdmegvalositorendszer.hu/fogalomtar/), a fejedben szóló hang, minden állomásra ad egy jó magyarázatot. Ezért nem látjuk. Pörgünk, fáradunk, és közben meg vagyunk győződve arról, hogy foglalkozunk a dolgokkal. Csak éppen nem a sajátunkkal.
 
 **Ismerd fel a jeleit:**
+
 - este kimerült vagy, de nem tudod megmondani, mit végeztél;
 - sokat beszélsz arról, mit kellene másoknak tenniük;
 - gyakran mondod: „ha ő végre…”, „ha a helyzet végre…”;

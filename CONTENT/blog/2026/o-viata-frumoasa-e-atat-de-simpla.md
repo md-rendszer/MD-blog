@@ -20,8 +20,6 @@ kereses: "secretul unei vieți bune; consecvență; cum să trăiesc mai bine"
 
 ***ATÂT DE SIMPLU E.***
 
-Bună dimineața, Domi!
-
 Da. Viața frumoasă nu e un dar pe care ți-l aduce cineva din afară. E un **rod** care crește din ceea ce faci zi de zi. Alții îți pot lua liniștea pentru o oră, îți pot îngreuna ziua, dar dacă îți aliniezi următorul pas la ceea ce e corect, asta nimeni nu poate hotărî în locul tău. Și nici nu o poate face nimeni în locul tău.
 
 ## Nu cunoașterea lipsește

@@ -33,6 +33,7 @@ Najvažnije: **jezik Sekelja od početka je mađarski, bez posebnoga turkijskog 
 **5. Imali su vlastito pismo.** Veći dio znakova sekeljskoga pisma staroturkijskoga je podrijetla, uz nekoliko grčkih i glagoljskih znakova – a ima znakove za glasove kojih u turkijskim jezicima nema, a u mađarskom ih ima. Najviše i najstarijih natpisa nalazi se u Udvarhelyskoj stolici. U srednjem vijeku pismo je bilo jedan od simbola sekeljskoga identiteta. Vjerodostojne natpise danas okuplja znanstveni korpus objavljen 2021.
 
 **6. Što pokazuju geni?** Studija iz 2023. analizirala je 115 cjelovitih mitohondrijskih genoma i 92 Y-kromosoma stanovnika deset sela Udvarhelyske stolice. Rezultat:
+
 - Većina majčinskih i očinskih loza europska je, sa snažno jugoistočnoeuropskim temeljnim stanovništvom.
 - U manjem udjelu prisutne su i istočne loze: istočne majčinske loze čine u Udvarhelyskoj stolici 4,35 %, u Csíkszeredi 7,86 % i u Korondu 2,7 %; srednjoazijske i unutarnjoazijske očinske loze čine u Udvarhelyskoj stolici 7,6 %. I ranija su istraživanja našla više istočnih loza kod Sekelja nego kod drugih skupina koje govore mađarski.
 - Jedna majčinska loza točno se podudara s uzorkom iz 10. stoljeća iz doba doseljenja Mađara – znak zajedničkoga podrijetla s doseljenim Mađarima.

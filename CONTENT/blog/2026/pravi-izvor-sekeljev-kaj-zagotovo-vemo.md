@@ -33,6 +33,7 @@ Bistvo: **jezik Sekeljev je od začetka madžarščina, brez posebnega turškega
 **5. Imeli so lastno pisavo.** Večji del znakov sekeljske pisave je staroturškega izvora, z nekaj grškimi in glagolskimi znaki – ima pa tudi znake za glasove, ki jih turški jeziki nimajo, madžarščina pa jih ima. Največ in najstarejših napisov je v stolici Udvarhely. V srednjem veku je bila pisava eden od simbolov sekeljske identitete. Pristne napise danes zbira znanstveni korpus iz leta 2021.
 
 **6. Kaj kažejo geni?** Študija iz leta 2023 je analizirala 115 popolnih mitohondrijskih genomov in 92 kromosomov Y prebivalcev desetih vasi stolice Udvarhely. Rezultat:
+
 - Večina materinih in očetovskih linij je evropskih, z močno jugovzhodnoevropskim temeljnim prebivalstvom.
 - V manjšem deležu so prisotne tudi vzhodne linije: vzhodne materine linije predstavljajo v stolici Udvarhely 4,35 %, v Csíkszeredi 7,86 % in v Korondu 2,7 %; srednje- in notranjeazijske očetovske linije v stolici Udvarhely 7,6 %. Tudi prejšnje raziskave so pri Sekeljih našle več vzhodnih linij kot pri drugih madžarsko govorečih skupinah.
 - Ena materina linija se natančno ujema z vzorcem iz 10. stoletja iz obdobja madžarske naselitve – znak skupnega izvora s priseljenimi Madžari.

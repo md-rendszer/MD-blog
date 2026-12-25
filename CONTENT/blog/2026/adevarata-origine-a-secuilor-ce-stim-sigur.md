@@ -33,6 +33,7 @@ Esențialul: **limba secuilor este de la început maghiara, fără un substrat t
 **5. Aveau o scriere proprie.** Cea mai mare parte a semnelor scrierii secuiești este de origine turcică veche, cu câteva semne grecești și glagolitice – și are semne pentru sunete care nu există în limbile turcice, dar există în maghiară. Cele mai numeroase și mai vechi inscripții se află în Scaunul Odorhei. În Evul Mediu, scrierea era unul dintre simbolurile identității secuiești. Inscripțiile autentice sunt adunate azi într-un corpus științific publicat în 2021.
 
 **6. Ce arată genele?** Un studiu din 2023 a analizat 115 genomuri mitocondriale complete și 92 de cromozomi Y de la locuitorii a zece sate din Scaunul Odorhei. Rezultatul:
+
 - Majoritatea liniilor materne și paterne sunt europene, cu o populație de bază puternic sud-est-europeană.
 - În proporții mai mici există și linii estice: liniile materne de origine estică reprezintă 4,35% în Scaunul Odorhei, 7,86% la Miercurea Ciuc și 2,7% la Corund; liniile paterne central- și interior-asiatice reprezintă 7,6% în Scaunul Odorhei. Și studiile anterioare au găsit mai multe linii estice la secui decât la alte grupuri de limbă maghiară.
 - O linie maternă coincide exact cu o probă de descălecător din secolul al X-lea – semn al unei origini comune cu maghiarii descălecători.

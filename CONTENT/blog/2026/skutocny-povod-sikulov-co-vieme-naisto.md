@@ -33,6 +33,7 @@ Podstatné: **jazykom Sikulov je od počiatku maďarčina, bez osobitného turki
 **5. Mali vlastné písmo.** Väčšina znakov sikulského písma je staroturkického pôvodu, s niekoľkými gréckymi a hlaholskými znakmi – a má znaky pre hlásky, ktoré v turkických jazykoch nie sú, v maďarčine však áno. Najviac a najstarších pamiatok sa nachádza v Udvarhelyskej stolici. V stredoveku bolo písmo jedným zo symbolov sikulskej identity. Hodnoverné pamiatky dnes zhromažďuje vedecký korpus vydaný v roku 2021.
 
 **6. Čo ukazujú gény?** Štúdia z roku 2023 analyzovala 115 úplných mitochondriálnych genómov a 92 chromozómov Y od obyvateľov desiatich obcí Udvarhelyskej stolice. Výsledok:
+
 - Väčšina materských aj otcovských línií je európska, so silne juhovýchodoeurópskym základným obyvateľstvom.
 - V menšom pomere sú prítomné aj východné línie: východné materské línie tvoria v Udvarhelyskej stolici 4,35 %, v Csíkszerede 7,86 % a v Korunde 2,7 %; stredo- a vnútroázijské otcovské línie tvoria v Udvarhelyskej stolici 7,6 %. Aj skoršie výskumy našli u Sikulov viac východných línií ako u iných maďarsky hovoriacich skupín.
 - Jedna materská línia sa presne zhoduje so vzorkou z 10. storočia z obdobia príchodu Maďarov – je to znak spoločného pôvodu so staromaďarskými kmeňmi.

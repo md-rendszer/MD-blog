@@ -33,6 +33,7 @@ O maj importantno: **i čhib le Sekeljengi si katar o početko ungrikani, bi ave
 **5. Sas len pesqo lekhavipe.** E maj bari rig le semnurengi le sekelikane lekhavipesqi si phure turkikane avipesqi, varesave grecikane thaj glagolitikane semnurenca – thaj si les semnura vaš glasura, save naj ande turkikane čhiba, numa si ande ungrikani. Le maj but thaj le maj phure lekhavimata si ando scauno Udvarhely. Ando maškarutno vrjama o lekhavipe sas jekh katar le simbolura la sekelikana identitataqe. Le čače lekhavimata adjes si kidine ande jekh rodimasqo korpuso katar 2021.
 
 **6. So sikaven le genura?** Jekh rodipe katar 2023 dikhlas 115 savore mitokondrialno genomura thaj 92 Y-kromozomura katar le manuša deše gavendar ando scauno Udvarhely. O rezultato:
+
 - E maj bari rig le dejaqe thaj dadesqe linijendar si europaso, zurales sudestutno europaso fundosqe narodosa.
 - Ande maj cikno kotor si vi estutne linije: le estutne dejaqe linije si ando scauno Udvarhely 4,35%, ando Csíkszereda 7,86% thaj ando Korond 2,7%; le maškarutne thaj andrutne azijake dadesqe linije ando scauno Udvarhely 7,6%. Vi le maj phure rodimata arakhle maj but estutne linije ka le Sekelja sar ka aver grupe, save vorbin ungrikanes.
 - Jekh dejaqi linija si čačes sar jekh mostra katar o 10. šelberšipe, katar o vrjama kana avile le Ungrikane – semno khetane avipesqo le Ungrikanenca, save avile ando bazino.

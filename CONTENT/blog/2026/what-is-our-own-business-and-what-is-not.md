@@ -86,6 +86,7 @@ This circle is so dangerous because **it does not look like a problem.**
 The [INSTINCTIVE SELF-AWARENESS](https://mdmegvalositorendszer.hu/fogalomtar/), the voice in your head, gives a good explanation for every station. That is why we do not see it. We spin, we get tired, and meanwhile we are convinced that we are dealing with things. Just not with our own.
 
 **Recognise its signs:**
+
 - in the evening you are exhausted, but you cannot say what you have got done;
 - you talk a lot about what others ought to do;
 - you often say: "if only he would finally…", "if only the situation would finally…";

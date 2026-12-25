@@ -20,8 +20,6 @@ kereses: "tajomstvo dobrého života; dôslednosť; ako žiť lepšie"
 
 ***TAKÉ JEDNODUCHÉ TO JE.***
 
-Dobré ráno, Domi!
-
 Áno. Pekný život nie je dar, ktorý ti niekto prinesie zvonka. Je to **ovocie**, ktoré rastie z toho, čo robíš deň čo deň. Iní ti môžu na hodinu vziať pokoj, môžu ti sťažiť deň, ale či svoj ďalší krok zladíš so správnym, to nemôže nikto rozhodnúť za teba. A nikto to ani nemôže urobiť za teba.
 
 ## Nechýba poznanie

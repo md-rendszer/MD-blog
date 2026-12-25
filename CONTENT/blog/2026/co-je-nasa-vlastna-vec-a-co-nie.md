@@ -86,6 +86,7 @@ Tento kruh je taký nebezpečný preto, lebo **nevyzerá ako problém.**
 [INŠTINKTÍVNE SEBAUVEDOMENIE](https://mdmegvalositorendszer.hu/fogalomtar/), hlas v tvojej hlave, dá na každú zastávku dobré vysvetlenie. Preto ho nevidíme. Točíme sa, unavujeme sa a pritom sme presvedčení, že sa veciam venujeme. Len práve nie tým svojim.
 
 **Rozpoznaj jeho znaky:**
+
 - večer si vyčerpaný, ale nevieš povedať, čo si urobil;
 - veľa hovoríš o tom, čo by mali robiť iní;
 - často hovoríš: „keby už konečne on…“, „keby sa už konečne situácia…“;

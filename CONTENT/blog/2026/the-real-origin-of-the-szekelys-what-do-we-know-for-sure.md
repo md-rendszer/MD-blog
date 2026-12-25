@@ -33,6 +33,7 @@ The key point: **the Székelys' language has been Hungarian from the start, with
 **5. They had their own script.** Most of the signs of the Székely script are of Old Turkic origin, with a few Greek and Glagolitic signs – and it has signs for sounds that do not exist in the Turkic languages but do exist in Hungarian. The most numerous and earliest surviving inscriptions are found in Udvarhely Seat. In the Middle Ages the script was one of the symbols of Székely identity. The authentic inscriptions are now gathered in a scholarly corpus published in 2021.
 
 **6. What do the genes show?** A 2023 study analysed 115 complete mitochondrial genomes and 92 Y chromosomes from residents of ten villages in Udvarhely Seat. The result:
+
 - Most maternal and paternal lineages are European, with a strongly south-eastern European base population.
 - Eastern lineages are also present in smaller proportions: eastern maternal lineages make up 4.35 per cent in Udvarhely Seat, 7.86 per cent in Csíkszereda and 2.7 per cent in Korond; Central and Inner Asian paternal lineages make up 7.6 per cent in Udvarhely Seat. Earlier studies also found more eastern lineages among the Székelys than among other Hungarian-speaking groups.
 - One maternal lineage matches a 10th-century conqueror sample exactly – a sign of shared origin with the conquering Hungarians.

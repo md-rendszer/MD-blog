@@ -33,6 +33,7 @@ Das Wichtigste: **Die Sprache der Szekler ist von Anfang an Ungarisch, ohne eige
 **5. Sie hatten eine eigene Schrift.** Der größere Teil der Zeichen der Szekler Schrift ist alttürkischen Ursprungs, dazu einige griechische und glagolitische Zeichen – und sie hat Zeichen für Laute, die es in den Turksprachen nicht gibt, im Ungarischen aber schon. Die meisten und frühesten Inschriften finden sich im Stuhl Udvarhely. Im Mittelalter war die Schrift eines der Identitätssymbole der Szekler. Die echten Inschriften versammelt heute ein wissenschaftliches Korpus von 2021.
 
 **6. Was zeigen die Gene?** Eine Studie von 2023 analysierte 115 vollständige mitochondriale Genome und 92 Y-Chromosomen von Bewohnern von zehn Dörfern im Stuhl Udvarhely. Das Ergebnis:
+
 - Die meisten mütterlichen und väterlichen Linien sind europäisch, mit einer stark südosteuropäischen Grundbevölkerung.
 - In kleinerem Anteil gibt es auch östliche Linien: Östliche mütterliche Linien machen im Stuhl Udvarhely 4,35, in Csíkszereda 7,86 und in Korond 2,7 Prozent aus; zentral- und innerasiatische väterliche Linien im Stuhl Udvarhely 7,6 Prozent. Auch frühere Studien fanden bei den Szeklern mehr östliche Linien als bei anderen ungarischsprachigen Gruppen.
 - Eine mütterliche Linie stimmt genau mit einer Landnehmer-Probe aus dem 10. Jahrhundert überein – ein Zeichen gemeinsamer Herkunft mit den landnehmenden Ungarn.

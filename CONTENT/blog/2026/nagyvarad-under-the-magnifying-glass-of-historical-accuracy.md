@@ -45,6 +45,7 @@ There is no historical period in which Nagyvárad was regarded as the centre of 
 The real core: John Vitéz was Bishop of Várad between 1445 and 1465, one of the greatest Hungarian humanists of the age. The renowned Viennese astronomer Georg Peuerbach dedicated to him his eclipse tables, which were made for the meridian of Várad. These are called the Tables of Várad. Later John Vitéz also invited Regiomontanus to Hungary, who worked in Esztergom.
 
 What is not true:
+
 - The meridian of Várad was not determined by astronomical measurement, but by estimation, probably from a map.
 - The reference meridian of a table is not the same as “the world's prime meridian”. In that age many local meridians were in use.
 - In navigation it was not the meridian of Várad that spread. A single prime meridian was decided only in 1884, in Washington: it became Greenwich.

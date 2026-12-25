@@ -138,6 +138,7 @@ Cartea Împlinirii vorbește despre atitudinea lăuntrică a celui care slujeșt
 Dacă ești curios de fiecare detaliu, iată tot ce cuprinde Programul.
 
 **1. Cartea Trezirii – recunoaștere și întoarcere**
+
 - recunoașterea prețului real al amânării și al vieții pe pilot automat
 - înțelegerea sentimentului de lipsă și a suferinței ca avertisment
 - roluri și identitate adevărată, recâștigarea atenției
@@ -150,6 +151,7 @@ Dacă ești curios de fiecare detaliu, iată tot ce cuprinde Programul.
 - „de ce”-ul personal și declarația personală de pornire
 
 **2. Cartea Autocunoașterii – înțelegerea ego-ului și a obstacolelor lăuntrice**
+
 - trup, minte și Sine; exercițiul observatorului lăuntric
 - trăirea Demnității Rânduite, cu care ne naștem
 - cum lucrează ego-ul: rolul principal, comparația, ofensa, cultul personalității
@@ -159,16 +161,18 @@ Dacă ești curios de fiecare detaliu, iată tot ce cuprinde Programul.
 - eliberare, distanță față de gând, minte limpede
 
 **3. Cartea Alinierii – recunoașterea ORDINII și urmarea ei zilnică**
+
 - cauză și urmare, învățătura naturii
 - steaua cu opt colțuri și evaluarea celor opt domenii ale vieții
 - conștiință, discernământ, liniște înainte de decizie
 - protocolul de dimineață, mini-alinierea din timpul zilei, încheierea de seară
 - Panoul de Comandă Zilnic, remăsurarea săptămânală și lunară
 - rânduirea trupului, a timpului, a casei, a relațiilor, a muncii și a banilor
-- cele douăsprezece porunci: unitatea cuvântului și a faptei, funcționare fără violență, restaurare
+- cele douăsprezece principii: unitatea cuvântului și a faptei, funcționare fără violență, restaurare
 - întoarcerea după poticnire, centrul în mijlocul furtunii
 
 **4. Cartea Responsabilității – caracter, disciplină și stăpânire de sine**
+
 - responsabilitate pentru răspunsul meu, fără rolul de victimă
 - onoare, spunerea adevărului, încredere, smerenie, demnitate
 - angajament, minimul zilnic, ducerea la capăt fără cusur, reluarea fără autoflagelare
@@ -178,6 +182,7 @@ Dacă ești curios de fiecare detaliu, iată tot ce cuprinde Programul.
 - principii proprii de funcționare, contribuție zilnică, autoevaluare săptămânală
 
 **5. Cartea Acțiunii – țeluri, planuri și realizare**
+
 - menire, valori, nevoie reală, misiune de slujire
 - direcție pe un an, douăsprezece etape, plan săptămânal, trei fapte esențiale pe zi
 - a începe, a te concentra pe esențial, a desface obstacolele, a duce la capăt, a remăsura
@@ -186,6 +191,7 @@ Dacă ești curios de fiecare detaliu, iată tot ce cuprinde Programul.
 - performanță sustenabilă: echilibrul dintre efort și refacere
 
 **6. Cartea Comunității – cooperare, slujire și exemplu personal**
+
 - comunitatea pe măsura omului, de 150 de persoane
 - spațiul demnității, siguranță și limită
 - cele douăsprezece forme de violență în comunicare, avertizare și restaurare
@@ -195,6 +201,7 @@ Dacă ești curios de fiecare detaliu, iată tot ce cuprinde Programul.
 - ordinea săptămânală și lunară a comunității MD vii, transparența financiară a comunității
 
 **7. Cartea Împlinirii – slujire care ține ordinea, moștenire și transmitere**
+
 - atitudinea lăuntrică a celui care slujește: responsabilitate în loc de putere
 - paza spațiului demnității, tratarea abuzurilor, justiție restaurativă
 - construirea și funcționarea comunității, formare, însoțire și succesiune
@@ -229,11 +236,11 @@ Ceea ce dă Programul este metodă, însoțire și comunitate. Munca o faci tu, 
 
 ---
 
-## În curând: înscriere gratuită
+## Înscriere gratuită
 
-**În curând se deschide posibilitatea înscrierii gratuite în Sistemul de Realizare MD – Programul de Renaștere și Restaurare.**
+**Te poți înscrie deja gratuit în Sistemul de Realizare MD – Programul de Renaștere și Restaurare, pe pagina [Pornește](https://mdmegvalositorendszer.hu/ro/porneste/).**
 
-Dacă vrei să te pregătești până atunci, primul pas e mereu același: [citește Fundamentul Lămuritor](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (în limba maghiară). Oprește-te, cercetează și abia apoi mergi mai departe.
+Dacă vrei mai întâi să te pregătești, primul pas e mereu același: [citește Fundamentul Lămuritor](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (în limba maghiară). Oprește-te, cercetează și abia apoi mergi mai departe.
 
 Pagina Programului: [mdmegvalositorendszer.hu](https://mdmegvalositorendszer.hu/)
 

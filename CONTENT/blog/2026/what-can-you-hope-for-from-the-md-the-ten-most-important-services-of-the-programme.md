@@ -138,6 +138,7 @@ The Book of Fulfilment is about the inner stance of the one who serves: service 
 If you are curious about every detail, here is everything the Programme deals with.
 
 **1. The Book of Awakening – recognition and turning back**
+
 - recognising the real cost of procrastination and the automatic life
 - understanding the sense of lack and suffering as a warning
 - roles and true identity, taking back your attention
@@ -150,6 +151,7 @@ If you are curious about every detail, here is everything the Programme deals wi
 - your personal “why” and your personal statement of departure
 
 **2. The Book of Self-knowledge – understanding the ego and the inner obstacles**
+
 - body, mind and the Self; the practice of the inner observer
 - living the Ordained Dignity we are born with
 - how the ego works: the leading role, comparison, resentment, personality cult
@@ -159,16 +161,18 @@ If you are curious about every detail, here is everything the Programme deals wi
 - letting go, distance from the thought, a clear mind
 
 **3. The Book of Alignment – recognising the ORDER and following it every day**
+
 - cause and consequence, the teaching of nature
 - the eight-pointed star and the assessment of the eight areas of life
 - conscience, discernment, silence before a decision
 - morning protocol, mini-alignment during the day, evening closing
 - the Daily Control Panel, weekly and monthly re-measuring
 - putting body, time, home, relationships, work and money in order
-- the twelve commandments: unity of word and deed, non-violent functioning, restoration
+- the twelve principles: unity of word and deed, non-violent functioning, restoration
 - returning after a stumble, a centre in the storm
 
 **4. The Book of Responsibility – character, discipline and self-control**
+
 - responsibility for my response, without the victim role
 - honour, truthfulness, reliability, humility, dignity
 - commitment, the daily minimum, finishing impeccably, starting again without self-flagellation
@@ -178,6 +182,7 @@ If you are curious about every detail, here is everything the Programme deals wi
 - your own operating principles, daily contribution, weekly self-assessment
 
 **5. The Book of Action – goals, plans and realisation**
+
 - purpose, values, real need, a serving mission
 - a one-year direction, twelve stages, a weekly plan, three essential deeds a day
 - beginning, focusing on what matters, dismantling obstacles, finishing, re-measuring
@@ -186,6 +191,7 @@ If you are curious about every detail, here is everything the Programme deals wi
 - sustainable performance: the balance of load and recovery
 
 **6. The Book of Community – cooperation, service and setting an example**
+
 - the human-scale community of 150 people
 - dignity space, safety and boundaries
 - the twelve forms of violence in communication, warning and restoration
@@ -195,6 +201,7 @@ If you are curious about every detail, here is everything the Programme deals wi
 - the weekly and monthly order of the living MD community, financial transparency in the community
 
 **7. The Book of Fulfilment – service that keeps order, legacy and passing on**
+
 - the inner stance of the one who serves: responsibility instead of power
 - guarding the dignity space, dealing with abuse, restorative justice
 - building and running a community, training, accompanying and succession
@@ -229,11 +236,11 @@ What the Programme gives is method, accompaniment and community. You do the work
 
 ---
 
-## Coming soon: free registration
+## Free registration
 
-**Free registration for the MD Implementation System – Rebirth and Restoration Programme will open soon.**
+**You can already register free of charge for the MD Implementation System – Rebirth and Restoration Programme on the [Get started](https://mdmegvalositorendszer.hu/en/get-started/) page.**
 
-If you would like to prepare in the meantime, the first step is always the same: [read the Clarifying Foundation](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (in Hungarian). Stop, examine it, and only then go further.
+If you would like to prepare first, the first step is always the same: [read the Clarifying Foundation](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (in Hungarian). Stop, examine it, and only then go further.
 
 The Programme's website: [mdmegvalositorendszer.hu](https://mdmegvalositorendszer.hu/)
 

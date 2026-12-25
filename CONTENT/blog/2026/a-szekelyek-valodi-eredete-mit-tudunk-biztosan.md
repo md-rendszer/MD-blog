@@ -31,6 +31,7 @@ A legfontosabb: **a székelyek nyelve a kezdetektől magyar, külön török ala
 **5. Saját írásuk volt.** A székely írás jeleinek nagyobb része ótörök eredetű, néhány görög és glagolita jel is van benne – és olyan hangokra is van jele, amelyek a török nyelvekben nincsenek meg, a magyarban igen. A legtöbb és legkorábbi emlék Udvarhelyszéken található. Az írás a középkorban a székelység egyik identitásjelző szimbóluma volt. A hiteles emlékeket ma egy 2021-es tudományos korpusz gyűjti egybe.
 
 **6. Mit mutatnak a gének?** Egy 2023-as vizsgálat tíz udvarhelyszéki falu lakóinak 115 teljes mitokondriális genomját és 92 Y-kromoszómáját elemezte. Az eredmény:
+
 - Az anyai és az apai vonalak nagy része európai, erősen délkelet-európai alapnépességgel.
 - Kisebb arányban keleti vonalak is vannak: a keleti eredetű anyai vonalak aránya Udvarhelyszéken 4,35, Csíkszeredán 7,86, Korondon 2,7 százalék; a közép- és belső-ázsiai apai vonalak aránya Udvarhelyszéken 7,6 százalék. Korábbi vizsgálatok is több keleti vonalat találtak a székelyeknél, mint más magyar nyelvű népcsoportoknál.
 - Egy anyai vonal pontosan egyezik egy 10. századi honfoglaló mintával – ez közös eredetre utal a honfoglalókkal.

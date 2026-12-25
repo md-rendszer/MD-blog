@@ -43,6 +43,7 @@ Nincs olyan történelmi korszak, amelyben Nagyváradot a világ – vagy akár 
 A valós mag: Vitéz János 1445 és 1465 között volt váradi püspök, a kor egyik legnagyobb magyar humanistája. A neves bécsi csillagász, Georg Peuerbach napfogyatkozási táblázatait, amelyek a váradi délkörre készültek, neki ajánlotta. Ezeket nevezik váradi táblázatoknak. Később Vitéz János hívta Magyarországra Regiomontanust is, aki Esztergomban dolgozott.
 
 Ami nem igaz:
+
 - A váradi délkört nem csillagászati méréssel határozták meg, hanem becsléssel, valószínűleg egy térképről.
 - Egy táblázat vonatkozási délköre nem azonos „a világ kezdőmeridiánjával”. Abban a korban sok helyi délkört használtak.
 - A hajózásban nem a váradi délkör terjedt el. Az egységes kezdőmeridiánról csak 1884-ben, Washingtonban döntöttek: ez Greenwich lett.

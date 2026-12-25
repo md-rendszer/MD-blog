@@ -136,6 +136,7 @@ A Kiteljesedés könyve a szolgáló belső alapállásáról szól: a szolgála
 Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkozik.
 
 **1. Az Ébredés könyve – felismerés és visszafordulás**
+
 - a halogatás valódi árának és az automatikus életnek a felismerése
 - a hiányérzet és a szenvedés mint figyelmeztetés megértése
 - szerepek és valódi önazonosság, a figyelem visszavétele
@@ -148,6 +149,7 @@ Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkoz
 - a személyes „miért” és a személyes indulási nyilatkozat
 
 **2. Az Önismeret könyve – az ego és a belső akadályok megértése**
+
 - test, elme és LÉTALAP; a belső megfigyelő gyakorlata
 - a velünk született, Rendeltetett Méltóság megélése
 - az ego működése: főszerep, összehasonlítás, sértettség, személyi kultusz
@@ -157,6 +159,7 @@ Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkoz
 - elengedés, távolság a gondolattól, tiszta elme
 
 **3. Az Igazodás könyve – a REND felismerése és mindennapi követése**
+
 - ok és következmény, a természet tanítása
 - a nyolcágú csillag és a nyolc életterület felmérése
 - lelkiismeret, megkülönböztetés, döntés előtti csend
@@ -167,6 +170,7 @@ Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkoz
 - visszatérés botlás után, középpont a viharban
 
 **4. A Felelősség könyve – jellem, fegyelem és önuralom**
+
 - felelősség a válaszomért, áldozatszerep nélkül
 - becsület, igazmondás, megbízhatóság, alázat, méltóság
 - vállalás, napi minimum, befejezés kifogástalanul, újrakezdés önostorozás nélkül
@@ -176,6 +180,7 @@ Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkoz
 - saját működési alapelvek, napi hozzájárulás, heti önértékelés
 
 **5. A Cselekvés könyve – célok, tervek és megvalósítás**
+
 - rendeltetés, értékek, valódi szükséglet, szolgáló küldetés
 - egyéves irány, tizenkét szakasz, heti terv, napi három lényeges tett
 - elkezdeni, a lényegre figyelni, akadályt bontani, befejezni, visszamérni
@@ -184,6 +189,7 @@ Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkoz
 - fenntartható teljesítmény: terhelés és helyreállítás egyensúlya
 
 **6. A Közösség könyve – együttműködés, szolgálat és példamutatás**
+
 - a 150 fős, emberléptékű közösség
 - méltóságtér, biztonság és határ
 - a kommunikáció tizenkét erőszakformája, figyelmeztetés és helyreállítás
@@ -193,6 +199,7 @@ Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkoz
 - az élő MD-közösség heti és havi rendje, közösségi pénzügyi tisztaság
 
 **7. A Kiteljesedés könyve – rendtartó szolgálat, örökség és továbbadás**
+
 - a szolgáló belső alapállása: hatalom helyett felelősség
 - a méltóságtér őrzése, a visszaélés kezelése, helyreállító igazságosság
 - közösségépítés és működtetés, képzés, kísérés és utódlás

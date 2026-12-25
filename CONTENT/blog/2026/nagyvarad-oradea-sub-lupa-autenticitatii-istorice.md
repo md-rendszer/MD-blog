@@ -45,6 +45,7 @@ Nu există nicio epocă istorică în care Oradea să fi fost considerată centr
 Sâmburele real: Ioan Vitéz a fost episcop de Oradea între 1445 și 1465, unul dintre cei mai mari umaniști maghiari ai epocii. Renumitul astronom vienez Georg Peuerbach i-a dedicat tabelele sale de eclipse, care au fost întocmite pentru meridianul Oradei. Acestea sunt numite Tabelele de la Oradea. Mai târziu, Ioan Vitéz l-a chemat în Ungaria și pe Regiomontanus, care a lucrat la Esztergom.
 
 Ce nu e adevărat:
+
 - Meridianul Oradei nu a fost stabilit prin măsurare astronomică, ci prin estimare, probabil de pe o hartă.
 - Meridianul de referință al unui tabel nu este același lucru cu „meridianul zero al lumii”. În acea epocă se foloseau multe meridiane locale.
 - În navigație nu meridianul Oradei s-a răspândit. Despre un meridian zero unic s-a decis abia în 1884, la Washington: acesta a devenit Greenwich.

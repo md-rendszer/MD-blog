@@ -20,8 +20,6 @@ kereses: "secret of a good life; consistency; how to live better"
 
 ***IT IS THIS SIMPLE.***
 
-Good morning, Domi!
-
 Yes. A fine life is not a gift that someone brings you from outside. It is a **fruit** that grows from what you do day after day. Others can take your peace from you for an hour, they can make your day harder, but whether you align your next step with what is right, no one can decide for you. And no one can do it for you either.
 
 ## It is not knowledge that is missing

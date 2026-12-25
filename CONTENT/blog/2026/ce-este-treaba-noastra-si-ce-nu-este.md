@@ -86,6 +86,7 @@ Cercul acesta e atât de primejdios pentru că **nu arată ca o problemă.**
 [CONȘTIINȚA DE SINE INSTINCTUALĂ](https://mdmegvalositorendszer.hu/fogalomtar/), vocea din capul tău, dă o explicație bună pentru fiecare stație. De aceea nu-l vedem. Ne învârtim, obosim și între timp suntem convinși că ne ocupăm de lucruri. Doar că nu de ale noastre.
 
 **Recunoaște-i semnele:**
+
 - seara ești istovit, dar nu poți spune ce ai terminat;
 - vorbești mult despre ce ar trebui să facă alții;
 - spui des: „dacă el ar…, în sfârșit”, „dacă situația ar…, în sfârșit”;

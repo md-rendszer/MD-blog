@@ -138,6 +138,7 @@ Kniha naplnenia hovorí o vnútornom postoji toho, kto slúži: služba nie je h
 Ak ťa zaujíma každý detail, tu je všetko, čím sa Program zaoberá.
 
 **1. Kniha prebudenia – rozpoznanie a obrat**
+
 - rozpoznanie skutočnej ceny odkladania a automatického života
 - pochopenie pocitu nedostatku a utrpenia ako varovania
 - roly a skutočná identita, vzatie si späť svojej pozornosti
@@ -150,6 +151,7 @@ Ak ťa zaujíma každý detail, tu je všetko, čím sa Program zaoberá.
 - osobné „prečo“ a osobné vyhlásenie o vykročení
 
 **2. Kniha sebapoznania – pochopenie ega a vnútorných prekážok**
+
 - telo, myseľ a Ja; cvičenie vnútorného pozorovateľa
 - prežívanie vrodenej Ustanovenej Dôstojnosti
 - fungovanie ega: hlavná rola, porovnávanie, urazenosť, kult osobnosti
@@ -159,16 +161,18 @@ Ak ťa zaujíma každý detail, tu je všetko, čím sa Program zaoberá.
 - pustenie, odstup od myšlienky, čistá myseľ
 
 **3. Kniha zladenia – rozpoznanie PORIADKU a jeho každodenné nasledovanie**
+
 - príčina a následok, učenie prírody
 - osemcípa hviezda a posúdenie ôsmich životných oblastí
 - svedomie, rozlišovanie, ticho pred rozhodnutím
 - ranný protokol, mini-zladenie počas dňa, večerné uzavretie
 - Denný ovládací panel, týždenné a mesačné spätné meranie
 - usporiadanie tela, času, domova, vzťahov, práce a peňazí
-- dvanásť prikázaní: jednota slova a činu, nenásilné fungovanie, obnova
+- dvanásť zásad: jednota slova a činu, nenásilné fungovanie, obnova
 - návrat po zakopnutí, stred v búrke
 
 **4. Kniha zodpovednosti – charakter, disciplína a sebaovládanie**
+
 - zodpovednosť za moju odpoveď, bez roly obete
 - čestnosť, pravdovravnosť, spoľahlivosť, pokora, dôstojnosť
 - záväzok, denné minimum, bezchybné dokončenie, nový začiatok bez sebabičovania
@@ -178,6 +182,7 @@ Ak ťa zaujíma každý detail, tu je všetko, čím sa Program zaoberá.
 - vlastné zásady fungovania, denný prínos, týždenné sebahodnotenie
 
 **5. Kniha konania – ciele, plány a uskutočnenie**
+
 - poslanie, hodnoty, skutočná potreba, služobná misia
 - ročný smer, dvanásť etáp, týždenný plán, tri podstatné činy denne
 - začať, sústrediť sa na podstatu, rozoberať prekážky, dokončiť, spätne merať
@@ -186,6 +191,7 @@ Ak ťa zaujíma každý detail, tu je všetko, čím sa Program zaoberá.
 - udržateľný výkon: rovnováha záťaže a obnovy
 
 **6. Kniha spoločenstva – spolupráca, služba a príklad**
+
 - spoločenstvo v ľudskej mierke so 150 ľuďmi
 - priestor dôstojnosti, bezpečie a hranica
 - dvanásť foriem násilia v komunikácii, upozornenie a obnova
@@ -195,6 +201,7 @@ Ak ťa zaujíma každý detail, tu je všetko, čím sa Program zaoberá.
 - týždenný a mesačný poriadok živého spoločenstva MD, finančná čistota spoločenstva
 
 **7. Kniha naplnenia – služba udržiavajúca poriadok, odkaz a odovzdávanie**
+
 - vnútorný postoj toho, kto slúži: zodpovednosť namiesto moci
 - stráženie priestoru dôstojnosti, riešenie zneužitia, obnovujúca spravodlivosť
 - budovanie a prevádzka spoločenstva, vzdelávanie, sprevádzanie a nástupníctvo
@@ -229,11 +236,11 @@ Program dáva metódu, sprevádzanie a spoločenstvo. Prácu urobíš ty, vlastn
 
 ---
 
-## Čoskoro: bezplatná registrácia
+## Bezplatná registrácia
 
-**Čoskoro sa otvorí možnosť bezplatnej registrácie do Realizačného systému MD – Programu znovuzrodenia a obnovy.**
+**Do Realizačného systému MD – Programu znovuzrodenia a obnovy sa už môžeš bezplatne zaregistrovať na stránke [Vydaj sa](https://mdmegvalositorendszer.hu/sk/vydaj-sa/).**
 
-Ak sa chceš dovtedy pripraviť, prvý krok je vždy rovnaký: [prečítaj si Objasňujúci základ](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (po maďarsky). Zastav sa, preskúmaj ho a až potom choď ďalej.
+Ak sa chceš najprv pripraviť, prvý krok je vždy rovnaký: [prečítaj si Objasňujúci základ](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (po maďarsky). Zastav sa, preskúmaj ho a až potom choď ďalej.
 
 Stránka Programu: [mdmegvalositorendszer.hu](https://mdmegvalositorendszer.hu/)
 
