@@ -18078,5 +18078,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/nestaci-spocitat-hlasy-400x225.avif 400w, /images/2026/nestaci-spocitat-hlasy-768x432.avif 768w, /images/2026/nestaci-spocitat-hlasy.avif 1024w"
+  },
+  "/images/2026/what-identifies-us-humans-most-accurately-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/what-identifies-us-humans-most-accurately-400x225.avif 400w, /images/2026/what-identifies-us-humans-most-accurately-768x432.avif 768w, /images/2026/what-identifies-us-humans-most-accurately.avif 1024w"
+  },
+  "/images/2026/what-identifies-us-humans-most-accurately-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/what-identifies-us-humans-most-accurately-400x225.avif 400w, /images/2026/what-identifies-us-humans-most-accurately-768x432.avif 768w, /images/2026/what-identifies-us-humans-most-accurately.avif 1024w"
+  },
+  "/images/2026/what-identifies-us-humans-most-accurately.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/what-identifies-us-humans-most-accurately-400x225.avif 400w, /images/2026/what-identifies-us-humans-most-accurately-768x432.avif 768w, /images/2026/what-identifies-us-humans-most-accurately.avif 1024w"
+  },
+  "/images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii-400x225.avif 400w, /images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii-768x432.avif 768w, /images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii.avif 1024w"
+  },
+  "/images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii-400x225.avif 400w, /images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii-768x432.avif 768w, /images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii.avif 1024w"
+  },
+  "/images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii-400x225.avif 400w, /images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii-768x432.avif 768w, /images/2026/ce-ne-identifica-cel-mai-exact-pe-noi-oamenii.avif 1024w"
+  },
+  "/images/2026/co-nas-ludi-najpresnejsie-identifikuje-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/co-nas-ludi-najpresnejsie-identifikuje-400x225.avif 400w, /images/2026/co-nas-ludi-najpresnejsie-identifikuje-768x432.avif 768w, /images/2026/co-nas-ludi-najpresnejsie-identifikuje.avif 1024w"
+  },
+  "/images/2026/co-nas-ludi-najpresnejsie-identifikuje-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/co-nas-ludi-najpresnejsie-identifikuje-400x225.avif 400w, /images/2026/co-nas-ludi-najpresnejsie-identifikuje-768x432.avif 768w, /images/2026/co-nas-ludi-najpresnejsie-identifikuje.avif 1024w"
+  },
+  "/images/2026/co-nas-ludi-najpresnejsie-identifikuje.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/co-nas-ludi-najpresnejsie-identifikuje-400x225.avif 400w, /images/2026/co-nas-ludi-najpresnejsie-identifikuje-768x432.avif 768w, /images/2026/co-nas-ludi-najpresnejsie-identifikuje.avif 1024w"
   }
 }
