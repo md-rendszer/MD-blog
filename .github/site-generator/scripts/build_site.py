@@ -1116,11 +1116,15 @@ def md_program_box(post: Document) -> str:
         first = html.escape(lab["text"]).split(":", 1)[1].strip()
         text = first.replace("{program}", program)
         text = text[0].upper() + text[1:] if not text.startswith("<") else text
+    # Ahol a központi oldalnak van saját nyelvű kezdőlapja, oda visz, megjegyzés nélkül.
+    program_url = MAIN_SITE_BAR[post.lang][0] if post.lang in MAIN_SITE_BAR else MD_PROGRAM_URL
+    if post.lang in MAIN_SITE_BAR:
+        lab = {**lab, "note": ""}
     note = f' <span class="md-program-note">{html.escape(lab["note"])}</span>' if lab["note"] else ""
     return f"""<aside class="md-program" aria-label="{html.escape(lab['label'], quote=True)}">
   <p class="md-program-label">{html.escape(lab['label'])}</p>
   <p class="md-program-text">{text}</p>
-  <p class="md-program-cta"><a href="{MD_PROGRAM_URL}">{html.escape(lab['link'])}</a>{note}</p>
+  <p class="md-program-cta"><a href="{program_url}">{html.escape(lab['link'])}</a>{note}</p>
 </aside>"""
 
 
@@ -1148,8 +1152,12 @@ CLARIFY_NOTE: dict[str, tuple[str, str]] = {
 
 def clarify_note(post: Document) -> str:
     text, link = CLARIFY_NOTE.get(post.lang) or CLARIFY_NOTE["en"]
+    path = "fogalomtar/"
+    if post.lang in kezdolap.FOGALOMTAR:  # van saját nyelvű Fogalomtár
+        path, name = kezdolap.FOGALOMTAR[post.lang]
+        link = f"{name} →"
     return (f'<p class="clarify-note">{html.escape(text)} '
-            f'<a href="{MAIN_SITE_URL}fogalomtar/">{html.escape(link)}</a></p>')
+            f'<a href="{MAIN_SITE_URL}{path}">{html.escape(link)}</a></p>')
 
 
 def closing_question(post: Document) -> str:
