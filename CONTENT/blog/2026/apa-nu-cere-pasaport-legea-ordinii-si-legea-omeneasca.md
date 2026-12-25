@@ -124,7 +124,7 @@ Dacă iei cu tine doar atât, e de ajuns:
 - **Suferința nu e pedeapsa ORDINII, ci semnalul ORDINII.**
 - **ORDINEA nu se ceartă. Pur și simplu continuă să lucreze și se dezvăluie.**
 
-Dacă vrei să înțelegi de unde pornește acest mod de gândire, citește intrarea în MD: [Fundamentul Lămuritor](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (în limba maghiară).
+Dacă vrei să înțelegi de unde pornește acest mod de gândire, citește intrarea în MD: [Fundamentul Lămuritor](/blog/inainte-sa-pornesti-fundamentul-lamuritor-documentul-complet/).
 
 ---
 

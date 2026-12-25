@@ -124,7 +124,7 @@ Ak si odnesieš len toto, aj to stačí:
 - **Utrpenie nie je trestom PORIADKU, ale signálom PORIADKU.**
 - **PORIADOK sa nehádá. Jednoducho funguje ďalej a vyjde najavo.**
 
-Ak chceš pochopiť, odkiaľ toto myslenie vychádza, prečítaj si vstupnú bránu do MD: [Objasňujúci základ](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (po maďarsky).
+Ak chceš pochopiť, odkiaľ toto myslenie vychádza, prečítaj si vstupnú bránu do MD: [Objasňujúci základ](/blog/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument/).
 
 ---
 

@@ -34,7 +34,7 @@ Whatever you experience as true and life-supporting, build it into your life. Wh
 
 Before you read on, do any practice, join a community or make a decision about the MD Implementation System, I ask you, as a first step, to read the following document:
 
-### [Before you set out – the Clarifying Foundation](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes/) (in Hungarian)
+### [Before you set out – the Clarifying Foundation](/blog/before-you-set-out-the-clarifying-foundation-full-document/)
 
 This document is not a footnote to be tucked away, not incidental information and not an optional supplement.
 
@@ -68,7 +68,7 @@ It works so that you can increasingly **become a person who is present, able to 
 
 I ask you, as a first step, to read:
 
-### [Before you set out – the Clarifying Foundation](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes/) (in Hungarian)
+### [Before you set out – the Clarifying Foundation](/blog/before-you-set-out-the-clarifying-foundation-full-document/)
 
 Then examine the system, use its practices, re-measure their consequences – and keep from it only what proves true and lastingly supports your life.
 

@@ -118,7 +118,7 @@ Mielőtt elindulsz – az Egyértelműsítő Alapvetés – teljes dokumentum
 </blog/mielott-elindulsz-az-egyertelmusito-alapvetes/>  
   
 *Máté Domokos  
-Az MD Megvalósító Rendszer alapítója*
+Az MD Megvalósító Rendszer összegyűjtője és rendszerezője*
 
 Újjászületési és Helyreállítási Program |
 

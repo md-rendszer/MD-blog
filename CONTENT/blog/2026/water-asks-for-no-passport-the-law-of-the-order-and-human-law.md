@@ -124,7 +124,7 @@ If this is all you take with you, it is enough:
 - **Suffering is not the ORDER's punishment, but the ORDER's signal.**
 - **The ORDER does not argue. It simply goes on working, and it becomes evident.**
 
-If you would like to understand where this way of thinking starts from, read the entrance to the MD: [the Clarifying Foundation](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (in Hungarian).
+If you would like to understand where this way of thinking starts from, read the entrance to the MD: [the Clarifying Foundation](/blog/before-you-set-out-the-clarifying-foundation-full-document/).
 
 ---
 

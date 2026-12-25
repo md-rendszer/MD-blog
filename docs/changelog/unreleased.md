@@ -22,6 +22,7 @@
 - A román, szlovák és angol bejegyzések Fogalomtár-linkjei a saját nyelvű Fogalomtárra visznek (a generátor irányítja át, az új fordításoknál is).
 - „A könyvekből ehhez” doboz újabb 40 magyar írás végén (összesen 188), szövegjavításokkal; ott maradt AI-felajánlások és egy ismétlés kivéve, egységes „összegyűjtője és rendszerezője”.
 - 11 írás román, szlovák és angol fordításába (33 oldal) átvezetve a magyar javítások: ott maradt AI-felajánlások, ismétlés és kóbor sor kivéve, „összegyűjtője és rendszerezője” egységesen.
+- „Összegyűjtője és rendszerezője” további öt írásban és fordításaikban; az Egyértelműsítő Alapvetés linkje a román, szlovák és angol írásokban a saját nyelvű változatra visz.
 - A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.

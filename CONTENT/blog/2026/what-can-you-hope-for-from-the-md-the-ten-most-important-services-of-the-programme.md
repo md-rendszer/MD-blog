@@ -35,7 +35,7 @@ The entrance to the MD is the **Clarifying Foundation**. Every service starts fr
 > - **No one can hand you the next step ready-made.** Harmony is the fruit of continuous alignment with the ORDER.
 > - **It is not compulsory belief.** Examine it, try it out in your own life, and watch its consequences.
 
-👉 **[Read the complete Clarifying Foundation](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/)** (in Hungarian)
+👉 **[Read the complete Clarifying Foundation](/blog/before-you-set-out-the-clarifying-foundation-full-document/)**
 
 ---
 
@@ -240,7 +240,7 @@ What the Programme gives is method, accompaniment and community. You do the work
 
 **You can already set out on the MD path for free: on the [Get started](https://mdmegvalositorendszer.hu/en/get-started/) page you can ask for EMELD by email and, if you like, our newsletter too.**
 
-If you would like to prepare first, the first step is always the same: [read the Clarifying Foundation](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (in Hungarian). Stop, examine it, and only then go further.
+If you would like to prepare first, the first step is always the same: [read the Clarifying Foundation](/blog/before-you-set-out-the-clarifying-foundation-full-document/). Stop, examine it, and only then go further.
 
 The Programme's website: [mdmegvalositorendszer.hu](https://mdmegvalositorendszer.hu/)
 

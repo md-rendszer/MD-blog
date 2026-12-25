@@ -121,7 +121,7 @@ The Clarifying Foundation is therefore not a footnote, not a menu item that can 
 | **THE FIRST STEP:****READ IT. STOP. EXAMINE IT. ONLY THEN MOVE ON.** |
 
 *Máté Domokos  
-Founder of the MD Implementation System*
+Compiler and organiser of the MD Implementation System*
 
 Rebirth and Restoration Programme |
 

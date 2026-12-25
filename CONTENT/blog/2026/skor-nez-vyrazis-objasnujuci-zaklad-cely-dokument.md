@@ -121,7 +121,7 @@ Objasňujúci základ preto nie je poznámka pod čiarou, nie je položka menu, 
 | **PRVÝ KROK:****PREČÍTAJ. ZASTAV SA. PRESKÚMAJ. AŽ POTOM CHOĎ ĎALEJ.** |
 
 *Máté Domokos  
-Zakladateľ Realizačného systému MD*
+Zostavovateľ Realizačného systému MD*
 
 Program znovuzrodenia a obnovy |
 

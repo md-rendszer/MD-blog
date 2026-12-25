@@ -34,7 +34,7 @@ Ceea ce trăiești ca adevărat și ca sprijin pentru viață, integrează în v
 
 Înainte să citești mai departe, să faci vreo practică, să te alături unei comunități sau să iei o decizie despre Sistemul de Realizare MD, te rog ca, primul pas, să citești documentul de mai jos:
 
-### [Înainte să pornești – Fundamentul Lămuritor](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes/) (în limba maghiară)
+### [Înainte să pornești – Fundamentul Lămuritor](/blog/inainte-sa-pornesti-fundamentul-lamuritor-documentul-complet/)
 
 Acest document nu este o notă de subsol care poate fi ascunsă, nu este o informare secundară și nu este o completare opțională.
 
@@ -68,7 +68,7 @@ Lucrează pentru ca tu să poți **deveni tot mai mult un om prezent, capabil s�
 
 Îți cer ca, primul pas, să citești:
 
-### [Înainte să pornești – Fundamentul Lămuritor](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes/) (în limba maghiară)
+### [Înainte să pornești – Fundamentul Lămuritor](/blog/inainte-sa-pornesti-fundamentul-lamuritor-documentul-complet/)
 
 Apoi cercetează sistemul, folosește-i practicile, remăsoară-le consecințele – și păstrează din el doar ceea ce se dovedește adevărat și îți sprijină viața în mod durabil.
 

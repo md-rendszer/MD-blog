@@ -90,7 +90,7 @@ Dimpotrivă:
 **ȘI ABIA APOI MERGEȚI MAI DEPARTE.**
 
 **Máté Domokos**  
-*fondatorul Sistemului de Realizare MD*  
+*cel care a adunat și a rânduit Sistemul de Realizare MD*  
   
 20.09.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
 

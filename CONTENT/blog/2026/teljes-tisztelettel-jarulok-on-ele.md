@@ -88,6 +88,6 @@ Nem kérem, hogy átadja nekem az élete fölötti rendelkezést.
 **ÉS CSAK EZUTÁN LÉPJEN TOVÁBB.**
 
 **Máté Domokos**  
-*az MD Megvalósító Rendszer alapítója*  
+*az MD Megvalósító Rendszer összegyűjtője és rendszerezője*  
   
 2026.09.20. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

@@ -120,7 +120,7 @@ De aceea, Fundamentul Lămuritor nu este o notă de subsol, nu este un punct de 
 </blog/inainte-sa-pornesti-fundamentul-lamuritor-documentul-complet/>  
   
 *Máté Domokos  
-Fondatorul Sistemului de Realizare MD*
+Cel care a adunat și a rânduit Sistemul de Realizare MD*
 
 Programul de Renaștere și Restaurare |
 

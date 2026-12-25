@@ -120,7 +120,7 @@ Skôr než vyrazíš – Objasňujúci základ – celý dokument
 </blog/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument/>  
   
 *Máté Domokos  
-Zakladateľ Realizačného systému MD*
+Zostavovateľ Realizačného systému MD*
 
 Program znovuzrodenia a obnovy |
 

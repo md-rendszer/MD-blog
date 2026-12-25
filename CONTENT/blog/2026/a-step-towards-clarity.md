@@ -120,7 +120,7 @@ Before you set out – the Clarifying Foundation – full document
 </blog/before-you-set-out-the-clarifying-foundation-full-document/>  
   
 *Máté Domokos  
-Founder of the MD Implementation System*
+Compiler and organiser of the MD Implementation System*
 
 Rebirth and Restoration Programme |
 

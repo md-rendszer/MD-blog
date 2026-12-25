@@ -35,7 +35,7 @@ Intrarea în MD este **Fundamentul Lămuritor**. Fiecare serviciu pornește de l
 > - **Următoarea treaptă nimeni nu ți-o poate da gata făcută.** Armonia este rodul alinierii continue la ORDINE.
 > - **Nu e credință impusă.** Cercetează, încearcă în propria ta viață și urmărește-i urmările.
 
-👉 **[Citește Fundamentul Lămuritor complet](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/)** (în limba maghiară)
+👉 **[Citește Fundamentul Lămuritor complet](/blog/inainte-sa-pornesti-fundamentul-lamuritor-documentul-complet/)**
 
 ---
 
@@ -240,7 +240,7 @@ Ceea ce dă Programul este metodă, însoțire și comunitate. Munca o faci tu, 
 
 **Poți porni deja gratuit pe drumul MD: pe pagina [Pornește](https://mdmegvalositorendszer.hu/ro/porneste/) poți cere EMELD pe e-mail și, dacă vrei, și buletinul nostru informativ.**
 
-Dacă vrei mai întâi să te pregătești, primul pas e mereu același: [citește Fundamentul Lămuritor](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (în limba maghiară). Oprește-te, cercetează și abia apoi mergi mai departe.
+Dacă vrei mai întâi să te pregătești, primul pas e mereu același: [citește Fundamentul Lămuritor](/blog/inainte-sa-pornesti-fundamentul-lamuritor-documentul-complet/). Oprește-te, cercetează și abia apoi mergi mai departe.
 
 Pagina Programului: [mdmegvalositorendszer.hu](https://mdmegvalositorendszer.hu/)
 

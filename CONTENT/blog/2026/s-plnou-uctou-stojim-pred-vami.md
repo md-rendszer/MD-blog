@@ -90,7 +90,7 @@ Práve naopak:
 **A AŽ POTOM CHOĎTE ĎALEJ.**
 
 **Máté Domokos**  
-*zakladateľ Realizačného systému MD*  
+*zostavovateľ Realizačného systému MD*  
   
 20\. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 

@@ -34,7 +34,7 @@ Systém MD nežiada slepú vieru, bezpodmienečnú poslušnosť ani nasledovanie
 
 Skôr než budeš čítať ďalej, robiť nejaké cvičenie, pripojíš sa ku komunite alebo urobíš rozhodnutie o Realizačnom systéme MD, prosím ťa, aby si si ako prvý krok prečítal nasledujúci dokument:
 
-### [Skôr než vyrazíš – Objasňujúci základ](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes/) (po maďarsky)
+### [Skôr než vyrazíš – Objasňujúci základ](/blog/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument/)
 
 Tento dokument nie je poznámka pod čiarou, ktorú možno skryť, nie je vedľajšia informácia a nie je voliteľný doplnok.
 
@@ -68,7 +68,7 @@ Pracuje na tom, aby si sa čoraz viac **mohol stať človekom, ktorý je prítom
 
 Žiadam ťa, aby si si ako prvý krok prečítal:
 
-### [Skôr než vyrazíš – Objasňujúci základ](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes/) (po maďarsky)
+### [Skôr než vyrazíš – Objasňujúci základ](/blog/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument/)
 
 Potom systém preskúmaj, používaj jeho cvičenia, spätne zmeraj ich dôsledky – a ponechaj si z neho len to, čo sa ukáže ako pravdivé a natrvalo podporuje tvoj život.
 

@@ -120,7 +120,7 @@ Az Egyértelműsítő Alapvetés ezért nem lábjegyzet, nem elrejthető menüpo
 | **AZ ELSŐ LÉPÉS:****OLVASD EL. ÁLLJ MEG. VIZSGÁLD MEG. CSAK EZUTÁN LÉPJ TOVÁBB.** |
 
 *Máté Domokos  
-Az MD Megvalósító Rendszer alapítója*
+Az MD Megvalósító Rendszer összegyűjtője és rendszerezője*
 
 Újjászületési és Helyreállítási Program |
 

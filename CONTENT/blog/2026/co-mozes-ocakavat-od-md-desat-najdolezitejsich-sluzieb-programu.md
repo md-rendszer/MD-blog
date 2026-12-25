@@ -35,7 +35,7 @@ Vstupnou bránou do MD je **Objasňujúci základ**. Každá služba z neho vych
 > - **Ďalší stupeň ti nikto nemôže dať hotový.** Harmónia je ovocím neustáleho zlaďovania sa s PORIADKOM.
 > - **Nie je to vynútená viera.** Preskúmaj to, vyskúšaj vo vlastnom živote a sleduj dôsledky.
 
-👉 **[Prečítaj si celý Objasňujúci základ](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/)** (po maďarsky)
+👉 **[Prečítaj si celý Objasňujúci základ](/blog/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument/)**
 
 ---
 
@@ -240,7 +240,7 @@ Program dáva metódu, sprevádzanie a spoločenstvo. Prácu urobíš ty, vlastn
 
 **Na cestu MD sa už môžeš vydať zadarmo: na stránke [Vydaj sa na cestu](https://mdmegvalositorendszer.hu/sk/vydaj-sa/) si môžeš e-mailom vyžiadať EMELD a ak chceš, aj náš newsletter.**
 
-Ak sa chceš najprv pripraviť, prvý krok je vždy rovnaký: [prečítaj si Objasňujúci základ](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (po maďarsky). Zastav sa, preskúmaj ho a až potom choď ďalej.
+Ak sa chceš najprv pripraviť, prvý krok je vždy rovnaký: [prečítaj si Objasňujúci základ](/blog/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument/). Zastav sa, preskúmaj ho a až potom choď ďalej.
 
 Stránka Programu: [mdmegvalositorendszer.hu](https://mdmegvalositorendszer.hu/)
 

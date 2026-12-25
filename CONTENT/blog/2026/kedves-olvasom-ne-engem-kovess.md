@@ -217,5 +217,5 @@ Ne engem kövess.
 Azt kövesd, amit becsületes vizsgálódás, valós tapasztalat és tiszta lelkiismeret alapján igaznak ismertél fel.
 
 **Máté Domokos**  
-Az MD Megvalósító Rendszer alapítója  
+Az MD Megvalósító Rendszer összegyűjtője és rendszerezője  
 2026.07.11. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
