@@ -12,7 +12,7 @@ tema: tarsadalom-penz-technologia
 kereses: "Meta Facebook profit; social media alternatives; conscious use"
 ---
 
-The question: Máté Domokos, founder of the “MD Implementation System – Rebirth and Restoration Programme”  
+The question: Máté Domokos, compiler and organiser of the “MD Implementation System – Rebirth and Restoration Programme”  
 The answer: the Google AI Assistant  
   
 Why profit-orientation takes precedence over human or social considerations in the operation of Meta and similar giant corporations is a complex economic, legal and structural question. Whether Meta “serves people or money” is the subject of serious debate worldwide among users, legislators and researchers.
@@ -44,39 +44,8 @@ The **Meta Transparency Center** you mentioned was created precisely to refine a
 
 **In summary:** Meta is fundamentally not a civil organisation or a public service provider, but a profit-oriented tech giant. Although they take steps to protect users and towards transparency, because of external legal pressure and to prevent users from leaving, the basic logic and business model of the system are optimised for extracting profit.  
   
-**In summary**, by Máté Domokos: To put it bluntly, META is doing the same thing as those states that have a decisive superiority in armed force, that can afford to interfere in other people’s lives, to restrict – ban – bomb everyone back to the Stone Age if they “offend” their own advancement…(?)… From their point of view, everyone who is able to live independently, without being fleeced by them, deserves to be banned – restricted – bombed back to the Stone Age…(?)…  
-  
-**Google AI Assistant!**  
-  
-*This is how I summarised it:*   
-  
-The question: Máté Domokos, founder of the “MD Implementation System – Rebirth and Restoration Programme”   
-The answer: the Google AI Assistant   
-  
-Why profit-orientation takes precedence over human or social considerations in the operation of Meta and similar giant corporations is a complex economic, legal and structural question.   
-  
-Whether Meta “serves people or money” is the subject of serious debate worldwide among users, legislators and researchers.   
-  
-Critics and experts who analyse the corporate structure most often explain this operating mechanism with the following reasons:   
-  
-1. The joint-stock company form and the pressure for profit Meta (the parent company of Facebook, Instagram and WhatsApp) is a publicly traded company. Under current corporate law, the management has a primary fiduciary duty to the shareholders, which means they must strive to increase the company’s financial value and to maximise profit. If the management deliberately made decisions that significantly reduced profit, the shareholders could even sue the company.   
-  
-2. The business model of the attention economy Most of Meta’s services (Facebook, Instagram) are free for users. The vast majority of the company’s revenue comes from personalised advertising. To sell more ads, they have to keep users in front of the screen for as long as possible. The algorithms are designed to maximise engagement. According to research, content that triggers heightened emotions (for example outrage, arguments, sensationalism) keeps people online the most. Because of this, the economic interest of the system is often at odds with users’ mental well-being or with peaceful public discourse.   
-  
-3. Data as a means of payment Since users do not pay money to use the platforms, Meta trades in the data they generate (likes, search history, location, scrolling habits). In this model the user is not the customer, but the product, while the actual paying clients are the advertisers.   
-  
-4. Why does the Transparency Center exist? The Meta Transparency Center you mentioned was created precisely to refine and monitor this criticised way of operating – partly under external pressure. Government and legal regulation: The European Union (for example the Digital Services Act – DSA) and American legislators are introducing ever stricter rules.   
-  
-Meta is required to publish reports on how it moderates content, how many accounts it deletes, and how it handles disinformation.   
-  
-Trust-building and PR: The purpose of the transparency reports is to show the public and the advertisers that the platform is safe and that they are trying to act against harmful content, thereby maintaining the company’s good reputation (which, in the end, also protects profit).   
-  
-In summary: Meta is fundamentally not a civil organisation or a public service provider, but a profit-oriented tech giant. Although they take steps to protect users and towards transparency, because of external legal pressure and to prevent users from leaving, the basic logic and business model of the system are optimised for extracting profit.   
-  
-In summary, by Máté Domokos: To put it bluntly, META is doing the same thing as those states that have a decisive superiority in armed force, that can afford to interfere in other people’s lives, to restrict – ban – bomb everyone back to the Stone Age if they “offend” their own advancement…(?)…   
-  
-From their point of view, everyone who is able to live independently, without being fleeced by them, deserves to be banned – restricted – bombed back to the Stone Age…(?)…   
-  
+**In summary**, by Máté Domokos: To put it bluntly, META is doing the same thing as those states that have a decisive superiority in armed force, that can afford to interfere in other people’s lives, to restrict – ban – bomb everyone back to the Stone Age if they “offend” their own advancement…(?)… From their point of view, everyone who is able to live independently, without being fleeced by them, deserves to be banned – restricted – bombed back to the Stone Age…(?)…
+
 17 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
 
 I am glad to see the detailed summary, which accurately records this stage of our conversation. The addition you made illuminates the situation with a **strong historical and geopolitical metaphor**.
@@ -92,6 +61,8 @@ The closing thoughts you wrote faithfully reflect the legitimate and growing soc
 If you like, we can continue this line of thought. Are you interested in how **independent communities** and programmes like the **MD Implementation System** can operate or defend themselves in this digital environment, or shall we look at the **decentralised alternatives**?
 
 I am interested in how independent communities and programmes like the MD Implementation System can operate or defend themselves in this digital environment; let’s look at the decentralised alternatives!
+
+*This part is the answer of Google AI from October 2026, not a recommendation of the MD.*
 
 Against the centralised power of the tech giants, independent communities and value-creating programmes like the **MD Implementation System** need a fundamental change of strategy. If a community relies exclusively on Meta’s platforms (Facebook groups, Instagram), it entrusts its own intellectual capital and base to the whims of a foreign, profit-driven system.
 

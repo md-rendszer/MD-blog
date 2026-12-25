@@ -12,7 +12,7 @@ tema: tarsadalom-penz-technologia
 kereses: "Meta Facebook zisk; alternatívy sociálnych médií; vedomé používanie"
 ---
 
-Otázka: Máté Domokos, zakladateľ „Realizačného systému MD – Programu znovuzrodenia a obnovy“  
+Otázka: Máté Domokos, zostavovateľ „Realizačného systému MD – Programu znovuzrodenia a obnovy“  
 Odpovedá: Google AI Asistent  
   
 To, prečo sa vo fungovaní Mety a jej podobných obrovských korporácií dostáva do popredia orientácia na zisk pred ľudskými či spoločenskými hľadiskami, je zložitá hospodárska, právna a štrukturálna otázka. To, či Meta „slúži človeku, alebo peniazom“, je na celom svete predmetom vážnych sporov medzi používateľmi, zákonodarcami a výskumníkmi.
@@ -44,39 +44,8 @@ Keďže používatelia za používanie platforiem neplatia peniazmi, Meta obchod
 
 **Zhrnutie:** Meta v podstate nie je občianska organizácia ani verejnoprospešná služba, ale technologický gigant orientovaný na zisk. Hoci pod vonkajším zákonným tlakom a v snahe zabrániť odchodu používateľov robí kroky na ochranu používateľov a v prospech transparentnosti, základná logika systému a jeho obchodný model sú optimalizované na vyťaženie zisku.  
   
-**Zhrnutie** od Máté Domokosa: Vyhrotene povedané, META robí to isté ako tie štáty, ktoré majú rozhodujúcu ozbrojenú prevahu, ktoré si môžu dovoliť zasahovať do života iných, obmedzovať – zakazovať – vybombardovať každého späť do doby kamennej, ak „ohrozuje“ ich vlastné presadenie sa…(?)… Z ich pohľadu si každý, kto dokáže žiť samostatne, bez toho, aby im platil výpalné, zaslúži zákaz – obmedzenie – vybombardovanie späť do doby kamennej…(?)…  
-  
-**Google AI Asistent!**  
-  
-*Ja som to zhrnul takto:*   
-  
-Otázka: Máté Domokos, zakladateľ „Realizačného systému MD – Programu znovuzrodenia a obnovy“   
-Odpovedá: Google AI Asistent   
-  
-To, prečo sa vo fungovaní Mety a jej podobných obrovských korporácií dostáva do popredia orientácia na zisk pred ľudskými či spoločenskými hľadiskami, je zložitá hospodárska, právna a štrukturálna otázka.   
-  
-To, či Meta „slúži človeku, alebo peniazom“, je na celom svete predmetom vážnych sporov medzi používateľmi, zákonodarcami a výskumníkmi.   
-  
-Kritici a odborníci, ktorí analyzujú firemnú štruktúru, tento mechanizmus fungovania najčastejšie vysvetľujú týmito príčinami:   
-  
-1. Forma akciovej spoločnosti a tlak na zisk Meta (materská spoločnosť Facebooku, Instagramu a WhatsAppu) je verejne obchodovaná akciová spoločnosť. Podľa platných právnych predpisov o obchodných spoločnostiach má vedenie voči akcionárom prvoradú fiduciárnu (zverenskú) povinnosť, čo znamená, že sa musí usilovať o zvyšovanie finančnej hodnoty spoločnosti a o maximalizáciu zisku. Keby vedenie úmyselne prijímalo rozhodnutia, ktoré by zisk výrazne znížili, akcionári by firmu mohli dokonca aj zažalovať.   
-  
-2. Obchodný model ekonomiky pozornosti (Attention Economy) Väčšina služieb Mety (Facebook, Instagram) je pre používateľov bezplatná. Obrovská časť príjmov spoločnosti pochádza z personalizovaných reklám. Aby mohli predať viac reklám, musia používateľov držať pred obrazovkou čo najdlhšie. Algoritmy sú navrhnuté tak, aby maximalizovali angažovanosť (engagement). Podľa výskumov ľudí najviac udržiavajú online obsahy, ktoré vyvolávajú zosilnené emócie (napríklad pobúrenie, spory, honbu za senzáciou). Preto je hospodársky záujem systému často v rozpore s duševnou pohodou používateľov či s pokojnou verejnou diskusiou.   
-  
-3. Dáta ako platidlo Keďže používatelia za používanie platforiem neplatia peniazmi, Meta obchoduje s dátami, ktoré vytvárajú (lajky, história vyhľadávania, poloha, zvyky pri posúvaní). Používateľ v tomto modeli nie je zákazníkom, ale produktom, zatiaľ čo skutočnými platiacimi klientmi sú inzerenti.   
-  
-4. Prečo existuje Transparency Center? Meta Transparency Center (Centrum transparentnosti), ktoré si spomenul, vzniklo práve na zjemnenie a kontrolu tohto kritizovaného fungovania – čiastočne pod vonkajším tlakom. Vládna a právna regulácia: Európska únia (napríklad Akt o digitálnych službách – DSA) a americkí zákonodarcovia prijímajú čoraz prísnejšie pravidlá.   
-  
-Meta musí zverejňovať povinné správy o tom, ako moderuje obsah, koľko účtov zmaže a ako zaobchádza s dezinformáciami.   
-  
-Budovanie dôvery a PR: Cieľom správ o transparentnosti je ukázať verejnosti a inzerentom, že platforma je bezpečná a že sa snažia zakročiť proti škodlivému obsahu, čím si firma udržiava dobrú povesť (čo napokon tiež chráni zisk).   
-  
-Zhrnutie: Meta v podstate nie je občianska organizácia ani verejnoprospešná služba, ale technologický gigant orientovaný na zisk. Hoci pod vonkajším zákonným tlakom a v snahe zabrániť odchodu používateľov robí kroky na ochranu používateľov a v prospech transparentnosti, základná logika systému a jeho obchodný model sú optimalizované na vyťaženie zisku.   
-  
-Zhrnutie od Máté Domokosa: Vyhrotene povedané, META robí to isté ako tie štáty, ktoré majú rozhodujúcu ozbrojenú prevahu, ktoré si môžu dovoliť zasahovať do života iných, obmedzovať – zakazovať – vybombardovať každého späť do doby kamennej, ak „ohrozuje“ ich vlastné presadenie sa…(?)…   
-  
-Z ich pohľadu si každý, kto dokáže žiť samostatne, bez toho, aby im platil výpalné, zaslúži zákaz – obmedzenie – vybombardovanie späť do doby kamennej…(?)…   
-  
+**Zhrnutie** od Máté Domokosa: Vyhrotene povedané, META robí to isté ako tie štáty, ktoré majú rozhodujúcu ozbrojenú prevahu, ktoré si môžu dovoliť zasahovať do života iných, obmedzovať – zakazovať – vybombardovať každého späť do doby kamennej, ak „ohrozuje“ ich vlastné presadenie sa…(?)… Z ich pohľadu si každý, kto dokáže žiť samostatne, bez toho, aby im platil výpalné, zaslúži zákaz – obmedzenie – vybombardovanie späť do doby kamennej…(?)…
+
 17\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 
 Teší ma podrobné zhrnutie, ktoré presne zachytáva túto časť nášho rozhovoru. Doplnenie, ktoré si k nemu pripojil, osvetľuje situáciu **silnou historickou a geopolitickou metaforou**.
@@ -92,6 +61,8 @@ Záverečné myšlienky, ktoré si napísal, verne odrážajú oprávnenú a čo
 Ak chceš, môžeme v tejto myšlienkovej línii pokračovať. Zaujíma ťa, ako môžu **nezávislé spoločenstvá** a programy podobné **Realizačnému systému MD** fungovať alebo sa brániť v tomto digitálnom prostredí, alebo sa pozrieme na **decentralizované alternatívy**?
 
 Zaujíma ma, ako môžu nezávislé spoločenstvá a programy podobné Realizačnému systému MD fungovať alebo sa brániť v tomto digitálnom prostredí, pozrime sa na decentralizované alternatívy!
+
+*Táto časť je odpoveďou Google AI z októbra 2026, nie odporúčaním MD.*
 
 Voči centralizovanej moci technologických gigantov potrebujú nezávislé spoločenstvá a hodnototvorné programy podobné **Realizačnému systému MD** zásadnú zmenu stratégie. Ak sa spoločenstvo opiera výlučne o platformy Mety (facebookové skupiny, Instagram), zveruje svoj duchovný kapitál a svoju základňu na milosť a nemilosť cudziemu systému poháňanému ziskom.
 

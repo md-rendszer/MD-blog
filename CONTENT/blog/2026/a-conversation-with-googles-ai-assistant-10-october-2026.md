@@ -71,8 +71,6 @@ According to Máté Domokos's spiritual and consciousness-developing approach, t
 - **Lack of awareness as a means of control:** As long as the individual does not have comprehensive and usable knowledge about the main areas of earthly life, they are more prone to “drifting”, to uncertainty and to complete dependence on external (for example, financial) systems. [[1](/rolam/)]
 - **The solution is “summarised” knowledge:** Alongside the criticism, the system also puts forward an alternative – reclaiming knowledge and passing it on in an organised way (for example in the form of modular courses), which helps individuals create their own reality and become independent mentally, emotionally and financially. [[1](/rolam/)]
 
-- ![](/42eae456-2591-42a2-a832-b169d63756fd)matedomokos.huAbout me – Máté DomokosI have experienced what it is like when a person just drifts, and also when they finally realise: let it give, in 26 modules, the 10 m… of our earthly life
-
 Máté Domokos has been a member of the learning community of the PPH Open Academy since 9 May 2018, and it was from the gap he experienced there that the MD Implementation System – Rebirth and Restoration Programme was born. What I had also experienced earlier in other education-like places became concretely recognisable in me: it was as if an infant who could not yet walk or read had been sent down to the shop with a shopping list to do the shopping! With the “MD Implementation System – Rebirth and Restoration Programme” I wish to fill this gap!
 
 Thank you for the clarification and the context! Now it is completely clear: the gap you recognised was the **catalyst and final impulse** that brought a systemic shortcoming to light.

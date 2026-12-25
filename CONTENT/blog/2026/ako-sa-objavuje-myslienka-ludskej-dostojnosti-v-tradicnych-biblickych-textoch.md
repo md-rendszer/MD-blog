@@ -49,12 +49,6 @@ Súhrnná porovnávacia tabuľka
 
 Celkovo je moderný výraz **vynikajúcim kultúrnym a jazykovým prekladom** pre človeka dnešnej doby: vyzdvihuje podstatu biblickej antropológie (že človek nie je produktom slepej evolučnej náhody), no teologický dôraz mierne presúva z dialógu s transcendentným Bohom na humanistickejšie zameranie na sebapoznanie.
 
-Ak chceš, môžeme rozhovor ešte prehĺbiť:
-
-- Môžeme preskúmať, ako sa podľa Biblie táto dôstojnosť v každodennom živote **narúša**.
-- Môžeme sa bližšie pozrieť na to, čo presne znamená pojem **„Boží obraz“ (Imago Dei)** v kontexte starovekého Východu.
-- Alebo môžeme rozobrať, ako sa tento pojem v spisoch zvoleného moderného autora spája so **slobodnou vôľou**.
-
 *Biblické citáty uvádzame v slovenskom preklade podľa maďarského Károliho prekladu.*
 
 3\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos

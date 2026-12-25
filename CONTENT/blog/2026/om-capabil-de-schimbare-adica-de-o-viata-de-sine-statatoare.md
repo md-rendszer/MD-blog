@@ -199,7 +199,7 @@ Citește Fundamentul Lămuritor. Alege o situație reală de viață în care vr
 Cea mai importantă întrebare de remăsurare a programului: **sunt în stare, cu tot mai puțină îndrumare din afară, să iau o decizie corectă, să acționez, să corectez greșeala și să-mi duc la capăt angajamentul?**
 
 **Máté Domokos**  
-Fondatorul Sistemului de Realizare MD
+Cel care a adunat și a rânduit Sistemul de Realizare MD
 
 12.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
 

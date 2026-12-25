@@ -105,7 +105,7 @@ We reject every artificial system that keeps the human spirit in vulnerability, 
 
 **Máté Domokos**
 
-*Founder* of the MD Implementation System – Rebirth and Restoration Programme
+Compiler and organiser of the MD Implementation System – Rebirth and Restoration Programme
 
 17 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte).
 

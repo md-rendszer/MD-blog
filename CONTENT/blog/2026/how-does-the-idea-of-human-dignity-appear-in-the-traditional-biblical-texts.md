@@ -49,12 +49,6 @@ Summary comparison table
 
 All in all, the modern expression is **an excellent cultural and linguistic translation** for the people of our time: it highlights the essence of biblical anthropology (that the human being is not the product of a blind evolutionary accident), but it shifts the theological emphasis slightly from the dialogue with the transcendent God to a more humanistic, self-knowledge focus.
 
-If you like, we can take the conversation deeper:
-
-- We can examine how, according to the Bible, this dignity **is wounded** in everyday life.
-- We can look more closely at what exactly the concept of **“the image of God” (Imago Dei)** means in the ancient Near Eastern context.
-- Or we can analyse how, in the writings of the chosen modern author, this concept connects with **free will**.
-
 *The Bible quotations are given in an English rendering of the Hungarian Károli translation.*
 
 3 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos

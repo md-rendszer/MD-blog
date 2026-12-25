@@ -12,8 +12,6 @@ tema: meltosag-es-ujrakezdes
 kereses: "how to get back on my feet; rebirth; restoration"
 ---
 
-We can continue by looking at how this process can be translated into the **practice of everyday life today**. How can a person today begin their own “restoration” if they feel their dignity has been trampled into the mud? Would you be interested in this **practical approach**?
-
 According to the Bible, the restoration of human dignity and of the inner world is not the following of a cold religious rulebook dictated from above, nor is it a self-improvement programme carried out by willpower alone. Theology calls this radical inner turn **rebirth** (in Greek *anagennesis*), which, translated into the language of psychology, means the rebuilding of the entire structure of the personality.
 
 Taking the dynamics of the biblical stories and of modern self-knowledge as a basis, rebirth and the restoration of dignity in everyday life is a **process** that is realised through clearly definable steps:
@@ -54,14 +52,6 @@ A person who has been reborn can be recognised by the fact that they begin to ra
 In summary: The direction of rebirth
 
 According to the Bible, a person cannot pull themselves out of the pit by their own hair, but they can take the **first steps of the turn**: they can stop, take off their masks and set out towards the Source. The rest of the restoration – the granting of inner peace, the changing of the heart – is done in the person by the Creator, through grace.
-
-As you think this process through, which step seems to you the **greatest challenge** in everyday life?
-
-- Honest **facing up and taking off the masks**?
-- Receiving and believing in **unconditional acceptance**?
-- Or the **daily practice of the new identity** and the drawing of boundaries?
-
-If you share it, I will gladly bring concrete practical pointers for that particular phase.
 
 3 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
 

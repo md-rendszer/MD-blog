@@ -49,11 +49,6 @@ During his earthly ministry Jesus Christ sought out, almost obsessively, the peo
 
 The apostle Paul puts it this way: the believer day by day *“is changed into the same image from glory to glory”* (2 Corinthians 3:18), that is, the damaged, scratched mirror begins to become clear again, so that it can fulfil its original purpose.
 
-If you would like to think this process through further, let me know:
-
-- We can look at how **modern psychology and self-knowledge** (e.g. the concept of wounded self-esteem) resonate with the inner break described by the Bible.
-- Or I can bring concrete **Bible stories** (e.g. the parable of [the prodigal son](/blog/the-prodigal-son-in-the-md-a-clarification-also-for-those-who-do-not-read-the-bible/)) that show step by step the loss and recovery of dignity.
-
 *The Bible quotations are given in an English rendering of the Hungarian Károli translation.*
 
 3 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos

@@ -53,11 +53,6 @@ Summary
 
 The diagnosis of modern self-knowledge and of the Bible is the same: the human being is **a wonderfully designed being who is deeply wounded**. The difference lies in the therapeutic answer. Psychology builds on mobilising a person’s *inner* resources and on humanistic relationships, whereas according to the Bible this inner work only reaches its full and final goal when the person connects with the *transcendent* Source – God – whose image they bear.
 
-If you like, in the next step we can look at:
-
-- How do the concepts of **biblical forgiveness and self-forgiveness** help in letting go of psychological wounds (for example, guilt)?
-- Or we can take a concrete example of how **mindfulness (conscious presence)** and **biblical contemplative prayer** meet in restoring inner peace.
-
 3 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
 
 *Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

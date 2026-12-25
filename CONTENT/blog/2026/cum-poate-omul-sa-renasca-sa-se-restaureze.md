@@ -12,8 +12,6 @@ tema: meltosag-es-ujrakezdes
 kereses: "cum să mă ridic din nou; renaștere; restaurare"
 ---
 
-Putem continua privind cum poate fi tradus acest proces în **practica vieții de zi cu zi de astăzi**. Cum își poate începe un om de azi propria „restaurare”, dacă simte că demnitatea i-a fost călcată în noroi? Te-ar interesa această **abordare practică**?
-
 După Biblie, restaurarea demnității omului și a lumii sale lăuntrice nu înseamnă respectarea unui regulament religios rece, dictat de sus, și nici un program de autodezvoltare dus la capăt doar prin forța voinței. Teologia numește această cotitură lăuntrică radicală **renaștere** (în greacă *anagennesis*), ceea ce, tradus în limbajul psihologiei, înseamnă reconstruirea întregii structuri a personalității.
 
 Pornind de la dinamica istorisirilor biblice și a cunoașterii de sine moderne, renașterea și restaurarea demnității în viața de zi cu zi sunt un **proces**, care se înfăptuiește prin pași bine definiți:
@@ -54,14 +52,6 @@ Omul renăscut se cunoaște după faptul că începe să ridice și demnitatea c
 În rezumat: Direcția renașterii
 
 După Biblie, omul nu se poate scoate singur din groapă trăgându-se de propriul păr, dar poate face **primii pași ai cotiturii**: se poate opri, își poate lepăda măștile și poate porni spre Izvor. Restul restaurării – dăruirea păcii lăuntrice, schimbarea inimii – o săvârșește în om Creatorul, prin har.
-
-Pe măsură ce te gândești la acest proces, care pas ți se pare **cea mai mare provocare** în viața de zi cu zi?
-
-- **Privirea sinceră în față și lepădarea măștilor**?
-- Primirea **acceptării necondiționate** și încrederea în ea?
-- Sau **exersarea zilnică a noii identități** și trasarea limitelor?
-
-Dacă îmi împărtășești, îți aduc cu drag repere practice concrete pentru acea etapă.
 
 03.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
 

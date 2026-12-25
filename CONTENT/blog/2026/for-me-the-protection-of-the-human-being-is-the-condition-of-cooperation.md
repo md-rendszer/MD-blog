@@ -14,7 +14,7 @@ kereses: "MD principle protection of the human being; ethical boundary; conditio
 
 **Neither profit, nor success, nor the interest of a community can justify harming even a single human being. This is the boundary to which I align myself and the working of the MD Implementation System as well.**
 
-I, Máté Domokos, as the founder of the **MD Implementation System – Rebirth and Restoration Programme**, would like to state clearly: I do not wish to propose, recommend, operate or support any method, activity or cooperation that harms the human being or humanity.
+I, Máté Domokos, as the compiler and organiser of the **MD Implementation System – Rebirth and Restoration Programme**, would like to state clearly: I do not wish to propose, recommend, operate or support any method, activity or cooperation that harms the human being or humanity.
 
 For me, this is taking responsibility. It means that besides the intention I must also take the consequences into account, and if I recognise harm, I must act.
 
@@ -59,7 +59,7 @@ My decision is about cooperation. It does not entitle anyone to humiliate others
 I wish to build cooperations in which people’s safety, freedom and dignity prevail in our everyday decisions as well. For me, it is on this foundation that shared work can begin, and on this foundation that it can endure.
 
 **Máté Domokos**  
-Founder of the MD Implementation System – Rebirth and Restoration Programme  
+Compiler and organiser of the MD Implementation System – Rebirth and Restoration Programme  
 8 October 2026 · Pest County, Hungary
 
 *Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

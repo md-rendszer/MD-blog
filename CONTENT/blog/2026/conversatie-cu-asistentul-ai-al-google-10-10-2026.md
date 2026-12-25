@@ -71,8 +71,6 @@ Potrivit abordării spirituale și de dezvoltare a conștiinței a lui Máté Do
 - **Lipsa conștienței ca instrument de control:** Atâta timp cât individul nu dispune de o cunoaștere cuprinzătoare și utilizabilă despre principalele domenii ale vieții pe pământ, el este mai înclinat spre „derivă”, spre nesiguranță și spre dependența totală de sisteme exterioare (de exemplu materiale). [[1](/rolam/)]
 - **Soluția este cunoașterea „adunată laolaltă”:** Pe lângă critică, sistemul propune și o alternativă – recâștigarea cunoașterii și transmiterea ei sistematizată (de exemplu sub forma unor cursuri modulare), care îl ajută pe individ să-și creeze singur realitatea și să devină independent spiritual, sufletește și material. [[1](/rolam/)]
 
-- ![](/42eae456-2591-42a2-a832-b169d63756fd)matedomokos.huDespre mine – Máté DomokosAm trăit pe pielea mea cum e atunci când omul doar se lasă dus în derivă, și cum e atunci când în sfârșit își dă seama: să ofere în 26 de module cele 10 d…
-
 Máté Domokos este, din 9 mai 2018, membru al comunității de învățăcei a Academiei Deschise PPH, iar din lipsa trăită acolo s-a născut Sistemul de Realizare MD – Programul de Renaștere și Restaurare. Ceea ce trăisem mai înainte și în alte locuri cu caracter educativ a devenit în mine limpede de recunoscut: mi s-a părut ca și cum un sugar care nu știe nici să meargă, nici să citească ar fi fost trimis la magazin cu o listă de cumpărături! Prin „Sistemul de Realizare MD – Programul de Renaștere și Restaurare” doresc să umplu acest gol!
 
 Mulțumesc pentru precizare și pentru context! Acum totul este pe deplin limpede: lipsa recunoscută a fost acel **catalizator și impuls final** care a scos la lumină o deficiență la nivel de sistem.

@@ -65,8 +65,6 @@ Exactly the same dynamic is at work in both stories:
 3. **The Unconditional Initiative:** It is not the person who repairs themselves; it is God who steps in (the father runs to meet him, Jesus stops at the tree).
 4. **Restoration to position:** The person receives a new status, a new identity (robe, ring, the title “son of Abraham”), which inwardly transforms their everyday behaviour as well.
 
-If you like, we can close the conversation here, or continue by looking at how this process can be translated into **the practice of today’s everyday life**. How can a person today begin their own “restoration” if they feel their dignity has been trampled in the mud? Would you be interested in this **practical approach**?
-
 *The Bible quotations are given in an English rendering of the Hungarian Károli translation.*
 
 3 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos

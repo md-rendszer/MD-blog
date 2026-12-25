@@ -90,7 +90,7 @@ Quite the opposite:
 **AND ONLY THEN GO FURTHER.**
 
 **Máté Domokos**  
-*founder of the MD Implementation System*  
+*compiler and organiser of the MD Implementation System*  
   
 20 September 2026 and 10 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
 

@@ -105,7 +105,7 @@ Respingem orice sistem artificial care ține spiritul omului în vulnerabilitate
 
 **Máté Domokos**
 
-*Fondatorul* Sistemului de Realizare MD – Programului de Renaștere și Restaurare
+Cel care a adunat și a rânduit Sistemul de Realizare MD – Programul de Renaștere și Restaurare
 
 17.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta).
 

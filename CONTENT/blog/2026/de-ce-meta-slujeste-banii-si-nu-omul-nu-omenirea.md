@@ -12,7 +12,7 @@ tema: tarsadalom-penz-technologia
 kereses: "Meta Facebook profit; alternative la rețelele sociale; utilizare conștientă"
 ---
 
-Întrebarea: Máté Domokos, fondatorul „Sistemului de Realizare MD – Programului de Renaștere și Restaurare”  
+Întrebarea: Máté Domokos, cel care a adunat și a rânduit „Sistemul de Realizare MD – Programul de Renaștere și Restaurare”  
 Răspunsul: Asistentul Google AI  
   
 De ce, în funcționarea Meta și a marilor companii asemănătoare ei, orientarea spre profit trece înaintea considerentelor umane sau sociale este o întrebare economică, juridică și structurală complexă. Dacă Meta „slujește omul sau banii” face obiectul unor dezbateri serioase în toată lumea, printre utilizatori, legiuitori și cercetători.
@@ -44,39 +44,8 @@ Majoritatea serviciilor Meta (Facebook, Instagram) sunt gratuite pentru utilizat
 
 **Pe scurt:** Meta nu este în esență o organizație civilă sau un furnizor de servicii publice, ci un gigant tehnologic orientat spre profit. Deși fac pași pentru protecția utilizatorilor și pentru transparență, din cauza presiunii legislative externe și pentru a preveni exodul utilizatorilor, logica de bază a sistemului și modelul său de afaceri sunt optimizate pentru extragerea profitului.  
   
-**Pe scurt**, în formularea lui Máté Domokos: Spus apăsat, META face același lucru ca acele state care dispun de o superioritate militară decisivă, care își pot permite să se amestece în viața altora, să-i îngrădească – să-i interzică – să-i bombardeze pe toți înapoi în epoca de piatră, dacă aceștia le „lezează” propria afirmare…(?)… Din punctul lor de vedere, oricine este în stare să trăiască de sine stătător, fără să fie jecmănit de ei, merită interzis – îngrădit – bombardat înapoi în epoca de piatră…(?)…  
-  
-**Asistentule Google AI!**  
-  
-*Eu am rezumat astfel:*   
-  
-Întrebarea: Máté Domokos, fondatorul „Sistemului de Realizare MD – Programului de Renaștere și Restaurare”   
-Răspunsul: Asistentul Google AI   
-  
-De ce, în funcționarea Meta și a marilor companii asemănătoare ei, orientarea spre profit trece înaintea considerentelor umane sau sociale este o întrebare economică, juridică și structurală complexă.   
-  
-Dacă Meta „slujește omul sau banii” face obiectul unor dezbateri serioase în toată lumea, printre utilizatori, legiuitori și cercetători.   
-  
-Criticii și experții care analizează structura corporativă explică cel mai des acest mecanism de funcționare prin următoarele cauze:   
-  
-1. Forma de societate pe acțiuni și constrângerea profitului Meta (compania-mamă a Facebook, Instagram și WhatsApp) este o societate pe acțiuni listată public. Potrivit legislației corporative în vigoare, conducerea are o obligație fiduciară primordială față de acționari, ceea ce înseamnă că trebuie să urmărească creșterea valorii financiare a companiei și maximizarea profitului. Dacă conducerea ar lua în mod deliberat decizii care reduc semnificativ profitul, acționarii ar putea chiar să dea compania în judecată.   
-  
-2. Modelul de afaceri al economiei atenției (Attention Economy) Majoritatea serviciilor Meta (Facebook, Instagram) sunt gratuite pentru utilizatori. Partea uriașă a veniturilor companiei provine din reclame personalizate. Ca să poată vinde mai multe reclame, trebuie să țină utilizatorii în fața ecranului cât mai mult timp posibil. Algoritmii sunt proiectați să maximizeze implicarea (engagement). Potrivit cercetărilor, conținuturile care stârnesc emoții amplificate (de exemplu indignare, dispute, senzaționalism) îi țin cel mai mult pe oameni online. De aceea, interesul economic al sistemului este adesea în contradicție cu bunăstarea psihică a utilizatorilor sau cu dezbaterea publică pașnică.   
-  
-3. Datele ca mijloc de plată Întrucât utilizatorii nu plătesc cu bani pentru folosirea platformelor, Meta face comerț cu datele pe care le generează ei (like-uri, istoricul căutărilor, locația, obiceiurile de derulare). În acest model, utilizatorul nu este cumpărătorul, ci produsul, în timp ce clienții care plătesc de fapt sunt agenții de publicitate.   
-  
-4. De ce există Transparency Center? Meta Transparency Center (Centrul de Transparență) pe care l-ai menționat a fost creat tocmai pentru a rafina și a controla acest mod de funcționare criticat – parțial sub presiune externă. Reglementare guvernamentală și juridică: Uniunea Europeană (de exemplu prin Regulamentul privind serviciile digitale – DSA) și legiuitorii americani adoptă reguli tot mai stricte.   
-  
-Meta este obligată să publice rapoarte despre felul în care moderează conținuturile, câte conturi șterge și cum gestionează dezinformarea.   
-  
-Construirea încrederii și PR: Scopul rapoartelor de transparență este să arate publicului și agenților de publicitate că platforma este sigură și că se încearcă combaterea conținuturilor dăunătoare, menținând astfel buna reputație a companiei (ceea ce, în ultimă instanță, protejează tot profitul).   
-  
-Pe scurt: Meta nu este în esență o organizație civilă sau un furnizor de servicii publice, ci un gigant tehnologic orientat spre profit. Deși fac pași pentru protecția utilizatorilor și pentru transparență, din cauza presiunii legislative externe și pentru a preveni exodul utilizatorilor, logica de bază a sistemului și modelul său de afaceri sunt optimizate pentru extragerea profitului.   
-  
-Pe scurt, în formularea lui Máté Domokos: Spus apăsat, META face același lucru ca acele state care dispun de o superioritate militară decisivă, care își pot permite să se amestece în viața altora, să-i îngrădească – să-i interzică – să-i bombardeze pe toți înapoi în epoca de piatră, dacă aceștia le „lezează” propria afirmare…(?)…   
-  
-Din punctul lor de vedere, oricine este în stare să trăiască de sine stătător, fără să fie jecmănit de ei, merită interzis – îngrădit – bombardat înapoi în epoca de piatră…(?)…   
-  
+**Pe scurt**, în formularea lui Máté Domokos: Spus apăsat, META face același lucru ca acele state care dispun de o superioritate militară decisivă, care își pot permite să se amestece în viața altora, să-i îngrădească – să-i interzică – să-i bombardeze pe toți înapoi în epoca de piatră, dacă aceștia le „lezează” propria afirmare…(?)… Din punctul lor de vedere, oricine este în stare să trăiască de sine stătător, fără să fie jecmănit de ei, merită interzis – îngrădit – bombardat înapoi în epoca de piatră…(?)…
+
 17.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
 
 Mă bucur să văd rezumatul detaliat, care consemnează exact această etapă a conversației noastre. Completarea pe care ai adăugat-o luminează situația printr-o **metaforă istorică și geopolitică puternică**.
@@ -92,6 +61,8 @@ Gândurile de încheiere pe care le-ai scris reflectă fidel nevoia socială leg
 Dacă vrei, putem continua firul gândului. Te interesează cum pot funcționa sau cum se pot apăra în acest mediu digital **comunitățile independente** și programele asemenea **Sistemului de Realizare MD**, sau ne uităm poate la **alternativele descentralizate**?
 
 Mă interesează cum pot funcționa sau cum se pot apăra în acest mediu digital comunitățile independente și programele asemenea Sistemului de Realizare MD; hai să ne uităm la alternativele descentralizate!
+
+*Această parte este răspunsul Google AI din octombrie 2026, nu o recomandare a MD.*
 
 În fața puterii centralizate a giganților tehnologici, comunitățile independente și programele creatoare de valoare asemenea **Sistemului de Realizare MD** au nevoie de o schimbare fundamentală de strategie. Dacă o comunitate se sprijină exclusiv pe platformele Meta (grupuri de Facebook, Instagram), își lasă propriul capital spiritual și propria bază la bunul plac al unui sistem străin, condus de profit.
 

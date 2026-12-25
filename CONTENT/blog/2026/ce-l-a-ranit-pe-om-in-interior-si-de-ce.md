@@ -53,11 +53,6 @@ Rezumat
 
 Diagnosticul cunoașterii de sine moderne și cel al Bibliei sunt aceleași: omul este **o ființă minunat proiectată, profund rănită**. Diferența stă în răspunsul terapeutic. Psihologia se sprijină pe mobilizarea resurselor *lăuntrice* ale omului și pe relațiile umaniste, în timp ce, potrivit Bibliei, această lucrare lăuntrică își atinge scopul deplin și definitiv doar atunci când omul se leagă de Izvorul *transcendent* – de Dumnezeu –, al cărui chip îl poartă.
 
-Dacă vrei, la pasul următor putem vedea:
-
-- Cum ajută conceptul de **iertare biblică și iertare de sine** la eliberarea de rănile psihologice (de exemplu, de vinovăție)?
-- Sau putem aduce un exemplu concret despre felul în care **mindfulness-ul (prezența conștientă)** și **rugăciunea contemplativă biblică** se întâlnesc în restabilirea păcii lăuntrice.
-
 03.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
 
 *Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

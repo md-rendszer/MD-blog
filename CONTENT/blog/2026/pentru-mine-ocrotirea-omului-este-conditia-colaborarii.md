@@ -14,7 +14,7 @@ kereses: "principiul MD ocrotirea omului; limită etică; condiția colaborării
 
 **Nici câștigul, nici succesul, nici interesul unei comunități nu pot justifica să facem rău fie și unui singur om. Aceasta este limita după care mă aliniez eu însumi și după care aliniez și funcționarea Sistemului de Realizare MD.**
 
-Eu, Máté Domokos, în calitate de fondator al **Sistemului de Realizare MD – Programului de Renaștere și Restaurare**, aș vrea să formulez limpede: nu doresc să propun, să recomand, să pun în funcțiune sau să sprijin vreo metodă, activitate sau colaborare care face rău omului sau omenirii.
+Eu, Máté Domokos, cel care a adunat și a rânduit **Sistemul de Realizare MD – Programul de Renaștere și Restaurare**, aș vrea să formulez limpede: nu doresc să propun, să recomand, să pun în funcțiune sau să sprijin vreo metodă, activitate sau colaborare care face rău omului sau omenirii.
 
 Pentru mine, aceasta înseamnă asumarea responsabilității. Înseamnă că, pe lângă intenție, trebuie să iau în seamă și consecințele, iar dacă recunosc un rău, trebuie să acționez.
 
@@ -59,7 +59,7 @@ Decizia mea privește colaborarea. Ea nu îndreptățește pe nimeni să umileas
 Doresc să construiesc colaborări în care siguranța, libertatea și demnitatea omului să se afirme și în deciziile noastre de zi cu zi. Pentru mine, pe această temelie poate începe și pe această temelie poate dăinui munca comună.
 
 **Máté Domokos**  
-Fondatorul Sistemului de Realizare MD – Programului de Renaștere și Restaurare  
+Cel care a adunat și a rânduit Sistemul de Realizare MD – Programul de Renaștere și Restaurare  
 8 octombrie 2026 · Județul Pest
 
 *Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

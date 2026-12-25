@@ -49,11 +49,6 @@ Ježiš Kristus počas svojej pozemskej služby takmer posadnuto vyhľadával ľ
 
 Apoštol Pavol to formuluje tak, že veriaci človek sa zo dňa na deň *„premieňa na ten istý obraz zo slávy do slávy“* (2 Korinťanom 3, 18), čiže zranené, poškriabané zrkadlo sa začína znovu čistiť, aby zodpovedalo svojmu pôvodnému určeniu.
 
-Ak by si chcel tento proces domyslieť ďalej, daj mi vedieť:
-
-- Môžeme sa pozrieť, ako **moderná psychológia a sebapoznanie** (napr. pojem zranenej sebaúcty) súznie s vnútorným zlomom, ktorý opisuje Biblia.
-- Alebo môžem priniesť konkrétne **biblické príbehy** (napr. podobenstvo o [márnotratnom synovi](/blog/marnotratny-syn-v-md-objasnenie-aj-pre-tych-ktori-necitaju-bibliu/)), ktoré krok za krokom ukazujú stratu a znovuzískanie dôstojnosti.
-
 *Biblické citáty uvádzame v slovenskom preklade podľa maďarského Károliho prekladu.*
 
 3\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos

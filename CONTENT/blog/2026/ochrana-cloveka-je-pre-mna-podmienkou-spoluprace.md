@@ -14,7 +14,7 @@ kereses: "zásada MD ochrana človeka; etická hranica; podmienka spolupráce; M
 
 **Ani zisk, ani úspech, ani záujem nejakého spoločenstva nemôže ospravedlniť, aby sme ublížili čo i len jedinému človeku. To je hranica, s ktorou zlaďujem seba aj fungovanie Realizačného systému MD.**
 
-Ja, Máté Domokos, ako zakladateľ **Realizačného systému MD – Programu znovuzrodenia a obnovy**, chcem jasne povedať: nechcem navrhovať, odporúčať, prevádzkovať ani podporovať takú metódu, činnosť alebo spoluprácu, ktorá škodí človeku alebo ľudstvu.
+Ja, Máté Domokos, ako zostavovateľ **Realizačného systému MD – Programu znovuzrodenia a obnovy**, chcem jasne povedať: nechcem navrhovať, odporúčať, prevádzkovať ani podporovať takú metódu, činnosť alebo spoluprácu, ktorá škodí človeku alebo ľudstvu.
 
 Je to pre mňa prevzatie zodpovednosti. Znamená to, že popri úmysle musím brať do úvahy aj dôsledky, a ak rozpoznám ujmu, musím konať.
 
@@ -59,7 +59,7 @@ Moje rozhodnutie sa týka spolupráce. Nikoho neoprávňuje ponižovať druhých
 Chcem budovať také spolupráce, v ktorých sa bezpečnosť, sloboda a dôstojnosť človeka uplatňujú aj v našich každodenných rozhodnutiach. Pre mňa sa na tomto základe môže spoločná práca začať a na tomto základe môže aj pretrvať.
 
 **Máté Domokos**  
-Zakladateľ Realizačného systému MD – Programu znovuzrodenia a obnovy  
+Zostavovateľ Realizačného systému MD – Programu znovuzrodenia a obnovy  
 8. októbra 2026 · Peštianska župa
 
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).

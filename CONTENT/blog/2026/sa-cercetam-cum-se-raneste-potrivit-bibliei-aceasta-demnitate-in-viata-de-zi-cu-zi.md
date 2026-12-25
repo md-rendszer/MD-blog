@@ -49,11 +49,6 @@ Biblia nu-l lasă pe om în această stare sfărâmată. Mesajul central al Noul
 
 Apostolul Pavel formulează aceasta astfel: omul credincios zi de zi *„se schimbă în același chip, din slavă în slavă”* (2 Corinteni 3,18), adică oglinda rănită, zgâriată începe să se limpezească din nou, ca să-și împlinească rostul originar.
 
-Dacă vrei să duci mai departe gândul acestui proces, spune-mi:
-
-- Putem privi cum se împacă **psihologia modernă și cunoașterea de sine** (de ex. noțiunea de stimă de sine rănită) cu ruptura interioară descrisă de Biblie.
-- Sau pot aduce **povești biblice** concrete (de ex. pilda [fiului risipitor](/blog/fiul-risipitor-in-md-o-lamurire-si-pentru-cei-care-nu-citesc-biblia/)), care arată pas cu pas pierderea și redobândirea demnității.
-
 *Citatele biblice sunt redate în traducere românească după traducerea maghiară a lui Károli.*
 
 03.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos

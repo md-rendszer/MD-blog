@@ -12,8 +12,6 @@ tema: meltosag-es-ujrakezdes
 kereses: "ako sa postaviť na nohy; znovuzrodenie; obnova"
 ---
 
-Môžeme pokračovať tým, že sa pozrieme, ako sa dá tento proces preložiť do **praxe dnešných všedných dní**. Ako môže dnešný človek začať svoju vlastnú „obnovu“, ak má pocit, že jeho dôstojnosť bola pošliapaná do blata? Zaujímal by ťa tento **praktický prístup**?
-
 Obnova ľudskej dôstojnosti a vnútorného sveta podľa Biblie nie je dodržiavanie chladného náboženského poriadku diktovaného zhora, a nie je ani programom sebazdokonaľovania uskutočneným iba silou vôle. Teológia nazýva tento radikálny vnútorný obrat **znovuzrodením** (po grécky *anagennesis*), čo v preklade do jazyka psychológie znamená prebudovanie celej štruktúry osobnosti.
 
 Ak vychádzame z dynamiky biblických príbehov a moderného sebapoznania, znovuzrodenie a obnova dôstojnosti v každodennom živote je **proces**, ktorý sa uskutočňuje prostredníctvom jasne určiteľných krokov:
@@ -54,14 +52,6 @@ Znovuzrodeného človeka možno spoznať podľa toho, že začne pozdvihovať aj
 Zhrnutie: Smer znovuzrodenia
 
 Podľa Biblie sa človek nedokáže vytiahnuť z jamy za vlastné vlasy, ale dokáže urobiť **prvé kroky obratu**: môže sa zastaviť, zložiť svoje masky a vydať sa k Prameňu. Zvyšok obnovy – darovanie vnútorného pokoja, premenu srdca – vykoná v človeku Stvoriteľ skrze milosť.
-
-Keď premýšľaš o tomto procese, ktorý krok sa ti zdá **najväčšou výzvou** v každodennom živote?
-
-- Úprimné **pozretie sa pravde do očí a zloženie masiek**?
-- Prijať **bezpodmienečné prijatie** a uveriť mu?
-- Alebo **každodenné precvičovanie novej identity** a vymedzovanie hraníc?
-
-Ak sa podelíš, rád prinesiem konkrétne praktické opory pre danú fázu.
 
 3\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 

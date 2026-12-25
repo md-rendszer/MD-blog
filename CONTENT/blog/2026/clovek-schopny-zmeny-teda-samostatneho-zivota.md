@@ -199,7 +199,7 @@ Prečítaj si Objasňujúci základ. Zvoľ si jednu skutočnú životnú situác
 Najdôležitejšia otázka spätného merania v programe: **som schopný s čoraz menším vonkajším riadením prijať správne rozhodnutie, konať, opraviť chybu a dokončiť svoj záväzok?**
 
 **Máté Domokos**  
-Zakladateľ Realizačného systému MD
+Zostavovateľ Realizačného systému MD
 
 12\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 

@@ -65,8 +65,6 @@ V oboch príbehoch pôsobí presne tá istá dynamika:
 3. **Bezpodmienečná Iniciatíva:** Nie človek opraví sám seba, ale Boh urobí krok (otec vybehne v ústrety, Ježiš sa zastaví pri strome).
 4. **Návrat do postavenia:** Človek dostane nový status, novú identitu (rúcho, prsteň, titul „Abrahámov syn“), ktorá ho vnútorne úplne pretvorí aj v každodennom správaní.
 
-Ak chceš, rozhovor môžeme uzavrieť alebo pokračovať tým, že sa pozrieme, ako sa dá tento proces preložiť do **praxe dnešných všedných dní**. Ako môže dnešný človek začať svoju vlastnú „obnovu“, ak má pocit, že jeho dôstojnosť pošliapali do blata? Zaujímal by ťa tento **praktický prístup**?
-
 *Biblické citáty uvádzame v slovenskom preklade podľa maďarského Károliho prekladu.*
 
 3\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos

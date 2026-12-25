@@ -49,12 +49,6 @@ Tabel comparativ de sinteză
 
 Per ansamblu, expresia modernă este **o excelentă traducere culturală și lingvistică** pentru omul de azi: scoate în evidență esența antropologiei biblice (că omul nu este produsul unui accident evolutiv orb), dar mută puțin accentul teologic de la dialogul cu Dumnezeul transcendent spre un focus mai umanist, al cunoașterii de sine.
 
-Dacă vrei, putem aprofunda conversația:
-
-- Putem cerceta cum, potrivit Bibliei, **se rănește** această demnitate în viața de zi cu zi.
-- Putem privi mai de aproape ce înseamnă exact noțiunea de **„chip al lui Dumnezeu” (Imago Dei)** în contextul Orientului antic.
-- Sau putem analiza cum se leagă această noțiune de **liberul arbitru** în scrierile autorului modern ales.
-
 *Citatele biblice sunt redate în traducere românească după traducerea maghiară a lui Károli.*
 
 03.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos

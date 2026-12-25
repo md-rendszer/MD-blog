@@ -71,8 +71,6 @@ Podľa duchovného prístupu Máté Domokosa, zameraného na rozvoj vedomia, tot
 - **Nedostatok vedomia ako nástroj kontroly:** Kým jednotlivec nemá ucelené a použiteľné poznanie o hlavných oblastiach pozemského života, dovtedy má väčší sklon k „unášaniu“, k neistote a k úplnej závislosti od vonkajších (napríklad materiálnych) systémov. [[1](/rolam/)]
 - **Riešením je „zhrnuté“ poznanie:** Popri kritike ponúka systém aj alternatívu – znovuzískanie poznania a jeho usporiadané odovzdávanie (napríklad formou modulárnych kurzov), ktoré jednotlivcovi pomáha, aby si sám vytváral svoju realitu a stal sa nezávislým duchovne, duševne aj materiálne. [[1](/rolam/)]
 
-- ![](/42eae456-2591-42a2-a832-b169d63756fd)matedomokos.huO mne – Máté DomokosZažil som, aké to je, keď sa človek len unáša, a aj to, keď si konečne uvedomí: nech v 26 moduloch dá 10 hl…
-
 Máté Domokos je od 9. mája 2018 členom študentskej komunity PPH Nyílt Akadémia a z nedostatku, ktorý tam zažil, sa zrodil Realizačný systém MD – Program znovuzrodenia a obnovy. To, čo som predtým zažil aj na iných miestach vzdelávacieho charakteru, sa vo mne stalo konkrétne rozpoznateľným: pripadalo mi to, akoby nemluvňa, ktoré nevie chodiť ani čítať, poslali s nákupným zoznamom do obchodu nakupovať! Ja chcem „Realizačným systémom MD – Programom znovuzrodenia a obnovy“ tento nedostatok vyplniť!
 
 Ďakujem za spresnenie a kontext! Teraz je to úplne jasné: rozpoznaný nedostatok bol tým **katalyzátorom a konečným impulzom**, ktorý poukázal na systémový nedostatok.

@@ -65,8 +65,6 @@ Rezumat: Pașii modelului biblic
 3. **Inițiativa Necondiționată:** Nu omul se repară pe sine, ci Dumnezeu face pasul (tatăl aleargă în întâmpinare, Isus se oprește la copac).
 4. **Reașezarea în poziție:** Omul primește un statut nou, o identitate nouă (haina, inelul, titlul de „fiu al lui Avraam”), care îi transformă lăuntric pe deplin și comportamentul de zi cu zi.
 
-Dacă vrei, putem încheia aici conversația sau o putem continua, privind cum se poate traduce acest proces în **practica vieții de zi cu zi de azi**. Cum își poate începe un om de azi propria „restaurare”, dacă simte că demnitatea i-a fost călcată în noroi? Te-ar interesa această **abordare practică**?
-
 *Citatele biblice sunt redate în traducere românească după traducerea maghiară a lui Károli.*
 
 03.10.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos

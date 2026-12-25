@@ -105,7 +105,7 @@ Odmietame každý umelý systém, ktorý drží ľudského ducha v zraniteľnost
 
 **Máté Domokos**
 
-*Zakladateľ* Realizačného systému MD – Programu znovuzrodenia a obnovy
+Zostavovateľ Realizačného systému MD – Programu znovuzrodenia a obnovy
 
 17\. 10. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte).
 

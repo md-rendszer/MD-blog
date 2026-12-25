@@ -199,7 +199,7 @@ Read the Clarifying Foundation. Choose a real life situation in which you would 
 The programme’s most important re-measuring question: **am I able, with less and less outside direction, to make the right decision, act, correct mistakes and finish what I committed to?**
 
 **Máté Domokos**  
-Founder of the MD Implementation System
+Compiler and organiser of the MD Implementation System
 
 12 October 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
 
