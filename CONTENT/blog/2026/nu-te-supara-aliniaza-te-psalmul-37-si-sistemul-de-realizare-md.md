@@ -192,7 +192,7 @@ Remăsurarea din MD spune deja că nu trebuie să te măsori cu alții. Psalmul 
 
 Într-un punct trebuie să fim sinceri. Psalmul 37 împarte puternic lumea în două: în drepți și răi. Cei răi „vor fi stârpiți”, „vor pieri”, Domnul „le va nimici sămânța”.
 
-MD nu preia această imagine literal. Principiul LĂMPII luminează, nu judecă. Potrivit MD, omul aflat sub stăpânirea ego-ului nu este răul însuși, ci prizonierul răului: TEMELIA FIINȚEI lui rămâne neatinsă și sub stăpânire, așa cum soarele e acolo în spatele norilor.
+MD nu preia această imagine literal. Principiul LĂMPII luminează, nu judecă. Potrivit MD, omul aflat sub stăpânirea ego-ului nu este răul însuși, ci prizonierul răului: TEMEIUL FIINȚEI lui rămâne neatins și sub stăpânire, așa cum soarele e acolo în spatele norilor.
 
 De aceea spune MD: *Nu el ajunge la sfârșit, ci STĂPÂNIREA lui.* Psalmul a văzut că puterea celui rău trece. MD citește așa: nu omul piere, ci stăpânirea care îl ținea captiv. Copacul sălbatic care a trecut nu era omul, ci buruiana care îl năpădise.
 

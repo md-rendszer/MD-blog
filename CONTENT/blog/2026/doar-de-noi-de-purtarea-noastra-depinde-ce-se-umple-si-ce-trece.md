@@ -5,7 +5,7 @@ lang: ro
 eredeti: csak-rajtunk-a-viselkedesunkon-telik-avagy-mulik
 image: 2026/doar-de-noi-de-purtarea-noastra-depinde-ce-se-umple-si-ce-trece.avif
 image_alt: "Un bărbat cu barbă căruntă, la apus, toarnă apă dintr-un ulcior într-un bol, iar din cealaltă mână zboară frunze uscate; lângă bol crește un lăstar verde"
-image_caption: "Picătură cu picătură, ulciorul umple bolul – aceasta este ceea ce sporim prin purtarea corectă. Alături răsare un lăstar verde: din ceea ce se umple prin exercițiu, izvorăște viața. Frunzele uscate zboară – aceasta este ceea ce nu mai hrănim. Lumina soarelui este TEMELIA EXISTENȚEI neschimbătoare, la care ne putem realinia oricând."
+image_caption: "Picătură cu picătură, ulciorul umple bolul – aceasta este ceea ce sporim prin purtarea corectă. Alături răsare un lăstar verde: din ceea ce se umple prin exercițiu, izvorăște viața. Frunzele uscate zboară – aceasta este ceea ce nu mai hrănim. Lumina soarelui este TEMEIUL FIINȚEI cel neschimbător, la care ne putem realinia oricând."
 lead: "Îi iubesc pe oameni. Purtarea greșită, deloc. În acest text vedem ce se umple și ce trece prin purtarea noastră, ce purtări ne ascund și ce purtări ne arată ca oameni cu valoare deplină."
 kerdes: "Ce purtare de-a ta ai schimba azi cu una singură din listă – și care ar fi primul pas?"
 kinek: "simți că, oricât ai vrea să fii un om bun, purtarea ta arată altceva"
@@ -47,7 +47,7 @@ Depinde de noi. Nu de împrejurări, nu de alții, nu de cel care are putere asu
 
 ### Ce nici nu se umple, nici nu trece
 
-[TEMELIA EXISTENȚEI](https://mdmegvalositorendszer.hu/ro/glosar/). Nu devine mai mare când ne purtăm corect și nu se micșorează când ne rătăcim. Este mereu întreagă. Purtarea noastră hotărăște doar dacă se vede. De aceea nu este niciodată prea târziu și nu există eșec definitiv: VIAȚA VEȘNICĂ NU SE GRĂBEȘTE NICĂIERI. De câte ori am acoperit-o, de atâtea ori ne putem întoarce.
+[TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/ro/glosar/). Nu devine mai mare când ne purtăm corect și nu se micșorează când ne rătăcim. Este mereu întreg. Purtarea noastră hotărăște doar dacă se vede. De aceea nu este niciodată prea târziu și nu există eșec definitiv: VIAȚA VEȘNICĂ NU SE GRĂBEȘTE NICĂIERI. De câte ori l-am acoperit, de atâtea ori ne putem întoarce.
 
 ### Semnul întrebării
 

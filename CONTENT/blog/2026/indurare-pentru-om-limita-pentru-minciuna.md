@@ -74,7 +74,7 @@ Una dintre cele mai importante observații ale lui Domi: cei mai mulți oameni s
 
 Aceasta **nu este o scuză.** Răspunderea pentru purtare îi aparține întotdeauna celui care se poartă. Nimeni nu o poate trece asupra altcuiva. Dar explică de ce necruțarea nu ajută. Pe cel care deja se încovoaie, încă o piatră nu-l ridică, ci îl zdrobește. Iar cel zdrobit rareori devine mai sincer. Mai degrabă se ascunde, neagă, lovește înapoi.
 
-MD învață că în spatele purtării mincinoase și lipsite de respect omul nu este minciuna însăși, ci prizonierul ei. Norul acoperă soarele, dar soarele nu încetează să existe. [TEMELIA FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/) de dedesubt rămâne tot timpul întreagă. De aceea spunem: [„Nu el ajunge la sfârșit, ci STĂPÂNIREA lui.”](https://mdmegvalositorendszer.hu/fogalomtar/) Scopul nostru nu este sfârșitul omului, ci sfârșitul acelei stăpâniri care îl împinge la minciună și la lipsă de respect.
+MD învață că în spatele purtării mincinoase și lipsite de respect omul nu este minciuna însăși, ci prizonierul ei. Norul acoperă soarele, dar soarele nu încetează să existe. [TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/) de dedesubt rămâne tot timpul întreg. De aceea spunem: [„Nu el ajunge la sfârșit, ci STĂPÂNIREA lui.”](https://mdmegvalositorendszer.hu/fogalomtar/) Scopul nostru nu este sfârșitul omului, ci sfârșitul acelei stăpâniri care îl împinge la minciună și la lipsă de respect.
 
 ## De ce nu avem voie să facem compromisuri?
 

@@ -152,7 +152,7 @@ Dacă ești curios de fiecare detaliu, iată tot ce cuprinde Programul.
 
 **2. Cartea Autocunoașterii – înțelegerea ego-ului și a obstacolelor lăuntrice**
 
-- trup, minte și TEMELIA FIINȚEI; exercițiul observatorului lăuntric
+- trup, minte și TEMEIUL FIINȚEI; exercițiul observatorului lăuntric
 - trăirea Demnității Rânduite, cu care ne naștem
 - cum lucrează ego-ul: rolul principal, comparația, ofensa, cultul personalității
 - frică, mânie, rușine, vinovăție, amânare, autosabotaj

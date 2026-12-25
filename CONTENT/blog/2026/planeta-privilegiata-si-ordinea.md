@@ -34,7 +34,7 @@ A doua a crescut din aceasta în secolul XX: dacă nu suntem în centru, atunci 
 
 Primul este viziunea CONȘTIINȚEI DE SINE INSTINCTUALE: totul se învârte în jurul meu, gândul meu e măsura, cine gândește altfel greșește. Al doilea este glasul GROPII, al stării de VICTIMĂ: oricum nu contez, nimic nu depinde de mine, de ce aș mai încerca.
 
-Cele două sunt fețele aceleiași monede. Una îl umflă pe om, cealaltă îl strivește. Niciuna nu e adevărată. Nu ești centrul lumii – dar nici nu ești nimeni. Ești parte dintr-o ordine în care ai un loc. MD numește aceasta TEMELIA FIINȚEI: solul care e acolo sub tine și atunci când nu-l simți și care nu s-a micșorat niciodată pentru că tu te-ai văzut mic.
+Cele două sunt fețele aceleiași monede. Una îl umflă pe om, cealaltă îl strivește. Niciuna nu e adevărată. Nu ești centrul lumii – dar nici nu ești nimeni. Ești parte dintr-o ordine în care ai un loc. MD numește aceasta TEMEIUL FIINȚEI: solul care e acolo sub tine și atunci când nu-l simți și care nu s-a micșorat niciodată pentru că tu te-ai văzut mic.
 
 ## Fâșia locuibilă: aliniere printre stele
 

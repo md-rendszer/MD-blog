@@ -60,11 +60,11 @@ S-ar putea întreba: poate merge în patru labe, ca cel care abia se târăște.
 
 Cel mai adânc răspuns e acesta: **sub stăpânire, omul nu stă, ci e purtat în derivă.** A sta înseamnă liniște, oprire, un centru de greutate propriu. Sub stăpânirea minții instinctuale nu există un centru de greutate propriu: e mereu afară – în părerea altuia, în știri, în dorința clipei.
 
-Dar LAMPA nu se oprește aici. Arată și ce se află sub derivă: **pământul.** În limbajul MD acesta este [TEMELIA FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/), care e întreagă și deplină chiar și atunci când omul nu știe nimic despre ea. Și sub nor, soarele e acolo. Omul care trăiește sub stăpânirea minții instinctuale nu e un om rău, ci un captiv. Pământul e sub el; doar piciorul lui nu l-a găsit încă.
+Dar LAMPA nu se oprește aici. Arată și ce se află sub derivă: **pământul.** În limbajul MD acesta este [TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/), care e întreg și deplin chiar și atunci când omul nu știe nimic despre el. Și sub nor, soarele e acolo. Omul care trăiește sub stăpânirea minții instinctuale nu e un om rău, ci un captiv. Pământul e sub el; doar piciorul lui nu l-a găsit încă.
 
 De aceea spune una dintre propozițiile de bază ale MD: [„Nu el ajunge la sfârșit, ci STĂPÂNIREA lui.”](https://mdmegvalositorendszer.hu/fogalomtar/) Nu omul trebuie să dispară ca să stea pe propriile picioare. Doar stăpânirea.
 
-![Două figuri una lângă alta: în stânga, un om ținut de sus de patru sfori – aprobarea, comoditatea, frica, obișnuința –, cu picioarele care nu ating pământul; în dreapta, un om care stă pe propriile picioare pe TEMELIA FIINȚEI, cu o candelă aprinsă deasupra. Inscripție: Pe picioarele cui stai?](/images/2026/pe-cate-picioare-sta-omul-stapanit-de-mintea-instinctuala-inline-1.avif)
+![Două figuri una lângă alta: în stânga, un om ținut de sus de patru sfori – aprobarea, comoditatea, frica, obișnuința –, cu picioarele care nu ating pământul; în dreapta, un om care stă pe propriile picioare pe TEMEIUL FIINȚEI, cu o candelă aprinsă deasupra. Inscripție: Pe picioarele cui stai?](/images/2026/pe-cate-picioare-sta-omul-stapanit-de-mintea-instinctuala-inline-1.avif)
 
 ## Primul pas al tău: observarea
 
@@ -92,7 +92,7 @@ Nu există răspunsuri bune sau rele. Există doar o imagine, care arată unde e
 
 ## Cu ochiul ORDINII
 
-[ORDINEA](https://mdmegvalositorendszer.hu/fogalomtar/) nu smulge mâinile din strânsoarea omului. Nu forțează, nu grăbește. Pur și simplu e acolo, ca pământul, și așteaptă până când piciorul îl găsește. Ce se aliniază la ea dăinuie: pe cel care stă pe propriile picioare pe TEMELIA FIINȚEI nu-l poartă în derivă nici lipsa laudei, nici schimbarea, nici frica.
+[ORDINEA](https://mdmegvalositorendszer.hu/fogalomtar/) nu smulge mâinile din strânsoarea omului. Nu forțează, nu grăbește. Pur și simplu e acolo, ca pământul, și așteaptă până când piciorul îl găsește. Ce se aliniază la ea dăinuie: pe cel care stă pe propriile picioare pe TEMEIUL FIINȚEI nu-l poartă în derivă nici lipsa laudei, nici schimbarea, nici frica.
 
 [„ORDINEA nu se apropie – se dezvăluie.”](https://mdmegvalositorendszer.hu/fogalomtar/) Nu tu trebuie să ajungi acolo. E de ajuns să privești în jos și să observi că pământul a fost mereu sub picioarele tale.
 

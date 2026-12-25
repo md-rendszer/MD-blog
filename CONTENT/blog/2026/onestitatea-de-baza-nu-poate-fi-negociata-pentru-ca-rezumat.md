@@ -55,7 +55,7 @@ Cele patru urmări ale lui Domi și cele trei motive ale primului text spun acel
 2. **Pe ea se clădește încrederea.** Dacă un cuvânt valorează ceva doar când e comod, atunci nu valorează nimic – și odată cu el își pierde credibilitatea orice înțelegere.
 3. **Demnitatea nu e o răsplată.** Tratamentul onest i se cuvine oricui de drept, nu trebuie meritat.
 4. **Siguranță în loc de imprevizibilitate.** Acolo unde onestitatea ține doar din interes, nu există siguranță nici în familie, nici la locul de muncă, nici în viața publică.
-5. **Nu îi datorezi asta celuilalt, ci ție însuți.** Onestitatea este manifestarea firească a [TEMELIEI FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/). Cine renunță la ea se îndepărtează pe sine de [ORDINE](https://mdmegvalositorendszer.hu/fogalomtar/) – iar ce se îndepărtează de ORDINE se destramă: mai întâi înăuntru, apoi și în afară. Aceasta e adâncimea „pagubei pe termen lung” a lui Domi: izolarea și pierderea credibilității.
+5. **Nu îi datorezi asta celuilalt, ci ție însuți.** Onestitatea este manifestarea firească a [TEMEIULUI FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/). Cine renunță la ea se îndepărtează pe sine de [ORDINE](https://mdmegvalositorendszer.hu/fogalomtar/) – iar ce se îndepărtează de ORDINE se destramă: mai întâi înăuntru, apoi și în afară. Aceasta e adâncimea „pagubei pe termen lung” a lui Domi: izolarea și pierderea credibilității.
 
 ## Unde se pierde? La micile tocmeli
 

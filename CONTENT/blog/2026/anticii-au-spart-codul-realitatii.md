@@ -50,7 +50,7 @@ Nu e cazul să minimalizăm asta. Miezul videoclipului este o observație veche 
 
 Ceea ce videoclipul enumeră ca cinci adevăruri, Sistemul de Realizare MD – Programul de Renaștere și Restaurare descrie ca o singură funcționare.
 
-Ceea ce în videoclip este „nu ești separat”, în MD este **TEMELIA FIINȚEI**: ceea din care ești nu devine mai mic pentru că ai uitat-o pentru o clipă. Ceea ce videoclipul numește ego este **CONȘTIINȚA DE SINE INSTINCTUALĂ** – nu un dușman, ci o funcționare clădită pe supraviețuire, care face rău atunci când începe să stăpânească. Ceea ce videoclipul numește trezire, MD numește **recunoaștere**. Nu sosește ceva nou, ci se dezvăluie ceea ce era acolo și până acum.
+Ceea ce în videoclip este „nu ești separat”, în MD este **TEMEIUL FIINȚEI**: ceea din care ești nu devine mai mic pentru că l-ai uitat pentru o clipă. Ceea ce videoclipul numește ego este **CONȘTIINȚA DE SINE INSTINCTUALĂ** – nu un dușman, ci o funcționare clădită pe supraviețuire, care face rău atunci când începe să stăpânească. Ceea ce videoclipul numește trezire, MD numește **recunoaștere**. Nu sosește ceva nou, ci se dezvăluie ceea ce era acolo și până acum.
 
 > ORDINEA nu se apropie – se dezvăluie.
 

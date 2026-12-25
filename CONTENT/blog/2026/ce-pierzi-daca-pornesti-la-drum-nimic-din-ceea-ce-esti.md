@@ -36,7 +36,7 @@ MD folosește pentru asta o imagine simplă.
 
 Când norii se risipesc, soarele nu pierde nimic. **Se dezvăluie.** Devine vizibil ceea ce a fost mereu acolo.
 
-MD spune așa: [TEMELIA FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/), sinele tău adevărat, este mereu întreagă și deplină. Chiar și atunci când n-o simți. Din ea nu se poate pierde nimic, pentru că nu era ceva al tău pe care să-l poți pierde, ci **ceea ce ești.**
+MD spune așa: [TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/), sinele tău adevărat, este mereu întreg și deplin. Chiar și atunci când nu-l simți. Din el nu se poate pierde nimic, pentru că nu era ceva al tău pe care să-l poți pierde, ci **ceea ce ești.**
 
 ## Atunci ce pleacă totuși?
 

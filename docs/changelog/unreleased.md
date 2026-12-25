@@ -18,6 +18,7 @@
 - „A könyvekből ehhez” doboz újabb 40 magyar írás végén (összesen 148), szövegjavításokkal; a Program tíz szolgáltatásáról szóló írás már az élő feliratkozásra mutat.
 - 23 bejegyzésben az összefolyt felsorolások újra pontokba szedve jelennek meg; a „Mit remélhetsz az MD-től?” román, szlovák és angol változata már az élő „Indulj el” oldalra mutat, és „alapelv” áll benne; „A finom élet” három fordításából kikerült a megszólítás.
 - A „Mit remélhetsz az MD-től?” négy nyelven pontosan azt írja, amit az „Indulj el” oldal ad (EMELD e-mailben, kérésre hírlevél); a három fordításban a LÉTALAP kanonikus megfelelője áll.
+- A román bejegyzésekben a LÉTALAP egységesen a Fogalomtár szerinti „TEMEIUL FIINȚEI”.
 - A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.

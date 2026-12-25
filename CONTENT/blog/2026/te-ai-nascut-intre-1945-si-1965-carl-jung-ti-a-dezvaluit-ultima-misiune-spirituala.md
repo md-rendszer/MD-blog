@@ -36,7 +36,7 @@ Asta nu face lipsit de valoare ce spune videoclipul. Doar să știi ale cui cuvi
 
 Videoclipul spune de mai multe ori: dacă nu te trezești acum, nu vei mai avea nicio ocazie. Asta clădește pe frică. Iar frica te duce în derivă, nu te conduce.
 
-În Sistemul de Realizare MD, principiul TIMPULUI spune exact opusul: nu există grabă și nu există eșec ireversibil. ORDINEA nu-ți închide ușa pentru că ai pierdut ora. ORDINEA nu se apropie – se dezvăluie. Nu trebuie s-o meriți înainte să expire termenul. E acolo unde a fost dintotdeauna: în TEMELIA FIINȚEI tale, care nu s-a micșorat niciodată, oricâți ani ar fi trecut.
+În Sistemul de Realizare MD, principiul TIMPULUI spune exact opusul: nu există grabă și nu există eșec ireversibil. ORDINEA nu-ți închide ușa pentru că ai pierdut ora. ORDINEA nu se apropie – se dezvăluie. Nu trebuie s-o meriți înainte să expire termenul. E acolo unde a fost dintotdeauna: în TEMEIUL FIINȚEI tale, care nu s-a micșorat niciodată, oricâți ani ar fi trecut.
 
 La fel: misiunea ta nu e ascunsă în data nașterii. Cine s-a născut în 1966 sau în 1990 are la fel o chemare. Chemarea nu depinde de anul nașterii, ci de recunoaștere.
 

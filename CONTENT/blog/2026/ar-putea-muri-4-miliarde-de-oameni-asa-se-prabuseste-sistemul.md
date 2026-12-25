@@ -44,7 +44,7 @@ Al treilea: răspunsul nu vine de sus. Nici statul, nici Bruxelles-ul, nici o ge
 
 Ceea ce colapsologul desenează ca o curbă este în MD una dintre cele mai simple funcționări ale ORDINII: *ce se aliniază la ORDINE dăinuie; ce se îndepărtează de ea se destramă.* Aceasta nu e pedeapsă și nici profeție. Este o funcționare care poate fi cercetată.
 
-Din acest unghi, curba Seneca este remăsurarea unei întregi civilizații. „Mai mult, mai bine, mai mare, iar creditul îl va plăti viitorul” nu este aliniere, ci stăpânire – stăpânirea CONȘTIINȚEI DE SINE INSTINCTUALE, la scară colectivă. Iar ce e stăpânire are un sfârșit. *Nu el ajunge la sfârșit, ci STĂPÂNIREA lui.* Omul nu încetează să existe pentru că se prăbușește un mod de viață clădit pe lipsă de măsură. TEMELIA FIINȚEI lui nu devine mai mică nici atunci.
+Din acest unghi, curba Seneca este remăsurarea unei întregi civilizații. „Mai mult, mai bine, mai mare, iar creditul îl va plăti viitorul” nu este aliniere, ci stăpânire – stăpânirea CONȘTIINȚEI DE SINE INSTINCTUALE, la scară colectivă. Iar ce e stăpânire are un sfârșit. *Nu el ajunge la sfârșit, ci STĂPÂNIREA lui.* Omul nu încetează să existe pentru că se prăbușește un mod de viață clădit pe lipsă de măsură. TEMEIUL FIINȚEI lui nu devine mai mic nici atunci.
 
 Aceasta trebuie spusă cu grijă, pentru că suferința e reală. Dacă se termină apa, asta nu e iluzie. Dacă cineva își pierde casa într-o furtună, asta nu se repară cu o frază frumoasă. MD nu spune niciodată că durerea nu e reală. Spune: nu e definitivă și nu ești tu.
 
@@ -66,7 +66,7 @@ Principiul LĂMPII arată o a treia cale: să vezi tot ce trebuie văzut și nic
 
 ## Ce se poate integra în Programul MD
 
-**Din cele cinci niveluri, două sunt terenul MD.** Din cele cinci niveluri de adaptare, MD lucrează direct pe două: cel individual și cel comunitar. Nivelul individual ține de Cartea de temelie: din GROAPĂ să găsești TEMELIA FIINȚEI. Nivelul comunitar ține de comunitățile de circa 150 de oameni. Acestea sunt exact acele mici puncte despre care cercetătorul spune: dacă le fac destui, după o vreme se unesc, și de aici o societate devine mai rezistentă. MD nu promite o soluție la nivel de sistem. Face ce poate face aici și acum.
+**Din cele cinci niveluri, două sunt terenul MD.** Din cele cinci niveluri de adaptare, MD lucrează direct pe două: cel individual și cel comunitar. Nivelul individual ține de Cartea de temelie: din GROAPĂ să găsești TEMEIUL FIINȚEI. Nivelul comunitar ține de comunitățile de circa 150 de oameni. Acestea sunt exact acele mici puncte despre care cercetătorul spune: dacă le fac destui, după o vreme se unesc, și de aici o societate devine mai rezistentă. MD nu promite o soluție la nivel de sistem. Face ce poate face aici și acum.
 
 **Dorință și nevoie.** Două coloane pe o foaie: ce îmi doresc și de ce am cu adevărat nevoie. Apoi o săptămână de remăsurare. Acesta nu e un exercițiu de renunțare. În MD, belșugul este rodul ORDINII – doar că rodul nu e același lucru cu adunarea.
 

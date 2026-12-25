@@ -30,7 +30,7 @@ Gândește-te la o picătură de apă. Picătura vine din mare. E aceeași apă,
 
 Dar picătura nu este marea. Nu poate fi egală cu ea. Oricât s-ar limpezi, marea rămâne mereu mai mare decât ea.
 
-Așa suntem și noi cu ORDINEA. Din ea venim. Ceea ce suntem în adâncul cel mai adânc – TEMELIA FIINȚEI – nu s-a rupt niciodată de ea, nu s-a știrbit niciodată, nu a devenit niciodată mai puțin. Dar persoana noastră, omul pe care îl vezi în oglindă, cu numele lui, cu trecutul lui, cu obiceiurile lui, rămâne mereu o parte.
+Așa suntem și noi cu ORDINEA. Din ea venim. Ceea ce suntem în adâncul cel mai adânc – TEMEIUL FIINȚEI – nu s-a rupt niciodată de ea, nu s-a știrbit niciodată, nu a devenit niciodată mai puțin. Dar persoana noastră, omul pe care îl vezi în oglindă, cu numele lui, cu trecutul lui, cu obiceiurile lui, rămâne mereu o parte.
 
 Și aici vine esențialul: pentru că plenitudinea este nesfârșită, și drumul care duce spre ea este nesfârșit. Nu pentru că e departe. Ci pentru că nu are capăt.
 

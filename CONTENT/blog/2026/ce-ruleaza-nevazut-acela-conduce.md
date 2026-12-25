@@ -51,7 +51,7 @@ Dar nu ea e stăpânul. Când o tehnologie îți ia sarcina din mână, nu pe ti
 
 > Nu el ajunge la sfârșit, ci STĂPÂNIREA lui.
 
-TEMELIA FIINȚEI nu e performanță. Nu e un post. Nu e o funcție, nu e o meserie, nu e o diplomă. Rămâne întreagă chiar și atunci când în jurul tău se schimbă orice formă exterioară. Devine doar latentă dacă decenii de-a rândul nu te întorci spre ea.
+TEMEIUL FIINȚEI nu e performanță. Nu e un post. Nu e o funcție, nu e o meserie, nu e o diplomă. Rămâne întreg chiar și atunci când în jurul tău se schimbă orice formă exterioară. Devine doar latent dacă decenii de-a rândul nu te întorci spre el.
 
 ## Copacul strâmb pe care nu l-au tăiat
 
@@ -91,7 +91,7 @@ De aceea rândul de sub pendul nu e o frază decorativă. Ce rulează nevăzut �
 
 Sistemul de Realizare MD – Programul de Renaștere și Restaurare nu te pregătește să învingi mașina. Întrecerea aceea nu poate fi câștigată și nici nu trebuie.
 
-Te pregătește pentru ceea ce îi lipsește mașinii. Douăsprezece luni de învățare, apoi trei luni de construcție proprie. Nu un impuls motivațional, ci o reîntoarcere acolo de unde ai venit: la TEMELIA FIINȚEI tale, unde nu performanța ta te ține, ci ceea ce ești.
+Te pregătește pentru ceea ce îi lipsește mașinii. Douăsprezece luni de învățare, apoi trei luni de construcție proprie. Nu un impuls motivațional, ci o reîntoarcere acolo de unde ai venit: la TEMEIUL FIINȚEI tale, unde nu performanța ta te ține, ci ceea ce ești.
 
 Într-o lume în care prețul utilității scade an de an, un singur lucru nu se inflaționează: omul care știe că știe.
 

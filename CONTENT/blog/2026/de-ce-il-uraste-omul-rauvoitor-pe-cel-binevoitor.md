@@ -124,7 +124,7 @@ Acesta e fundul [GROPII](https://mdmegvalositorendszer.hu/fogalomtar/). Privind 
 **Unde e ieșirea?**
 
 - **Recunoaște: vocea aceasta nu ești tu.** După [principiul LĂMPII](https://mdmegvalositorendszer.hu/fogalomtar/) luminăm starea, nu o judecăm. Nu trebuie să-ți spui „sunt rău pentru că gândesc asta”, ci „acum sunt într-o stare foarte întunecată”. Starea trece. Tu rămâi.
-- **[TEMELIA FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/) tale e întreagă.** Ce ți s-a făcut și ce ți-ai făcut tu ție sunt norii. În spatele lor demnitatea ta nu a fost rănită și nici nu poate fi rănită. Nu trebuie să meriți dreptul de a trăi.
+- **[TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/) tale e întreg.** Ce ți s-a făcut și ce ți-ai făcut tu ție sunt norii. În spatele lor demnitatea ta nu a fost rănită și nici nu poate fi rănită. Nu trebuie să meriți dreptul de a trăi.
 - **Spune cuiva – chiar azi.** Acesta e pasul cel mai important și totodată cel mai greu, pentru că vocea GROPII îți șoptește că pui o povară pe alții sau că oricum nu te-ar înțelege. Nici asta nu e adevărat. Spune-i unui om în care ai încredere, medicului de familie, unui psiholog sau psihiatru. Aceste stări se pot trata și foarte mulți oameni au ieșit din ele.
 - **Dacă acum nu ai cui să spui,** în România poți suna gratuit la Telefonul Verde Antisuicid al Alianței Române de Prevenție a Suicidului, la **0800 801 200**. Copiii și adolescenții sunt așteptați la Telefonul Copilului, **116 111**. **Dacă tu sau altcineva sunteți în pericol imediat, sună la 112.**
 - **Nu încerca să rezolvi singur.** Cea mai mare minciună a GROPII e că trebuie să ieși singur din ea. E nevoie de o mână care se întinde după tine. Nu e slăbiciune s-o apuci.

@@ -66,7 +66,7 @@ Ai grijă la un singur lucru: imaginea aceasta e o oglindă, nu un băț. Nu e f
 
 ## Prin ochii ORDINII
 
-După MD, omul nu se construiește ca ceva nou, ci se descoperă. [TEMELIA EXISTENȚEI](https://mdmegvalositorendszer.hu/ro/glosar/) a fost mereu întreagă în tine, chiar și atunci când nu știai nimic despre ea. Ființa cu chip de om e purtată de [CONȘTIINȚA DE SINE INSTINCTUALĂ](https://mdmegvalositorendszer.hu/ro/glosar/): obișnuința, frica, rana de ieri, tiparul pus în fața ei de alții. În om se aprinde lampa [CONȘTIINȚEI DE SINE PURE](https://mdmegvalositorendszer.hu/ro/glosar/). Nu se luptă, nu se rușinează, doar vede ce se întâmplă. Iar ceea ce a devenit vizibil nu mai stăpânește peste el.
+După MD, omul nu se construiește ca ceva nou, ci se descoperă. [TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/ro/glosar/) a fost mereu întreg în tine, chiar și atunci când nu știai nimic despre el. Ființa cu chip de om e purtată de [CONȘTIINȚA DE SINE INSTINCTUALĂ](https://mdmegvalositorendszer.hu/ro/glosar/): obișnuința, frica, rana de ieri, tiparul pus în fața ei de alții. În om se aprinde lampa [CONȘTIINȚEI DE SINE PURE](https://mdmegvalositorendszer.hu/ro/glosar/). Nu se luptă, nu se rușinează, doar vede ce se întâmplă. Iar ceea ce a devenit vizibil nu mai stăpânește peste el.
 
 > Dacă nu știe că știe, nu știe.
 

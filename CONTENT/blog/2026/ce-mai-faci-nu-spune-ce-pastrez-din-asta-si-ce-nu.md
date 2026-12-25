@@ -92,7 +92,7 @@ Unul dintre fundamentele MD este descărcarea sufletului de povară. Asta nu se 
 
 Prin tot videoclipul trece o imagine: în jurul tău sunt invidioși, vampiri energetici, oameni care se bucură de răul altuia, iar tu trebuie să umbli printre ei în armură. Imaginea aceasta în sine e obositoare. Cel care bănuiește un vânător în spatele fiecărui „Ce mai faci?” pierde din putere deja înainte ca cineva să fi spus ceva.
 
-Aici e cea mai adâncă diferență. Potrivit videoclipului, puterea ta e un sac de aur care poate fi furat și trebuie păzit. Potrivit MD, TEMELIA FIINȚEI e mereu întreagă. O conversație nu o consumă. Ce pierzi cu adevărat într-o zi nu scapă prin privirile altora, ci prin faptul că te identifici: cu jignirea, cu lauda, cu nevoia de a fi pe plac, cu frica.
+Aici e cea mai adâncă diferență. Potrivit videoclipului, puterea ta e un sac de aur care poate fi furat și trebuie păzit. Potrivit MD, TEMEIUL FIINȚEI e mereu întreg. O conversație nu îl consumă. Ce pierzi cu adevărat într-o zi nu scapă prin privirile altora, ci prin faptul că te identifici: cu jignirea, cu lauda, cu nevoia de a fi pe plac, cu frica.
 
 CONȘTIINȚA DE SINE INSTINCTUALĂ se apără, ridică ziduri, face tactici. CONȘTIINȚA DE SINE PURĂ vede: observă când e în derivă și se întoarce. Cine e acasă în sine nu are nevoie de armură.
 

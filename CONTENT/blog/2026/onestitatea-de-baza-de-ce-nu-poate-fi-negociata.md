@@ -42,7 +42,7 @@ Orice colaborare – familie, prietenie, muncă, comunitate – se sprijină pe 
 
 ### 3. Pentru că nu i-o datorezi celuilalt, ci ție
 
-Acesta e motivul cel mai adânc. Nu îți păstrezi onestitatea pentru că celălalt o merită, ci pentru că **așa ești când ești tu însuți.** În limbajul MD: onestitatea este manifestarea firească a [TEMELIEI FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/). Când renunți la ea, nu pe celălalt îl lipsești de ceva, ci pe tine te îndepărtezi de [ORDINE](https://mdmegvalositorendszer.hu/fogalomtar/). Iar ce se îndepărtează de ORDINE se destramă – întâi înăuntru, apoi și în afară.
+Acesta e motivul cel mai adânc. Nu îți păstrezi onestitatea pentru că celălalt o merită, ci pentru că **așa ești când ești tu însuți.** În limbajul MD: onestitatea este manifestarea firească a [TEMEIULUI FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/). Când renunți la ea, nu pe celălalt îl lipsești de ceva, ci pe tine te îndepărtezi de [ORDINE](https://mdmegvalositorendszer.hu/fogalomtar/). Iar ce se îndepărtează de ORDINE se destramă – întâi înăuntru, apoi și în afară.
 
 ## Unde se pierde onestitatea? La micile compromisuri
 

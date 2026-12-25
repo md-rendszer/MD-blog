@@ -50,7 +50,7 @@ Alinierea înseamnă să-ți măsori faptele cu ceea ce e corect. Nu furi, nu mi
 
 În aliniere însă mai sunt doi: tu și ORDINEA căreia te aliniezi. Ca atunci când violonistul acordează coarda după diapazon. Sună bine, dar coarda și diapazonul sunt două lucruri separate.
 
-Alegerea cuvântului lui Domi e aici foarte exactă: știința știută *se dezvăluie*. UNITATEA nu e ceva ce omul *devine*, ca și cum până acum ar fi fost afară și acum ar intra. După MD, [TEMELIA FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/) e mereu întreagă și neatinsă, chiar și atunci când norii eului o acoperă. Meditația nu fabrică unitatea. Dă la o parte ce o acoperă.
+Alegerea cuvântului lui Domi e aici foarte exactă: știința știută *se dezvăluie*. UNITATEA nu e ceva ce omul *devine*, ca și cum până acum ar fi fost afară și acum ar intra. După MD, [TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/) e mereu întreg și neatins, chiar și atunci când norii eului îl acoperă. Meditația nu fabrică unitatea. Dă la o parte ce o acoperă.
 
 > ORDINEA nu se apropie – se dezvăluie.
 

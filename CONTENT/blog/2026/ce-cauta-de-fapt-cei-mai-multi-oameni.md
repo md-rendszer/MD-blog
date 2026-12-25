@@ -47,7 +47,7 @@ Dar de ce? Pentru că mintea personală care vorbește în capul nostru se alcă
 
 Și aici e o întorsătură surprinzătoare. Dacă privim mai adânc, în spatele agățării de opinia fixată lucrează aceeași dorință: **căutăm un teren sigur, care să nu se clatine.** Omul caută veșnicul – doar că în locul greșit. Încearcă să facă veșnic ceea ce se schimbă, rigidizându-l. Fixarea opiniei este de fapt o încercare disperată de a construi o stâncă din nisip.
 
-Iar stânca e deja acolo. MD o numește [TEMELIA FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/): ceea ce omul a fost dintotdeauna, este dintotdeauna și ceea ce nicio dispută, nicio jignire sau pierdere nu poate crăpa.
+Iar stânca e deja acolo. MD o numește [TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/): ceea ce omul a fost dintotdeauna, este dintotdeauna și ceea ce nicio dispută, nicio jignire sau pierdere nu poate crăpa.
 
 ---
 
@@ -129,7 +129,7 @@ De adevărul veșnic nu te apropii gândind, ci exersând. Așa cum un copil mic
 
 ## Pe scurt
 
-Cuvântul adevăr îl folosim pentru două lucruri. ADEVĂRUL VEȘNIC nu se schimbă, nu trebuie apărat și nu cere acord. Opinia fixată se schimbă continuu, se apără și caută confirmare. Cei mai mulți oameni caută de cele mai multe ori nu veșnicul, ci confirmarea propriei opinii – dar și în spatele acesteia lucrează aceeași dorință: să găsească un teren sigur, care să nu se clatine. Acest teren, TEMELIA FIINȚEI, a fost mereu acolo. Nimeni nu posedă adevărul veșnic, de aceea cine îl caută cu adevărat rămâne smerit și îl măsoară după rodul purtării. Binele cel mai înalt nu e o opinie mai bună, ci recunoașterea faptului că nu ești identic cu mintea care face gălăgie în capul tău. Vocea propune, tu decizi – și în fiecare zi poți decide din nou. APARENȚA este mereu o stare trecătoare, CEEA CE ESTE e veșnic, nepieritor.
+Cuvântul adevăr îl folosim pentru două lucruri. ADEVĂRUL VEȘNIC nu se schimbă, nu trebuie apărat și nu cere acord. Opinia fixată se schimbă continuu, se apără și caută confirmare. Cei mai mulți oameni caută de cele mai multe ori nu veșnicul, ci confirmarea propriei opinii – dar și în spatele acesteia lucrează aceeași dorință: să găsească un teren sigur, care să nu se clatine. Acest teren, TEMEIUL FIINȚEI, a fost mereu acolo. Nimeni nu posedă adevărul veșnic, de aceea cine îl caută cu adevărat rămâne smerit și îl măsoară după rodul purtării. Binele cel mai înalt nu e o opinie mai bună, ci recunoașterea faptului că nu ești identic cu mintea care face gălăgie în capul tău. Vocea propune, tu decizi – și în fiecare zi poți decide din nou. APARENȚA este mereu o stare trecătoare, CEEA CE ESTE e veșnic, nepieritor.
 
 Dacă acest articol te-a ajutat să faci diferența între ceea ce gândești și ceea ce ESTE, urmărește blogul și împărtășește-l cu cineva despre care știi că tocmai acum e prins într-o dispută – cu sine sau cu alții. Nu e o obligație, ci o slujire tăcută față de ORDINE: se poate ca tocmai aceste câteva gânduri să ajute pe cineva să lase jos o povară pe care până acum o credea propriul lui adevăr.
 

@@ -24,7 +24,7 @@ Atunci de ce aduc vorba tocmai azi? Pentru că la sărbătoare omul e mai domol 
 
 Și totuși curentul e acolo, în perete, tot atât cât ieri.
 
-Așa e și cu noi. Potrivit Sistemului de Realizare MD, [TEMELIA EXISTENȚEI](https://mdmegvalositorendszer.hu/ro/glosar/), din care vine puterea noastră, e mereu întreagă și neatinsă. Prin purtarea greșită și prin [alinierea](https://mdmegvalositorendszer.hu/ro/glosar/) neglijată, omul își pierde accesul la ea. E o veste bună, fiindcă o legătură poate fi refăcută.
+Așa e și cu noi. Potrivit Sistemului de Realizare MD, [TEMEIUL FIINȚEI](https://mdmegvalositorendszer.hu/ro/glosar/), din care vine puterea noastră, e mereu întreg și neatins. Prin purtarea greșită și prin [alinierea](https://mdmegvalositorendszer.hu/ro/glosar/) neglijată, omul își pierde accesul la el. E o veste bună, fiindcă o legătură poate fi refăcută.
 
 ## LAMPA: care fir se rupe?
 

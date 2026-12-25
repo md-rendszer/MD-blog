@@ -62,7 +62,7 @@ Cel numit toată viața „de-ăla” mai are două drumuri: ori crede și devin
 
 ### 3. Pentru că îl schimbă și pe cel care vorbește
 
-Aceasta e partea cea mai puțin vizibilă și cea mai importantă. Cine vorbește regulat cu dispreț despre alții nu spune doar ceva despre ei, ci se și modelează pe sine. Disprețul devine obicei, obiceiul caracter. În limbajul MD: se îndepărtează de propria [TEMELIE A FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/) – de cel care este cu adevărat. Iar ce se îndepărtează de [ORDINE](https://mdmegvalositorendszer.hu/fogalomtar/) se destramă: întâi înăuntru, apoi în familie, apoi în comunitate.
+Aceasta e partea cea mai puțin vizibilă și cea mai importantă. Cine vorbește regulat cu dispreț despre alții nu spune doar ceva despre ei, ci se și modelează pe sine. Disprețul devine obicei, obiceiul caracter. În limbajul MD: se îndepărtează de propriul [TEMEI AL FIINȚEI](https://mdmegvalositorendszer.hu/fogalomtar/) – de cel care este cu adevărat. Iar ce se îndepărtează de [ORDINE](https://mdmegvalositorendszer.hu/fogalomtar/) se destramă: întâi înăuntru, apoi în familie, apoi în comunitate.
 
 ### 4. Pentru că o omenire împrăștiată nu poate construi împreună
 

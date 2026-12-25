@@ -68,7 +68,7 @@ Dacă o aude CONȘTIINȚA DE SINE INSTINCTUALĂ, o traduce așa: *eu sunt cel ma
 
 Mama îi spune asta unui copil mic, care încă nu înțelege viața, care poate e nesigur, poate îi e frică. Lui îi transmite: **nu ești neînsemnat. Contezi.** Nu în comparație cu alții – ci în tine însuți.
 
-În limbajul MD: ceea ce e important în tine este TEMELIA FIINȚEI. Nu e nici mai mică, nici mai mare decât a vecinului tău. E mereu întreagă, chiar și atunci când tocmai nu o vezi. De aceea spunem:
+În limbajul MD: ceea ce e important în tine este TEMEIUL FIINȚEI. Nu e nici mai mic, nici mai mare decât al vecinului tău. E mereu întreg, chiar și atunci când tocmai nu îl vezi. De aceea spunem:
 
 > *Ești purtător de demnitate. Angajat față de cea mai bună calitate. Știi că știi. Și vrei să te întorci acolo unde asta funcționează în tine.*
 
