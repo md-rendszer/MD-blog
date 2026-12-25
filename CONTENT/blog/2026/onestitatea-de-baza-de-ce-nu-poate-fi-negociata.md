@@ -28,7 +28,7 @@ Ce face parte din ea? Nu mult – și tocmai de aceea poate fi așteptată de la
 - **Asumarea:** dacă ai greșit, nu arunci vina pe altul și nu negi.
 - **Respectul demnității celuilalt:** te porți cu el ca cu un om chiar și atunci când nu ești de acord cu el.
 
-Pentru acestea nu e nevoie de educație, bani, rang sau talent deosebit. De aceea Domi poate spune pe drept că pot fi așteptate de la **fiecare om.** Nu există situație de viață în care aceste cinci să nu poată fi respectate. Definiția [onestității de bază](https://mdmegvalositorendszer.hu/fogalomtar/) o găsești și în Glosarul MD (în limba maghiară).
+Pentru acestea nu e nevoie de educație, bani, rang sau talent deosebit. De aceea Domi poate spune pe drept că pot fi așteptate de la **fiecare om.** Nu există situație de viață în care aceste cinci să nu poată fi respectate. Definiția [onestității de bază](https://mdmegvalositorendszer.hu/fogalomtar/) o găsești și în Glosarul MD.
 
 ## De ce nu poate fi negociată?
 

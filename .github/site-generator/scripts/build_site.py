@@ -722,7 +722,13 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
 
 
 def document_body(document: Document) -> str:
-    return render_markdown(document.body)
+    rendered = render_markdown(document.body)
+    if document.lang in kezdolap.FOGALOMTAR:  # a saját nyelvű Fogalomtárra mutasson
+        rendered = rendered.replace(
+            f'href="{MAIN_SITE_URL}fogalomtar/"',
+            f'href="{MAIN_SITE_URL}{kezdolap.FOGALOMTAR[document.lang][0]}"',
+        )
+    return rendered
 
 
 def date_label(value: str) -> str:

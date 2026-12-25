@@ -28,7 +28,7 @@ What belongs to it? Not much – and that is exactly why it can be expected of e
 - **Owning up:** if you made a mistake, you don't push it onto someone else and you don't deny it.
 - **Respect for the other's dignity:** you treat them as a human being even when you disagree with them.
 
-None of this requires education, money, rank or special talent. That is why Domi can rightly say it can be expected of **every** human being. There is no life situation in which these five cannot be kept. You can also find the definition of [basic decency](https://mdmegvalositorendszer.hu/fogalomtar/) in the MD Glossary (in Hungarian).
+None of this requires education, money, rank or special talent. That is why Domi can rightly say it can be expected of **every** human being. There is no life situation in which these five cannot be kept. You can also find the definition of [basic decency](https://mdmegvalositorendszer.hu/fogalomtar/) in the MD Glossary.
 
 ## Why can't it be bargained with?
 

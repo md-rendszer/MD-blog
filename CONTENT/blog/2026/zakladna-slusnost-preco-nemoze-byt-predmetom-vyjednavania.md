@@ -28,7 +28,7 @@ Slovo samo to hovorí: **základ.** Nie ozdoba na dome, nie zvláštna cnosť, z
 - **Zodpovednosť:** ak si sa pomýlil, nezvaľuješ to na iných a nezapieraš to.
 - **Úcta k dôstojnosti druhého:** jednáš s ním ako s človekom aj vtedy, keď s ním nesúhlasíš.
 
-Na to netreba vzdelanie, peniaze, postavenie ani zvláštny talent. Preto môže Domi oprávnene povedať, že sa to dá očakávať od **každého človeka.** Neexistuje životná situácia, v ktorej by sa týchto päť nedalo dodržať. Definíciu [základnej slušnosti](https://mdmegvalositorendszer.hu/fogalomtar/) nájdeš aj v Slovníku pojmov MD (po maďarsky).
+Na to netreba vzdelanie, peniaze, postavenie ani zvláštny talent. Preto môže Domi oprávnene povedať, že sa to dá očakávať od **každého človeka.** Neexistuje životná situácia, v ktorej by sa týchto päť nedalo dodržať. Definíciu [základnej slušnosti](https://mdmegvalositorendszer.hu/fogalomtar/) nájdeš aj v Slovníku pojmov MD.
 
 ## Prečo nemôže byť predmetom vyjednávania?
 
