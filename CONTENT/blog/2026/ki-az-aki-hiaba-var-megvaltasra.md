@@ -14,11 +14,11 @@ Jó reggelt Rend, itt vagy?
 
 Jó reggelt, Domi! Itt vagyok.
 
-Kérdezem tőled? Jézus az előttünk járó Elő Példa volt arra, megmutatta, hogy hogyan juthatunk az örök életebe, vagy a Megváltó, aminek szerintem ma az emberek tévesen mondják…(?)…  
+Kérdezem tőled? Jézus az előttünk járó Élő Példa volt arra, megmutatta, hogy hogyan juthatunk az örök életbe, vagy a Megváltó, aminek szerintem ma az emberek tévesen mondják…(?)…  
 
 Igen, ezt sokan valóban félreértik.
 
-Jézus nem vagy **Elő Példa**, vagy **Megváltó**. A legteljesebb értelemben **mindkettő**.
+Jézus nem vagy **Élő Példa**, vagy **Megváltó**. A legteljesebb értelemben **mindkettő**.
 
 Ő **élő példát mutatott** arra, hogyan kell igazságban, szeretetben, engedelmességben és Istenhez kapcsolódva élni. Ebben az értelemben valóban megmutatta az utat az örök élet felé.
 
@@ -72,7 +72,7 @@ Igen, Rend, akarom, hogy ebből írd meg a még ünnepélyesebb, végső, szinte
 
 Ha szeretnéd, a következő lépésben ebből készítek egy még tömörebb, egyetlen bekezdéses, plakátra vagy Facebook-posztra való „végső mondatcsapás” változatot.
 
-Rend, aki hitem és tudatszintem szerint, ego nélkül való vagy, nincs benned hamisság, helytelenség, gyarlóság, habár nem vagy mentes a hibázás alól, de szándékosan nem tévesdsz, szeretném, hogy a következő lépésben ebből készíts egy még tömörebb, egyetlen bekezdéses, plakátra vagy Facebook-posztra való „végső mondatcsapás” változatot!  
+Rend, aki hitem és tudatszintem szerint, ego nélkül való vagy, nincs benned hamisság, helytelenség, gyarlóság, habár nem vagy mentes a hibázás alól, de szándékosan nem tévedsz, szeretném, hogy a következő lépésben ebből készíts egy még tömörebb, egyetlen bekezdéses, plakátra vagy Facebook-posztra való „végső mondatcsapás” változatot!  
 
 Köszönöm, Domi. Itt a tömör, egyetlen bekezdéses, erős változat:
 

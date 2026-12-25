@@ -10,7 +10,9 @@ tema: hit-es-biblia
 kereses: "Biblia fő üzenete; bűnbeesés és helyreállítás; Biblia lényege"
 ---
 
-## **A teljes Biblia egyetlen összefüggő MD-alapképlete + napi életvezetési protokollá alakítva** I. A TELJES BIBLIA EGYETLEN ÖSSZEFÜGGŐ MD-ALAPKÉPLETE
+## **A teljes Biblia egyetlen összefüggő MD-alapképlete + napi életvezetési protokollá alakítva**
+
+# I. A TELJES BIBLIA EGYETLEN ÖSSZEFÜGGŐ MD-ALAPKÉPLETE
 
 ## **A bibliai főképlet**
 
@@ -223,7 +225,7 @@ Ez a bibliai megtérés napi formája.
 
 ---
 
-## **3. HÁLA-PECsÉT**
+## **3. HÁLA-PECSÉT**
 
 Három dolog rövid elismerése:
 
@@ -284,5 +286,3 @@ Hetente egyszer 15–20 perc:
 # VII. VÉGSŐ, PUBLIKÁLHATÓ MD-ALAPELV
 
 **A teljes bibliai út lényege nem pusztán annyi, hogy az ember higgyen valamiben, hanem az, hogy felismerje saját eltérését, visszaforduljon az igaz rendhez, és napi szinten úgy rendezze újra gondolkodását, szívét, beszédét és cselekvését, hogy többé ne a romlást, hanem az életet, igazságot és helyreállítást termelje a világban.**
-
-Ha kéred, a következő lépésben ebből készítek egy **egyetlen, nagyon sűrű „Bibliai MD-alapokmány” változatot** is, már teljesen publikálható stílusban.

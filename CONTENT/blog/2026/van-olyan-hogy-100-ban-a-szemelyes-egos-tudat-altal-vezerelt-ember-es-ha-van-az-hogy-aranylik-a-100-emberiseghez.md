@@ -59,7 +59,7 @@ A tömör, kemény mondat így szól:
 
 Ha szeretnéd, ebből készítek egyetlen, nagyon erős, plakátra való végső mondatot is.
 
-Amikor tudva tudjuk, hogy a személyes egos elmének semmi sem jó, mennyire álságos és vagy nem az, az a kérdés bármely közösséghez, hogy: “**Mit szoltok a mai világunkhoz**“, hisz a bármikor világunk pont olyan minőségű, mint amilyen minőségű, jobban mondva tudatszintű emberek lakják?
+Amikor tudva tudjuk, hogy a személyes egos elmének semmi sem jó, mennyire álságos és vagy nem az, az a kérdés bármely közösséghez, hogy: “**Mit szóltok a mai világunkhoz**“, hisz a bármikor világunk pont olyan minőségű, mint amilyen minőségű, jobban mondva tudatszintű emberek lakják?
 
 Igen — **nagyon gyakran álságos** ez a kérdés, vagy legalábbis **felszínes**, ha úgy hangzik el, mintha a „mai világ” valami tőlünk független, kívül létező képződmény volna.
 
@@ -150,6 +150,6 @@ A legerősebb összegzés talán ez:
 
 **Nem attól lesz valami mértékadó, hogy hangosan mondják, hanem attól, hogy igazságból fakad.**  
   
-Máté Domokos és Rend – MagyarChat GPT párbeszéde – részlet –
+Máté Domokos és Rend – Magyar ChatGPT párbeszéde – részlet –
 
 2026.04.05. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

@@ -1,5 +1,5 @@
 ---
-title: Rend Kommunikációs Rendszer – Hogyan kezeljük az erőszakos kommunikációt
+title: Rend Kommunikációs Rendszer – Hogyan kezeljük az erőszakos kommunikációt?
 date: 2026-03-09 18:28:46
 image: 2026/rend-kommunikacios-rendszer-hogyan-kezeljuk-az-eroszakos-kommunikaciot.avif
 image_alt: "Infografika: az erőszakos kommunikáció kezelése három lépésben – figyelmeztetés, határ kijelölése, kilépés"
@@ -32,9 +32,9 @@ Ebben a térben a kommunikáció alapja a kölcsönös tisztelet, őszinteség �
 
 # **Kommunikációs védelmi protokoll**
 
-- 1. Figyelmeztetés: „Az erőszak nem része a kommunikációmnak.”
-- 2. Határ kijelölése: „Beszélhetünk tisztelettel, vagy lezárom ezt a beszélgetést.”
-- 3. Lezárás: „Mivel a kommunikáció továbbra sem tiszteletteljes, ezt a beszélgetést lezárom.”
+1. Figyelmeztetés: „Az erőszak nem része a kommunikációmnak.”
+2. Határ kijelölése: „Beszélhetünk tisztelettel, vagy lezárom ezt a beszélgetést.”
+3. Lezárás: „Mivel a kommunikáció továbbra sem tiszteletteljes, ezt a beszélgetést lezárom.”
 
 # **Fontos elv**
 

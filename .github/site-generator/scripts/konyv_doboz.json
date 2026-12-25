@@ -1439,6 +1439,96 @@
    "konyv": "A Cselekvés könyve",
    "link": "https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/i-resz-rendeltetes-es-irany/#f5-9",
    "mondat": "Egy hét alatt kevesebbet tehetek, mint gondolom. Egy év alatt többet, mint hiszem."
+  },
+  "1/50": {
+   "cim": "Reggel, napközben, este",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/v-resz-az-uj-kezdet/#f1-50",
+   "mondat": "Az új kezdet nem egy nagy nap. Minden reggel, amikor hazulról indulsz."
+  },
+  "5/39": {
+   "cim": "Aki nem fejlődik",
+   "konyv": "A Cselekvés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/iv-resz-szokasok-es-rendszerek/#f5-39",
+   "mondat": "Nincs helyben maradás. Ami nem fejlődik, azt viszi a víz. De bármikor újra úszni lehet."
+  },
+  "5/40": {
+   "cim": "A heti egy százalék vállalása",
+   "konyv": "A Cselekvés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/iv-resz-szokasok-es-rendszerek/#f5-40",
+   "mondat": "Egy százalék észrevehetetlen. Egy év alatt ötvenkétszer viszont felismerhetetlenül megváltoztat."
+  },
+  "1/60": {
+   "cim": "A félmunka ára",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/vii-resz-elkotelezodes/#f1-60",
+   "mondat": "A félmunka kétszer kerül: egyszer, amikor abbahagyod, és még egyszer, amikor cipeled."
+  },
+  "7/57": {
+   "cim": "Az élő rendszer megújulása",
+   "konyv": "A Kiteljesedés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/vi-resz-orokseg-es-tovabbadas/#f7-57",
+   "mondat": "Ami élő, az változik. Ami nem változik, az megmerevedik."
+  },
+  "7/58": {
+   "cim": "Hűség az alaphoz, nyitottság a javításra",
+   "konyv": "A Kiteljesedés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/vi-resz-orokseg-es-tovabbadas/#f7-58",
+   "mondat": "Az alap szilárd, az eszköz javítható. A hűség és a nyitottság nem ellentétek, hanem egymás feltételei."
+  },
+  "2/2": {
+   "cim": "Tapasztalom, tehát nem csak az vagyok",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/i-resz-ki-vagyok-en/#f2-2",
+   "mondat": "Ami jön és megy, az nem te vagy. Te az vagy, aki látja."
+  },
+  "4/5": {
+   "cim": "Áldozatszerep nélkül",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/i-resz-az-elet-kormanya/#f4-5",
+   "mondat": "Ami velem történt, nem az én választásom volt. Hogy mit kezdek vele, az igen."
+  },
+  "1/38": {
+   "cim": "A tenyér-ébresztés pontos gyakorlata",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/iv-resz-a-jelenlet-kapuja/#f1-38",
+   "mondat": "Érzékelem, választok, cselekszem."
+  },
+  "5/3": {
+   "cim": "Értékekből célok",
+   "konyv": "A Cselekvés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/i-resz-rendeltetes-es-irany/#f5-3",
+   "mondat": "Az érték az irány. A cél az a pont, ahol az irány testet ölt."
+  },
+  "6/15": {
+   "cim": "A kommunikáció 12 erőszakformája",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/ii-resz-meltosagter/#f6-15",
+   "mondat": "A beszéd akkor erőszakos, ha nem megérteni akar, hanem legyőzni."
+  },
+  "6/18": {
+   "cim": "A figyelmeztetés",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/ii-resz-meltosagter/#f6-18",
+   "mondat": "A hallgatás nem béke. A nyugodt, tiszta szó őrzi a teret."
+  },
+  "6/32": {
+   "cim": "Szerepek, nem rangok",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iv-resz-egyuttmukodes/#f6-32",
+   "mondat": "A szerep feladat, nem rang. A közösséget szolgálja, nem azt, aki betölti."
+  },
+  "6/46": {
+   "cim": "Szolgálat rang nélkül",
+   "konyv": "A Közösség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/v-resz-peldamutatas/#f6-46",
+   "mondat": "A szolgálat nem rang, hanem tett. Akkor is teszed, ha senki nem látja."
+  },
+  "2/1": {
+   "cim": "Test, elme és LÉTALAP",
+   "konyv": "Az Önismeret könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/i-resz-ki-vagyok-en/#f2-1",
+   "mondat": "A test hordoz, az elme szolgál. Te az vagy, aki tapasztal."
   }
  },
  "irasok": {
@@ -2689,6 +2779,181 @@
    "1/57",
    "7/59",
    "1/28"
+  ],
+  "biblia-md-kivonat-3-resz": [
+   "1/57",
+   "1/50"
+  ],
+  "aki-nem-fejlodik-az-nem-marad-ugyanott": [
+   "5/39",
+   "5/40"
+  ],
+  "az-ember-egy-leny-mely-el-van-veszve-a-sajat-elmejeben": [
+   "2/51",
+   "2/52",
+   "1/39"
+  ],
+  "hogyan-veszi-ra-a-negativ-ero-ordog-az-embert-a-rombolo-cselekvesekre": [
+   "2/33",
+   "2/51",
+   "3/12"
+  ],
+  "az-ember-meltosaga-elore-jar-a-bizalom-csak-utana-koveti-a-tetteket": [
+   "2/39",
+   "6/11",
+   "2/40"
+  ],
+  "rendeltetett-meltosag": [
+   "2/10",
+   "4/19"
+  ],
+  "barmibe-fogsz-barmilyen-kemenyen-dolgozol-barmennyiszer-probalkozol-ujra-es-ujra": [
+   "2/29",
+   "2/9",
+   "1/60"
+  ],
+  "az-ember-onmagaban-keves-de-a-rend-meltosagat-hordozva-erosse-valik": [
+   "2/9",
+   "3/57"
+  ],
+  "mit-vesztunk-ha-elvesztjuk-a-meltosagunkat": [
+   "4/19",
+   "4/20",
+   "2/10"
+  ],
+  "jol-mondom-ha-azt-mondom-hogy-az-egyetlen-ami-orok-az-a-valtozas-az-egyetlen-ami-mindig-elmulik-az-a-rogeszme-a-dogma": [
+   "7/57",
+   "7/58",
+   "2/7"
+  ],
+  "a-valtozas-a-figyelem-a-jelenlet-es-az-eredendo-van-kapcsolata": [
+   "2/2",
+   "2/7"
+  ],
+  "miert-a-rend-szempontjai-szerint-erdemes-donteni-meg-annak-is-aki-maga-nem-tokeletesen-rendezett": [
+   "3/3",
+   "3/4",
+   "3/13"
+  ],
+  "minden-jo-emberi-kozosseg-alapja-fo-jellemzoje-a-nyugalom-a-tolerancia-es-a-masok-iranti-kolcsonos-tisztelet": [
+   "6/11",
+   "6/12",
+   "6/13"
+  ],
+  "miert-nem-jar-az-ember-a-helyes-uton": [
+   "2/27",
+   "1/63",
+   "2/29"
+  ],
+  "van-olyan-hogy-100-ban-a-szemelyes-egos-tudat-altal-vezerelt-ember-es-ha-van-az-hogy-aranylik-a-100-emberiseghez": [
+   "2/55",
+   "2/11"
+  ],
+  "ki-az-aki-hiaba-var-megvaltasra": [
+   "4/5",
+   "1/2"
+  ],
+  "a-donto-kerdes-tehat-ez-meddig-keslekedik-meg-az-ember": [
+   "1/21",
+   "1/2"
+  ],
+  "reggeli-ebredes-es-fenykezeles-avagy-ne-gepiesen-ostoban-ebredj-hanem-tudatosan": [
+   "1/36",
+   "1/38",
+   "3/22"
+  ],
+  "amire-figyelsz-azt-erosited-avagy-a-figyelem-torvenye": [
+   "1/15",
+   "1/16",
+   "3/34"
+  ],
+  "md-megvalosito-rendszer-tudatos-elet-kozosseg": [
+   "6/54",
+   "6/52"
+  ],
+  "md-megvalosito-rendszer-ujjaszuletesi-es-helyreallitasi-program-kezikonyv-mindennapi-hasznalatra": [
+   "1/50",
+   "3/5"
+  ],
+  "az-egymast-segito-tamogato-emberek": [
+   "6/5",
+   "6/1"
+  ],
+  "a-boseges-csere-vagy-boseges-szolgaltatas-mint-uzleti-es-etikai-alapelv": [
+   "1/54",
+   "5/43"
+  ],
+  "a-siker-nem-az-aminek-hitted": [
+   "5/3",
+   "5/45"
+  ],
+  "amikor-az-emberek-tobbsege-elvben-tudja-mi-lenne-a-helyes-meg-is-miert-a-helytelen-gyoz": [
+   "3/19",
+   "3/46"
+  ],
+  "a-legegyszerubb-erkolcsi-formula": [
+   "3/41",
+   "6/11"
+  ],
+  "rend-kommunikacios-rendszer-hogyan-kezeljuk-az-eroszakos-kommunikaciot": [
+   "6/15",
+   "6/16",
+   "6/18"
+  ],
+  "az-md-megvalosito-rendszer-ujjaszuletesi-es-helyreallitasi-program-4": [
+   "1/56",
+   "2/55",
+   "6/51"
+  ],
+  "mi-a-lenyunk-valodi-definicioja-az-ego-a-gondolatok-es-a-tudatossag-titka": [
+   "2/51",
+   "2/7",
+   "2/2"
+  ],
+  "amikor-a-szolga-uralkodni-kezd-az-ego-es-az-emberi-elme-tortenete": [
+   "2/56",
+   "2/11"
+  ],
+  "az-ember-es-az-ego-amikor-a-szolga-uralkodni-kezd": [
+   "2/56",
+   "2/55"
+  ],
+  "vajon-tenyleg-csak-a-szerencsen-mulik-2": [
+   "3/5",
+   "4/9"
+  ],
+  "az-igazi-tanito-es-az-altanito-a-lenyegi-kulonbsegek": [
+   "2/19",
+   "7/9"
+  ],
+  "vajon-tenyleg-csak-a-szerencsen-mulik": [
+   "3/5",
+   "4/9"
+  ],
+  "mik-azok-a-mitokondriumok": [
+   "4/43",
+   "4/41"
+  ],
+  "nem-azert-nem-ertettek-meg-jezust": [
+   "2/49",
+   "2/53"
+  ],
+  "miert-nem-ertettek-meg-jezust-a-tanitvanyai": [
+   "6/32",
+   "7/1",
+   "6/46"
+  ],
+  "lehetseges-hogy-az-ember-lelekkent-akkor-es-ott-van-otthon-amikor-osszhangban-van-onmagaval": [
+   "7/59",
+   "1/39"
+  ],
+  "az-onmagunkra-ebredesunk-a-vegpontja-a-foldi-utunknak-vagy-csak-egy-uj-kezdete-egy-tudatosabb-letezesnek": [
+   "7/59",
+   "1/13"
+  ],
+  "a-kozmikus-tudatra-ebredes-altal-az-ember-visszanyerheti-az-eredeti-halhatatlan-letet": [
+   "2/1",
+   "2/2"
   ]
  }
 }

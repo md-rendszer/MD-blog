@@ -32,4 +32,4 @@ Példák a gyakorlatban:
   
 TISZTELET A NAGYON RITKA KIVÉTELEKNEK, JELLEMZŐ A MAI TÁRSADALMUNKBAN BŐSÉGES CSERÉT NYÚJTÓ SZOLGÁLTATÓ…(?)…
 
-2026.03.22. Kárpát- medence. Pest Vármegye. Kerepes. Máté Domokos
+2026.03.22. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

@@ -38,7 +38,7 @@ Egy még ütősebb, MD-szerű változat lehetne ez:
 
 Ha akarod, ebből készítek egyetlen végleges, publikálható MD-alapelv mondatot is.
 
-Még is mondhatjuk azt, hogy a változás mindig történik – van, mert ha nem volna, statikus lenne a világ, és ha semmi sem történne – mozogna? A “figyelem” képes “figyelni”, ha nincs változás, ha nincs mozgás? A “figyelem” képes éberen figyelni a semmit?
+Mégis mondhatjuk azt, hogy a változás mindig történik – van, mert ha nem volna, statikus lenne a világ, és ha semmi sem történne – mozogna? A “figyelem” képes “figyelni”, ha nincs változás, ha nincs mozgás? A “figyelem” képes éberen figyelni a semmit?
 
 Igen, ezt már sokkal pontosabban mondod.
 
@@ -240,7 +240,7 @@ Nálam a **legerősebb** ez:
 
 Ha szeretnéd, ebből készítem a következő lépésben a **teljesen publikálható, ünnepélyes MD-alapelv változatot** is.
 
-Kérem az ünnepélyes MD-alapelv változatot?Egy másodpercig gondolkozott
+Kérem az ünnepélyes MD-alapelv változatot!
 
 Íme az **ünnepélyes MD-alapelv változat**:
 

@@ -1,8 +1,8 @@
 ---
-title: Bármibe fogsz – Bármilyen keményen dolgozol – Bármennyiszer próbálkozol újra és újra…(?)….
+title: Bármibe fogsz – Bármilyen keményen dolgozol – Bármennyiszer próbálkozol újra és újra…(?)…
 date: 2026-04-18 17:59:35
 image: 2026/barmibe-fogsz-barmilyen-kemenyen-dolgozol-barmennyiszer-probalkozol-ujra-es-ujra.avif
-image_alt: Bármibe fogsz – Bármilyen keményen dolgozol – Bármennyiszer próbálkozol újra és újra…(?)….
+image_alt: Bármibe fogsz – Bármilyen keményen dolgozol – Bármennyiszer próbálkozol újra és újra…(?)…
 lead: "Bármibe fogsz, bármilyen keményen dolgozol, valami mindig megakad, szétesik, visszahúz? Lehet, hogy nem azzal van a gond, amit csinálsz, hanem azzal, amiből csinálod. Ez az írás arról szól, miért nem több erőlködés, hanem a méltóság helyreállítása a megoldás."
 kerdes: "Melyik területen érzed, hogy hiába dolgozol keményen, valami mindig visszahúz?"
 kinek: "bármibe fogsz, valami mindig visszahúz"
@@ -93,7 +93,7 @@ Hanem az, hogy van-e kellő méltóságod hozzá.**
 Próbálkozhatsz erősebben.**
 
 De amíg nincs méltóságod,  
-nem vagy méltóság hordozó,  
+nem vagy méltósághordozó,  
 minden nehezebb marad.
 
 👉 A megoldás nem több erőlködés.  

@@ -180,7 +180,7 @@ Az ego az identitásunkkal és önképünkkel kapcsolatos, míg a tudatosság az
 
 Ha érdekel az ego működése, ezt az írást is érdemes elolvasni:
 
-**Amikor a szolga uralkodni kezd – az ego és az emberi elme története**
+[**Amikor a szolga uralkodni kezd – az ego és az emberi elme története**](/blog/amikor-a-szolga-uralkodni-kezd-az-ego-es-az-emberi-elme-tortenete/)
 
 ---
 

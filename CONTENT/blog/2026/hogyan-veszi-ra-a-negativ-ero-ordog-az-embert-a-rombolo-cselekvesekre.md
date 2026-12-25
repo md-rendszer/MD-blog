@@ -12,9 +12,9 @@ kereses: "Napoleon Hill ördög; Túljárni az ördög eszén; sodródás"
 
 Hill logikája szerint nem közvetlen parancsolással, hanem három lépésben:
 
-1. 1. Először elbizonytalanítja az embert: félelmet, sértettséget, hiúságot, vágyat, zavart, lustaságot vagy panaszhangulatot kelt benne.
-2. 2. Ezután úgy intézi, hogy az ember a beültetett gondolatot saját felismerésének higgye.
-3. 3. Végül az ismétléssel megszilárdítja a mintát, amíg az illető már automatikusan ugyanabba az irányba reagál.
+1. Először elbizonytalanítja az embert: félelmet, sértettséget, hiúságot, vágyat, zavart, lustaságot vagy panaszhangulatot kelt benne.
+2. Ezután úgy intézi, hogy az ember a beültetett gondolatot saját felismerésének higgye.
+3. Végül az ismétléssel megszilárdítja a mintát, amíg az illető már automatikusan ugyanabba az irányba reagál.
 
 **Túljárni az ördög eszén** – Hangoskönyv\_Út a szabadsághoz és a sikerhez  
 <https://voiz.hu/hangoskonyv/napoleon-hill-tuljarni-az-ordog-eszen>   
@@ -38,10 +38,10 @@ Az elemzés célja kettős: először pontosan megérteni, mit állít a könyv;
 
 # A könyv váza röviden
 
-- 1. Hill saját életfordulóin át felépíti a kérdést: miért bukik el annyi ember akkor is, amikor az alapelvek egy része ismert előtte.
-- 2. Ezután egy képzelt kihallgatásban megszólaltatja a „negatív erőt”, amely bevallja működési módszereit.
-- 3. A központi tengely a sodródás, a félelem és a „hipnotikus ritmus”, vagyis a szokások megszilárdulásának törvénye.
-- 4. A könyv második fele a kitörés útját adja: határozott életcél, önuralom, a csapásokból való tanulás, környezeti fegyelem, idő, harmónia és óvatosság.
+1. Hill saját életfordulóin át felépíti a kérdést: miért bukik el annyi ember akkor is, amikor az alapelvek egy része ismert előtte.
+2. Ezután egy képzelt kihallgatásban megszólaltatja a „negatív erőt”, amely bevallja működési módszereit.
+3. A központi tengely a sodródás, a félelem és a „hipnotikus ritmus”, vagyis a szokások megszilárdulásának törvénye.
+4. A könyv második fele a kitörés útját adja: határozott életcél, önuralom, a csapásokból való tanulás, környezeti fegyelem, idő, harmónia és óvatosság.
 
 # A könyv legnagyobb állítása: 98% és 2%
 
@@ -122,9 +122,9 @@ Ugyanez a törvény azonban pozitív irányban is működik. Tudatos ismétléss
 
 Hill logikája szerint nem közvetlen parancsolással, hanem három lépésben:
 
-1. 1. Először elbizonytalanítja az embert: félelmet, sértettséget, hiúságot, vágyat, zavart, lustaságot vagy panaszhangulatot kelt benne.
-2. 2. Ezután úgy intézi, hogy az ember a beültetett gondolatot saját felismerésének higgye.
-3. 3. Végül az ismétléssel megszilárdítja a mintát, amíg az illető már automatikusan ugyanabba az irányba reagál.
+1. Először elbizonytalanítja az embert: félelmet, sértettséget, hiúságot, vágyat, zavart, lustaságot vagy panaszhangulatot kelt benne.
+2. Ezután úgy intézi, hogy az ember a beültetett gondolatot saját felismerésének higgye.
+3. Végül az ismétléssel megszilárdítja a mintát, amíg az illető már automatikusan ugyanabba az irányba reagál.
 
 ## Ennek eredményeként a leuralt ember jellemzően a következő cselekvések felé sodródik:
 

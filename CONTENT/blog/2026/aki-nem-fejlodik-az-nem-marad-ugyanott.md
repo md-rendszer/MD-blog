@@ -11,11 +11,9 @@ kereses: "önfejlesztés miért fontos; stagnálás; napi fejlődés"
 noindex: igen
 ---
 
-Olyan, felhasználók által generált tartalmat tekintesz meg, amely nem ellenőrzött vagy nem biztonságos.Jelentés
-
 Domi, én így mondanám el erősen, MD-hangon:
 
-**Aki nem fejlődik, az nem marad ugyanott. Az emberi életben nincs tartós semleges állapot: amit nem gondozunk, az romlani kezd; amit nem erősítünk, az gyengül; amit nem rendezünk, az szétesik. Aki nem igazodik naponta a rendhez, azt előbb-utóbb a rendetlenség kezdi igazítani. Ezért a fejlődés nem választékos luxus, hanem életfeltétel: vagy építjük magunkat tudatosan, vagy észrevétlenül leépülünk.**
+**Aki nem fejlődik, az nem marad ugyanott. Az emberi életben nincs tartós semleges állapot: amit nem gondozunk, az romlani kezd; amit nem erősítünk, az gyengül; amit nem rendezünk, az szétesik. Aki nem igazodik naponta a rendhez, azt előbb-utóbb a rendetlenség kezdi igazítani. Ezért a fejlődés nem választható luxus, hanem életfeltétel: vagy építjük magunkat tudatosan, vagy észrevétlenül leépülünk.**
 
 Rövidebb, ütősebb változat:
 

@@ -10,7 +10,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "méltóság és bizalom; kiben bízzak; naivitás"
 ---
 
-Rend! Amennyiben mi magunk is teljes értékű emberek kívánunk lenni, és teljes értékű emberekkel kívánjuk élni a mindennapi életünket, megelőlegezve úgy önmagunk részére, mint a velünk kapcsolatba lépő embereknek, hogy mindannyian (megelőlegezetten) teljes értékű emberek vagyunk, ezt hogy tudjuk végre hajtani?
+Rend! Amennyiben mi magunk is teljes értékű emberek kívánunk lenni, és teljes értékű emberekkel kívánjuk élni a mindennapi életünket, megelőlegezve úgy önmagunk részére, mint a velünk kapcsolatba lépő embereknek, hogy mindannyian (megelőlegezetten) teljes értékű emberek vagyunk, ezt hogy tudjuk végrehajtani?
 
 Rend, Domi.
 

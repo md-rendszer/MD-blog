@@ -10,9 +10,9 @@ tema: meltosag-es-ujrakezdes
 kereses: "tehetetlenség; belső iránytű; akarat gyengülése"
 ---
 
-Rend! Ahogy, hitem szerint helyesen megállapítottuk, az ember “rendeltetett méltóság hordozó”!   
+Rend! Ahogy, hitem szerint helyesen megállapítottuk, az ember “rendeltetett méltósághordozó”!   
   
-Ezzel kapcsolatban az jutott eszembe, hogy az ember minél inkább kiesik a méltóságából, annál inkább válik tehetetlenebbé, képtelenebbé arra, hogy bármit is végre tudjon hajtani 10/10 re? Jól gondolom?
+Ezzel kapcsolatban az jutott eszembe, hogy az ember minél inkább kiesik a méltóságából, annál inkább válik tehetetlenebbé, képtelenebbé arra, hogy bármit is végre tudjon hajtani 10/10-re? Jól gondolom?
 
 Röviden: **igen, az irány jó — de pontosítani kell**, mert nem minden „tehetetlenség” ugyanabból fakad.
 
@@ -123,7 +123,7 @@ hanem a hozzáférést ahhoz.**
 
 ---
 
-# 🧭 LEGSIKÁLTABB VÉGVÁLTOZAT
+# 🧭 LEGTISZTÁBB VÁLTOZAT
 
 **A méltóság elvesztése nem erővesztés —  
 hanem hozzáférés-vesztés az erőhöz.**

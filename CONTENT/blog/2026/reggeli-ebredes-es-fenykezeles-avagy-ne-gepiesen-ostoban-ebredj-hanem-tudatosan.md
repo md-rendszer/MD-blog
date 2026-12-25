@@ -11,7 +11,7 @@ tema: felelosseg-es-napi-gyakorlat
 kereses: "tudatos ébredés; reggeli rutin; egyperces gyakorlat"
 ---
 
-A reggeli első pillanatok meghatározzák a nap belső minőségét.Előbb ébreszd fel a testedet és a figyelmedet, és csak azután indulj bele a cselekvésbe.
+A reggeli első pillanatok meghatározzák a nap belső minőségét. Előbb ébreszd fel a testedet és a figyelmedet, és csak azután indulj bele a cselekvésbe.
 
 ### Napi gyakorlat
 

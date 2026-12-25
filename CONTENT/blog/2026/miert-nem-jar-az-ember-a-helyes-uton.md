@@ -10,7 +10,7 @@ tema: felelosseg-es-napi-gyakorlat
 kereses: "halogatás oka; tudom mégsem teszem; változás kényelmetlensége"
 ---
 
-Miért van az, hogy az ember, habár a lelke mélyén pontosan tudja, hogy mit kellene tennie, de inkább kitalál milliárd és milliárd “látszat tevékenységet”, mint, hogy megtenné, de akárcsak megközelítené azt az egyet, aminek megtételére a lelke ösztönzi?
+Miért van az, hogy az ember, habár a lelke mélyén pontosan tudja, hogy mit kellene tennie, de inkább kitalál milliárd és milliárd “látszattevékenységet”, mint, hogy megtenné, de akárcsak megközelítené azt az egyet, aminek megtételére a lelke ösztönzi?
 
 Azért, mert az emberben nagyon gyakran nem a tudás gyenge, hanem az a rész gyenge, amelyik elviselné az igaz cselekvés árát.
 

@@ -36,7 +36,7 @@ hogyan élsz tovább testben, kapcsolatokban, felelősséggel, miközben már tu
 
 Ezért én úgy látom:
 
-- A felismerés a **ego történetének vége**.
+- A felismerés az **ego történetének vége**.
 - De a **tudatos ember történetének kezdete**.
 
 A vég inkább az illúzióé.  

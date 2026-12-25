@@ -123,7 +123,7 @@ Az élet nem lesz jobb.
 
 ---
 
-## CTA (zárás):
+## Kezdd el ma
 
 Ha szeretnéd érteni és működtetni az életed:
 

@@ -65,8 +65,6 @@ miközben Jézus a **belső felszabadulásról** tanított.
 ![/images/image-038ab272708a53d9501d.jpg](/images/2026/miert-nem-ertettek-meg-jezust-a-tanitvanyai-inline-2.jpg)
 ![/images/image-01ee84d164a9a6e75c8e.jpg](/images/2026/miert-nem-ertettek-meg-jezust-a-tanitvanyai-inline-3.jpg)
 
-4
-
 A színeváltozás jelenetében Jézus fénnyé változik, Mózes és Illés jelenik meg mellette. Ez misztikus bepillantás valódi természetébe.
 
 Péter reakciója:

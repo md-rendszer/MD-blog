@@ -1,8 +1,8 @@
 ---
-title: Amikor az emberek többsége elvben tudja, mi lenne a helyes, még is, miért a helytelen győz…(?)…
+title: Amikor az emberek többsége elvben tudja, mi lenne a helyes, mégis miért a helytelen győz…(?)…
 date: 2026-03-16 19:20:25
 image: 2026/amikor-az-emberek-tobbsege-elvben-tudja-mi-lenne-a-helyes-meg-is-miert-a-helytelen-gyoz.avif
-image_alt: Amikor az emberek többsége elvben tudja, mi lenne a helyes, még is, miért a helytelen győz…(?)…
+image_alt: Amikor az emberek többsége elvben tudja, mi lenne a helyes, mégis miért a helytelen győz…(?)…
 lead: "Miért tér vissza újra és újra az erőszak a történelemben, ha az emberek többsége elvben tudja, mi lenne a helyes? Ez az írás megmutatja, hogy a világ sorsa nem a jó felismerésekor fordul jobbra, hanem amikor az ember meg is cselekszi. És négy gyakorlati utat ad ehhez."
 kerdes: "Melyik helyzetben tudtad, mi lenne a helyes, és mégis a könnyebbet választottad – mi tartott vissza?"
 kinek: "nem érted, miért győz a rossz, ha a többség tudja, mi a jó"
@@ -14,7 +14,7 @@ Igen, szeretném, mutasd meg azt is, hogy a történelemben miért jelenik meg �
 
 Ez az a kérdés, amire még a Mesterséges Intelligencia sem tud válaszolni…(?)…  
   
-Az ember nem azért veszti el a világát, mert nem tudja, mi a helyes.Hanem azért, mert túl gyakran nincs bátorsága azt választani. A történelem ott változik meg, ahol a szó és a tett végre találkozik.  
+Az ember nem azért veszti el a világát, mert nem tudja, mi a helyes. Hanem azért, mert túl gyakran nincs bátorsága azt választani. A történelem ott változik meg, ahol a szó és a tett végre találkozik.  
   
 **Hogyan lehet az embernek elég bátorsága a helyes döntéshez?**
 
@@ -56,7 +56,7 @@ Az ember ritkán bátor teljesen egyedül.
 
 A történelemben azok az emberek tudtak kitartani, akik:
 
-- voltak hasonló értékeket valló társaik
+- hasonló értékeket valló társakra találtak
 - érezték, hogy nincsenek teljesen egyedül
 
 A közösség **megerősíti az erkölcsi tartást**.
@@ -87,10 +87,10 @@ Hanem azt, hogy **a félelem ellenére is képes a helyeset választani**.
 
 A bátorság általában három forrásból születik:
 
-\*\*belső tisztaság
+- belső tisztaság
 
 - közösségi támasz
-- példaképek.\*\*
+- példaképek
 
 ---
 

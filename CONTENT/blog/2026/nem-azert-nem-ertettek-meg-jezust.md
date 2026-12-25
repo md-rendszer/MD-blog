@@ -10,9 +10,9 @@ tema: hit-es-biblia
 kereses: "Jézus megértése; újjászületés; ragaszkodás"
 ---
 
-És Ma Sem Nem Azért Nem Értik Meg Az Emberek Az Igaz És Helyes Gondolkodást, Viselkedést, Mert Az Nem Volna Nyilvánvaló.
+És Ma Sem Azért Nem Értik Meg Az Emberek Az Igaz És Helyes Gondolkodást, Viselkedést, Mert Az Nem Volna Nyilvánvaló.
 
-## Hanem Mert Nem AkarTÁK Elveszíteni, Ma Sem Akarják Elveszíteni a Gőgös, a Hatalmaskodó Önmagukat.
+## Hanem Mert Nem Akarták Elveszíteni, Ma Sem Akarják Elveszíteni a Gőgös, a Hatalmaskodó Önmagukat.
 
 ### És most rajtad a sor.
 
@@ -105,7 +105,7 @@ Könnyebb idézni.
 Könnyebb megosztani inspiráló mondatokat.
 
 Mint csendben ülni,  
-és hagyni, hogy szétesik az identitásod.
+és hagyni, hogy szétessen az identitásod.
 
 A tanítványok is ezt tették.
 

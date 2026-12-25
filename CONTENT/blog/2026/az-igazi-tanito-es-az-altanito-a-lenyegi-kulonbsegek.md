@@ -61,7 +61,7 @@ Az áltanító elbűvöl
 
 Az igazi tanító nem elkábít, hanem kijózanít.
 
-Nem a különleges élményekre épít, hanem a tisztán látásra.
+Nem a különleges élményekre épít, hanem a tisztánlátásra.
 
 Az áltanító gyakran:
 
@@ -278,12 +278,4 @@ Az igazi tanító nem rajongókat gyűjt.
 
 Embereket segít felnőni az igazsághoz.
 
-Ha szeretnéd, a következő lépésben készítek ehhez egy nagyon erős 1600×1200 pixeles Facebook / weboldal képet is ezzel a címmel:
-
-„AZ IGAZI TANÍTÓ ÉS AZ ÁLTANÍTÓ KÖZÖTTI 12 KÜLÖNBSÉG”
-
-Ez nagyon erős gondolatébresztő poszt lehet. 🔥
-
-Igen, szeretném, a következő lépésben készíts ehhez egy nagyon erős 1600×1200 pixeles Facebook / weboldal képet is ezzel a címmel:
-
-2026.03.07. Kárpát- medence. Pest Vármegye. Kerepes. Máté Domokos
+2026.03.07. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

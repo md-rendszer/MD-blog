@@ -16,7 +16,7 @@ kereses: "méltóság alapelv; napi kérdések; méltóság működés"
 
 ### A RENDELTETETT MÉLTÓSÁG
 
-Az ember rendeltetett méltóság hordozó, ami azt jelenti:  
+Az ember rendeltetett méltósághordozó, ami azt jelenti:  
 képes és köteles az igazsághoz igazodva, belső rendben, felelősen és következetesen élni és cselekedni.
 
 A méltóság nem külső állapot, nem elismerés, és nem érzés, hanem működés:  
@@ -71,14 +71,5 @@ hanem következetes, helyes cselekvés.
 
 **Nem az számít, mit gondolsz helyesnek —  
 hanem az, hogy megteszed-e.**
-
----
-
-👉 Ez így már:
-
-- tömör ✔
-- alkalmazható ✔
-- mérhető ✔
-- tanítható ✔
 
 2026.04.19. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

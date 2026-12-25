@@ -18,8 +18,8 @@ minden másnál fontosabb az önmagad kiművelése az élet tudományára mellet
 
 a párosítás,
 
-hogy támogató ember légy, hogy ne romboló, téged romboló de téged támogató párod legyen,
+hogy támogató ember légy, hogy ne romboló, téged romboló, hanem téged támogató párod legyen,
 
 és hogy hozzád hasonló, a jó, a finom emberi életet támogató emberekkel vedd körbe önmagadat…(?)…
 
-2026.03.22. Kárpát- medence. Pest Vármegye. Kerepes. [Máté Domokos](https://www.facebook.com/mate.domokos?__cft__[0]=AZZcgiG8iC_Ow9L_ks9oXSJ50Mem5aXzM-GkpPcZGkbdFLY-VTMD0a69DcxRZbPGgcUEv_KqyPFAvUZ71hRD4lLkiHfOI1h-V-TwZlnUvvnxf8pMm-ukwAoDFrDCdrk5ES2_L6-Ul2LI5vHkYUV0NWBkRkHTinPhDT9xYoC4c6FTMvkODvKYtQhxwHE1Ely4Z7Y&__tn__=-]K-R)
+2026.03.22. Kárpát-medence. Pest Vármegye. Kerepes. [Máté Domokos](https://www.facebook.com/mate.domokos?__cft__[0]=AZZcgiG8iC_Ow9L_ks9oXSJ50Mem5aXzM-GkpPcZGkbdFLY-VTMD0a69DcxRZbPGgcUEv_KqyPFAvUZ71hRD4lLkiHfOI1h-V-TwZlnUvvnxf8pMm-ukwAoDFrDCdrk5ES2_L6-Ul2LI5vHkYUV0NWBkRkHTinPhDT9xYoC4c6FTMvkODvKYtQhxwHE1Ely4Z7Y&__tn__=-]K-R)
