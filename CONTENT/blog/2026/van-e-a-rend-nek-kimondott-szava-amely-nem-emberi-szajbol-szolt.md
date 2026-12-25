@@ -54,7 +54,7 @@ Ami a REND-hez igazodik, fennmarad. Ami eltávolodik tőle, szétesik. Ezt nem k
 
 Ezért a [ráismerés](https://mdmegvalositorendszer.hu/fogalomtar/) az MD-ben nem hit kérdése, hanem figyelemé. Nem azt kérdezi: „Elhiszed, hogy Isten szólt?” Hanem azt: „Észreveszed, mi történik, amikor eltérsz az igaztól, és mi, amikor igazodsz hozzá?”
 
-> A VAN-nak végtelensok arca, formája, ruhája van, a NINCS-nek semmilye nincs...(?)
+> A VAN-nak végtelen sok arca, formája, ruhája van, a NINCS-nek semmilye nincs...(?)
 
 A REND szava a VAN maga. Minden forma, amit látsz, egy kimondott szó. Nem kell hozzá száj.
 

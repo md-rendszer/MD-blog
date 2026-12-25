@@ -12,7 +12,7 @@ kereses: "hogyan vállaljak felelősséget; mindig kifogást keresek; felelőss�
 
 *Lehet, hogy eljött az ideje, hogy ne mindig a megúszásra játsszunk.*
 
-Ismerős a mozdulat. Elkésel, és a forgalomra fogod. Elrontasz valamit, és gyorsan találsz valakit, aki „igazából" hibás. Megígérsz valamit, aztán reméled, hogy a másik elfelejti. Félrenézel, mert ha odanéznél, tenned kellene valamit.
+Ismerős a mozdulat. Elkésel, és a forgalomra fogod. Elrontasz valamit, és gyorsan találsz valakit, aki „igazából” hibás. Megígérsz valamit, aztán reméled, hogy a másik elfelejti. Félrenézel, mert ha odanéznél, tenned kellene valamit.
 
 Ebben nincs semmi különös. Szinte mindenki így él, mert a bennünk működő ösztönös én egyetlen dologra figyel: hogy most, ebben a pillanatban, ne fájjon. Ezért mindig a könnyebbet súgja. És mi többnyire hallgatunk rá.
 
@@ -34,8 +34,8 @@ A következmény nem tűnik el, csak megvárja, hogy ki veszi fel. Ha nem te, ak
 
 Nem valami hősies dolog. Egészen hétköznapi mozdulatok:
 
-- kimondani: „Én voltam. Én rontottam el."
-- bocsánatot kérni úgy, hogy nem teszed hozzá: „de te is…"
+- kimondani: „Én voltam. Én rontottam el.”
+- bocsánatot kérni úgy, hogy nem teszed hozzá: „de te is…”
 - befejezni, amit elkezdtél, akkor is, ha már nincs kedved hozzá,
 - megtartani a szavad, akkor is, ha kényelmetlen lett,
 - nemet mondani, amikor az igen könnyebb lenne,
@@ -54,12 +54,12 @@ A figyelmes válasz lassabb. Meg kell hozzá állni egy lélegzetnyire, észre k
 **Ha kritikát kapsz**
 
 - *Az első reakció:* visszavágsz, vagy megsértődsz. → Vita lesz belőle vagy fagyos hallgatás, és ami igaz volt a kritikában, elvész.
-- *A figyelmes válasz:* meghallgatod, és megkérdezed: „Mire gondolsz pontosan?" → Tanulsz belőle, és a másik azt érzi, hogy beszélhet veled.
+- *A figyelmes válasz:* meghallgatod, és megkérdezed: „Mire gondolsz pontosan?” → Tanulsz belőle, és a másik azt érzi, hogy beszélhet veled.
 
 **Ha hibáztál**
 
 - *Az első reakció:* kimagyarázod, vagy másra mutatsz. → A hiba megmarad, a bizalom fogy, és legközelebb gyanakvóbban néznek rád.
-- *A figyelmes válasz:* kimondod: „Elrontottam, kijavítom." → A hiba kisebb lesz, a bizalom nagyobb. Sokszor többet nyersz vele, mintha nem is hibáztál volna.
+- *A figyelmes válasz:* kimondod: „Elrontottam, kijavítom.” → A hiba kisebb lesz, a bizalom nagyobb. Sokszor többet nyersz vele, mintha nem is hibáztál volna.
 
 **Ha a gyermeked rosszat tesz**
 
@@ -105,7 +105,7 @@ Sokszor ez a nehezebb. De nem azért helyes, mert nehéz, hanem mert **igazodik*
 
 ## A felelősség nem teher
 
-Sokan úgy hallják a „felelősség" szót, mintha bűntudatot jelentene. Pedig a felelősség valójában **válaszképesség**: az a képesség, hogy te válaszolsz arra, ami történik, és nem a helyzet, nem a hangulatod, nem a félelmed válaszol helyetted.
+Sokan úgy hallják a „felelősség” szót, mintha bűntudatot jelentene. Pedig a felelősség valójában **válaszképesség**: az a képesség, hogy te válaszolsz arra, ami történik, és nem a helyzet, nem a hangulatod, nem a félelmed válaszol helyetted.
 
 Aki megússza, az kiadja a kezéből a saját életét. Aki vállal, az visszaveszi.
 
@@ -119,7 +119,7 @@ Nem egyszerre, nem mindenben. Elég egyetlen helyzet ma.
 
 > Tedd meg, amit itt és most képes vagy megtenni.
 
-Figyeld meg azt a pillanatot, amikor a megúszás felkínálja magát. Ott van a mondat a nyelved hegyén: a kifogás, a mentség, a „majd holnap". Állj meg egy lélegzetnyit, és kérdezd meg: *melyik után tudok tisztán magamra nézni?*
+Figyeld meg azt a pillanatot, amikor a megúszás felkínálja magát. Ott van a mondat a nyelved hegyén: a kifogás, a mentség, a „majd holnap”. Állj meg egy lélegzetnyit, és kérdezd meg: *melyik után tudok tisztán magamra nézni?*
 
 Aztán este nézz vissza. Ne másokhoz mérd magad, csak ahhoz, aki tegnap voltál. Ma egyszer többször vállaltál? Ez az út.
 

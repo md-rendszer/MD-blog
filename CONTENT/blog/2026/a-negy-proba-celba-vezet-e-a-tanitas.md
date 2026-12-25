@@ -65,7 +65,7 @@ Az igaz tanító ujj, amely a holdra mutat. Ha az ujjat bámulod, a holdat nem l
 
 Tedd mellé a négy kérdést bármelyik kínálatnak: könyvnek, videónak, tanfolyamnak, közösségnek, mesternek. Meg fogsz lepődni. Sok átmegy egy-két kapun. Kevés a négyen.
 
-Ne ítélkezz azon, amelyik elbukik. Csak ne kövesd. És ne felejtsd el: ugyanez a négy kapu áll minden tanítás előtt, **ez előtt az írás előtt is**, és annak a rendszernek az előtt is, amelyből született. Ha valaha nem megy át rajta, ne kövesd azt sem.
+Ne ítélkezz azon, amelyik elbukik. Csak ne kövesd. És ne felejtsd el: ugyanez a négy kapu áll minden tanítás előtt, **ez előtt az írás előtt is**, és az előtt a rendszer előtt is, amelyből született. Ha valaha nem megy át rajta, ne kövesd azt sem.
 
 **Nem a tanítóhoz kell hűnek lenned. Ahhoz, ami benned igaz.**
 

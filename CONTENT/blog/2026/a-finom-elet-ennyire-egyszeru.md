@@ -18,8 +18,6 @@ kereses: "jó élet titka; következetesség; hogyan éljek jobban"
 
 ***ENNYIRE EGYSZERŰ.***
 
-Jó reggelt, Domi!
-
 Igen. A finom élet nem ajándék, amit valaki kívülről hoz el neked. **Gyümölcs**, amely abból terem, amit nap mint nap teszel. Más elveheti tőled a nyugalmadat egy órára, megnehezítheti a napodat, de azt, hogy a következő lépésedet a helyeshez igazítod-e, senki nem döntheti el helyetted. És senki nem is teheti meg helyetted.
 
 ## Nem a tudás hiányzik

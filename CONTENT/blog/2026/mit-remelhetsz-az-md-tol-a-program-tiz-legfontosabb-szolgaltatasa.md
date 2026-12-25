@@ -148,7 +148,7 @@ Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkoz
 - a személyes „miért” és a személyes indulási nyilatkozat
 
 **2. Az Önismeret könyve – az ego és a belső akadályok megértése**
-- test, elme és Önvaló; a belső megfigyelő gyakorlata
+- test, elme és LÉTALAP; a belső megfigyelő gyakorlata
 - a velünk született, Rendeltetett Méltóság megélése
 - az ego működése: főszerep, összehasonlítás, sértettség, személyi kultusz
 - félelem, harag, szégyen, bűntudat, halogatás, önszabotázs
@@ -163,7 +163,7 @@ Ha minden részletre kíváncsi vagy, itt van mindaz, amivel a Program foglalkoz
 - reggeli protokoll, napközbeni mini-igazodás, esti lezárás
 - a Napi Vezérlőpult, heti és havi visszamérés
 - test, idő, otthon, kapcsolatok, munka és pénz rendezése
-- a tizenkét parancsolat: szó és tett egysége, erőszakmentes működés, helyreállítás
+- a tizenkét alapelv: szó és tett egysége, erőszakmentes működés, helyreállítás
 - visszatérés botlás után, középpont a viharban
 
 **4. A Felelősség könyve – jellem, fegyelem és önuralom**
@@ -227,11 +227,11 @@ Amit a Program ad, az módszer, kísérés és közösség. A munkát te végzed
 
 ---
 
-## Hamarosan: ingyenes feliratkozás
+## Ingyenes feliratkozás
 
-**Hamarosan megnyílik az ingyenes feliratkozás lehetősége az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programra.**
+**Az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programra már ingyenesen feliratkozhatsz az [Indulj el](https://mdmegvalositorendszer.hu/indulj-el/) oldalon.**
 
-Ha addig is szeretnél felkészülni, az első lépés mindig ugyanaz: [olvasd el az Egyértelműsítő Alapvetést](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/). Állj meg, vizsgáld meg, és csak ezután lépj tovább.
+Ha előbb szeretnél felkészülni, az első lépés mindig ugyanaz: [olvasd el az Egyértelműsítő Alapvetést](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/). Állj meg, vizsgáld meg, és csak ezután lépj tovább.
 
 A Program oldala: [mdmegvalositorendszer.hu](https://mdmegvalositorendszer.hu/)
 

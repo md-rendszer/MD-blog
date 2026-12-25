@@ -10,7 +10,7 @@ tema: meditacio-es-joga
 kereses: "vélemény és igazság; egységtudat elérése; meditáció rendszeres gyakorlása"
 ---
 
-**Máté Domokos gondolata:** A helyes, az igaz, a REND, a VAN – EGY. Véleményből végtelensok van.
+**Máté Domokos gondolata:** A helyes, az igaz, a REND, a VAN – EGY. Véleményből végtelen sok van.
 
 Kimondva az igaz, a REND, a VAN – mivel átmegy az „elmén”, és kijön az ember száján – nem több, mint vélemény.
 
@@ -28,7 +28,7 @@ Ez a mi bőrünkön így néz ki. Az igaz egy. Amint azonban átmegy a fejünkö
 
 Ezért olyan fárasztó a legtöbb vita. Nem az igazért folyik, hanem azért, hogy kinek az ujja mutat szebben.
 
-> Véleményből végtelensok van. A VAN egy.
+> Véleményből végtelen sok van. A VAN egy.
 
 ![Három, egymásba ágyazott kör: kívül a sok vélemény, középen az igazodás, a közepén az EGY](/images/2026/a-helyes-az-igaz-a-rend-a-van-es-a-velemeny-inline-1.avif)
 
@@ -99,7 +99,7 @@ A legfontosabb pedig nem az, melyiket választod, hanem hogy amelyiket választo
 
 ## Röviden
 
-Az igaz, a helyes, a REND, a VAN egy. Amint kimondjuk, vélemény lesz belőle, és véleményből végtelensok van. A jó vélemény tudja magáról, hogy csak mutat. Az igazodás közel visz, de a hangvilla és a húr még kettő. Az EGY-ség nem valami új, amivé válunk, hanem az, ami mindig is voltunk, és a rendszeres, kitartó gyakorlás során kiderül. Ebben az előttünk járt mesterek, más-más nyelven, mind egyetértenek.
+Az igaz, a helyes, a REND, a VAN egy. Amint kimondjuk, vélemény lesz belőle, és véleményből végtelen sok van. A jó vélemény tudja magáról, hogy csak mutat. Az igazodás közel visz, de a hangvilla és a húr még kettő. Az EGY-ség nem valami új, amivé válunk, hanem az, ami mindig is voltunk, és a rendszeres, kitartó gyakorlás során kiderül. Ebben az előttünk járt mesterek, más-más nyelven, mind egyetértenek.
 
 Ha ez az írás megérintett, kövesd a blogot, és oszd meg azzal, aki belefáradt a vitákba, és csendesebb igazságot keres. Nem kötelesség ez, hanem egy szelíd szolgálat a REND felé: lehet, hogy épp ezektől a soroktól ül le ma este először csendben.
 
