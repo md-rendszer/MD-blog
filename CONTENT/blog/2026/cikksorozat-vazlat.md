@@ -43,7 +43,7 @@ Négy kérdéskör, amelyen az elkövetkező írásaimban végig szeretnék menn
 
 ### Merre tovább?
 
-Az első rész – *A Csend Kultúrája* – hamarosan itt olvasható lesz. Ha van olyan kérdés, amelyre szerinted elsőként választ kellene keresnünk, írd meg a cikk alatti visszajelzésben.
+A sorozat gondolatát tömören itt olvashatod: [Manifesztum a csend ellen](/blog/manifesztum-a-csend-ellen/). Ha van olyan kérdés, amelyre szerinted elsőként választ kellene keresnünk, írd meg a cikk alatti visszajelzésben.
 
 Ez nem tartalomgyártás. Ez állásfoglalás – a REND mellett.
 

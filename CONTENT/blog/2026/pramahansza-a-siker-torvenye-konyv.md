@@ -1,5 +1,5 @@
 ---
-title: Pramahansza – A Siker Törvénye könyv
+title: Paramahansza – A Siker Törvénye könyv
 date: 2026-01-25 09:11:13
 image: 2026/pramahansza-a-siker-torvenye-konyv.avif
 image_alt: A siker törvénye
@@ -37,7 +37,6 @@ A mű elsősorban azoknak szól, akik a sikert spirituális kontextusban értelm
 
 - **Könyvformátum:** Magyar nyelven is megjelent, többek között a [Bookline](https://bookline.hu/product/home.action?_v=Paramahansza_Jogananda_A_siker_torvenye&type=20&id=4292095) vagy a [Moly.hu](https://moly.hu/konyvek/paramahansza-jogananda-a-siker-torvenye) oldalán keresztül érhető el.
 - **Hangoskönyv:** Elérhető [hangoskönyv formájában](https://voiz.hu/hangoskonyv/paramahansza-jogananda-a-siker-torvenye) is.
-- **Online:** Bizonyos platformokon, például a [Scribd-en](https://www.scribd.com/document/457319532/A-Siker-Torvenye-PARAMAHANSZA-JOGANANDA), digitálisan is olvasható.
 
 A könyv szerzője, Paramahansza Jógánanda legismertebb műve az **Egy jógi önéletrajza**, amely a modern spiritualitás egyik alapművének számít.
 

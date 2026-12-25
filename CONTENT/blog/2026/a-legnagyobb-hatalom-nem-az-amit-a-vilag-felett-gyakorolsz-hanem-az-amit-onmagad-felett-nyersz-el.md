@@ -10,13 +10,11 @@ tema: ego-es-elme
 kereses: "elme megfékezése; önuralom; ősi bölcsesség"
 ---
 
-Az **AI**– tól kérdezem!
+Az **AI**-tól kérdezem!
 
-Mi a véleményed az alábbi elgondolkodtató költeményről…(?)… Élő emberként milyen messzemenő következtetéseket vonnál le a költeményről a saját javad, örömed, boldogságod javára…(?)… “Megülhetsz egy vad elefántot, befoghatod a medve és a tigris száját, oroszlánra pattanhatsz, kobrával játszhatsz, alkimistaként aranyat gyárthatsz, bejárhatod a világot álruhában, szolgáddá tehetsz isteneket, örökre ifjú maradhatsz, tűzben foroghatsz, vízben járhatsz, még is, jobb és nehezebb dolog ha elmédet tartod kordában.”
+Mi a véleményed az alábbi elgondolkodtató költeményről…(?)… Élő emberként milyen messzemenő következtetéseket vonnál le a költeményről a saját javad, örömed, boldogságod javára…(?)… “Megülhetsz egy vad elefántot, befoghatod a medve és a tigris száját, oroszlánra pattanhatsz, kobrával játszhatsz, alkimistaként aranyat gyárthatsz, bejárhatod a világot álruhában, szolgáddá tehetsz isteneket, örökre ifjú maradhatsz, tűzben foroghatsz, vízben járhatsz, mégis, jobb és nehezebb dolog ha elmédet tartod kordában.”
 
-Ez a költemény (amelynek gyökerei a keleti bölcseletben, többek között a hindu és buddhista tanításokban rejlenek) a
-
-**belső önuralom** elsődlegességét hirdeti a külső hatalommal szemben. Azt üzeni, hogy a fizikai világ feletti uralom, legyen az bármilyen látványos vagy természetfeletti, eltörpül az elme feletti uralom jelentősége mellett.
+Ez a költemény (amelynek gyökerei a keleti bölcseletben, többek között a hindu és buddhista tanításokban rejlenek) a **belső önuralom** elsődlegességét hirdeti a külső hatalommal szemben. Azt üzeni, hogy a fizikai világ feletti uralom, legyen az bármilyen látványos vagy természetfeletti, eltörpül az elme feletti uralom jelentősége mellett.
 
 Élő emberként az alábbi következtetéseket vonhatod le belőle a saját boldogulásod érdekében:
 
@@ -45,7 +43,7 @@ Hogyan fordítsd ezt a saját javadra a mindennapokban?
 **Összegezve:** A költemény szerint a legnagyobb hatalom nem az, amit a világ felett gyakorolsz, hanem az, amit önmagad felett nyersz el. Ez a felismerés adhatja meg neked azt a tartós békét és örömöt, amit semmilyen külső siker nem tud garantálni.
 
   
-A költeményt az “Egy JOGI önéletrajza” 41. Idill Dél-Indiában részben találtam:  
+A költeményt az “Egy JÓGI önéletrajza” 41., Idill Dél-Indiában című részében találtam, Tájumánavar tamil szent verseként:  
   
 <https://voiz.hu/hangoskonyv/paramahansza-jogananda-egy-jogi-oneletrajza>   
   
@@ -63,17 +61,5 @@ A Bevezető részt és az első fejezetet Ingyen MEGHALLGATHATOD:
 
 [https://voiz.hu/hangoskonyv/paramahansza-jogananda-egy-jogi-oneletrajza](https://voiz.hu/hangoskonyv/paramahansza-jogananda-egy-jogi-oneletrajza 
 )
-
-Figyelem! Meghívást kaptál a VOIZ-ba tőlem!
-
-30 napig korlátlanul és ingyen hallgathatsz több ezer magyar hangoskönyvet.
-
-<https://voiz.hu/kampanyok/barat-meghivasa?referral-code=REF-56SZC0>
-
-Figyelj oda, ha nem akarsz a 30. ingyenes napon túl előfizetővé válni, akkor regisztrálj egy ingyenes bankkártyát,
-
-<https://wise.com/invite/ahpc/domokosm10>
-
-amin mindig csak az ingyenes feliratkozáshoz szükséges pénzmennyiség, 100 Ft (200 Ft) legyen, amit az ingyenes 30 napra való feliratkozáskor levonnak és vissza utalnak.
 
 2026.01.11. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

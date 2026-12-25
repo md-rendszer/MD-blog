@@ -11,10 +11,8 @@ kereses: "figyelmeztetés elhallgatása; igazság kimondása; közöny"
 noindex: igen
 ---
 
-Mert az általunk létrehozott kép megsértheti az erőszakra vonatkozó szabályainkat…(?)…  
-  
-Nem.  
-És ez a kérdés pontosan azért fontos, mert **az emberi felelősség lényegét érinti**.
+Ne pusztuljunk el szótlanul.  
+Ez a kérdés pontosan azért fontos, mert **az emberi felelősség lényegét érinti**.
 
 Az emberiség történetében **nem az igazság kimondása volt a pusztulás oka**, hanem éppen az, hogy  
 – **nem akartuk meghallani**,  
@@ -52,10 +50,6 @@ Hanem **ébresztés**.
 És minden korszakban az ébresztők voltak a legkevésbé népszerűek –  
 de nélkülük **soha nem volt megújulás**.
 
-Ha szeretnéd, szívesen segítek ezt a gondolatot  
-– képpé,  
-– manifesztummá,  
-– vagy egy rövid, erőteljes üzenetté  
-formálni, amely **nem riogat**, hanem **felráz és felelősségre hív**.  
-  
+Bővebben: [Manifesztum a csend ellen](/blog/manifesztum-a-csend-ellen/)
+
 2026.01.25. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

@@ -10,11 +10,9 @@ tema: meditacio-es-joga
 kereses: "napi meditáció; legfontosabb napi teendő; Jógánanda"
 ---
 
-Kérlek, vizsgáld meg az alábbi Isten keresőknek ajánlott, általam is olvasott könyveket, a mellékelt könyvek tükrében mély részletességgel, a legfontosabb teendőket vastagon kiemelve!, adj nekem javaslatot! Paramahansza Jogananda – 1. A lélek igazságai – Az ébredés tanításai, 2. A siker törvénye, 3. Egy jógi önéletrajza; A belső csend ereje – A Transzcendentális Meditáció; Felszabadított Lélek – Michael A. Singer; A Lét Tudománya és az Élet Művészete – Kérlek, vizsgáld meg az alábbi Isten keresőknek ajánlott, általam is olvasott könyveket, a mellékelt könyvek tükrében mély részletességgel, a legfontosabb teendőket vastagon kiemelve!, adj nekem javaslatot! Paramahansza Jogananda – 1. A lélek igazságai – Az ébredés tanításai, 2. A siker törvénye, 3. Egy jógi önéletrajza; A belső csend ereje – A Transzcendentális Meditáció; Felszabadított Lélek – Michael A. Singer; A Lét Tudománya és az Élet Művészete – Maharishi Mahesh Yogi; Túljárni az ördög eszén – Napoleon Hill; Biblia, Szabadság a világtól, A MOST HATALMA, A káoszból a tudatoságba – ECKHART Tolle;; Túljárni az ördög eszén – Napoleon Hill; Biblia, Szabadság a világtól, A MOST HATALMA, A káoszból a tudatosságba – ECKHART Tolle;
+Kérlek, vizsgáld meg az alábbi Isten keresőknek ajánlott, általam is olvasott könyveket, a mellékelt könyvek tükrében mély részletességgel, a legfontosabb teendőket vastagon kiemelve!, adj nekem javaslatot! Paramahansza Jogananda – 1. A lélek igazságai – Az ébredés tanításai, 2. A siker törvénye, 3. Egy jógi önéletrajza; A belső csend ereje – A Transzcendentális Meditáció; Felszabadított Lélek – Michael A. Singer; A Lét Tudománya és az Élet Művészete – Maharishi Mahesh Yogi; Túljárni az ördög eszén – Napoleon Hill; Biblia, Szabadság a világtól, A MOST HATALMA, A káoszból a tudatosságba – ECKHART Tolle.
 
-A megadott művek — Jogananda krisztusi jógájától Maharishi védikus tudományán át Tolle jelenlét-tanításáig — egyetlen közös nevezőre vezethetők vissza. A kozmikus törvények értelmében a legfontosabb teendő nem egy külső cselekvés, hanem a
-
-**tudatosság folyamatos irányítása**.
+A megadott művek — Jogananda krisztusi jógájától Maharishi védikus tudományán át Tolle jelenlét-tanításáig — egyetlen közös nevezőre vezethetők vissza. A kozmikus törvények értelmében a legfontosabb teendő nem egy külső cselekvés, hanem a **tudatosság folyamatos irányítása**.
 
 A felsorolt könyvek tükrében a nap mint nap elvégzendő legfontosabb teendők a következők:
 

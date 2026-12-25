@@ -11,7 +11,7 @@ kereses: "mi az MD; tudatos életvezetés; MD összefoglaló"
 noindex: igen
 ---
 
-Az **MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program** egy komplex személyiségfejlesztő és spirituális szemléletű módszertan, amelynek központi alakja [Máté Domokos](/rolam/). A program célja az egyéni életminőség javítása, a belső egyensúly helyreállítása és a tudatos életvezetés segítése.
+Az **MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program** egy komplex személyiségfejlesztő és spirituális szemléletű módszertan, amelynek összegyűjtője és rendszerezője [Máté Domokos](/rolam/). A program célja az egyéni életminőség javítása, a belső egyensúly helyreállítása és a tudatos életvezetés segítése.
 
 **A rendszer főbb jellemzői**
 

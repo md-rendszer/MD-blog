@@ -19,16 +19,4 @@ A Bevezető részt és az első fejezetet Ingyen MEGHALLGATHATOD:
 
 <https://voiz.hu/hangoskonyv/michael-a-singer-felszabaditott-lelek>
 
-Figyelem! Meghívást kaptál a VOIZ-ba tőlem!
-
-30 napig korlátlanul és ingyen hallgathatsz több ezer magyar hangoskönyvet.
-
-<https://voiz.hu/kampanyok/barat-meghivasa?referral-code=REF-56SZC0>
-
-Figyelj oda, ha nem akarsz a 30. ingyenes napon túl előfizetővé válni, akkor regisztrálj egy ingyenes bankkártyát,
-
-<https://wise.com/invite/ahpc/domokosm10>
-
-amin mindig csak az ingyenes feliratkozáshoz szükséges pénzmennyiség, 100 Ft (200 Ft) legyen, amit az ingyenes 30 napra való feliratkozáskor levonnak és vissza utalnak.
-
-2026.01.05. Kárpát- medence. Pest Vármegye. Kerepes. Máté Domokos
+2026.01.05. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

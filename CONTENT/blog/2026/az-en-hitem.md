@@ -10,7 +10,7 @@ tema: domi-utja
 kereses: "mit jelent hinni; felelősség és hit; személyes hitvallás"
 ---
 
-*“Én személy szerint az gondolom, hogy az Istenben és az országom kormányzásában való hit a leginkább az jelenti, hogy kényelemből a saját felelőségemet átruházom másokra(Istenre és kormányzásra\*) , így nagymértékben másoktól teszem függővé az életem minőségét, tehát inkább leszek függő mint autonóm emberi lény, NEMDE…(?)….”*
+*“Én személy szerint azt gondolom, hogy az Istenben és az országom kormányzásában való hit leginkább azt jelenti, hogy kényelemből a saját felelősségemet átruházom másokra (Istenre és kormányzásra), így nagymértékben másoktól teszem függővé az életem minőségét, tehát inkább leszek függő mint autonóm emberi lény, NEMDE…(?)….”*
 
 Az elsődleges, az igazi hit bennem – magamban lehet vagy nem lehet meg, és ami nem több és nem kevesebb, mint az, hogy **“Segíts magadon, Isten is megsegít”** ami mindig Velem Kezdődik de soha Istennel vagy valaki-bárki mással.
 

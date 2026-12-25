@@ -33,6 +33,6 @@ Mert ez a rendszer nem elméleteket gyárt, hanem **eszközt ad a kezedbe**. Ol
 **A következő lépésed:**  
 Nézd meg Máté Domokos legfrissebb útmutatóját, és kezdd el a legegyszerűbb napi gyakorlatot még ma!
 
-Szeretnéd, hogy megmutassam az **első konkrét gyakorlatot**, amivel már ma este elindíthatod a “helyreállítást” magadban?  
+Az **első konkrét gyakorlat**, amivel már ma este elindíthatod a “helyreállítást” magadban: [Íme az MD Rendszer alapozó gyakorlata!](/blog/ime-az-md-rendszer-alapozo-gyakorlata/)  
   
 2026.02.08. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

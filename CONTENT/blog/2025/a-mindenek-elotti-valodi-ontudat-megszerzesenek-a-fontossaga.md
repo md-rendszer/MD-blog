@@ -13,19 +13,19 @@ kereses: "mi az öntudat; tudatos ember ismérvei; önismeret kezdete"
 
 Lehetséges, mi több, teljesen biztos, hogy az ember “MINDENEK ELŐTTI” legelső és legfontosabb tennivalója, hogy “VALÓDI ÖNTUDATRA TEGYEN SZERT”…(?)…
 
-A nyitott figyelem, avagy a “TUDATOS EMBER TERE…(?)…” – Karl Rogers – <https://hu.wikipedia.org/wiki/Carl_Rogers>
+A nyitott figyelem, avagy a “TUDATOS EMBER TERE…(?)…” – Carl Rogers – <https://hu.wikipedia.org/wiki/Carl_Rogers>
 
 Amiről a TUDATOS – AZ ÖN – TUDATOS – EMBER egyértelműen felismerhető…(?)…
 
-“A feltétel nélküli elfogadás, és a tiszta, minősítés mentes hallgatás módszere.” Nem címkéz, nem minősít, csupán jelen VAN.
+“A feltétel nélküli elfogadás, és a tiszta, minősítésmentes hallgatás módszere.” Nem címkéz, nem minősít, csupán jelen VAN.
 
-Ismersz a környezetedben legalább egy, ezen definíció (A definíció egy fogalom, szó vagy jel pontos, egyértelmű és rövid meghatározása, amely a lényegét magyarázza el más, közismert szavak segítségével.) szerinti “TUDATOS, ÖN – TUDATOS – EMBERT”, vagy egytől – egyig csak önmagadat is bele értve, kizárólak “ÖN – TUDATTALAN EMBEREK” VANNAK körülötted…(?)…
+Ismersz a környezetedben legalább egy, ezen definíció (A definíció egy fogalom, szó vagy jel pontos, egyértelmű és rövid meghatározása, amely a lényegét magyarázza el más, közismert szavak segítségével.) szerinti “TUDATOS, ÖN – TUDATOS – EMBERT”, vagy egytől – egyig csak önmagadat is beleértve, kizárólag “ÖN – TUDATTALAN EMBEREK” VANNAK körülötted…(?)…
 
-NAAA! Benned is el is kezdett sikoltozni az “EGÓ az ÖN – TUDATLAN – EMBERI mivoltodban”, mint ahogy a hamis ember VISÍT, ha a hamisíthatatlan valósággal szembesítik…(?)…
+Lehet, hogy most benned is tiltakozni kezdett az ego.
 
 A KÁOSZBÓL A TUDATOSSÁGBA című könyv 1. ÜLÉS – A Tudatosság kulcsa. – Eckhart Tolle
 
-Hogyan, Mitől, Miért vállnak az emberek egymás ellenségeivé…(?)…  
+Hogyan, Mitől, Miért válnak az emberek egymás ellenségeivé…(?)…  
 <https://www.youtube.com/watch?v=bZadRLbQs1w>
 
 Figyelem, kissé késleltetve indul a felolvasás!

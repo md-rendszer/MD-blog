@@ -1529,6 +1529,30 @@
    "konyv": "Az Önismeret könyve",
    "link": "https://mdmegvalositorendszer.hu/konyvtar/az-onismeret-konyve/i-resz-ki-vagyok-en/#f2-1",
    "mondat": "A test hordoz, az elme szolgál. Te az vagy, aki tapasztal."
+  },
+  "3/24": {
+   "cim": "A háromperces visszatérés",
+   "konyv": "Az Igazodás könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/iii-resz-napi-rend/#f3-24",
+   "mondat": "Három perc elég ahhoz, hogy ne a vihar döntsön helyetted."
+  },
+  "1/58": {
+   "cim": "Miért akarok változni?",
+   "konyv": "Az Ébredés könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/az-ebredes-konyve/vii-resz-elkotelezodes/#f1-58",
+   "mondat": "Amit a fájdalom indít el, azt a vágy viszi végig."
+  },
+  "4/21": {
+   "cim": "A vállalás megtartása",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iii-resz-fegyelem/#f4-21",
+   "mondat": "A lelkesedés meggyújtja a tüzet. A vállalás táplálja."
+  },
+  "4/22": {
+   "cim": "A napi minimum meghatározása",
+   "konyv": "A Felelősség könyve",
+   "link": "https://mdmegvalositorendszer.hu/konyvtar/a-felelosseg-konyve/iii-resz-fegyelem/#f4-22",
+   "mondat": "A minimum nem arra való, hogy beérjem vele. Arra, hogy a fonal ne szakadjon el."
   }
  },
  "irasok": {
@@ -2954,6 +2978,127 @@
   "a-kozmikus-tudatra-ebredes-altal-az-ember-visszanyerheti-az-eredeti-halhatatlan-letet": [
    "2/1",
    "2/2"
+  ],
+  "ime-az-md-rendszer-alapozo-gyakorlata": [
+   "3/24",
+   "1/32"
+  ],
+  "az-md-megvalosito-rendszer-lenyege-az-elso-lepesek-szintjere-leegyszerusitve-hogy-azonnal-elindulhass-a-belso-szabadsag-fele": [
+   "1/23",
+   "1/30"
+  ],
+  "ez-a-lehetoseg-neked-szol-ha-erzed-hogy-tobb-van-benned-es-szeretnel-vegre-bekeben-tudatosan-elni": [
+   "1/9",
+   "1/58"
+  ],
+  "ne-gondolkodj-rajta-kezdj-el-letezni": [
+   "1/32",
+   "2/52",
+   "1/34"
+  ],
+  "a-100-os-felelossegvallalas-alkalmazhatosaga-konkret-konfliktushelyzetben": [
+   "4/1",
+   "6/24",
+   "4/2"
+  ],
+  "a-leheto-legjobb-valasztas-az-onmegismerest-kereso-ember-szamara": [
+   "2/55",
+   "2/51"
+  ],
+  "az-en-hitem": [
+   "4/1",
+   "4/5"
+  ],
+  "ala-tudod-tamasztani-hogy-ma-2026-ban-magyarorszagon-van-az-egyetlen-kormany-amely-a-boseges-csere-elvet-alkalmazza": [
+   "1/54",
+   "5/43"
+  ],
+  "ha-mar-ontudatosak-vagyunk-azt-kerdem-hogy-allunk-az-eletunk-10-fo-alapteruletevel": [
+   "3/9",
+   "3/10"
+  ],
+  "akaratero-nelkul-nem-lehet-elni": [
+   "4/21",
+   "4/27",
+   "4/22"
+  ],
+  "az-ember-alapja-es-tarto-pillerei": [
+   "1/12",
+   "2/3"
+  ],
+  "inkabb-pusztuljunk-el-mint-hogy-felhivjuk-a-pusztulas-veszelyere-az-emberiseg-figyelmet": [
+   "3/20",
+   "4/14"
+  ],
+  "cikksorozat-vazlat": [
+   "3/20",
+   "4/14",
+   "4/5"
+  ],
+  "manifesztum-a-csend-ellen": [
+   "3/20",
+   "4/14"
+  ],
+  "pramahansza-a-siker-torvenye-konyv": [
+   "5/3",
+   "4/27"
+  ],
+  "md-megvalosito-rendszer-ujjaszuletesi-es-helyreallitasi-program-3": [
+   "1/56",
+   "3/57"
+  ],
+  "md-megvalosito-rendszer": [
+   "1/56",
+   "1/57"
+  ],
+  "az-md-megvalosito-rendszer-ujjaszuletesi-es-helyreallitasi-program-2": [
+   "1/57",
+   "1/12"
+  ],
+  "md-megvalosito-rendszer-ujjaszuletesi-es-helyreallitasi-program-2": [
+   "1/56",
+   "2/43"
+  ],
+  "az-md-megvalosito-rendszer-ujjaszuletesi-es-helyreallitasi-program": [
+   "1/56",
+   "1/51"
+  ],
+  "mi-az-a-legfontosabb-teendo-amit-minden-ember-fianak-lanyanak-nap-mint-nap-mindennap-rendszeresen-meg-kellene-tennie-betartva-a-kozmikus-torvenyeket": [
+   "1/50",
+   "1/34",
+   "2/52"
+  ],
+  "emberkent-lassunk-szinrol-szinre-ne-tukor-altal-homalyosan": [
+   "2/56",
+   "2/57"
+  ],
+  "md-megvalosito-rendszer-ujjaszuletesi-es-helyreallitasi-program": [
+   "1/57",
+   "1/28"
+  ],
+  "ha-fel-szeretnenk-epiteni-az-eletunk-palotajat": [
+   "3/41",
+   "1/43"
+  ],
+  "a-legnagyobb-hatalom-nem-az-amit-a-vilag-felett-gyakorolsz-hanem-az-amit-onmagad-felett-nyersz-el": [
+   "4/32",
+   "2/56"
+  ],
+  "a-most-hatalma-a-felszabadult-lelek-jogananda-egy-jogi-eletutja-shadguru-belso-mernokseg": [
+   "2/51",
+   "1/31"
+  ],
+  "lehetseges-mi-tobb-teljesen-biztos-hogy-a-fejunkben-allandoan-beszelo-eszunk-alkalmatlan-arra-hogy-helyes-tanacsokat-adjon-nekunk": [
+   "2/52",
+   "2/51"
+  ],
+  "mennyire-helyes-az-ami-hatosagilag-hiteles": [
+   "3/3",
+   "3/13"
+  ],
+  "a-mindenek-elotti-valodi-ontudat-megszerzesenek-a-fontossaga": [
+   "2/7",
+   "6/21"
   ]
  }
 }

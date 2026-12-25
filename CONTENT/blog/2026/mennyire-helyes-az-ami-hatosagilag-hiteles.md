@@ -10,7 +10,7 @@ tema: tarsadalom-penz-technologia
 kereses: "hivatalos közlés hitelessége; hatóság és közjó; kritikus gondolkodás"
 ---
 
-Légy szíves, írd meg nekem két oszlopba rendezve egymás alá (bal – jobb), hogy szerinted a hatóságok mindenben a helyes módon nyilatkozik, vagy a hatósági nyilatkozatok is mindig azoknak kedveznek, akik a nyilatkozatokért fizetnek?
+Légy szíves, írd meg nekem két oszlopba rendezve egymás alá (bal – jobb), hogy szerinted a hatóságok mindenben a helyes módon nyilatkoznak, vagy a hatósági nyilatkozatok is mindig azoknak kedveznek, akik a nyilatkozatokért fizetnek?
 
 A hatóságok kommunikációjának megítélése összetett kérdés, amelyben az állami szervek iránti bizalom és a kritikus szemlélet feszül egymásnak.
 

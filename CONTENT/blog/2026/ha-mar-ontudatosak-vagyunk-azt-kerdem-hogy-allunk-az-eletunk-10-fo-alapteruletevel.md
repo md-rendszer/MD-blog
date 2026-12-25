@@ -12,7 +12,7 @@ kereses: "életterületek; élet kerék; önértékelés"
 
 Ha már tudjuk, hogy “Kik Voltunk akkor, amikor volt “Valódi Én Tudatunk” – “ÖNTUDATUNK” az előtt, míg valakik meg nem mondták nekünk, hogy KIK VAGYUNK, ha ezzel “rendben vagyunk”, hogy állunk az életünk 10 fő területével…(?)…  
   
-A lelki fejlődésünket a továbbiakban azzal tudjuk 10 – ből 10 – re “KITELJESÍTENÜNK”, ha megtalálunk kiválóan bánni mind a 10 alap
+A lelki fejlődésünket a továbbiakban azzal tudjuk 10-ből 10-re “KITELJESÍTENI”, ha megtanulunk kiválóan bánni mind a 10 alap
 
 élet-területünkkel, mint:  
   
@@ -31,5 +31,7 @@ A lelki fejlődésünket a továbbiakban azzal tudjuk 10 – ből 10 – re “K
 9. Hatóságokkal
 
 10. Teremtővel  
+
+A könyvekben ezt a nyolcágú csillag nyolc életterületével mérjük.
   
 2026.01.25. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

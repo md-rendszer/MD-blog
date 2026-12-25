@@ -12,9 +12,7 @@ kereses: "100% felelősségvállalás a gyakorlatban; konfliktus a párommal; hi
 
 Igen, szeretném tudni, hogyan lehet ezt a szemléletet alkalmazni egy konkrét konfliktushelyzetben!
 
-Egy konfliktushelyzetben a 100%-os felelősségvállalás azt jelenti, hogy a figyelmedet a
-
-**másik hibáztatása helyett a saját hatáskörödre** irányítod. Nézzük meg ezt egy gyakori példán keresztül: *például a párod vagy egy kollégád elfelejtett valamit, ami neked fontos volt, és ebből vita kerekedik.*
+Egy konfliktushelyzetben a 100%-os felelősségvállalás azt jelenti, hogy a figyelmedet a **másik hibáztatása helyett a saját hatáskörödre** irányítod. Nézzük meg ezt egy gyakori példán keresztül: *például a párod vagy egy kollégád elfelejtett valamit, ami neked fontos volt, és ebből vita kerekedik.*
 
 Így néz ki a folyamat a gyakorlatban:
 

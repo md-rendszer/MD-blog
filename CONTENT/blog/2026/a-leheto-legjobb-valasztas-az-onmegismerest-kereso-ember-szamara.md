@@ -12,9 +12,7 @@ kereses: "önmegismerés útja; elme mint eszköz; lét és gondolat"
 
 Kérdezem! Az-e a lehető legjobb az önmegismerést kereső ember számára, hogy ahhoz ragaszkodik, amit a személyes egos elméje megállás nélkül, ott belül, a fejében, mond neki, és meghal, vagy az a legjobb, ha teljesen elmerül a “LÉTBEN”, és örökké “ÉL”…(?)…
 
-Ez egy mély, egzisztenciális kérdés, amin évezredek óta pörög az emberiség. Rövidre zárva: a legtöbb spirituális tanítás és pszichológiai irányzat szerint a
-
-**“LÉT”** (vagy jelenlét) választása hozza el a valódi szabadságot, míg az egóhoz való görcsös ragaszkodás egyfajta mentális börtön.
+Ez egy mély, egzisztenciális kérdés, amin évezredek óta pörög az emberiség. Rövidre zárva: a legtöbb spirituális tanítás és pszichológiai irányzat szerint a **“LÉT”** (vagy jelenlét) választása hozza el a valódi szabadságot, míg az egóhoz való görcsös ragaszkodás egyfajta mentális börtön.
 
 Íme a két oldal gyors mérlege:
 
@@ -23,4 +21,4 @@ Ez egy mély, egzisztenciális kérdés, amin évezredek óta pörög az emberis
 
 **A csavar:** Az elmédre (az egód egy részére) szükséged van a túléléshez és a hétköznapi logikához, de nem ő kellene, hogy a kapitány legyen a hajón. A “legjobb” út általában az, ha **használod az elméd eszközként**, de a **Létben gyökerezel**.
 
-Szeretnél megismerni konkrét **meditációs technikákat** vagy **gyakorlatokat**, amik segítenek elcsendesíteni azt a belső “dumagépet”?
+Folytatás: [Konkrét meditációs technikák és gyakorlatok a belső “dumagép” elcsendesítésére](/blog/konkret-meditacios-technikakat-vagy-gyakorlatokat-amik-segitenek-elcsendesiteni-azt-a-belso-dumagepet/)

@@ -10,7 +10,7 @@ tema: felelosseg-es-napi-gyakorlat
 kereses: "élet újraépítése; mivel kezdjem; alapok"
 ---
 
-Ha a mai élő ember a lehető legtöbbet szeretné kihozni a saját mostani életéből, mit – mivel – hogyan a legajánlottabb kezdenie, hogy úgy mint egy ház, mely szilárd alapokra épülhessen, és minden egyes “tégla”, amit az “élete házába” beletesz, az úgy legyen megcselekedve, hogy az “élete háza” az “élete palotájává terebélyesedhess az örök időben”…(?)… Kérlek, szed részletesen pontokba úgy a kezdést, az alapozást, mint minden azt követő következő megtenni valót!
+Ha a mai élő ember a lehető legtöbbet szeretné kihozni a saját mostani életéből, mit – mivel – hogyan a legajánlottabb kezdenie, hogy úgy mint egy ház, mely szilárd alapokra épülhessen, és minden egyes “tégla”, amit az “élete házába” beletesz, az úgy legyen megcselekedve, hogy az “élete háza” az “élete palotájává terebélyesedhessen az örök időben”…(?)… Kérlek, szed részletesen pontokba úgy a kezdést, az alapozást, mint minden azt követő következő megtenni valót!
 
 Ahhoz, hogy az életed ne csak egy ideiglenes szállás, hanem egy „örök palota” legyen, a hangsúlyt a pillanatnyi élvezetekről a maradandó értékekre és a tudatosságra kell helyezned. 2026-ban, a felgyorsult technológiai és információs zajban a szilárd alap az önismeret és a belső rend.
 
@@ -28,7 +28,7 @@ Mielőtt bármit építenél, a talajt kell megtisztítani. Ha nem tudod, ki vag
 
 Egy palota sem áll meg roskatag talajon. A tested az az eszköz, amivel az életedet építed.
 
-- **Alvás és regeneráció:** A modern ember itt bukik el a leghamarabb. Az éjféli pihenés és a 7-8 óra alvás nem luxus, hanem az alapozás betonozása.
+- **Alvás és regeneráció:** A modern ember itt bukik el a leghamarabb. Az éjfél előtti pihenés és a 7-8 óra alvás nem luxus, hanem az alapozás betonozása.
 - **Mozgás mint rituálé:** Ne csak “eddz”, hanem tiszteld meg a tested a mozgással. Ez adja a vitalitást az építkezéshez.
 - **Információs diéta:** Szelektáld, mit engedsz be az elmédbe. A közösségi média zaja helyett válassz mély tudást adó könyveket vagy kurzusokat.
 
@@ -63,6 +63,6 @@ Ne akarj mindent egyszerre. **Ma csak egyetlen téglát tegyél le tökéletese
 2. Igyál elég vizet.
 3. Írd le egy papírra: *“Mi az az egy dolog, amit ha ma megteszek, minden más könnyebb lesz?”* – és tedd meg.
 
-A palota az ismételt kiválóság eredménye. Kezdd el az alapozást a Magyar Pszichológiai Társaság önismereti ajánlásaival vagy keress strukturált fejlődési lehetőségeket a Coursera magyarul is elérhető kurzusai között.
+A palota az ismételt, kis lépésekből épül.
 
 2026.01.11. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos
