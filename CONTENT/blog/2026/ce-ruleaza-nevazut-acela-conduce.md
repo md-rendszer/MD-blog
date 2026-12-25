@@ -110,6 +110,4 @@ Dar locul din tine de unde toate acestea pot fi privite liniștit a fost dintotd
 6 technológia, ami miatt 10 év múlva teljesen más lesz minden (6 tehnologii din cauza cărora peste 10 ani totul va fi complet diferit) (în limba maghiară)  
 <https://www.youtube.com/watch?v=7zSIPRuAv8k>
 
-Explicația imaginii principale: Lumea rece a tehnologiei, care accelerează exponențial, e simbolizată de robot și de curba albastră de lumină, în timp ce lumina aurie arată PREZENȚA și recunoașterea forțelor care lucrează nevăzut. În centru nu stă mașina, ci omul care privește conștient.
-
 *Traducere în curs.* Sistemul de Realizare MD – Programul de Renaștere și Restaurare se construiește sub ochii tăi și îl dezvoltăm continuu. Nici traducerile nu sunt vreodată complet gata: mereu există ceva de tradus. Îți mulțumim pentru răbdare. Dacă observi o greșeală sau o lipsă, te rugăm [să ne spui](/kapcsolat/).

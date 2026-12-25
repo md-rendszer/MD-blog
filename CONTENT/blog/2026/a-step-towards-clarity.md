@@ -16,7 +16,7 @@ kereses: "Clarifying Foundation; starting with the MD; clarity; Egyértelműsít
 
 |  |
 | --- |
-| **STOP FOR A MOMENT!****Before you read on, do a practice, join a community or make a decision about the MD Implementation System, you first need to get to know this foundation. Every further teaching, practice and form of community starts from it.** |
+| **STOP FOR A MOMENT!** **Before you read on, do a practice, join a community or make a decision about the MD Implementation System, you first need to get to know this foundation. Every further teaching, practice and form of community starts from it.** |
 
 **This is not a preface, it is the entrance**
 
@@ -114,7 +114,7 @@ The Clarifying Foundation is therefore not a footnote, not a menu item that can 
 
 |  |
 | --- |
-| **THE FIRST STEP:****READ IT. STOP. EXAMINE IT. ONLY THEN MOVE ON.** |
+| **THE FIRST STEP:** **READ IT. STOP. EXAMINE IT. ONLY THEN MOVE ON.** |
 
 Before you set out – the Clarifying Foundation – full document  
 </blog/before-you-set-out-the-clarifying-foundation-full-document/>  
@@ -122,7 +122,7 @@ Before you set out – the Clarifying Foundation – full document
 *Máté Domokos  
 Compiler and organiser of the MD Implementation System*
 
-Rebirth and Restoration Programme |
+Rebirth and Restoration Programme
 
 19 September 2026. Carpathian Basin. Pest County, Hungary. Kerepes (Lövéte). Máté Domokos
 

@@ -115,10 +115,6 @@ Helyi gazdák, civilek, önkéntesek és szakemberek együttműködésével, ví
 
 A beszámolók sekély vízfelületek kialakulásáról, vízi gerinctelenek és különböző madárfajok megjelenéséről számolnak be. Az Agrárközgazdasági Intézet összefoglalója külön kiemeli, hogy a vízmegtartás nem csupán technológiai, hanem **szervezési és közösségi kérdés is**.
 
-![/images/image-2857d716228141559dee.jpg](/images/2026/rend-ujabb-gondolat-visszahajtott-hozzad.jpg)
-![/images/image-bcccd587de51927f9cec.jpg](/images/2026/rend-ujabb-gondolat-visszahajtott-hozzad-2.jpg)
-![/images/image-2ff6486bb58d4bd12485.jpg](/images/2026/rend-ujabb-gondolat-visszahajtott-hozzad-3.jpg)
-
 # ÉS ITT ÉRKEZÜNK EL SAJÁT MAGUNKHOZ
 
 Könnyű azt mondani:

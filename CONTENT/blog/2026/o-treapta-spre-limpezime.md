@@ -16,7 +16,7 @@ kereses: "Fundamentul Lămuritor; început în MD; limpezime; Egyértelműsítő
 
 |  |
 | --- |
-| **OPREȘTE-TE O CLIPĂ!****Înainte să citești mai departe, să faci o practică, să intri într-o comunitate sau să iei o decizie despre Sistemul de Realizare MD, e nevoie să cunoști mai întâi acest fundament. Orice învățătură, practică și formă de comunitate care urmează pornește de la el.** |
+| **OPREȘTE-TE O CLIPĂ!** **Înainte să citești mai departe, să faci o practică, să intri într-o comunitate sau să iei o decizie despre Sistemul de Realizare MD, e nevoie să cunoști mai întâi acest fundament. Orice învățătură, practică și formă de comunitate care urmează pornește de la el.** |
 
 **Aceasta nu este o prefață, ci intrarea**
 
@@ -114,7 +114,7 @@ De aceea, Fundamentul Lămuritor nu este o notă de subsol, nu este un punct de 
 
 |  |
 | --- |
-| **PRIMUL PAS:****CITEȘTE. OPREȘTE-TE. CERCETEAZĂ. ABIA APOI MERGI MAI DEPARTE.** |
+| **PRIMUL PAS:** **CITEȘTE. OPREȘTE-TE. CERCETEAZĂ. ABIA APOI MERGI MAI DEPARTE.** |
 
 Înainte să pornești – Fundamentul Lămuritor – documentul complet  
 </blog/inainte-sa-pornesti-fundamentul-lamuritor-documentul-complet/>  
@@ -122,7 +122,7 @@ De aceea, Fundamentul Lămuritor nu este o notă de subsol, nu este un punct de 
 *Máté Domokos  
 Cel care a adunat și a rânduit Sistemul de Realizare MD*
 
-Programul de Renaștere și Restaurare |
+Programul de Renaștere și Restaurare
 
 19.09.2026. Bazinul Carpatic. Județul Pest. Kerepes (Lueta). Máté Domokos
 

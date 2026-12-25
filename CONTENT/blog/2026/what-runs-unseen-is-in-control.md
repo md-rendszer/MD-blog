@@ -110,6 +110,4 @@ But the place within you from which all this can be watched calmly has always be
 6 technológia, ami miatt 10 év múlva teljesen más lesz minden (6 technologies that will make everything completely different in 10 years) (in Hungarian)  
 <https://www.youtube.com/watch?v=7zSIPRuAv8k>
 
-Explanation of the cover image: The cold, exponentially accelerating world of technology is symbolised by the robot and the blue curve of light, while the golden light shows PRESENCE and the recognition of the forces working unseen. At the centre stands not the machine, but the consciously observing human being.
-
 *Translation in progress.* The MD Implementation System – Rebirth and Restoration Programme is being built before your eyes and developed continuously. Translations are never fully finished either: there is always something more to translate. Thank you for your patience. If you notice an error or something missing, please [let us know](/kapcsolat/).

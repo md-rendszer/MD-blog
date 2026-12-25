@@ -20,7 +20,7 @@ kereses: "Objasňujúci základ celý; čo MD je a čo nie je; začiatok v MD; E
 
 |  |
 | --- |
-| **ZASTAV SA NA CHVÍĽU!****Skôr než budeš čítať ďalej, urobíš cvičenie, pridáš sa k spoločenstvu alebo urobíš rozhodnutie o Realizačnom systéme MD, potrebuješ najprv spoznať tento základ. Každé ďalšie učenie, cvičenie a forma spoločenstva z neho vychádza.** |
+| **ZASTAV SA NA CHVÍĽU!** **Skôr než budeš čítať ďalej, urobíš cvičenie, pridáš sa k spoločenstvu alebo urobíš rozhodnutie o Realizačnom systéme MD, potrebuješ najprv spoznať tento základ. Každé ďalšie učenie, cvičenie a forma spoločenstva z neho vychádza.** |
 
 **Toto nie je predslov, ale vchod**
 
@@ -118,12 +118,12 @@ Objasňujúci základ preto nie je poznámka pod čiarou, nie je položka menu, 
 
 |  |
 | --- |
-| **PRVÝ KROK:****PREČÍTAJ. ZASTAV SA. PRESKÚMAJ. AŽ POTOM CHOĎ ĎALEJ.** |
+| **PRVÝ KROK:** **PREČÍTAJ. ZASTAV SA. PRESKÚMAJ. AŽ POTOM CHOĎ ĎALEJ.** |
 
 *Máté Domokos  
 Zostavovateľ Realizačného systému MD*
 
-Program znovuzrodenia a obnovy |
+Program znovuzrodenia a obnovy
 
 19\. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 

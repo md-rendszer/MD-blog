@@ -16,7 +16,7 @@ kereses: "Objasňujúci základ; začiatok v MD; jasné videnie; Egyértelműsí
 
 |  |
 | --- |
-| **ZASTAV SA NA CHVÍĽU!****Skôr než budeš čítať ďalej, urobíš cvičenie, pridáš sa k spoločenstvu alebo urobíš rozhodnutie o Realizačnom systéme MD, potrebuješ najprv spoznať tento základ. Každé ďalšie učenie, cvičenie a forma spoločenstva z neho vychádza.** |
+| **ZASTAV SA NA CHVÍĽU!** **Skôr než budeš čítať ďalej, urobíš cvičenie, pridáš sa k spoločenstvu alebo urobíš rozhodnutie o Realizačnom systéme MD, potrebuješ najprv spoznať tento základ. Každé ďalšie učenie, cvičenie a forma spoločenstva z neho vychádza.** |
 
 **Toto nie je predslov, ale vchod**
 
@@ -114,7 +114,7 @@ Objasňujúci základ preto nie je poznámka pod čiarou, nie je položka menu, 
 
 |  |
 | --- |
-| **PRVÝ KROK:****PREČÍTAJ. ZASTAV SA. PRESKÚMAJ. AŽ POTOM CHOĎ ĎALEJ.** |
+| **PRVÝ KROK:** **PREČÍTAJ. ZASTAV SA. PRESKÚMAJ. AŽ POTOM CHOĎ ĎALEJ.** |
 
 Skôr než vyrazíš – Objasňujúci základ – celý dokument  
 </blog/skor-nez-vyrazis-objasnujuci-zaklad-cely-dokument/>  
@@ -122,7 +122,7 @@ Skôr než vyrazíš – Objasňujúci základ – celý dokument
 *Máté Domokos  
 Zostavovateľ Realizačného systému MD*
 
-Program znovuzrodenia a obnovy |
+Program znovuzrodenia a obnovy
 
 19\. 9. 2026. Karpatská kotlina. Peštianska župa. Kerepes (Lövéte). Máté Domokos
 

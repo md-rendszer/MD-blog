@@ -110,6 +110,4 @@ Ale to miesto v tebe, odkiaľ sa na to všetko dá pokojne pozerať, tam bolo v�
 6 technológia, ami miatt 10 év múlva teljesen más lesz minden (6 technológií, kvôli ktorým bude o 10 rokov všetko úplne inak) (po maďarsky)  
 <https://www.youtube.com/watch?v=7zSIPRuAv8k>
 
-Vysvetlenie hlavného obrázka: Chladný, exponenciálne sa zrýchľujúci svet technológií symbolizuje robot a modrá svetelná krivka, zatiaľ čo zlaté svetlo ukazuje PRÍTOMNOSŤ a rozpoznanie síl, ktoré pôsobia neviditeľne. V strede nestojí stroj, ale vedome pozorujúci človek.
-
 *Preklad sa priebežne rozširuje.* Realizačný systém MD – Program znovuzrodenia a obnovy vzniká priamo pred tvojimi očami a neustále ho rozvíjame. Ani preklady nie sú nikdy úplne hotové: vždy je čo prekladať. Ďakujeme za trpezlivosť. Ak si všimneš chybu alebo niečo chýba, [daj nám vedieť](/kapcsolat/).
