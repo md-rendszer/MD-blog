@@ -11,8 +11,6 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "ismétlődő konfliktusok; párkapcsolati minták; saját működés"
 ---
 
-## 0–1 perc – Nyitás (marad)
-
 Nem ők a hibásak.  
 És ezt nem jó hallani.
 
@@ -26,7 +24,7 @@ ugyanazt fogod újra és újra átélni.
 
 ---
 
-## 1–4 perc – A jelenség mélyítése
+## Más arc, ugyanaz az érzés
 
 Figyeld meg.
 
@@ -58,7 +56,7 @@ Ez minta.
 
 ---
 
-## 4–7 perc – A mechanika kibontása
+## Hogyan ismétlődik a minta?
 
 Amikor konfliktus történik, nem a másik ember indítja el benned a teljes folyamatot.
 
@@ -103,7 +101,7 @@ Ez az ismétlődés mechanikája.
 
 ---
 
-## 7–10 perc – A gyökér
+## A gyökér
 
 Most jön a kényelmetlen rész.
 
@@ -136,7 +134,7 @@ valami az önképedből is megszűnne.
 
 ---
 
-## 10–13 perc – Fordulópont és gyakorlati kérdések
+## Három kérdés a következő konfliktushoz
 
 Amikor legközelebb konfliktusba kerülsz, ne azt kérdezd:
 
@@ -164,7 +162,7 @@ Lehet, hogy el kellene engedned a történetet, amiben te vagy az áldozat.
 
 **De ott kezdődik a szabadság.**
 
-# 30 MÁSODPERCES ERŐS ZÁRÁS
+## Ahol a szabadság kezdődik
 
 És most figyelj.
 
