@@ -152,7 +152,7 @@ Dacă ești curios de fiecare detaliu, iată tot ce cuprinde Programul.
 
 **2. Cartea Autocunoașterii – înțelegerea ego-ului și a obstacolelor lăuntrice**
 
-- trup, minte și Sine; exercițiul observatorului lăuntric
+- trup, minte și TEMELIA FIINȚEI; exercițiul observatorului lăuntric
 - trăirea Demnității Rânduite, cu care ne naștem
 - cum lucrează ego-ul: rolul principal, comparația, ofensa, cultul personalității
 - frică, mânie, rușine, vinovăție, amânare, autosabotaj
@@ -236,9 +236,9 @@ Ceea ce dă Programul este metodă, însoțire și comunitate. Munca o faci tu, 
 
 ---
 
-## Înscriere gratuită
+## Pornește gratuit
 
-**Te poți înscrie deja gratuit în Sistemul de Realizare MD – Programul de Renaștere și Restaurare, pe pagina [Pornește](https://mdmegvalositorendszer.hu/ro/porneste/).**
+**Poți porni deja gratuit pe drumul MD: pe pagina [Pornește](https://mdmegvalositorendszer.hu/ro/porneste/) poți cere EMELD pe e-mail și, dacă vrei, și buletinul nostru informativ.**
 
 Dacă vrei mai întâi să te pregătești, primul pas e mereu același: [citește Fundamentul Lămuritor](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (în limba maghiară). Oprește-te, cercetează și abia apoi mergi mai departe.
 

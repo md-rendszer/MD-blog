@@ -152,7 +152,7 @@ If you are curious about every detail, here is everything the Programme deals wi
 
 **2. The Book of Self-knowledge – understanding the ego and the inner obstacles**
 
-- body, mind and the Self; the practice of the inner observer
+- body, mind and the GROUND OF BEING; the practice of the inner observer
 - living the Ordained Dignity we are born with
 - how the ego works: the leading role, comparison, resentment, personality cult
 - fear, anger, shame, guilt, procrastination, self-sabotage
@@ -236,9 +236,9 @@ What the Programme gives is method, accompaniment and community. You do the work
 
 ---
 
-## Free registration
+## Get started for free
 
-**You can already register free of charge for the MD Implementation System – Rebirth and Restoration Programme on the [Get started](https://mdmegvalositorendszer.hu/en/get-started/) page.**
+**You can already set out on the MD path for free: on the [Get started](https://mdmegvalositorendszer.hu/en/get-started/) page you can ask for EMELD by email and, if you like, our newsletter too.**
 
 If you would like to prepare first, the first step is always the same: [read the Clarifying Foundation](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (in Hungarian). Stop, examine it, and only then go further.
 

@@ -152,7 +152,7 @@ Ak ťa zaujíma každý detail, tu je všetko, čím sa Program zaoberá.
 
 **2. Kniha sebapoznania – pochopenie ega a vnútorných prekážok**
 
-- telo, myseľ a Ja; cvičenie vnútorného pozorovateľa
+- telo, myseľ a ZÁKLAD BYTIA; cvičenie vnútorného pozorovateľa
 - prežívanie vrodenej Ustanovenej Dôstojnosti
 - fungovanie ega: hlavná rola, porovnávanie, urazenosť, kult osobnosti
 - strach, hnev, hanba, vina, odkladanie, sebasabotáž
@@ -236,9 +236,9 @@ Program dáva metódu, sprevádzanie a spoločenstvo. Prácu urobíš ty, vlastn
 
 ---
 
-## Bezplatná registrácia
+## Vydaj sa na cestu zadarmo
 
-**Do Realizačného systému MD – Programu znovuzrodenia a obnovy sa už môžeš bezplatne zaregistrovať na stránke [Vydaj sa](https://mdmegvalositorendszer.hu/sk/vydaj-sa/).**
+**Na cestu MD sa už môžeš vydať zadarmo: na stránke [Vydaj sa na cestu](https://mdmegvalositorendszer.hu/sk/vydaj-sa/) si môžeš e-mailom vyžiadať EMELD a ak chceš, aj náš newsletter.**
 
 Ak sa chceš najprv pripraviť, prvý krok je vždy rovnaký: [prečítaj si Objasňujúci základ](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/) (po maďarsky). Zastav sa, preskúmaj ho a až potom choď ďalej.
 

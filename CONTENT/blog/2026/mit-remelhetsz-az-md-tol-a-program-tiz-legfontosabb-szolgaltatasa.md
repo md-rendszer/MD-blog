@@ -234,9 +234,9 @@ Amit a Program ad, az módszer, kísérés és közösség. A munkát te végzed
 
 ---
 
-## Ingyenes feliratkozás
+## Indulj el ingyenesen
 
-**Az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Programra már ingyenesen feliratkozhatsz az [Indulj el](https://mdmegvalositorendszer.hu/indulj-el/) oldalon.**
+**Már ingyenesen elindulhatsz az MD útján: az [Indulj el](https://mdmegvalositorendszer.hu/indulj-el/) oldalon e-mailben kérheted az EMELD-et, és ha szeretnéd, a hírlevelünket is.**
 
 Ha előbb szeretnél felkészülni, az első lépés mindig ugyanaz: [olvasd el az Egyértelműsítő Alapvetést](/blog/mielott-elindulsz-az-egyertelmusito-alapvetes-teljes-dokumentum/). Állj meg, vizsgáld meg, és csak ezután lépj tovább.
 
