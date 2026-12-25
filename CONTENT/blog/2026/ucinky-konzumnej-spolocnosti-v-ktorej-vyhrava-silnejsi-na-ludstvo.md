@@ -5,7 +5,7 @@ lang: sk
 eredeti: az-erosebb-kutya-elven-mukodo-egymast-kolcsonosen-kifoszto-fogyasztoi-tarsadalmunk-hatasai-az-emberisegre
 image: 2026/ucinky-konzumnej-spolocnosti-v-ktorej-vyhrava-silnejsi-na-ludstvo.avif
 image_alt: "Váhy: na jednej miske jediný človek pri kope zlata, na druhej deväťdesiatpäť malých postáv. Zlato ťahá váhy nadol. Nápis: Zákon silnejšieho psa"
-lead: "Najbohatšie 1 % má väčší majetok než spodných 95 % dokopy. Čo dobré a čo zlé priniesol tento svet a môže v ňom celé ľudstvo žiť v mieri? A kde sme v tomto obraze my sami?"
+lead: "Najbohatšie 1 % má väčší majetok než spodných 95 % dokopy. Môže takto ľudstvo žiť v mieri a ako sa to dá zmeniť bez násilia? Šesť krokov, z ktorých prvý môžeš urobiť ešte dnes."
 kerdes: "Mal si v poslednom čase výmenu, z ktorej ste obaja vyšli lepšie? Čím to bolo?"
 kinek: "sa ti svet zdá nespravodlivý a nevieš, čo s tým môžeš urobiť ty"
 tema: tarsadalom-penz-technologia
@@ -18,7 +18,7 @@ kereses: "dôsledky majetkovej nerovnosti; konzumná spoločnosť; najbohatšie 
 >
 > Aké pozitívne a negatívne účinky to má na ľudstvo? Je za takýchto okolností možné, aby celé ľudstvo žilo na Zemi v mieri?
 
-**Krátka odpoveď:** ľudstvo môže žiť v mieri, ale podľa tohto zákona nie natrvalo. Kde rozhoduje sila, tam mier trvá dovtedy, kým niekto nezosilnie.
+**Krátka odpoveď:** ľudstvo môže žiť v mieri, ale podľa tohto zákona nie natrvalo. Kde rozhoduje sila, tam mier trvá dovtedy, kým niekto nezosilnie. Zákon sa však dá vymeniť a násilie na to netreba. Ako na to, je najdôležitejšou časťou tohto textu.
 
 ## Je to číslo pravdivé?
 
@@ -56,13 +56,38 @@ Prirovnanie so psom hovorí o tomto zákone a ani jedného človeka nerobí men�
 
 Výskumy tu prekvapujú. Majetkové rozdiely medzi jednotlivcami sa samy osebe neukázali ako dôležitá príčina vojen. Zaváži však, keď sú celé skupiny vylúčené z dobier a z rozhodovania pre svoj národ, náboženstvo alebo miesto, kde žijú.
 
-Na mier teda netreba, aby mali všetci rovnako. Treba však tri veci:
+Na mier teda netreba, aby mali všetci rovnako. Treba, aby nikoho nevylučovali a aby sila nemohla rozhodovať sama.
 
-1. **Aby aj pre silnejšieho platilo to isté pravidlo.** Bez toho existuje len prímerie.
-2. **Aby nikoho nevylučovali pre to, akým sa narodil.**
-3. **Aby výmena dávala obom stranám.** V čistej výmene niet porazeného, píše kapitola [Čistá výmena hodnôt](https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/v-resz-ertek-es-penz/#f5-43) (v maďarčine).
+## Ako sa to dá vyriešiť bez násilia?
 
-Či sa to dá lepšie dosiahnuť daňami, súťažou, zákonmi alebo súdržnosťou, na tom sa nezhodnú ani ľudia s dobrým úmyslom a tento text to nerozhodne za teba. Smer sa však pomenovať dá. Sila slúži mieru vtedy, keď sa z nej stane zodpovednosť: [Zodpovednosť namiesto moci](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/i-resz-a-szolgalo-belso-alapallasa/#f7-5) (v maďarčine).
+**Máté Domokos dodáva:**
+
+> Ako sa dá (lebo sa dá) tento problém vyriešiť bez násilia?
+
+Prvý dôvod, prečo to musí byť bez násilia, je samo prirovnanie. **Ak najsilnejšieho psa porazíme silou, budeme mať len nového najsilnejšieho psa.** Zákon zostane, zmení sa meno.
+
+Je poctivé povedať aj to ťažké. Podľa historika Waltera Scheidela priniesli veľké vyrovnania majetku doteraz väčšinou vojny, revolúcie, rozpad štátov alebo epidémie. Tie však vyrovnávali tak, že pritom ničili život. A existuje aj iná cesta:
+
+- V prvom desaťročí 21. storočia klesli príjmové rozdiely v 16 zo 17 krajín Latinskej Ameriky, bez vojny. Hlavné príčiny boli dve: nízke mzdy dobiehali vyššie a podpora sa lepšie dostávala k chudobným. Neskôr sa to spomalilo, takže dosiahnuté treba aj udržať.
+- Dvojica výskumníkov porovnala 323 veľkých hnutí z rokov 1900 až 2006. Z nenásilných dosiahlo cieľ 53 percent, z násilných 26 percent.
+
+Z toho a z kníh MD sa rysuje šesť krokov. Začínajú sa vnútri a smerujú von.
+
+**1. Prestaneme so svojím dielom.** Každý má polovicu, za ktorú zodpovedá. Kým aj ja beriem, kde môžem, líšim sa od toho, koho kritizujem, len veľkosťou. Je to jediný krok, na ktorý netreba nikoho povolenie.
+
+**2. Nedáme mu to, z čoho žije.** Silnejší je silný z našich peňazí, práce, pozornosti a mlčania. Čo nekúpime, nepodpíšeme a neodobríme, to ho už ďalej neposilní. Je to pokojné „nie“ bez vyhrážky: [Oznámenie následku bez vyhrážky](https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-48) (v maďarčine).
+
+**3. Postavíme lepšie, kým staré ešte stojí.** Družstvá Mondragon v Baskicku majú približne 70-tisíc pracovníkov. Firmy patria členom, každý má jeden hlas a najvyšší plat môže byť zhruba šesťnásobkom najnižšieho. Elinor Ostromová dostala Nobelovu cenu za ekonómiu, lebo ukázala, že spoločné pasienky, vodu a lesy dokážu uchovať sami miestni, ak si spoločne určia pravidlá a aj ich dodržiavajú. V malom to môže začať ulica, rodina alebo okruh priateľov: [Spolu viac](https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iv-resz-egyuttmukodes/#f6-31) (v maďarčine).
+
+**4. Zviditeľníme to.** Okrádanie má rado šero. Pýtajme sa pokojne, znova a znova: čie to je, kto to platí, kto rozhoduje, komu to prospieva? A aj v našich vlastných financiách nech je vidieť to, čo žiadame od iných: [Transparentnosť](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/iv-resz-penzugyi-tisztasag/#f7-33) (v maďarčine).
+
+**5. Prijmeme spoločné pravidlo, ktoré platí aj pre silnejšieho.** Hlasovaním, obhajobou záujmov, vyjednávaním, súdnou cestou. Či má byť prvým nástrojom daň, súťaž, mzda alebo vzdelanie, na tom sa nezhodnú ani ľudia s dobrým úmyslom a tento text to nerozhodne za teba. Meradlo je však pre všetky rovnaké: dáva to obom stranám?
+
+**6. Necháme cestu domov aj tomu, kto bral.** Koho zaženú do kúta a ponížia, ten bude bojovať. Kto má dôstojnú cestu späť, môže veci napraviť a svoju silu obrátiť na spoločný úžitok. O tom sú kapitoly [Obnovujúca spravodlivosť](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/ii-resz-a-meltosagter-orzese/#f7-19) a [Zodpovednosť namiesto moci](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/i-resz-a-szolgalo-belso-alapallasa/#f7-5) (v maďarčine).
+
+Nenásilie nie je nečinnosť a nežiada od teba mlčanie. Komu ubližujú, nech požiada o ochranu: ochrana nie je pomsta. Tichý človek nie je slabý, len nepotrebuje vládnuť, hovorí kapitola [Fungovanie bez násilia](https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-45) (v maďarčine).
+
+Táto cesta je pomalá. Zato to, čo postaví, netreba chrániť pred ďalším silnejším, lebo to nestojí na sile.
 
 ## Čo môžeš urobiť ty tento týždeň?
 

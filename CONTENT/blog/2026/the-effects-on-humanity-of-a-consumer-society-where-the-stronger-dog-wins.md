@@ -5,7 +5,7 @@ lang: en
 eredeti: az-erosebb-kutya-elven-mukodo-egymast-kolcsonosen-kifoszto-fogyasztoi-tarsadalmunk-hatasai-az-emberisegre
 image: 2026/the-effects-on-humanity-of-a-consumer-society-where-the-stronger-dog-wins.avif
 image_alt: "A pair of scales: in one pan a single person beside a heap of gold, in the other ninety-five small figures. The gold pulls the scales down. Caption: The law of the stronger dog"
-lead: "The richest 1% hold more wealth than the bottom 95% put together. What good and what harm has this world brought, and can all of humanity live in it in peace? And where are we ourselves in this picture?"
+lead: "The richest 1% hold more wealth than the bottom 95% put together. Can humanity live in peace like this, and how can it be changed without violence? Six steps, the first of which you can take today."
 kerdes: "Have you recently had an exchange that left you both better off? What made it so?"
 kinek: "the world feels unjust to you, and you do not know what you can do about it"
 tema: tarsadalom-penz-technologia
@@ -18,7 +18,7 @@ kereses: "effects of wealth inequality; consumer society; richest 1 percent; is 
 >
 > What positive and negative effects does this have on humanity? In such circumstances, is it possible for the whole of humanity to live in peace on Earth?
 
-**The short answer:** humanity can live in peace, but not lastingly on this principle. Where strength decides, peace lasts until someone else grows strong.
+**The short answer:** humanity can live in peace, but not lastingly on this principle. Where strength decides, peace lasts until someone else grows strong. The principle, however, can be replaced, and that takes no violence. How to do it is the most important part of this piece.
 
 ## Is the figure true?
 
@@ -56,13 +56,38 @@ The image of the dog is about this principle, and it makes no human being any le
 
 Here the research is surprising. Differences in wealth between individuals have not, on their own, proved to be an important cause of wars. What does matter is when whole groups are shut out of goods and decisions because of their people, their religion or the place where they live.
 
-So peace does not require everyone to have the same amount. It does require three things:
+So peace does not require everyone to have the same amount. It requires that no one is shut out, and that strength cannot decide alone.
 
-1. **That the same rule applies to the stronger as well.** Without that there is only a truce.
-2. **That no one is shut out for how they were born.**
-3. **That the exchange gives to both sides.** In a clean exchange there is no loser, writes the chapter [Clean exchange of value](https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/v-resz-ertek-es-penz/#f5-43) (in Hungarian).
+## How can this be solved without violence?
 
-Whether taxes, competition, laws or solidarity bring us closer to this is something on which even people of goodwill disagree, and this piece does not decide it for you. The direction, however, can be named. Strength serves peace when it becomes responsibility: [Responsibility instead of power](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/i-resz-a-szolgalo-belso-alapallasa/#f7-5) (in Hungarian).
+**Máté Domokos adds:**
+
+> How can this problem be solved without violence (because it can)?
+
+The first reason it has to be without violence is the image itself. **If we defeat the strongest dog by force, we only get a new strongest dog.** The principle stays, the name changes.
+
+It is only fair to tell the hard part too. According to the historian Walter Scheidel, the great levellings of wealth so far were mostly brought by war, revolution, collapse or plague. Those, however, levelled by ruining life. And there is another way:
+
+- In the 2000s, income differences fell in 16 of 17 Latin American countries, without a war. There were two main reasons: low wages caught up, and support reached the poor better. Later this slowed down, so what has been gained also has to be kept.
+- Two researchers compared 323 major movements between 1900 and 2006. Of the nonviolent ones 53 per cent reached their goal, of the violent ones 26 per cent.
+
+From these, and from the books of the MD, six steps emerge. They start within and move outwards.
+
+**1. We stop doing our own part of it.** Everyone has a half for which they answer. As long as I too take wherever I can, only size sets me apart from the one I criticise. This is the only step that needs no one's permission.
+
+**2. We stop handing over what it lives on.** The stronger one is strong from our money, our work, our attention and our silence. What we do not buy, do not sign and do not nod to no longer strengthens it. This is a calm "no", without a threat: [Stating a consequence without a threat](https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-48) (in Hungarian).
+
+**3. We build something better while the old still stands.** The Mondragon cooperatives in the Basque Country have about 70,000 workers. The firms belong to the members, each has one vote, and the highest pay can be roughly six times the lowest. Elinor Ostrom received the Nobel Prize in economics for showing that local people can look after shared pastures, water and forests themselves, if they make the rules together and keep them. On a small scale a street, a family or a circle of friends can begin: [More together](https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iv-resz-egyuttmukodes/#f6-31) (in Hungarian).
+
+**4. We make it visible.** Plunder likes the dark. Let us ask calmly, again and again: whose is this, who pays for it, who decides, who gains? And in our own finances too, let what we ask of others be seen: [Transparency](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/iv-resz-penzugyi-tisztasag/#f7-33) (in Hungarian).
+
+**5. We make a common rule that applies to the stronger as well.** By voting, by representing our interests, by negotiation, through the courts. Whether tax, competition, wages or education should be the first tool is something on which even people of goodwill disagree, and this piece does not decide it for you. The measure, though, is the same for all of them: does it give to both sides?
+
+**6. We leave a way home for the one who took.** Someone who is cornered and humiliated will fight. Someone who has a dignified way back can make amends and turn their strength to the common good. This is the subject of [Restorative justice](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/ii-resz-a-meltosagter-orzese/#f7-19) and [Responsibility instead of power](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/i-resz-a-szolgalo-belso-alapallasa/#f7-5) (in Hungarian).
+
+Nonviolence is not idleness, and it does not ask you to be silent. Whoever is being hurt should ask for protection: protection is not revenge. The gentle are not weak, they simply have no need to rule, says the chapter [Working without violence](https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-45) (in Hungarian).
+
+This road is slow. In return, what it builds need not be guarded from the next stronger one, because it was not built on strength.
 
 ## What can you do this week?
 

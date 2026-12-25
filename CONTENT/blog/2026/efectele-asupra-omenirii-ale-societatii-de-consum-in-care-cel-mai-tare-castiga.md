@@ -5,7 +5,7 @@ lang: ro
 eredeti: az-erosebb-kutya-elven-mukodo-egymast-kolcsonosen-kifoszto-fogyasztoi-tarsadalmunk-hatasai-az-emberisegre
 image: 2026/efectele-asupra-omenirii-ale-societatii-de-consum-in-care-cel-mai-tare-castiga.avif
 image_alt: "O balanță: pe un taler un singur om lângă o grămadă de aur, pe celălalt nouăzeci și cinci de siluete mici. Aurul trage balanța în jos. Inscripția: Legea câinelui mai puternic"
-lead: "Cei mai bogați 1% au mai multă avere decât cei 95% de la bază la un loc. Ce bine și ce rău a adus această lume și poate trăi în ea toată omenirea în pace? Și unde suntem noi înșine în acest tablou?"
+lead: "Cei mai bogați 1% au mai multă avere decât cei 95% de la bază la un loc. Poate trăi astfel omenirea în pace și cum se poate schimba asta fără violență? Șase pași, dintre care pe primul îl poți face chiar azi."
 kerdes: "Ai avut de curând un schimb din care ați ieșit amândoi mai câștigați? Ce l-a făcut astfel?"
 kinek: "simți că lumea e nedreaptă și nu știi ce poți face tu"
 tema: tarsadalom-penz-technologia
@@ -18,7 +18,7 @@ kereses: "efectele inegalității averilor; societatea de consum; cei mai bogaț
 >
 > Ce efecte pozitive și negative are acest lucru asupra omenirii? În asemenea condiții, este posibil ca întreaga omenire să trăiască în pace pe Pământ?
 
-**Răspunsul scurt:** omenirea poate trăi în pace, dar nu durabil după această lege. Acolo unde hotărăște forța, pacea ține până când altcineva devine mai puternic.
+**Răspunsul scurt:** omenirea poate trăi în pace, dar nu durabil după această lege. Acolo unde hotărăște forța, pacea ține până când altcineva devine mai puternic. Legea însă poate fi înlocuită, iar pentru asta nu e nevoie de violență. Cum anume: aceasta este partea cea mai importantă a textului.
 
 ## Este adevărată cifra?
 
@@ -56,13 +56,38 @@ Comparația cu câinele vorbește despre această lege și nu face pe niciun om 
 
 Aici cercetările surprind. Diferența de avere dintre oameni nu s-a dovedit, singură, o cauză importantă a războaielor. În schimb, contează atunci când grupuri întregi sunt excluse de la bunuri și de la decizii din cauza neamului, a religiei sau a locului în care trăiesc.
 
-Pentru pace nu este deci nevoie ca toți să aibă la fel de mult. Este însă nevoie de trei lucruri:
+Pentru pace nu este deci nevoie ca toți să aibă la fel de mult. Este nevoie ca nimeni să nu fie exclus și ca forța să nu poată hotărî singură.
 
-1. **Aceeași regulă să fie valabilă și pentru cel mai puternic.** Fără asta există doar armistițiu.
-2. **Nimeni să nu fie exclus pentru felul în care s-a născut.**
-3. **Schimbul să dea ceva ambelor părți.** În schimbul curat nu există învins, scrie capitolul [Schimbul curat de valoare](https://mdmegvalositorendszer.hu/konyvtar/a-cselekves-konyve/v-resz-ertek-es-penz/#f5-43) (în maghiară).
+## Cum se poate rezolva asta fără violență?
 
-Dacă la asta se ajunge mai bine prin impozite, concurență, legi sau solidaritate, nici oamenii de bună-credință nu sunt de acord, iar acest text nu hotărăște în locul tău. Direcția poate fi însă numită. Puterea slujește pacea atunci când devine răspundere: [Răspundere în loc de putere](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/i-resz-a-szolgalo-belso-alapallasa/#f7-5) (în maghiară).
+**Máté Domokos adaugă:**
+
+> Cum se poate rezolva (pentru că se poate) această problemă fără violență?
+
+Primul motiv pentru care trebuie făcut fără violență este chiar comparația. **Dacă îl învingem cu forța pe cel mai puternic câine, vom avea doar un nou cel mai puternic câine.** Legea rămâne, se schimbă numele.
+
+Este cinstit să spunem și partea grea. Potrivit istoricului Walter Scheidel, marile egalizări ale averilor au fost aduse până acum mai ales de războaie, revoluții, prăbușiri sau epidemii. Acestea însă au egalizat distrugând viața. Și există și alt drum:
+
+- În anii 2000, în 16 din 17 țări ale Americii Latine diferențele de venit au scăzut, fără război. Au fost două cauze principale: salariile mici au recuperat din urmă, iar ajutorul a ajuns mai bine la cei săraci. Mai târziu ritmul a încetinit, deci ceea ce am obținut trebuie și păstrat.
+- Doi cercetători au comparat 323 de mari mișcări dintre 1900 și 2006. Dintre cele nonviolente, 53 la sută și-au atins scopul, dintre cele violente, 26 la sută.
+
+Din acestea și din cărțile MD se conturează șase pași. Pornesc dinăuntru și merg spre exterior.
+
+**1. Încetăm cu partea noastră.** Fiecare are o jumătate pentru care răspunde. Cât timp iau și eu de unde pot, mă deosebesc doar prin mărime de cel pe care îl critic. Este singurul pas pentru care nu ai nevoie de permisiunea nimănui.
+
+**2. Nu mai dăm lucrul din care trăiește.** Cel mai puternic este puternic din banii, munca, atenția și tăcerea noastră. Ce nu cumpărăm, ce nu semnăm și ce nu aprobăm nu îl mai întărește. Este un „nu” liniștit, fără amenințare: [Comunicarea consecinței fără amenințare](https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-48) (în maghiară).
+
+**3. Construim ceva mai bun cât timp vechiul încă stă în picioare.** Cooperativele Mondragon din Țara Bascilor au circa 70 de mii de lucrători. Firmele sunt ale membrilor, fiecare are un vot, iar cel mai mare salariu poate fi cam de șase ori cât cel mai mic. Elinor Ostrom a primit Premiul Nobel pentru economie fiindcă a arătat că localnicii pot păstra singuri pășunea, apa și pădurea comună, dacă fac reguli împreună și le și respectă. La scară mică, poate începe o stradă, o familie sau un cerc de prieteni: [Împreună mai mult](https://mdmegvalositorendszer.hu/konyvtar/a-kozosseg-konyve/iv-resz-egyuttmukodes/#f6-31) (în maghiară).
+
+**4. Facem lucrurile vizibile.** Jaful iubește întunericul. Să întrebăm liniștit, iar și iar: al cui este, cine plătește, cine hotărăște, cine câștigă? Și în propriile noastre finanțe să se vadă ceea ce cerem altora: [Transparență](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/iv-resz-penzugyi-tisztasag/#f7-33) (în maghiară).
+
+**5. Facem reguli comune, valabile și pentru cel mai puternic.** Prin vot, prin apărarea intereselor, prin negociere, prin justiție. Dacă primul instrument trebuie să fie impozitul, concurența, salariul sau școala, nici oamenii de bună-credință nu sunt de acord, iar acest text nu hotărăște în locul tău. Măsura este însă aceeași pentru toate: dă ceva ambelor părți?
+
+**6. Lăsăm un drum spre casă și celui care a luat.** Cine e încolțit și umilit va lupta. Cine are o cale demnă de întoarcere poate repara și își poate pune puterea în slujba binelui comun. Despre asta sunt [Dreptatea care restaurează](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/ii-resz-a-meltosagter-orzese/#f7-19) și [Răspundere în loc de putere](https://mdmegvalositorendszer.hu/konyvtar/a-kiteljesedes-konyve/i-resz-a-szolgalo-belso-alapallasa/#f7-5) (în maghiară).
+
+Nonviolența nu este pasivitate și nu îți cere să taci. Cine este rănit să ceară protecție: protecția nu este răzbunare. Cel blând nu e slab, doar că nu are nevoie să stăpânească, spune capitolul [Funcționare fără violență](https://mdmegvalositorendszer.hu/konyvtar/az-igazodas-konyve/v-resz-a-tizenket-alapelv/#f3-45) (în maghiară).
+
+Acest drum este lent. În schimb, ceea ce construiește nu trebuie apărat de următorul mai puternic, pentru că nu s-a clădit pe forță.
 
 ## Ce poți face tu săptămâna aceasta?
 
