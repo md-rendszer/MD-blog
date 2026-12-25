@@ -1,8 +1,8 @@
 ---
 title: "A valódi bőséges csere – döntési térkép"
 date: 2026-02-02 19:38:05
-image: 2026/ala-tudod-tamasztani-hogy-ma-2026-ban-magyarorszagon-van-az-egyetlen-kormany-amely-a-boseges-csere-elvet-alkalmazza.avif
-image_alt: Hol és Mennyire van Bőséges Csere az Európai Unióban, és Hol a Legmagasabb a Közbiztonság?
+image: 2026/a-boseges-csere-vagy-boseges-szolgaltatas-mint-uzleti-es-etikai-alapelv.avif
+image_alt: "Bőséges csere: mérleg, egyik serpenyőjében az elvárás, a másikban a többletérték"
 lead: "Mit jelent a „bőséges csere elve” a gyakorlatban? Négy pillér és négy igen–nem kérdés segít eldönteni, arányban van-e az, amit adsz, azzal, amit kapsz: a munkahelyeden, egy szervezetben vagy bármilyen megállapodásban."
 kerdes: "A saját munkahelyeden mennyire érzed, hogy a csere bőséges és kölcsönös – és mi kellene ahhoz, hogy az legyen?"
 kinek: "tudni szeretnéd, arányban van-e, amit adsz, azzal, amit kapsz"

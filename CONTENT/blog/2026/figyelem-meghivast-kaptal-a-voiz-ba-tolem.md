@@ -11,6 +11,8 @@ kereses: "VOIZ ingyen 30 nap; magyar hangoskönyv; spirituális hangoskönyv"
 noindex: igen
 ---
 
+*Az írásban lévő meghívók az én ajánlói linkjeim.*
+
 30 napig korlátlanul és ingyen hallgathatsz több ezer magyar hangoskönyvet.
 
 <https://voiz.hu/kampanyok/barat-meghivasa?referral-code=REF-56SZC0>
