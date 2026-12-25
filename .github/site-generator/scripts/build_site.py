@@ -657,6 +657,38 @@ def meta_description(text: str, limit: int = 155) -> str:
 
 
 def layout(title: str, content: str, description: str = "", meta: dict | None = None, head_extra: str = "", lang: str = "hu") -> str:
+    if lang != "hu" and lang in kezdolap.KEZDOLAPOK:
+        # Román, szlovák és angol írások: a fejléc és a lábléc is az írás nyelvén (2026. december).
+        header, footer = kezdolap.iras_keret(sys.modules[__name__], lang, (meta or {}).get("versions", {}))
+    else:
+        header = f"""<header class="site-header">
+    <a class="brand" href="{href('/')}">
+      <span class="brand-name">Máté Domokos</span>
+      <span class="brand-sub">Személyes oldal · Írások</span>
+    </a>
+    <nav aria-label="Fő navigáció">
+      <a href="{href('/blog/')}">Írások</a>
+      <a href="{href('/temak/')}">Témák</a>
+      <a href="{href('/filmek/')}">Filmek</a>
+      <a href="{href('/rolam/')}">Rólam</a>
+      <a href="{href('/online-kozossegeim/')}">Online közösségeim</a>
+      <a href="{href('/ajanlott/')}">Ajánlott</a>
+      <a href="{href('/kapcsolat/')}">Kapcsolat</a>
+    </nav>
+  </header>"""
+        footer = f"""<footer class="site-footer">
+    <a class="footer-brand" href="{href('/')}">Máté Domokos</a>
+    <nav aria-label="Lábléc navigáció">
+      <a href="{MAIN_SITE_URL}">MD Megvalósító Rendszer</a>
+      <a href="{MAIN_SITE_URL}fogalomtar/">MD Fogalomtár</a>
+      <a href="{MAIN_SITE_URL}gyik/">MD Gyakori kérdések</a>
+      <a href="{href('/kapcsolat/')}">Kapcsolat</a>
+      <a href="{href('/adatkezelesi-tajekoztato/')}">Adatkezelési tájékoztató</a>
+      <a href="https://www.facebook.com/mate.domokos/">Facebook</a>
+      <a href="https://www.youtube.com/@mateshomebasedbusiness1806">YouTube</a>
+    </nav>
+    <span>© Máté Domokos 2026 – MD. Minden jog fenntartva.</span>
+  </footer>"""
     main_site = MAIN_SITE_BAR.get(lang, MAIN_SITE_BAR["hu"])
     safe_title = html.escape(title)
     safe_description = html.escape(meta_description(description or title), quote=True)
@@ -680,35 +712,9 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
   <div class="topbar">
     <a href="{main_site[0]}"><span class="topbar-lead">{main_site[1]}</span> <span class="topbar-btn">{main_site[2]} →</span></a>
   </div>
-  <header class="site-header">
-    <a class="brand" href="{href('/')}">
-      <span class="brand-name">Máté Domokos</span>
-      <span class="brand-sub">Személyes oldal · Írások</span>
-    </a>
-    <nav aria-label="Fő navigáció">
-      <a href="{href('/blog/')}">Írások</a>
-      <a href="{href('/temak/')}">Témák</a>
-      <a href="{href('/filmek/')}">Filmek</a>
-      <a href="{href('/rolam/')}">Rólam</a>
-      <a href="{href('/online-kozossegeim/')}">Online közösségeim</a>
-      <a href="{href('/ajanlott/')}">Ajánlott</a>
-      <a href="{href('/kapcsolat/')}">Kapcsolat</a>
-    </nav>
-  </header>
+  {header}
   <main id="content">{content}</main>
-  <footer class="site-footer">
-    <a class="footer-brand" href="{href('/')}">Máté Domokos</a>
-    <nav aria-label="Lábléc navigáció">
-      <a href="{MAIN_SITE_URL}">MD Megvalósító Rendszer</a>
-      <a href="{MAIN_SITE_URL}fogalomtar/">MD Fogalomtár</a>
-      <a href="{MAIN_SITE_URL}gyik/">MD Gyakori kérdések</a>
-      <a href="{href('/kapcsolat/')}">Kapcsolat</a>
-      <a href="{href('/adatkezelesi-tajekoztato/')}">Adatkezelési tájékoztató</a>
-      <a href="https://www.facebook.com/mate.domokos/">Facebook</a>
-      <a href="https://www.youtube.com/@mateshomebasedbusiness1806">YouTube</a>
-    </nav>
-    <span>© Máté Domokos 2026 – MD. Minden jog fenntartva.</span>
-  </footer>
+  {footer}
 </body>
 </html>
 """
@@ -1897,6 +1903,7 @@ def main() -> None:
                 "image_alt": post.image_alt,
                 "published": datetime_attribute(post.date),
                 "locale": ui_labels(post.lang)["locale"],
+                "versions": {v.lang: post_href(v) for v in versions},
             },
             "\n  ".join(
                 part

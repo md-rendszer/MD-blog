@@ -11,6 +11,9 @@ from pathlib import Path
 
 LISTAK = {"hu": "/blog/", "ro": "/ro/scrieri/", "sk": "/sk/texty/", "en": "/en/writings/"}
 KEZDOLAPOK = {"hu": "/", "ro": "/ro/", "sk": "/sk/", "en": "/en/"}
+# A központi oldal Fogalomtára az adott nyelven; a Gyakori kérdések oldal csak magyarul van meg.
+FOGALOMTAR = {"ro": ("ro/glosar/", "Glosar MD"), "sk": ("sk/slovnik-pojmov/", "Slovník pojmov MD"), "en": ("en/glossary/", "MD Glossary")}
+GYIK = {"ro": "Întrebări frecvente (HU)", "sk": "Časté otázky (HU)", "en": "FAQ (HU)"}
 UTAM = "ujrakezdes-66-evesen-abbol-amim-van"  # a „Ki vagyok?” rész végén ajánlott írás
 OLDALANKENT = 20
 LAPOZO = {
@@ -152,6 +155,30 @@ def keret(b, lang: str, title: str, description: str, path: str, valtozatok: dic
 </body>
 </html>
 """
+
+
+def iras_keret(b, lang: str, valtozatok: dict) -> tuple[str, str]:
+    """Egy lefordított írás fejléce és lábléce a saját nyelvén; a nyelvválasztó ugyanarra az írásra visz."""
+    t = SZOVEGEK[lang]
+    nyelvek = "".join(
+        f'<a href="{valtozatok.get(l) or b.href(p)}" hreflang="{l}" lang="{l}"{" aria-current=true" if l == lang else ""}>{l.upper()}</a>'
+        for l, p in KEZDOLAPOK.items()
+    )
+    menu = "".join(link(b, lang, u, html.escape(n) + ("" if u == "*" else t["hu"])) for n, u in t["menu"])
+    lablec = "".join(link(b, lang, u, html.escape(n)) for n, u in t["fl"])
+    header = f"""<header class="site-header">
+    <div class="brand-wrap">
+      <a class="brand" href="{b.href(KEZDOLAPOK[lang])}"><span class="brand-name">Máté Domokos</span><span class="brand-sub">{html.escape(t["sub"])}</span></a>
+      <nav class="header-langs" aria-label="HU RO SK EN">{nyelvek}</nav>
+    </div>
+    <nav aria-label="{t["m"]}">{menu}</nav>
+  </header>"""
+    footer = f"""<footer class="site-footer">
+    <a class="footer-brand" href="{b.href(KEZDOLAPOK[lang])}">Máté Domokos</a>
+    <nav>{link(b, lang, b.MAIN_SITE_BAR[lang][0], html.escape(t["prog"]))}{link(b, lang, b.MAIN_SITE_URL + FOGALOMTAR[lang][0], FOGALOMTAR[lang][1])}{link(b, lang, b.MAIN_SITE_URL + "gyik/", GYIK[lang])}{link(b, lang, "*", html.escape(t["menu"][0][0]))}{lablec}{link(b, lang, "/adatkezelesi-tajekoztato/", html.escape(t["priv"]))}<a href="https://www.facebook.com/mate.domokos/">Facebook</a><a href="https://www.youtube.com/@mateshomebasedbusiness1806">YouTube</a></nav>
+    <span>© Máté Domokos 2026 – MD. {html.escape(t["rights"])}</span>
+  </footer>"""
+    return header, footer
 
 
 def kezdolap(b, lang: str, posts: list, osszes: list) -> str:
