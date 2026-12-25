@@ -24,7 +24,7 @@ Hanem azzal, *amiből* csinálod.
 
 ---
 
-## ⚠️ AMÍG NINCS MÉLTÓSÁGOD…
+## ⚠️ AMÍG NEM FÉRSZ HOZZÁ A MÉLTÓSÁGODHOZ…
 
 …addig minden nehezebb lesz.
 
@@ -48,8 +48,8 @@ Nem még több erőlködés.
 
 Mert:
 
-**Minél nagyobb a méltóságod,** **mert**  
-“**rendeltetett méltósághordozóvá válsz”,  
+**Minél inkább éled a méltóságodat,  
+mert rendeltetett méltósághordozó vagy,  
 annál inkább kezd működni az életed.**
 
 ---
@@ -83,7 +83,7 @@ akkor ne a külvilágot javítsd először.
 # 🧠 ZÁRÓ MONDATCSAPÁS
 
 **Nem az a kérdés, mit csinálsz.  
-Hanem az, hogy van-e kellő méltóságod hozzá.**
+Hanem az, hogy a méltóságodból csinálod-e.**
 
 ---
 
@@ -92,8 +92,7 @@ Hanem az, hogy van-e kellő méltóságod hozzá.**
 **Dolgozhatsz többet.  
 Próbálkozhatsz erősebben.**
 
-De amíg nincs méltóságod,  
-nem vagy méltósághordozó,  
+De amíg nem férsz hozzá a méltóságodhoz,  
 minden nehezebb marad.
 
 👉 A megoldás nem több erőlködés.  

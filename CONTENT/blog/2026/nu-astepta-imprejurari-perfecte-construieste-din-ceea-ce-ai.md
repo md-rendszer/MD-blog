@@ -171,7 +171,7 @@ De aceea, principiul central de conducere a vieții al Sistemului de Realizare M
 
 Nu aștepta ca împrejurările tale să fie perfecte. Cercetează cu luciditate ceea ce AI. Rânduiește. Întărește. Împarte cu alții. Folosește corect. Și fă încă azi acel singur pas care nu mai sprijină plutirea în derivă, ci viața.
 
-**Am cunoscut bazele – mai departe, la Programul de 12 luni**
+**Am cunoscut bazele – mai departe, la Programul de 15 luni**
 
 ---
 

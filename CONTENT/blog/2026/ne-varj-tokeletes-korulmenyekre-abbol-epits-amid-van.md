@@ -169,7 +169,7 @@ Ezért az MD Megvalósító Rendszer központi életvezetési alapelve 2035-re �
 
 Ne várj arra, hogy tökéletesek legyenek a körülményeid. Vizsgáld meg józanul, amid VAN. Rendezd. Erősítsd. Oszd meg. Használd helyesen. És tedd meg még ma azt az egy lépést, amely már nem a sodródást, hanem az életet támogatja.
 
-**Megismertem az alapokat – tovább a 12 hónapos Programhoz**
+**Megismertem az alapokat – tovább a 15 hónapos Programhoz**
 
 ---
 

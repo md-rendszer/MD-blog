@@ -33,7 +33,7 @@ Az alábbiakban a történelem leginkább dokumentált, következetes kiállása
 
 🔎 Kulcsfontosságú tanulságok a következetes kiállásokról
 
-- **A kezdeti magány:** A történelem legfontosabb igaz ügyei szinte mindig egyetlen ember, vagy egy nagyon szűk csoport (pl. Galilei, Giordano Bruno, Rosa Parks) bátor kiállásával kezdődtek.
+- **A kezdeti magány:** A történelem legfontosabb igaz ügyei szinte mindig egyetlen ember, vagy egy nagyon szűk csoport (pl. Giordano Bruno, Rosa Parks) bátor kiállásával kezdődtek.
 - **Növekvő társadalmi bázis:** Ha az ügy valóban egyetemes igazságon alapul, az idő múlásával a támogatók száma exponenciálisan növekszik (a polgárjogi mozgalom pár fős bojkottból milliós tömeggé vált).
 - **Következetesség ára:** A felsorolt történelmi szereplők közös jellemzője, hogy a politikai nyomás, a börtön vagy a halálos fenyegetés ellenére sem változtatták meg az álláspontjukat.  
     

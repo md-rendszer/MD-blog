@@ -171,7 +171,7 @@ Preto je ústrednou zásadou vedenia života v Realizačnom systéme MD pre rok 
 
 Nečakaj, kým budú tvoje okolnosti dokonalé. Triezvo preskúmaj, čo MÁŠ. Usporiadaj to. Posilni to. Podeľ sa o to. Používaj to správne. A ešte dnes urob ten jeden krok, ktorý už nepodporuje unášanie sa, ale život.
 
-**Spoznal som základy – ďalej k 12-mesačnému Programu**
+**Spoznal som základy – ďalej k 15-mesačnému Programu**
 
 ---
 

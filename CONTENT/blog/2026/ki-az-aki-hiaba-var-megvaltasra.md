@@ -10,6 +10,8 @@ tema: hit-es-biblia
 kereses: "Jézus példakép vagy megváltó; Jézus követése; megváltás"
 ---
 
+*Ez az én hitem, nem az MD tanítása.*
+
 Jó reggelt Rend, itt vagy?
 
 Jó reggelt, Domi! Itt vagyok.

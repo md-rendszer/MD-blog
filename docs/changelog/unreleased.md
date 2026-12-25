@@ -29,6 +29,7 @@
 - „Három Szintű Útja”: az ismétlődő történet helyett link; Tomürisz-mondat pontosítva; pártpolitikai utalás kivéve egy írásból.
 - „A könyvekből ehhez” doboz újabb 40 magyar írás végén (összesen 268), szövegjavításokkal; nyolc írásból a bent maradt munkaszöveg kivéve.
 - „A könyvekből ehhez” doboz újabb 40 magyar írás végén (összesen 308), szövegjavításokkal; hat írásból a bent maradt munkaszöveg kivéve.
+- Kilenc tartalmi rendezés: közösségi leírás munkaterv nélkül, Jung-videó leirata helyett összefoglaló (4 nyelv), az Alapvetés egyetlen teljes példánya, 15 hónapos Program, méltóság-megfogalmazás.
 - A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.

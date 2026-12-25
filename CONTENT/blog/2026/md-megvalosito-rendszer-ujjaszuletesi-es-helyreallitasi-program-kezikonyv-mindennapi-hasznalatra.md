@@ -24,8 +24,8 @@ Nem káosz. Nem szerencse kérdése.
 
 Az élet **rend szerint működik**.
 
-A legtöbb ember nem azért szenved, mert rossz dolgok történnek vele,  
-hanem mert nem érti, **hogyan működik az élete**.
+Sok szenvedés abból fakad,  
+hogy nem értjük, **hogyan működik az életünk**.
 
 Ez a rövid kézikönyv nem motiváció.  
 Nem elmélet.
@@ -36,7 +36,7 @@ Nem elmélet.
 
 ## 🔱 Az alap: minden ok–okozat
 
-Amit ma élsz, az a tegnapi működésed eredménye.
+Amit ma élsz, abban sok minden a tegnapi működésed eredménye.
 
 - a gondolataid
 - a döntéseid

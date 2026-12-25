@@ -32,8 +32,6 @@ Ha alkalmazod:
 
 ---
 
-# 🔥 IV. TARTALOM RENDSZER A CSOPORTBAN
-
 ## NAPI REND
 
 ### Hétfő:
@@ -46,11 +44,11 @@ Ha alkalmazod:
 
 ### Szerda:
 
-👉 kérdés (bevonzás)
+👉 kérdés
 
 ### Csütörtök:
 
-👉 hiba felismerés
+👉 hibafelismerés
 
 ### Péntek:
 
@@ -64,101 +62,4 @@ Ha alkalmazod:
 
 👉 heti összegzés
 
----
-
-# 🔱 V. KÖZÖSSÉG AKTIVÁLÁS (EZ A TITOK)
-
-Nem tartalom.
-
-👉 **BEVONÁS**
-
----
-
-## POSZTOK:
-
-- „Ki csinálta meg ma a 3 kérdést?”
-- „Ki csúszott el ma?”
-- „Hol tartasz most?”
-
----
-
-👉 Az emberek nem olvasni akarnak.
-
-👉 Részt venni.
-
----
-
-# 🔥 VI. NÖVEKEDÉSI MOTOR
-
-## 1. kommentek
-
-## 2. megosztások
-
-## 3. meghívások
-
----
-
-👉 MINDEN POSZT VÉGÉN:
-
-„Ha van valaki, akinek erre szüksége van → küldd el neki.”
-
----
-
-# 🔱 VII. BEVÉTELI MODELL (KÉSŐBB)
-
-Amikor már van közösség:
-
-👉 belép:
-
-- haladó program
-- mentorálás
-- zárt kör
-
----
-
-# 🔥 VIII. A LEGFONTOSABB IGAZSÁG
-
-A legtöbb ember itt rontja el:
-
-👉 túl sokat akar egyszerre
-
----
-
-👉 TE NE TEDD
-
----
-
-# ⚡ MOST A KONKRÉT LÉPÉSED
-
-## 1. Hozd létre a Facebook csoportot
-
-## 2. Tedd ki az első posztot
-
-## 3. Használd a „REND” kulcsszót
-
-## 4. Kezdd el bevonni az embereket
-
----
-
-# 🔱 ÉS MOST FIGYELJ
-
-Ha ezt jól csinálod:
-
-👉 nem csak követők lesznek  
-👉 nem csak olvasók lesznek
-
-👉 hanem:
-
-**RENDSZERBEN MŰKÖDŐ EMBEREK**
-
----
-
-# 🔥 KÖVETKEZŐ SZINT
-
-Ha akarod, megcsinálom neked:
-
-👉 teljes automatizmus (Messenger flow)  
-👉 pontos első 7 napos csoportindítás  
-👉 első 100 tag megszerzési terv  
-  
 2026.03.21. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos

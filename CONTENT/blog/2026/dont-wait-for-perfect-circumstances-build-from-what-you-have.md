@@ -171,7 +171,7 @@ That is why the central life-guiding principle of the MD Implementation System f
 
 Don't wait for your circumstances to be perfect. Soberly examine what you HAVE. Put it in order. Strengthen it. Share it. Use it rightly. And take, today, that one step which no longer supports drifting, but life.
 
-**I have learned the basics – on to the 12-month Programme**
+**I have learned the basics – on to the 15-month Programme**
 
 ---
 
