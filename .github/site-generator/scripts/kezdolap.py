@@ -9,6 +9,8 @@ import html
 import math
 from pathlib import Path
 
+import temak_forditas
+
 LISTAK = {"hu": "/blog/", "ro": "/ro/scrieri/", "sk": "/sk/texty/", "en": "/en/writings/"}
 KEZDOLAPOK = {"hu": "/", "ro": "/ro/", "sk": "/sk/", "en": "/en/"}
 # A központi oldal Fogalomtára az adott nyelven; a Gyakori kérdések oldal csak magyarul van meg.
@@ -18,6 +20,7 @@ GYIK = {"ro": "Întrebări frecvente (HU)", "sk": "Časté otázky (HU)", "en": 
 OLDALAK = {
     "/rolam/": {"hu": "/rolam/", "ro": "/ro/despre-mine/", "sk": "/sk/o-mne/", "en": "/en/about-me/"},
     "/kapcsolat/": {"hu": "/kapcsolat/", "ro": "/ro/contact/", "sk": "/sk/kontakt/", "en": "/en/contact/"},
+    **temak_forditas.cimek(),
 }
 UTAM = "ujrakezdes-66-evesen-abbol-amim-van"  # a „Ki vagyok?” rész végén ajánlott írás
 OLDALANKENT = 20
@@ -50,7 +53,7 @@ SZOVEGEK = {
  h1='Îți sună cunoscut?',p1=['Poate că ai trecut printr-un eșec. Poate crezi că pentru tine e prea târziu. Sau simți doar că ceva nu e la locul lui și nu ai cu cine să vorbești despre asta.','Și eu am stat acolo. De aceea scriu: ca să ai de ce te ține atunci când tu ești cel care stă acolo.'],
  h2='Cine sunt?',p2=['Sunt Máté Domokos. Pensionar care lucrează cu normă întreagă ca agent de pază și protecție. Soț, tată și bunic a cinci nepoți.','Timp de treizeci de ani am citit despre om, despre suflet și despre legile succesului. Am avut și un mare eșec, cu toate învățămintele lui. Nimic nu s-a pierdut: totul a devenit material pentru ceea ce construiesc acum.','Nu sunt învățător, nu sunt maestru, nu sunt guru. Nu vorbesc de sus, ci merg alături de tine.'],l2='Citește drumul meu: Un nou început la 66 de ani →',
  q='Fă ceea ce ești în stare să faci aici și acum.',h3='Despre ce scriu?',p3='Despre întrebări pe care le întâlnești în fiecare zi.',
- topics=[('Ego, minte, voce interioară','dacă vocea din mintea ta nu-ți dă pace.',''),('Cunoaștere de sine și prezență','dacă te întrebi cine ești cu adevărat.',''),('Demnitate și un nou început','dacă porți o greșeală sau simți rușine.',''),('Relații și conflicte','dacă te lupți cu mânia, cearta sau singurătatea.',''),('Responsabilitate și practică zilnică','dacă știi ce ar fi bine, dar nu faci.',''),('Societate, bani, tehnologie','dacă vrei să vezi lumea mai limpede.','')],l3='Vezi toate temele (în maghiară) →',
+ topics=[('Ego, minte, voce interioară','dacă vocea din mintea ta nu-ți dă pace.','ego-es-elme'),('Cunoaștere de sine și prezență','dacă te întrebi cine ești cu adevărat.','onismeret-es-jelenlet'),('Demnitate și un nou început','dacă porți o greșeală sau simți rușine.','meltosag-es-ujrakezdes'),('Relații și conflicte','dacă te lupți cu mânia, cearta sau singurătatea.','kapcsolatok-es-konfliktusok'),('Responsabilitate și practică zilnică','dacă știi ce ar fi bine, dar nu faci.','felelosseg-es-napi-gyakorlat'),('Societate, bani, tehnologie','dacă vrei să vezi lumea mai limpede.','tarsadalom-penz-technologia')],l3='Vezi toate temele →',
  h4='Filme care te țin',p4='Filme și seriale despre cinste, demnitate și întoarcerea acasă. Scrierile despre filme sunt deocamdată în limba maghiară.',l4='Vezi filmele (în maghiară) →',
  h5='Drumul pe care l-am adunat',p5='În spatele scrierilor stă un drum întreg: Sistemul de Realizare MD – Programul de Renaștere și Restaurare. Nu eu l-am inventat. Am adunat și am rânduit ceea ce au scris oamenii care au mers înaintea noastră despre cum poate trăi omul după ORDINE.',l5='Descoperă Sistemul de Realizare MD →',
  h6='Cele mai noi scrieri',p6='Ce notez pe drum: întrebări, recunoașteri, povești.',all='Toate scrierile →',
@@ -61,7 +64,7 @@ SZOVEGEK = {
  h1='Je ti to povedomé?',p1=['Možno máš za sebou krach. Možno si myslíš, že pre teba je už neskoro. Alebo len cítiš, že niečo nie je na svojom mieste, a nemáš sa o tom s kým porozprávať.','Aj ja som tam stál. Preto píšem: aby si sa mal čoho zachytiť, keď tam stojíš ty.'],
  h2='Kto som?',p2=['Som Máté Domokos. Dôchodca, ktorý na plný úväzok pracuje ako strážnik osôb a majetku. Manžel, otec a starý otec piatich vnúčat.','Tridsať rokov som čítal o človeku, o duši a o zákonoch úspechu. Zažil som aj veľký krach so všetkými jeho poučeniami. Nič sa nestratilo: všetko sa stalo materiálom pre to, čo teraz budujem.','Nie som učiteľ, ani majster, ani guru. Nehovorím zhora, ale kráčam vedľa teba.'],l2='Prečítaj si moju cestu: Nový začiatok v 66 rokoch →',
  q='Urob to, čo tu a teraz dokážeš urobiť.',h3='O čom píšem?',p3='O otázkach, s ktorými sa stretávaš každý deň.',
- topics=[('Ego, myseľ, vnútorný hlas','ak ti hlas v hlave nedá pokoj.',''),('Sebapoznanie a prítomnosť','ak sa pýtaš, kto naozaj si.',''),('Dôstojnosť a nový začiatok','ak nesieš chybu alebo cítiš hanbu.',''),('Vzťahy a konflikty','ak zápasíš s hnevom, hádkou alebo samotou.',''),('Zodpovednosť a každodenná prax','ak vieš, čo by bolo dobré, a predsa to nerobíš.',''),('Spoločnosť, peniaze, technológie','ak chceš vidieť svet jasnejšie.','')],l3='Pozri si všetky témy (v maďarčine) →',
+ topics=[('Ego, myseľ, vnútorný hlas','ak ti hlas v hlave nedá pokoj.','ego-es-elme'),('Sebapoznanie a prítomnosť','ak sa pýtaš, kto naozaj si.','onismeret-es-jelenlet'),('Dôstojnosť a nový začiatok','ak nesieš chybu alebo cítiš hanbu.','meltosag-es-ujrakezdes'),('Vzťahy a konflikty','ak zápasíš s hnevom, hádkou alebo samotou.','kapcsolatok-es-konfliktusok'),('Zodpovednosť a každodenná prax','ak vieš, čo by bolo dobré, a predsa to nerobíš.','felelosseg-es-napi-gyakorlat'),('Spoločnosť, peniaze, technológie','ak chceš vidieť svet jasnejšie.','tarsadalom-penz-technologia')],l3='Pozri si všetky témy →',
  h4='Filmy, ktoré ťa podržia',p4='Filmy a seriály o slušnosti, dôstojnosti a návrate domov. Texty o filmoch sú zatiaľ v maďarčine.',l4='Pozri si filmy (v maďarčine) →',
  h5='Cesta, ktorú som zozbieral',p5='Za textami stojí celá cesta: Realizačný systém MD – Program znovuzrodenia a obnovy. Nevymyslel som ho ja. Zozbieral a usporiadal som to, čo ľudia, ktorí kráčali pred nami, zapísali o tom, ako môže človek žiť podľa PORIADKU.',l5='Spoznaj Realizačný systém MD →',
  h6='Najnovšie texty',p6='Čo si cestou zapisujem: otázky, poznania, príbehy.',all='Všetky texty →',
@@ -72,7 +75,7 @@ SZOVEGEK = {
  h1='Does this sound familiar?',p1=['Perhaps you have been through a failure. Perhaps you think it is too late for you. Or you simply feel that something is out of place, and you have no one to talk to about it.','I have stood there too. That is why I write: so that you have something to hold on to when you are the one standing there.'],
  h2='Who am I?',p2=['I am Máté Domokos. A pensioner who works full-time as a personal and property security guard. A husband, a father and a grandfather of five.','For thirty years I read about the human being, the soul and the laws of success. I have had a big failure too, with every lesson it brought. Nothing was lost: all of it became material for what I am building now.','I am not a teacher, not a master, not a guru. I do not speak from above; I walk beside you.'],l2='Read my story: Starting over at 66 →',
  q='Do what you are able to do here and now.',h3='What do I write about?',p3='About questions you meet every day.',
- topics=[('Ego, mind, inner voice','if the voice in your head gives you no peace.',''),('Self-knowledge and presence','if you are asking who you really are.',''),('Dignity and starting over','if you carry a mistake or feel shame.',''),('Relationships and conflict','if you struggle with anger, arguments or loneliness.',''),('Responsibility and daily practice','if you know what would be good, yet do not do it.',''),('Society, money, technology','if you want to see the world more clearly.','')],l3='See all topics (in Hungarian) →',
+ topics=[('Ego, mind, inner voice','if the voice in your head gives you no peace.','ego-es-elme'),('Self-knowledge and presence','if you are asking who you really are.','onismeret-es-jelenlet'),('Dignity and starting over','if you carry a mistake or feel shame.','meltosag-es-ujrakezdes'),('Relationships and conflict','if you struggle with anger, arguments or loneliness.','kapcsolatok-es-konfliktusok'),('Responsibility and daily practice','if you know what would be good, yet do not do it.','felelosseg-es-napi-gyakorlat'),('Society, money, technology','if you want to see the world more clearly.','tarsadalom-penz-technologia')],l3='See all topics →',
  h4='Films that hold you up',p4='Films and series about decency, dignity and finding the way home. The posts about films are in Hungarian for now.',l4='See the films (in Hungarian) →',
  h5='The path I gathered',p5='Behind the writings stands a whole path: the MD Implementation System – Rebirth and Restoration Programme. I did not invent it. I gathered and put in order what the people who walked before us wrote down about how a person can live according to the ORDER.',l5='Discover the MD Implementation System →',
  h6='Latest writings',p6='What I note down along the way: questions, recognitions, stories.',all='All writings →',
@@ -246,6 +249,36 @@ def forditott_oldal(b, doc, legfrissebb: str) -> tuple[str, str]:
     return path, keret(b, lang, f"{doc.title} · Máté Domokos", first, path, valtozatok, main, legfrissebb, valtozatok)
 
 
+def temaoldalak(b, lang: str, osszes: list) -> list[tuple[str, str, list]]:
+    """A Témák oldal és a témaoldalak egy nyelven: (cím, HTML, a rajta lévő írások)."""
+    f, t = temak_forditas.FELIRAT[lang], SZOVEGEK[lang]
+    posts = [p for p in osszes if p.lang == lang and not p.film]
+    friss = f"/blog/{posts[0].slug}/"
+    out, sorok = [], []
+    for slug in b.TOPICS:
+        _, nev, bev = temak_forditas.TEMAK[slug][lang]
+        ide = [p for p in posts if p.tema == slug]
+        if not ide:
+            raise ValueError(f"Nincs {lang} írás ebben a témában: {slug}")
+        cimek = OLDALAK[f"/tema/{slug}/"]
+        sorok.append(
+            f'<li><a href="{b.href(cimek[lang])}"><strong>{html.escape(nev)}</strong><span>{html.escape(bev)}</span>'
+            f"<em>{temak_forditas.darab(lang, len(ide))}</em></a></li>"
+        )
+        main = (
+            f'<section class="fresh lista"><p><a href="{b.href(OLDALAK["/temak/"][lang])}">{f["vissza"]}</a></p>'
+            f"<h1>{html.escape(nev)}</h1><p>{html.escape(bev)}</p>{kartyak(b, lang, ide, True)}</section>"
+        )
+        out.append((cimek[lang], keret(b, lang, f"{nev} · Máté Domokos", b.meta_description(bev), cimek[lang], cimek, main, friss, cimek), ide))
+    cimek = OLDALAK["/temak/"]
+    main = (
+        f'<section class="hero kis"><h1>{html.escape(f["cim"])}</h1><p class="tag">{html.escape(f["bev"])}</p></section>'
+        f'<section class="fresh lista"><ul class="topic-list">{"".join(sorok)}</ul><p class="jegyzet">{html.escape(t["note"])}</p></section>'
+    )
+    out.append((cimek[lang], keret(b, lang, f"{f['rovid']} · Máté Domokos", b.meta_description(f["leiras"]), cimek[lang], cimek, main, friss, cimek), posts))
+    return out
+
+
 def write_all(b, osszes: list) -> tuple[list[tuple[str, list]], int]:
     """Kiírja az oldalakat; visszaadja az oldaltérképbe kerülő címeket (a rajtuk lévő írásokkal) és a darabszámot."""
     cimek, darab = [], 0
@@ -266,6 +299,11 @@ def write_all(b, osszes: list) -> tuple[list[tuple[str, list]], int]:
                 ment(LISTAK[lang] if oldal == 1 else f"{LISTAK[lang]}page/{oldal}/", lista(b, lang, posts, oldal, ossz))
             darab += ossz
         cimek.append((LISTAK[lang], posts))
+    for lang in temak_forditas.UT:
+        for cim, text, ide in temaoldalak(b, lang, osszes):
+            ment(cim, text)
+            cimek.append((cim, ide))
+            darab += 1
     for path in sorted((b.CONTENT / "forditasok").glob("*.md")):
         doc = b.load_document(path)
         cim, text = forditott_oldal(b, doc, next(f"/blog/{p.slug}/" for p in osszes if p.lang == doc.lang and not p.film))

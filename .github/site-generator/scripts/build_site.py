@@ -1443,6 +1443,14 @@ def article_jsonld(post: Document, url: str, description: str, image: str) -> st
     return f'<script type="application/ld+json">{text}</script>'
 
 
+def page_alternates(path: str) -> str:
+    """A magyar oldal nyelvi változatainak jelölése a keresőknek."""
+    return "\n  ".join(
+        f'<link rel="alternate" hreflang="{lang}" href="{SITE_URL}{BASE_PATH}{url}">'
+        for lang, url in kezdolap.OLDALAK.get(path, {}).items()
+    )
+
+
 def write_topic_pages(posts: list[Document]) -> list[str]:
     urls = []
     cards = []
@@ -1460,7 +1468,7 @@ def write_topic_pages(posts: list[Document]) -> list[str]:
   <p class="topic-intro">{html.escape(intro)}</p>
   <div class="post-grid">{''.join(post_card(p, index) for index, p in enumerate(topic_posts))}</div>
 </section>"""
-        write_page(OUTPUT / "tema" / slug / "index.html", name, content, intro)
+        write_page(OUTPUT / "tema" / slug / "index.html", name, content, intro, head_extra=page_alternates(f"/tema/{slug}/"))
         urls.append(f"/tema/{slug}/")
     content = f"""<section class="page-content topics">
   <h1>Témák – mit keresel most?</h1>
@@ -1472,6 +1480,7 @@ def write_topic_pages(posts: list[Document]) -> list[str]:
         "Témák",
         content,
         "Máté Domokos írásai témák szerint: önismeret, ego és elme, felelősség, kapcsolatok, hit, meditáció, magyarság és az MD Megvalósító Rendszer.",
+        head_extra=page_alternates("/temak/"),
     )
     urls.append("/temak/")
     return urls
@@ -1840,10 +1849,7 @@ def main() -> None:
   <h1>{html.escape(page.title)}</h1>
   <div class="prose">{document_body(page)}</div>
 </article>"""
-        valtozatok = kezdolap.OLDALAK.get(f"/{page.slug}/", {})
-        alternates = "\n  ".join(
-            f'<link rel="alternate" hreflang="{l}" href="{SITE_URL}{BASE_PATH}{v}">' for l, v in valtozatok.items()
-        )
+        alternates = page_alternates(f"/{page.slug}/")
         write_page(OUTPUT / page.slug / "index.html", page.title, content, page.title, head_extra=alternates)
         if page.alias and page.alias.casefold() != page.slug.casefold():
             write_redirect(
