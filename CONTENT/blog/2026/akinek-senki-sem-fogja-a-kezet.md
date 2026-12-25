@@ -52,4 +52,6 @@ A popkultúrában elterjedt a sztereotípia, miszerint a legnagyobb nevettetők 
   
 „Az ember kilép a felhalmozott rendetlenségből, és elindul a világosság, a felelősség és a rendezett élet felé – még nincs késő, de nincs mire várni.”
 
+**Ha most nehéz, ne maradj egyedül vele: a 116-123-as lelkisegély-szám ingyen hívható.**
+
 2026.08.29. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

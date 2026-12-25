@@ -9,6 +9,7 @@
 - A Témák oldal és mind a 14 témaoldal románul, szlovákul és angolul is elérhető, a lefordított írásokkal.
 - A Filmek oldal és az adatkezelési tájékoztató románul, szlovákul és angolul is olvasható; a láblécek a központi oldal azonos nyelvű Gyakori kérdéseire visznek.
 - „A könyvekből ehhez” doboz 28 magyar írás végén: a témához illő könyvfejezet linkje és záró mondata, legfeljebb két további fejezettel. Az adat a `konyv_doboz.json`, a megjelenítés a `konyv_doboz.py`; az írások szövege nem változott.
+- Három írás végéről lekerült a benne maradt munkamegjegyzés, illetve csevegőrobot-kérdés; az „Akinek senki sem fogja a kezét” végére a 116-123-as lelkisegély-szám került.
 - A szlovák, román és más közép-európai ékezetes betűk mindenhol az oldal saját betűtípusával jelennek meg.
 - A felső sávban az MD Megvalósító Rendszer hivatkozása jól látható, arany keretes gomb lett, a fejlécben Máté Domokos neve a leghangsúlyosabb; a román, szlovák és angol írásoknál a sáv az adott nyelven szól, és a központi oldal azonos nyelvű részére visz.
 - Keresőknek (2026. november 22.): a Google-találatban megjelenő leírás legfeljebb ~155 karakter, szóhatáron vágva; az Írások kezdőlapja valódi bemutató leírást kap, a lapozóoldalak címe sorszámot („Írások – 2. oldal”); a lapozóoldalak kikerülnek a sitemap.xml-ből.

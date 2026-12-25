@@ -49,5 +49,3 @@ Ez egy játékosabb, pszichológiai alapú (ACT) technika.
 
 - **A gyakorlat:** Adj egy nevet a belső kritikusodnak (pl. “Zémán úr” vagy “Pletykás Panni”). Amikor elkezdődik a belső duma, mondd azt: *“Köszönöm, Panni, hogy megosztottad velem ezt a véleményt, de most inkább a jelenre figyelek.”*
 - **Miért működik?** Ez a [humor és a távolságtartás erejével](https://www.mindful.org/basic-meditation-tame-inner-critic/) fosztja meg az egót a hatalmától.
-
-Melyik megközelítés áll hozzád közelebb: a **szigorúbb, figyelmi fókuszú** (légzésfigyelés) vagy a **megfigyelő-távolságtartó** (névadás, címkézés)?

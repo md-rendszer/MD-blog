@@ -186,11 +186,4 @@ hanem hajlandó vagy meglátni önmagad.
 
 ---
 
-Ez kb. 25–35 másodperc, tempótól függően.
-
-Ha ezt a fő szöveg után mondod,  
-a videó nem tanítással, hanem belső csenddel zárul.
-
-És az erő ott marad.
-
 2026.02.22. Kárpát-medence. Pest Vármegye. Kerepes. Máté Domokos
