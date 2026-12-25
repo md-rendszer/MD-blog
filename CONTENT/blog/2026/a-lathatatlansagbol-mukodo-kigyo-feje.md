@@ -36,6 +36,6 @@ Ki vagy mi a láthatatlan kígyó, miről ismerhető fel, hogyan vágható le a 
 
 AKCIÓFILM ▶️ Egy legendás harcos királynő története! Tomürisz | Teljes Film Magyarul  
   
-Tomürisz, **masszagéta törzsszövetség legendás ászi királynője** volt az i. e. 6. században. Legnagyobb történelmi tetteként **legyőzte és kivégeztette II. (Nagy) Kürosz perzsa királyt**, az az, levágta a világára törő kígyó fejét!
+Tomürisz, **masszagéta törzsszövetség legendás ászi királynője** volt az i. e. 6. században. Hérodotosz szerint **legyőzte II. (Nagy) Kürosz perzsa királyt**, aki elesett a csatában, azután pedig levágta a világára törő kígyó fejét!
 
 2026.07.11. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
