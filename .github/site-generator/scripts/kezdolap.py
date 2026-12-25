@@ -14,6 +14,11 @@ KEZDOLAPOK = {"hu": "/", "ro": "/ro/", "sk": "/sk/", "en": "/en/"}
 # A központi oldal Fogalomtára az adott nyelven; a Gyakori kérdések oldal csak magyarul van meg.
 FOGALOMTAR = {"ro": ("ro/glosar/", "Glosar MD"), "sk": ("sk/slovnik-pojmov/", "Slovník pojmov MD"), "en": ("en/glossary/", "MD Glossary")}
 GYIK = {"ro": "Întrebări frecvente (HU)", "sk": "Časté otázky (HU)", "en": "FAQ (HU)"}
+# Oldalak, amelyeknek van saját nyelvű változata (CONTENT/forditasok/<slug>.<nyelv>.md).
+OLDALAK = {
+    "/rolam/": {"hu": "/rolam/", "ro": "/ro/despre-mine/", "sk": "/sk/o-mne/", "en": "/en/about-me/"},
+    "/kapcsolat/": {"hu": "/kapcsolat/", "ro": "/ro/contact/", "sk": "/sk/kontakt/", "en": "/en/contact/"},
+}
 UTAM = "ujrakezdes-66-evesen-abbol-amim-van"  # a „Ki vagyok?” rész végén ajánlott írás
 OLDALANKENT = 20
 LAPOZO = {
@@ -49,7 +54,7 @@ SZOVEGEK = {
  h4='Filme care te țin',p4='Filme și seriale despre cinste, demnitate și întoarcerea acasă. Scrierile despre filme sunt deocamdată în limba maghiară.',l4='Vezi filmele (în maghiară) →',
  h5='Drumul pe care l-am adunat',p5='În spatele scrierilor stă un drum întreg: Sistemul de Realizare MD – Programul de Renaștere și Restaurare. Nu eu l-am inventat. Am adunat și am rânduit ceea ce au scris oamenii care au mers înaintea noastră despre cum poate trăi omul după ORDINE.',l5='Descoperă Sistemul de Realizare MD →',
  h6='Cele mai noi scrieri',p6='Ce notez pe drum: întrebări, recunoașteri, povești.',all='Toate scrierile →',
- close='Sunt aici. Scrie-mi dacă vrei să-mi spui ceva.',cb='Scrie-mi',foot='Pagină personală și scrieri',fl=[('Despre mine (HU)','/rolam/'),('Contact (HU)','/kapcsolat/')],prog='Sistemul de Realizare MD',priv='Informare privind datele personale (HU)',rights='Toate drepturile rezervate.',m='Meniu'),
+ close='Sunt aici. Scrie-mi dacă vrei să-mi spui ceva.',cb='Scrie-mi',foot='Pagină personală și scrieri',fl=[('Despre mine','/rolam/'),('Contact','/kapcsolat/')],prog='Sistemul de Realizare MD',priv='Informare privind datele personale (HU)',rights='Toate drepturile rezervate.',m='Meniu'),
 'sk':dict(sub='Osobná stránka · Texty',menu=[('Texty','*'),('Témy','/temak/'),('Filmy','/filmek/'),('O mne','/rolam/'),('Kontakt','/kapcsolat/')],hu=' (HU)',
  cta='Začítaj sa',eye='OSOBNÁ STRÁNKA',tag='Texty z cesty domov.',btn='Prečítaj si najnovší text',
  neye='V AKOM JAZYKU MÔŽEŠ ČÍTAŤ?',note='Všetky texty vznikajú v maďarčine. Ich preklad do rumunčiny, slovenčiny a angličtiny priebežne pokračuje. Ďakujeme ti za trpezlivosť!',cnt='Počet textov, ktoré si už môžeš prečítať po slovensky: {t}.',
@@ -60,7 +65,7 @@ SZOVEGEK = {
  h4='Filmy, ktoré ťa podržia',p4='Filmy a seriály o slušnosti, dôstojnosti a návrate domov. Texty o filmoch sú zatiaľ v maďarčine.',l4='Pozri si filmy (v maďarčine) →',
  h5='Cesta, ktorú som zozbieral',p5='Za textami stojí celá cesta: Realizačný systém MD – Program znovuzrodenia a obnovy. Nevymyslel som ho ja. Zozbieral a usporiadal som to, čo ľudia, ktorí kráčali pred nami, zapísali o tom, ako môže človek žiť podľa PORIADKU.',l5='Spoznaj Realizačný systém MD →',
  h6='Najnovšie texty',p6='Čo si cestou zapisujem: otázky, poznania, príbehy.',all='Všetky texty →',
- close='Som tu. Napíš mi, ak mi chceš niečo povedať.',cb='Napíš mi',foot='Osobná stránka a texty',fl=[('O mne (HU)','/rolam/'),('Kontakt (HU)','/kapcsolat/')],prog='Realizačný systém MD',priv='Informácie o spracúvaní údajov (HU)',rights='Všetky práva vyhradené.',m='Menu'),
+ close='Som tu. Napíš mi, ak mi chceš niečo povedať.',cb='Napíš mi',foot='Osobná stránka a texty',fl=[('O mne','/rolam/'),('Kontakt','/kapcsolat/')],prog='Realizačný systém MD',priv='Informácie o spracúvaní údajov (HU)',rights='Všetky práva vyhradené.',m='Menu'),
 'en':dict(sub='Personal site · Writings',menu=[('Writings','*'),('Topics','/temak/'),('Films','/filmek/'),('About me','/rolam/'),('Contact','/kapcsolat/')],hu=' (HU)',
  cta='Start reading',eye='PERSONAL SITE',tag='Writings from the road home.',btn='Read the latest post',
  neye='WHICH LANGUAGE CAN YOU READ IN?',note='Every post is first written in Hungarian. Translation into Romanian, Slovak and English is ongoing. Thank you for your patience!',cnt='So far you can read {t} posts in English.',
@@ -71,7 +76,7 @@ SZOVEGEK = {
  h4='Films that hold you up',p4='Films and series about decency, dignity and finding the way home. The posts about films are in Hungarian for now.',l4='See the films (in Hungarian) →',
  h5='The path I gathered',p5='Behind the writings stands a whole path: the MD Implementation System – Rebirth and Restoration Programme. I did not invent it. I gathered and put in order what the people who walked before us wrote down about how a person can live according to the ORDER.',l5='Discover the MD Implementation System →',
  h6='Latest writings',p6='What I note down along the way: questions, recognitions, stories.',all='All writings →',
- close='I am here. Write to me if there is something you want to say.',cb='Write to me',foot='Personal site and writings',fl=[('About me (HU)','/rolam/'),('Contact (HU)','/kapcsolat/')],prog='MD Implementation System',priv='Privacy notice (HU)',rights='All rights reserved.',m='Menu')}
+ close='I am here. Write to me if there is something you want to say.',cb='Write to me',foot='Personal site and writings',fl=[('About me','/rolam/'),('Contact','/kapcsolat/')],prog='MD Implementation System',priv='Privacy notice (HU)',rights='All rights reserved.',m='Menu')}
 
 
 def e(value: str) -> str:
@@ -88,6 +93,7 @@ def datum(b, lang: str, value: str) -> str:
 def link(b, lang: str, url: str, text: str, css: str = "") -> str:
     if url == "*":
         url = LISTAK[lang]
+    url = OLDALAK.get(url, {}).get(lang, url)
     kulso = url.startswith("http")
     return (
         f'<a{f' class="{css}"' if css else ""} href="{e(url if kulso else b.href(url))}">{text}</a>'
@@ -108,7 +114,7 @@ def kartyak(b, lang: str, posts: list, elso: bool = False) -> str:
     return f'<div class="grid">{"".join(out)}</div>'
 
 
-def keret(b, lang: str, title: str, description: str, path: str, valtozatok: dict, main: str, legfrissebb: str) -> str:
+def keret(b, lang: str, title: str, description: str, path: str, valtozatok: dict, main: str, legfrissebb: str, valto: dict | None = None) -> str:
     t = SZOVEGEK[lang]
     sav = b.MAIN_SITE_BAR[lang]
     css = (Path(__file__).resolve().parents[1] / "assets" / "kezdolap.css").read_bytes()
@@ -124,9 +130,9 @@ def keret(b, lang: str, title: str, description: str, path: str, valtozatok: dic
     }).replace('content="article"', 'content="website"', 1)
     nyelvek = "".join(
         f'<a href="{b.href(p)}" hreflang="{l}" lang="{l}"{" aria-current=true" if l == lang else ""}>{l.upper()}</a>'
-        for l, p in KEZDOLAPOK.items()
+        for l, p in (valto or KEZDOLAPOK).items()
     )
-    menu = "".join(link(b, lang, u, html.escape(n) + ("" if u == "*" else t["hu"])) for n, u in t["menu"])
+    menu = "".join(link(b, lang, u, html.escape(n) + ("" if u == "*" or u in OLDALAK else t["hu"])) for n, u in t["menu"])
     fonts = "".join(
         f'\n  <link rel="preload" href="{b.href("/assets/fonts/" + f)}" as="font" type="font/woff2" crossorigin>'
         for f in ("gelasio-latin-wght-normal.woff2", "playfair-display-latin-wght-normal.woff2")
@@ -164,7 +170,7 @@ def iras_keret(b, lang: str, valtozatok: dict) -> tuple[str, str]:
         f'<a href="{valtozatok.get(l) or b.href(p)}" hreflang="{l}" lang="{l}"{" aria-current=true" if l == lang else ""}>{l.upper()}</a>'
         for l, p in KEZDOLAPOK.items()
     )
-    menu = "".join(link(b, lang, u, html.escape(n) + ("" if u == "*" else t["hu"])) for n, u in t["menu"])
+    menu = "".join(link(b, lang, u, html.escape(n) + ("" if u == "*" or u in OLDALAK else t["hu"])) for n, u in t["menu"])
     lablec = "".join(link(b, lang, u, html.escape(n)) for n, u in t["fl"])
     header = f"""<header class="site-header">
     <div class="brand-wrap">
@@ -229,6 +235,17 @@ def lista(b, lang: str, posts: list, oldal: int, ossz: int) -> str:
     )
 
 
+def forditott_oldal(b, doc, legfrissebb: str) -> tuple[str, str]:
+    """Egy önálló oldal (Rólam, Kapcsolat) fordítása: a címe és a kész HTML."""
+    lang, valtozatok = doc.lang, OLDALAK[f"/{doc.eredeti}/"]
+    path = valtozatok[lang]
+    if path.strip("/").split("/")[-1] != doc.slug.rsplit(".", 1)[0]:
+        raise ValueError(f"A fordítás fájlneve nem egyezik a címével: {doc.path}")
+    main = f'<section class="hero kis"><h1>{html.escape(doc.title)}</h1></section><section class="text oldal">{b.document_body(doc)}</section>'
+    first = b.plain_excerpt(doc, 155)
+    return path, keret(b, lang, f"{doc.title} · Máté Domokos", first, path, valtozatok, main, legfrissebb, valtozatok)
+
+
 def write_all(b, osszes: list) -> tuple[list[tuple[str, list]], int]:
     """Kiírja az oldalakat; visszaadja az oldaltérképbe kerülő címeket (a rajtuk lévő írásokkal) és a darabszámot."""
     cimek, darab = [], 0
@@ -249,4 +266,10 @@ def write_all(b, osszes: list) -> tuple[list[tuple[str, list]], int]:
                 ment(LISTAK[lang] if oldal == 1 else f"{LISTAK[lang]}page/{oldal}/", lista(b, lang, posts, oldal, ossz))
             darab += ossz
         cimek.append((LISTAK[lang], posts))
+    for path in sorted((b.CONTENT / "forditasok").glob("*.md")):
+        doc = b.load_document(path)
+        cim, text = forditott_oldal(b, doc, next(f"/blog/{p.slug}/" for p in osszes if p.lang == doc.lang and not p.film))
+        ment(cim, text)
+        cimek.append((cim, [doc]))
+        darab += 1
     return cimek, darab

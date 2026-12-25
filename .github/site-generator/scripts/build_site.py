@@ -1840,7 +1840,11 @@ def main() -> None:
   <h1>{html.escape(page.title)}</h1>
   <div class="prose">{document_body(page)}</div>
 </article>"""
-        write_page(OUTPUT / page.slug / "index.html", page.title, content, page.title)
+        valtozatok = kezdolap.OLDALAK.get(f"/{page.slug}/", {})
+        alternates = "\n  ".join(
+            f'<link rel="alternate" hreflang="{l}" href="{SITE_URL}{BASE_PATH}{v}">' for l, v in valtozatok.items()
+        )
+        write_page(OUTPUT / page.slug / "index.html", page.title, content, page.title, head_extra=alternates)
         if page.alias and page.alias.casefold() != page.slug.casefold():
             write_redirect(
                 OUTPUT / page.alias / "index.html",
