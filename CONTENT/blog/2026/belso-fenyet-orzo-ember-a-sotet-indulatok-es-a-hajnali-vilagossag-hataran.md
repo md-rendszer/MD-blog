@@ -14,7 +14,7 @@ Mert vannak nyomorult lelkek, melyek nem viselik el mások jóságát…(?)…
 
 Mit tehet ilyenkor a jóságos ember…(?)…
 
-Mert vannak lelkek, melyek nem viselik el, képtelenek ártó tett nélkül elviselni mások jóságát, mert túlságosan emlékezteti őket a saját aljasságukra, és hogy ne érezzék magukat kicsinek, annyira nyomorultnak, be kell szennyezniük azt, ami – aki, jóságos, azt, aki jobb mint ők maguk.”  
+„Mert vannak lelkek, melyek nem viselik el, képtelenek ártó tett nélkül elviselni mások jóságát, mert túlságosan emlékezteti őket a saját aljasságukra, és hogy ne érezzék magukat kicsinek, annyira nyomorultnak, be kell szennyezniük azt, ami – aki, jóságos, azt, aki jobb, mint ők maguk.”  
   
 **Ezek a sorok arról szólnak, hogy a jóság olykor fájdalmas tükröt tart.** Valaki megláthatja benne a saját mulasztásait, és önvizsgálat helyett megpróbálhatja hitelteleníteni azt, aki erre emlékezteti.
 

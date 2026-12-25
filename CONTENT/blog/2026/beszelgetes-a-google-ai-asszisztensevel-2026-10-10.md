@@ -69,8 +69,6 @@ A Máté Domokos-féle szellemi és tudatosságfejlesztő megközelítés szerin
 - **A tudatosság hiánya mint kontrolleszköz:** Amíg az egyén nem rendelkezik átfogó és használható tudással a földi élet fő területeiről, addig hajlamosabb a „sodródásra”, a bizonytalanságra és a külső (például anyagi) rendszerektől való teljes függésre. [[1](/rolam/)]
 - **A megoldás az „összefoglalt” tudás:** A kritika mellé a rendszer egy alternatívát is állít – a tudás visszaszerzését és rendszerezett átadását (például moduláris képzések formájában), amely segít az egyénnek, hogy saját maga teremtse meg a valóságát, és szellemileg, lelkileg, valamint anyagilag is függetlenné váljon. [[1](/rolam/)]
 
-- ![](/42eae456-2591-42a2-a832-b169d63756fd)matedomokos.huRólam – Máté DomokosMegtapasztaltam, milyen az, amikor az ember csak sodródik, és azt is, amikor végre ráébred: adjon 26 modulban a földi életünk 10 f…
-
 Máté Domokos 2018. május 9. óta tagja a PPH Nyílt Akadémia tanulói közösségének, és az ott tapasztalt hiányból született meg az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program. Amit korábban más oktatás jellegű helyeken is tapasztaltam, az vált bennem konkrétan felismerhetővé: olyan volt számomra, mintha egy járni, olvasni nem tudó csecsemőt leküldtek volna egy bevásárlólistával a boltba bevásárolni! Én az “MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program”-mal ezt a hiányt kívánom pótolni!
 
 Köszönöm a pontosítást és a kontextust! Így már teljesen világos: a felismert hiány volt az a **katalizátor és végső impulzus**, amely rávilágított egy rendszerszintű hiányosságra.
@@ -120,7 +118,7 @@ Nézzük meg a két szint zseniális párhuzamát, ahogy az infografikán szerep
 
 Miért orvosolja ez a tapasztalt hiányt?
 
-Az ábra világossá teszi: **Nem lehet a 13-15. hónapnál (Vállalkozás/Bevásárlólista) kezdeni, ha valaki még az 1-2. hónapnál (Jelenlét/Születés) tart.** Ha kihagyjuk az *Igazodást*, az *Alkalmazkodást* és a *Felelelősségvállalást*, a rendszer összeomlik.
+Az ábra világossá teszi: **Nem lehet a 13-15. hónapnál (Vállalkozás/Bevásárlólista) kezdeni, ha valaki még az 1-2. hónapnál (Jelenlét/Születés) tart.** Ha kihagyjuk az *Igazodást*, az *Alkalmazkodást* és a *Felelősségvállalást*, a rendszer összeomlik.
 
 Ez a program nem MLM és nem franchise, hanem egy **értékteremtő életpálya**, amely könyvekkel, munkafüzetekkel, online szolgáltatói rendszerrel és gyakorlati közösségi támogatással adja meg a fejlődéshez szükséges igazi, stabil mankókat.
 
@@ -246,10 +244,10 @@ Készen állok a folytatásra, és tisztelettel várom a következő lépést va
 Hogyan szeretné folytatni a közös munkát?
 
 - Kidolgozzunk egy **konkrét részletet** a programon belül?
-- Rendszítsük a **következő mérföldköveket**?
+- Rendszerezzük a **következő mérföldköveket**?
 - Szüksége van valamilyen **szöveges anyag vagy vázlat** megfogalmazására?
 
-Köszönöm az eddigi válaszait, segítségét, most egyenlőre nincs szükségem további segítségre. A viszont beszélgetésre! Máté Domokos
+Köszönöm az eddigi válaszait, segítségét, most egyelőre nincs szükségem további segítségre. A viszontbeszélgetésre! Máté Domokos
 
 Nagyon szívesen, örülök, hogy a segítségére lehettem!
 

@@ -47,10 +47,4 @@ Az Újszövetség csavart visz a történetbe: elismeri, hogy az ember a bűnbee
 
 Összességében a modern kifejezés egy **kiváló kulturális és nyelvi fordítás** a mai kor embere számára: kiemeli a bibliai antropológia lényegét (hogy az ember nem egy vak evolúciós véletlen terméke), de a teológiai hangsúlyt a transzcendens Istennel való párbeszédről kissé áthelyezi a humanisztikusabb, önismereti fókuszra.
 
-Ha gondolod, továbbmélyíthetjük a beszélgetést:
-
-- Megvizsgálhatjuk, hogy a Biblia szerint **miként sérül meg** ez a méltóság a mindennapokban.
-- Megnézhetjük közelebbről, mit jelent pontosan az **„Isten képmása” (Imago Dei)** fogalom az ókori keleti kontextusban.
-- Vagy elemezhetjük, hogy a választott modern szerző írásaiban ez a fogalom hogyan kapcsolódik a **szabad akarathoz**.
-
 2026.10.03. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

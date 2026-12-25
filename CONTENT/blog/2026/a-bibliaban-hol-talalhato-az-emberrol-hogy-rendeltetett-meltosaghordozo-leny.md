@@ -23,6 +23,6 @@ Ha az idézett szövegrészlet pontos hátterére vagy kifejtésére vagy kívá
 
 Szeretnéd, hogy részletesebben összevessük, miként jelenik meg az **emberi méltóság** gondolata a **hagyományos bibliai szövegekben** (például a Zsoltárokban) ehhez a modern megfogalmazáshoz képest?  
   
-Olvas el a soron következő blogot!  
+Olvasd el a soron következő blogot!  
   
 2026.10.03. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

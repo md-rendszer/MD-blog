@@ -12,7 +12,7 @@ kereses: "MD alapelv ember védelme; etikai határ; együttműködés feltétele
 
 **Sem a haszon, sem a siker, sem egy közösség érdeke nem igazolhatja, hogy akár egyetlen embernek is ártsunk. Ez az a határ, amelyhez magamat és az MD Megvalósító Rendszer működését is igazítom.**
 
-Én, Máté Domokos, az **MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program** alapítójaként világosan szeretném megfogalmazni: nem kívánok javasolni, ajánlani, működtetni vagy támogatni olyan módszert, tevékenységet vagy együttműködést, amely az embernek vagy az emberiségnek árt.
+Én, Máté Domokos, az **MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program** összegyűjtőjeként és rendszerezőjeként világosan szeretném megfogalmazni: nem kívánok javasolni, ajánlani, működtetni vagy támogatni olyan módszert, tevékenységet vagy együttműködést, amely az embernek vagy az emberiségnek árt.
 
 Ez számomra felelősségvállalás. Azt jelenti, hogy a szándék mellett a következményeket is figyelembe kell vennem, és ha ártalmat ismerek fel, cselekednem kell.
 
@@ -57,5 +57,5 @@ A döntésem az együttműködésről szól. Nem jogosít fel senki megalázás�
 Olyan együttműködéseket kívánok építeni, amelyekben az ember biztonsága, szabadsága és méltósága a mindennapi döntéseinkben is érvényesül. Számomra ezen az alapon kezdődhet, és ezen az alapon maradhat fenn a közös munka.
 
 **Máté Domokos**  
-Az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program alapítója  
+Az MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program összegyűjtője és rendszerezője  
 2026. október 8. · Pest vármegye

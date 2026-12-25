@@ -20,7 +20,7 @@ MA Már van “BÁTORSÁGOM és KÉPESSÉGEM” ahhoz, hogy:
 
 – kulturáltan képviseljem az érdekeimet, az igazamat, anélkül, hogy másokon átgázolnék, vagy hagynám magamat elnyomni,
 
-– tisztán látom az erősségeimet és a gyengeségeimet is. Nem becsülöm túl magam (gőg), de nem is tagadjam le a tehetségemet (kishitűség),
+– tisztán látom az erősségeimet és a gyengeségeimet is. Nem becsülöm túl magam (gőg), de nem is tagadom le a tehetségemet (kishitűség),
 
 – emberként, egyenrangúan tekintek magamra és másokra, mint akik emberként és emberi méltóságukban teljesen egyenlőek vagyunk. Közös megegyezés alapján, a szociális berendezkedésünkből fakadóan, vannak vezetők és beosztottak, amit tiszteletben tartok, de emberként senki sem áll felettem, és én sem állok senki felett.
 

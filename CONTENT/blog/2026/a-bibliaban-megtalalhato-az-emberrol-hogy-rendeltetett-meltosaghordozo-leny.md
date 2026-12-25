@@ -11,7 +11,7 @@ tema: hit-es-biblia
 kereses: "emberi méltóság tudomány és hit; Isten képmása tudomány; méltóság Biblia"
 ---
 
-, de mi a helyzet a tudománnyal, ott is megtalálható…(?)…
+De mi a helyzet a tudománnyal, ott is megtalálható…(?)…
 
 A rövid és közvetlen válasz: **Igen, a tudományban is abszolút megtalálható az emberi méltóság és a „rendeltetettség” (célirányultság) gondolata**, de a teológiai nyelvezetet itt szigorú, mérhető és racionális fogalmak váltják fel.
 

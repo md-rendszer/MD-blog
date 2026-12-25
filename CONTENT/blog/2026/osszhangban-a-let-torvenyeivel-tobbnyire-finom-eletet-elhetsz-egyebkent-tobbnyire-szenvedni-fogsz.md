@@ -12,9 +12,9 @@ kereses: "élet törvényei; ismétlődő szenvedés; finom élet"
 
 Bármely ember, aki nem ismeri, érti, tudja, hogy mit tehet meg szenvedés nélkül, és mit nem, óhatatlanul rengeteg szenvedés forrásává válik önmaga számára!
 
-A személyes vélemények, vágyálmok, kívánságok, melyek nincsenek összhangban a "LÉT" törvényeivel, egytől - egyig, szenvedésen keresztül a halálba vezetnek!
+A személyes vélemények, vágyálmok, kívánságok, melyek nincsenek összhangban a "LÉT" törvényeivel, egytől egyig, szenvedésen keresztül a halálba vezetnek!
 
-Ember, többnyire, rajtad áll, vagy is azon, hogy mit ismersz - értesz - tudsz és cselekszel.  
-Lehetsz bármennyire nyakas, öntelt, magabiztos, magadnak való, szerinted mindent is ismerő - értő - tudó, de ha azok nem a "LÉT" ismeretéből - értéséből - tudásából - az az szerint való cselekvésedből származnak, csak szenvedni és meghalni vagy képes, de NEM ARRA, hogy FINOM ÉLETET ÉLJÉL!
+Ember, többnyire, rajtad áll, vagyis azon, hogy mit ismersz - értesz - tudsz és cselekszel.  
+Lehetsz bármennyire nyakas, öntelt, magabiztos, magadnak való, szerinted mindent is ismerő - értő - tudó, de ha azok nem a "LÉT" ismeretéből - értéséből - tudásából - azaz aszerint való cselekvésedből származnak, csak szenvedni és meghalni vagy képes, de NEM ARRA, hogy FINOM ÉLETET ÉLJÉL!
 
 2026.11.01. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

@@ -12,7 +12,7 @@ kereses: "közös értékteremtés; MD meghívás; együttműködés"
 
 Nem kívánok Ön fölé állni, sürgetni, meggyőzni, félelmet kelteni Önben, vagy bármilyen módon ráerőltetni Önre azt, amit én igaznak és értékesnek tartok.  
   
-A saját és az emberiség jól-felfogott érdekébe javasolom, hogy soha és semmit, még a saját gondolatait se fogadja el megfigyelés – megértés – igazodás nélkül a REND-hez, hogy azok a saját és az emberiség javát szolgálják-e, vagy csupán a “még több haszon – a pénz szolgálatában állnak-e”, mert az utóbbi szolgálata, úgy az ön, mint az emberiség fokozatos függőségben hozása – kiszolgáltatottsága irányában hatnak!
+A saját és az emberiség jól felfogott érdekében javaslom, hogy soha és semmit, még a saját gondolatait se fogadja el megfigyelés – megértés – igazodás nélkül a REND-hez, hogy azok a saját és az emberiség javát szolgálják-e, vagy csupán a “még több haszon – a pénz szolgálatában állnak-e”, mert az utóbbi szolgálata, úgy az Ön, mint az emberiség fokozatos függőségbe hozása – kiszolgáltatottsága irányában hatnak!
 
 Egy gondosan felépített, mindennapi gyakorlatokra támaszkodó rendszert szeretnék Ön elé tenni, amelynek valódi értékét nem a hangzatos ígéretei, hanem a használhatósága, következetessége és az Ön életében megtapasztalható, visszamérhető eredményei mutathatják meg.
 
@@ -88,6 +88,6 @@ Nem kérem, hogy átadja nekem az élete fölötti rendelkezést.
 **ÉS CSAK EZUTÁN LÉPJEN TOVÁBB.**
 
 **Máté Domokos**  
-*az MD Megvalósító Rendszer alapítója*  
+*az MD Megvalósító Rendszer összegyűjtője és rendszerezője*  
   
-2026.09.20. és 2026.10.10. Kárpát- medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
+2026.09.20. és 2026.10.10. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

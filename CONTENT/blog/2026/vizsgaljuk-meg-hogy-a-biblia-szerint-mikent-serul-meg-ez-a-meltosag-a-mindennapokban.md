@@ -12,7 +12,7 @@ kereses: "méltóság sérülése; Biblia mindennapok; tartás"
 
 A Biblia rendkívül realista módon mutatja be, hogy az ember eredendő, királyi méltósága nem egy steril, sérthetetlen állapot. Bár az „Isten képmása” (Imago Dei) bélyegét a teológia szerint az ember **sosem veszíti el teljesen**, ez a kép a mindennapokban alaposan **összetörik, eltorzul és beszennyeződik**.
 
-A Szentírás alapján az emberi méltóság sérülése három fő viszonyrendszerben – az Istennel, a többi emberrel és az önmagunkkal való kapcsolatban – érhető tetten a mindenség mindennapjaiban.
+A Szentírás alapján az emberi méltóság sérülése három fő viszonyrendszerben – az Istennel, a többi emberrel és az önmagunkkal való kapcsolatban – érhető tetten a mindennapokban.
 
 ---
 
@@ -34,7 +34,7 @@ Mivel minden ember hordozza az isteni képmást, a Biblia szerint **bárki ellen
 
 A Biblia szerint a méltóság ott is sérül, amikor az ember **alább adja annál, mint amire rendeltetett**.
 
-- **A mindennapi sérülés:** Az ószövetségi próféták (például Ézsaiás vagy Jeremiás) rengeteget gúnyolják a bálványimádást. A bálványimádás lényege teológiailag az, hogy az ember (aki a teremtés csúcsa, Isten képviselője) leborul egy élettelen fa-, kő- vagy aranydarab előtt, amit ő maga készített.
+- **A mindennapi sérülés:** Az ószövetségi próféták (például Ézsaiás vagy Jeremiás) sokat gúnyolják a bálványimádást. A bálványimádás lényege teológiailag az, hogy az ember (aki a teremtés csúcsa, Isten képviselője) leborul egy élettelen fa-, kő- vagy aranydarab előtt, amit ő maga készített.
 - **Következmény:** Modern kontextusban ez a szenvedélybetegségekben, a kényszeres megfelelési vágyban vagy a fogyasztói társadalom hajszolásában jelenik meg. Amikor a karrierünk, a függőségeink vagy a pénz uralkodik rajtunk, **felcserélődik a bibliai sorrend**: ahelyett, hogy mi uralkodnánk a teremtett világ felett (ahogy a Teremtés könyve írja), a teremtett dolgok kezdenek uralkodni rajtunk. Az ember szolgasorba taszítja önmagát.
 
 ---
@@ -46,10 +46,5 @@ A Biblia nem hagyja az embert ebben az összetört állapotban. Az Újszövetsé
 Jézus Krisztus földi szolgálata során szinte mániákusan kereste azokat az embereket, akiknek a mindennapokban sárba tiporták a méltóságát: a leprásokat (kiközösítettek), a vámszedőket (árulók, megvetettek) és a prostituáltakat. Azáltal, hogy szóba állt velük, megérintette őket és visszafogadta őket a közösségbe, nemcsak a testüket gyógyította meg, hanem a **méltósághordozó státuszukat állította vissza**.
 
 Pál apostol ezt úgy fogalmazza meg, hogy a hívő ember napról napra *„átváltozik ugyanarra a képre dicsőségről dicsőségre”* (2Korinthus 3,18), vagyis a sérült, karcos tükör elkezd újra tisztulni, hogy megfeleljen eredeti rendeltetésének.
-
-Ha szeretnéd továbbgondolni ezt a folyamatot, jelezd nekem:
-
-- Megnézhetjük, hogy a **modern pszichológia és önismeret** (pl. a sérült önbecsülés fogalma) hogyan cseng össze a Biblia által leírt belső töréssel.
-- Vagy hozhatok konkrét **bibliai történeteket** (pl. a [tékozló fiú](/blog/a-tekozlo-fiu-az-md-ben-egyertelmusites-azoknak-is-akik-nem-olvassak-a-bibliat/) példázatát), amelyek lépésről lépésre bemutatják a méltóság elvesztését és visszaszerzését.
 
 2026.10.03. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

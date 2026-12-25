@@ -96,7 +96,7 @@ Az ÖSZTÖNÖS ÖNTUDAT védekezik, falakat épít, taktikázik. A TISZTA ÖNTUD
 
 ## Hogyan vegyük hasznát a Programban?
 
-Ez a téma leginkább a 2. könyvhöz, A NAPI REND-hez illeszkedik – a mindennapi beszélgetések, a nemet mondás és a figyelem megőrzése ott élnek. Három egyszerű gyakorlatot javaslok belőle.
+Ez a téma leginkább a 2. könyvhöz, Az Önismeret könyvéhez illeszkedik – a mindennapi beszélgetések, a nemet mondás és a figyelem megőrzése ott élnek. Három egyszerű gyakorlatot javaslok belőle.
 
 **1. A három kör.** Írd le, ki tartozik nálad a köszönő körbe, az ismerős körbe és a belső körbe. Mindegyiknek igazat mondasz – csak a mélység más. Ha valaki rossz körbe került, nem kell haragudnod rá, csak át kell tenned oda, ahová valóban tartozik.
 

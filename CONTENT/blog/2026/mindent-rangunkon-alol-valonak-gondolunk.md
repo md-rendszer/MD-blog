@@ -12,7 +12,7 @@ kereses: "gőg és büszkeség jelei; rangunkon aluli jelentése; hogyan győzze
 
 A gőgös ember mindent magához mér, és mindent lenéz…(?)…  
   
-A **„mindent rangunkon alól valónak gondolunk”**kifejezés egy klasszikus, régies magyar fordulat (gyakran *„rangunkon alulinak”* formában használjuk ma), amely a **gőgöt, az elbizakodottságot és a túlzott büszkeséget** fejezi ki.
+A **„mindent rangunkon alól valónak gondolunk”** kifejezés egy klasszikus, régies magyar fordulat (gyakran *„rangunkon alulinak”* formában használjuk ma), amely a **gőgöt, az elbizakodottságot és a túlzott büszkeséget** fejezi ki.
 
 A mondat arra utal, amikor valaki – a valós vagy képzelt társadalmi pozíciója, származása vagy intelligenciája miatt – lenéz másokat, és a környezetében lévő feladatokat, embereket vagy helyzeteket méltatlannak tartja magához.
 
@@ -47,7 +47,7 @@ A [GotQuestions keresztény portál](https://www.gotquestions.org/Magyar/biblia-
 
 Mit mond a racionális tudomány?
 
-A modern psichológia és a viselkedéstudomány nem erkölcsi csapásként, hanem **pszichés védekezésként** és **kognitív működési hibaként** vizsgálja a gőgöt (hübriszt).
+A modern pszichológia és a viselkedéstudomány nem erkölcsi csapásként, hanem **pszichés védekezésként** és **kognitív működési hibaként** vizsgálja a gőgöt (hübriszt).
 
 - **A nárcizmus és az énvédő álarc:** A pszichológia kutatásai kimutatták, hogy a gőgös, arrogáns viselkedés mögött a legritkább esetben áll valódi, egészséges önbizalom. Ez sokkal inkább egy kompenzációs mechanizmus (úgynevezett *sérülékeny nárcizmus*), amellyel az egyén a belső bizonytalanságát, alkalmatlanságérzését vagy a szégyent igyekszik elfedni a külvilág elől.
 - **Az információáramlás blokkolása:** Ahogy arra [társadalompszichológiai megfigyelések](https://www.facebook.com/kata.jurak/posts/a-g%C5%91g%C3%B6s-ember-gyakran-akkor-%C3%A9rzi-mag%C3%A1t-a-legy%C5%91zhetetlenebbnek-amikor-m%C3%A1r-elkezd%C5%91/29135545279385467/) is rámutatnak, a gőgös vezető vagy ember környezete idővel leszokik arról, hogy elmondja a valóságot és a kritikát. Mivel a gőgös személy elszigetelődik a valós visszajelzésektől (falat épít maga köré), racionális szempontból törvényszerűen hoz rossz, önveszélyes döntéseket, ami végül a bukásához vezet. [[1](https://www.facebook.com/kata.jurak/posts/a-g%C5%91g%C3%B6s-ember-gyakran-akkor-%C3%A9rzi-mag%C3%A1t-a-legy%C5%91zhetetlenebbnek-amikor-m%C3%A1r-elkezd%C5%91/29135545279385467/)]

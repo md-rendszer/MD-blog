@@ -13,11 +13,11 @@ kereses: "győzd le jóval a rosszat; hála; panaszkodás"
 
 A régi ember és az új ember közti különbségek…(?)…
 
-Lehetséges, mi több, teljesen biztos, hogy a szüleink, nagyszüleink, dédszüleink ezerszer mostohább körülmények közt éltek mint amilyen körülmények között mi ma élünk, de még is, naponta százszor többet dolgoztak mint amennyit mi ma egyáltalán dolgozunk, de még sem, szinte soha sem panaszkodtak, vádaskodtak, de naponta hálát adtak mindenért, amijük csak volt…(?)…
+Lehetséges, mi több, teljesen biztos, hogy a szüleink, nagyszüleink, dédszüleink ezerszer mostohább körülmények közt éltek mint amilyen körülmények között mi ma élünk, de mégis, naponta százszor többet dolgoztak mint amennyit mi ma egyáltalán dolgozunk, de mégsem, szinte soha sem panaszkodtak, vádaskodtak, de naponta hálát adtak mindenért, amijük csak volt…(?)…
 
-A régi paraszt embernek eszébe sem jutott összemérni magát a saját szüleivel, őseivel, Istennel, a kiemelkedő vallási vezetőkkel, Budhával, Jézussal stb, hogy emberek megmentőjeként tetszelegjenek, Isten vagy Istenek jobb kezének hirdessék önmagukat…(?)…
+A régi paraszt embernek eszébe sem jutott összemérni magát a saját szüleivel, őseivel, Istennel, a kiemelkedő vallási vezetőkkel, Buddhával, Jézussal stb, hogy emberek megmentőjeként tetszelegjenek, Isten vagy Istenek jobb kezének hirdessék önmagukat…(?)…
 
-Ma már divat fennhangon azt hirdetni, hogy vallás és politika mentes vállalkozásokat vezetnek, de azért nem átalják, hogy minden kiemelkedő vallási és politikai vezetőt ne minősítenek le, és önmagukat ne magasztalnák fel egészen a magas egekig…(?)…
+Ma már divat fennhangon azt hirdetni, hogy vallás és politika mentes vállalkozásokat vezetnek, de azért nem átallják, hogy minden kiemelkedő vallási és politikai vezetőt ne minősítenek le, és önmagukat ne magasztalnák fel egészen a magas egekig…(?)…
 
 Ember, csak hogy tudd!
 
@@ -25,7 +25,7 @@ Nincs olyan pici helytelenség, hazugság, amit ha beengedünk az “ELMÉNKBE�
 
 Bárki ember fia – leánya, mondjon bármit is, az örök és boldog élet, amit gyakran Aranykornak is emlegetünk, csak azoknak válik elérhetővé, akiben nyoma sincs (nem lesz\*) a hamisságnak, a helytelenségnek, a hazugságnak, a kevélységnek, a gőgnek, a vádaskodásnak, a háládatlan gondolkodásnak, viselkedésnek, cselekedeteknek.
 
-Nincs már “IDŐ” arra, hogy bármilyen pici mértékű hazugságot BEENGEDHETNÉNK az ELMÉKBE”, mert az, ránk, emberekre nézve a “a KIHALÁSUNKAT, a PUSZTULÁSUNKAT eredményezheti!
+Nincs már “IDŐ” arra, hogy bármilyen pici mértékű hazugságot BEENGEDHETNÉNK az ELMÉKBE, mert az, ránk, emberekre nézve a KIHALÁSUNKAT, a PUSZTULÁSUNKAT eredményezheti!
 
 MÁR CSAK ARRA MARADT IDŐNK, HOGY KIPUCOLJUNK MAGUNKBÓL MINDEN HALÁLT, A HALÁLUNKAT – A KIHALÁSUNKAT OKOZÓ OCSMÁNYSÁGOT!
 

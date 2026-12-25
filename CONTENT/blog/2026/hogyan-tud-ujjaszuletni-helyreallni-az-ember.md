@@ -10,8 +10,6 @@ tema: meltosag-es-ujrakezdes
 kereses: "hogyan álljak talpra; újjászületés; helyreállítás"
 ---
 
-Folytathatjuk azzal, hogy megnézzük: ez a folyamat miként fordítható le a **mai hétköznapok gyakorlatára**. Hogyan tudja egy mai ember elkezdeni a saját „restaurációját”, ha úgy érzi, sárba tiporták a méltóságát? Érdekelne ez a **gyakorlati megközelítés**?
-
 Az emberi méltóság és a belső világ helyreállása a Biblia szerint nem egy felülről diktált, rideg vallási szabályzat követése, és nem is egy pusztán akaraterőből véghezvitt önfejlesztő program. A teológia ezt a radikális belső fordulatot nevezi **újjászületésnek** (görögül *anagennézisz*), amely a pszichológia nyelvére lefordítva a teljes személyiségstruktúra újjáépülését jelenti.
 
 A bibliai történetek és a modern önismeret dinamikáját alapul véve az újjászületés és a méltóság helyreállása a mindennapokban egy **folyamat**, amely jól meghatározható lépéseken keresztül valósul meg:
@@ -52,13 +50,5 @@ Az újjászületett ember onnan ismerszik meg, hogy a környezetében lévő tö
 Összegzésül: Az újjászületés iránya
 
 A Biblia szerint az ember nem tudja magát a saját hajánál fogva kihúzni a gödörből, de meg tudja tenni a **fordulat első lépéseit**: megállhat, levetheti a maszkjait, és elindulhat a Forrás felé. A helyreállítás többi részét – a belső béke megadását, a szív megváltoztatását – a Teremtő végzi el az emberben a kegyelem által.
-
-Ahogy végiggondolod ezt a folyamatot, számodra melyik lépés tűnik a **legnagyobb kihívásnak** a hétköznapokban?
-
-- Az őszinte **szembenézés és a maszkok letétele**?
-- A **feltétel nélküli elfogadás** befogadása és elhívése?
-- Vagy az **új identitás mindennapi gyakorlása** és a határok meghúzása?
-
-Ha megosztod, szívesen hozok konkrét gyakorlati támpontokat ehhez az adott fázishoz.
 
 2026.10.03. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

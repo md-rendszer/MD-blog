@@ -18,6 +18,6 @@ A TE mindenkori “ITTED” és “MOSTOD” a Te Valódi Otthonod, Nincs Más H
   
 Ember, ne akarj soha senki más helyébe lenni, ne akarj soha senkivel cserélni, mert ahol “mindenkor” ITT és MOST VAGY, az a Te EGYETLEN HELYED, ahol VALÓBAN VAGY, és ahonnan a szemed elé tárulhat a KÖVETKEZŐ SAJÁT LÉPÉSED ÖNMAGAD KITELJESEDÉSE IRÁNYÁBA!
 
-Ember, neked csupán egy legfőbb – legjobb dolgod van, “Mindenkor, Figyelj – Igazodj a Jelenlétben Ragyogó Rendhez, hogy Soha Többé Ne Tévedj El!”, de ha még is néha “megfeledkeznél önmagadról, abban a pillanatban “Mindenkor, Figyelj – Igazodj a Jelenlétben Ragyogó Rendhez, hogy Soha Többé Ne Tévedj El!”
+Ember, neked csupán egy legfőbb – legjobb dolgod van, “Mindenkor, Figyelj – Igazodj a Jelenlétben Ragyogó Rendhez, hogy Soha Többé Ne Tévedj El!”, de ha mégis néha “megfeledkeznél” önmagadról, abban a pillanatban “Mindenkor, Figyelj – Igazodj a Jelenlétben Ragyogó Rendhez, hogy Soha Többé Ne Tévedj El!”
 
 2026.10.10. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

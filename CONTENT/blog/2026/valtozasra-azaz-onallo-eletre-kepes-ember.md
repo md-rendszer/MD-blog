@@ -197,6 +197,6 @@ Olvasd el az Egyértelműsítő Alapvetést. Válassz egy valós élethelyzetet,
 A program legfontosabb visszamérő kérdése: **egyre kevesebb külső irányítással vagyok-e képes helyes döntést hozni, cselekedni, hibát javítani és befejezni a vállalásomat?**
 
 **Máté Domokos**  
-Az MD Megvalósító Rendszer alapítója
+Az MD Megvalósító Rendszer összegyűjtője és rendszerezője
 
-2026.10.12. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domoko
+2026.10.12. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

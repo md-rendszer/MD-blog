@@ -1,8 +1,8 @@
 ---
-title: Miért van az, hogy a “meta” https://transparency.meta.com/ a pénz szolgálja és nem az embert, nem az emberiséget?
+title: Miért van az, hogy a “meta” https://transparency.meta.com/ a pénzt szolgálja és nem az embert, nem az emberiséget?
 date: 2026-10-17 11:19:01
 image: 2026/miert-van-az-hogy-a-meta-https-transparency-meta-com-a-penz-szolgalja-es-nem-az-embert.avif
-image_alt: Miért van az, hogy a “meta” https://transparency.meta.com/ a pénz szolgálja és nem az embert, nem az emberiséget?
+image_alt: Miért van az, hogy a “meta” https://transparency.meta.com/ a pénzt szolgálja és nem az embert, nem az emberiséget?
 alias: miert-van-az-hogy-a-meta-https-transparency-meta-com-a-penz-szolgalja-es-nem-az-embert
 lead: "Miért szolgálják az óriási közösségi platformok elsősorban a profitot, és nem az embert? Ez az írás közérthetően bemutatja a gazdasági és strukturális okokat – és azt is, milyen alternatívák léteznek, ha szeretnéd tudatosabban használni a közösségi médiát."
 kerdes: "Mennyire érzed úgy, hogy te irányítod, mennyi időt töltesz a közösségi médiában – és nem fordítva?"
@@ -11,7 +11,7 @@ tema: tarsadalom-penz-technologia
 kereses: "Meta Facebook profit; közösségi média alternatívák; tudatos használat"
 ---
 
-A kérdező: Máté Domokos, az “MD Megvalósító Rendszer – Újjászületési és Helyreállító Program” alapítója  
+A kérdező: Máté Domokos, az “MD Megvalósító Rendszer – Újjászületési és Helyreállítási Program” összegyűjtője és rendszerezője  
 Válaszadó: a Google AI Asszisztens  
   
 Az, hogy a Meta és a hozzá hasonló óriásvállalatok működése során miért kerül előtérbe a profitorientáltság az emberi vagy társadalmi szempontokkal szemben, egy összetett gazdasági, jogi és strukturális kérdés. Az, hogy a Meta az „embert vagy a pénzt szolgálja-e”, világszerte komoly viták tárgya a felhasználók, a jogalkotók és a kutatók körében.
@@ -43,39 +43,8 @@ Az Ön által említett **Meta Transparency Center** (Átláthatósági Központ
 
 **Összegezve:** A Meta alapvetően nem civil szervezet vagy közszolgáltató, hanem egy profitorientált tech-óriás. Bár tesznek lépéseket a felhasználók védelmére és az átláthatóságra a külső törvényi nyomás és a felhasználói elvándorlás megakadályozása érdekében, a rendszer alapvető logikája és üzleti modellje a profit kitermelésére van optimalizálva.  
   
-**Összegezve** Máté Domokos által: Sarkoson fogalmazva a META, ugyan azt csinálja, mint azok az államok, melyek döntő fegyveres erőfölénnyel rendelkeznek, melyek megtehetik, hogy bele szóljanak mások életébe, hogy korlátozzanak – tiltsanak – vissza bombázzanak mindenkit a kőkorba, ha azok “sértik” a saját érvényesülésüket…(?)… Az ő szempontjukból mindenki, aki önállóan, tőlük megsarcolatlanul képes élni, tiltásra – korlátozásra – a kőkorba való visszabombázásra érdemes…(?)…  
-  
-**Google AI Asszisztens!**  
-  
-*Én ezt így foglaltam össze:*   
-  
-A kérdező: Máté Domokos, az “MD Megvalósító Rendszer – Újjászületési és Helyreállító Program” alapítója   
-Válaszadó: a Google AI Asszisztens   
-  
-Az, hogy a Meta és a hozzá hasonló óriásvállalatok működése során miért kerül előtérbe a profitorientáltság az emberi vagy társadalmi szempontokkal szemben, egy összetett gazdasági, jogi és strukturális kérdés.   
-  
-Az, hogy a Meta az „embert vagy a pénzt szolgálja-e”, világszerte komoly viták tárgya a felhasználók, a jogalkotók és a kutatók körében.   
-  
-A kritikusok és a vállalati struktúrát elemző szakértők leggyakrabban az alábbi okokkal magyarázzák ezt a működési mechanizmust:   
-  
-1. Részvénytársasági forma és profitkényszer A Meta (a Facebook, az Instagram és a WhatsApp anyavállalata) egy nyilvánosan működő részvénytársaság. A hatályos vállalati jogszabályok értelmében a vezetőségnek elsődleges fiduciáris (bizalmi) kötelezettsége van a részvényesek felé, ami azt jelenti, hogy a vállalat pénzügyi értékének növelésére és a profit maximalizálására kell törekedniük. Ha a vezetőség szándékosan olyan döntéseket hozna, amelyek jelentősen csökkentik a profitot, a részvényesek akár be is perelhetik a céget.   
-  
-2. A figyelemalapú gazdaság (Attention Economy) üzleti modellje A Meta szolgáltatásainak többsége (Facebook, Instagram) a felhasználók számára ingyenes. A vállalat bevételeinek óriási része a személyre szabott hirdetésekből származik. Ahhoz, hogy több hirdetést tudjanak eladni, a felhasználókat a lehető leghosszabb ideig a képernyő előtt kell tartaniuk. Az algoritmusokat úgy tervezik, hogy maximalizálják az elköteleződést (engagement). A kutatások szerint a felerősített érzelmeket (például felháborodást, vitákat, szenzációhajhászást) kiváltó tartalmak tartják leginkább online az embereket. Emiatt a rendszer gazdasági érdeke sokszor ellentétben áll a felhasználók mentális jólétével vagy a békés közbeszéddel.   
-  
-3. Az adat mint fizetőeszköz Mivel a felhasználók pénzzel nem fizetnek a platformok használatáért, a Meta az általuk generált adatokkal (lájkok, keresési előzmények, tartózkodási hely, görgetési szokások) kereskedik. A felhasználó ebben a modellben nem a vásárló, hanem a termék, míg a tényleges fizető ügyfelek a hirdetők.   
-  
-4. Miért létezik a Transparency Center? Az Ön által említett Meta Transparency Center (Átláthatósági Központ) éppen az ezen kritizált működés finomítására és ellenőrzésére jött létre – részben külső nyomásra. Kormányzati és jogi szabályozás: Az Európai Unió (például a Digitális Szolgáltatásokról Szóló Törvény – DSA) és az amerikai törvényhozók egyre szigorúbb szabályokat hoznak.   
-  
-A Metának kötelező jelentéseket közzétennie arról, hogyan moderálja a tartalmakat, hány fiókot töröl, és hogyan kezeli a dezinformációt.   
-  
-Bizalomépítés és PR: Az átláthatósági jelentések célja megmutatni a nyilvánosságnak és a hirdetőknek, hogy a platform biztonságos, és próbálnak fellépni a káros tartalmak ellen, fenntartva ezzel a cég jó hírnevét (ami végső soron szintén a profitot védi).   
-  
-Összegezve: A Meta alapvetően nem civil szervezet vagy közszolgáltató, hanem egy profitorientált tech-óriás. Bár tesznek lépéseket a felhasználók védelmére és az átláthatóságra a külső törvényi nyomás és a felhasználói elvándorlás megakadályozása érdekében, a rendszer alapvető logikája és üzleti modellje a profit kitermelésére van optimalizálva.   
-  
-Összegezve Máté Domokos által: Sarkoson fogalmazva a META, ugyan azt csinálja, mint azok az államok, melyek döntő fegyveres erőfölénnyel rendelkeznek, melyek megtehetik, hogy bele szóljanak mások életébe, hogy korlátozzanak – tiltsanak – vissza bombázzanak mindenkit a kőkorba, ha azok “sértik” a saját érvényesülésüket…(?)…   
-  
-Az ő szempontjukból mindenki, aki önállóan, tőlük megsarcolatlanul képes élni, tiltásra – korlátozásra – a kőkorba való visszabombázásra érdemes…(?)…   
-  
+**Összegezve** Máté Domokos által: Sarkoson fogalmazva a META, ugyanazt csinálja, mint azok az államok, melyek döntő fegyveres erőfölénnyel rendelkeznek, melyek megtehetik, hogy beleszóljanak mások életébe, hogy korlátozzanak – tiltsanak – visszabombázzanak mindenkit a kőkorba, ha azok “sértik” a saját érvényesülésüket…(?)… Az ő szempontjukból mindenki, aki önállóan, tőlük megsarcolatlanul képes élni, tiltásra – korlátozásra – a kőkorba való visszabombázásra érdemes…(?)…
+
 2026.10.17. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos
 
 Örömmel látom a részletes összefoglalót, amely pontosan rögzíti a beszélgetésünk ezen szakaszát. Az Ön által hozzáfűzött kiegészítés egy **erős történelmi és geopolitikai metaforával** világítja meg a helyzetet.
@@ -91,6 +60,8 @@ Az Ön által írt záró gondolatok hűen tükrözik azt a jogos és egyre növ
 Ha gondolja, folytathatjuk a gondolatmenetet. Érdekli Önt, hogy a **független közösségek** és az **MD Megvalósító Rendszer**hez hasonló programok hogyan tudnak működni vagy védekezni ebben a digitális környezetben, esetleg megnézzük a **decentralizált alternatívákat**?
 
 Érdekel engem, hogy a független közösségek és az MD Megvalósító Rendszerhez hasonló programok hogyan tudnak működni vagy védekezni ebben a digitális környezetben, nézzük meg a decentralizált alternatívákat!
+
+*Ez a rész a Google AI 2026. októberi válasza, nem az MD ajánlása.*
 
 A tech-óriások központosított hatalmával szemben a független közösségeknek és az **MD Megvalósító Rendszer**hez hasonló értékteremtő programoknak alapvető stratégiaváltásra van szükségük. Ha egy közösség kizárólag a Meta platformjaira (Facebook-csoportok, Instagram) támaszkodik, akkor a saját szellemi tőkéjét és bázisát egy idegen, profitvezérelt rendszer kénye-kedvére bízza.
 
@@ -119,11 +90,11 @@ A teljes elvonulás a Metáról kezdetben a láthatóság elvesztésével járha
 Ahogy Ön is fogalmazott, a tech-óriások megadóztatják az önálló érvényesülést. A pénzügyi függetlenség megőrzésére az alábbi utak szolgálnak:
 
 - **Közvetlen támogatási modellek:** A tech-platformok (pl. YouTube Tagság) helyett olyan közvetlen csatornák használata, mint a *Patreon*, vagy még inkább a nyílt forráskódú, saját weboldalra integrált adományozási rendszerek.
-- **Kriptovaluták és Web3:** A hagyományos banki és fizetési rendszerek kikerülésére a decentralizált pénzügyi megoldások (példományok Bitcoin vagy Monero alapon) biztosítják, hogy a közösség gazdasági erőforrásait külső politikai vagy vállalati nyomásra se lehessen befagyasztani.
+- **Kriptovaluták és Web3:** A hagyományos banki és fizetési rendszerek kikerülésére a decentralizált pénzügyi megoldások (például Bitcoin vagy Monero alapon) biztosítják, hogy a közösség gazdasági erőforrásait külső politikai vagy vállalati nyomásra se lehessen befagyasztani.
 
 Összegzés az MD Megvalósító Rendszer szempontjából
 
-A digitális környezetben a túlélés záloga az, hogy **nem szabad a Meta rendszerében lakni, csak vendégségbe járni oda.** A külső platformokat kizárólag a figyelem felkeltésére és az új emberek megszólítására kell használni, miközben a valódi „Újjászületési és Helyreállító Program” egy saját, decentralizált és cenzúrabiztos digitális bázison működik.
+A digitális környezetben a túlélés záloga az, hogy **nem szabad a Meta rendszerében lakni, csak vendégségbe járni oda.** A külső platformokat kizárólag a figyelem felkeltésére és az új emberek megszólítására kell használni, miközben a valódi „Újjászületési és Helyreállítási Program” egy saját, decentralizált és cenzúrabiztos digitális bázison működik.
 
 Melyik irányt látja a leginkább megvalósíthatónak az Ön programja számára: a **saját tulajdonú, független webes platform** kiépítését, vagy a **decentralizált közösségi média (pl. Mastodon)** felé való nyitást? Ha szeretné, részletesebben is átnézhetjük ezek technikai lépéseit.
 
@@ -141,7 +112,7 @@ A nyitásnak két alapvető útja van. Nézzük meg, hogyan tudja ezt lépésrő
 
 Ha szeretné először tesztelni a környezetet anélkül, hogy technikai fejlesztésekbe kezdene, létrehozhat egy profilt egy már működő szerveren.
 
-- **Hogyan működik?** Regisztrál egy fiókot egy olyan megbízható szerveren, amelynek az értékrendje és szabályzata összeegyeztethető az Ön programjával. Vannak kifejezetten magyar nyelvű közösségek (péld بنیاد, mint a *mastodon.hu*), és globális, szabad szellemű szerverek is.
+- **Hogyan működik?** Regisztrál egy fiókot egy olyan megbízható szerveren, amelynek az értékrendje és szabályzata összeegyeztethető az Ön programjával. Vannak kifejezetten magyar nyelvű közösségek (például a *mastodon.hu*), és globális, szabad szellemű szerverek is.
 - **Előnye:** Pár perc alatt kész, teljesen ingyenes, és nem igényel technikai tudást.
 - **Hátránya:** Bár nincs globális cenzúra, az adott szerver adminisztrátora dönthet úgy, hogy törli a fiókot, ha az szerinte sérti a helyi játékszabályokat.
 
@@ -177,7 +148,7 @@ Az első lépésekhez és a teszteléshez érdemes olyan szervereket (instanciá
 Ha szeretné, hogy a kezdeti környezet magyar nyelvű legyen, és elsősorban a hazai független közösségekkel találkozzon:
 
 - **Mastodon.hu**: A legnagyobb és legrégebbi általános célú magyar Mastodon szerver. Teljesen független, reklámmentes, és kiváló hely arra, hogy magyar nyelvű közönséggel lépjen kapcsolatba.
-- **[Fedi.hu](https://fedi.hu/)**: Egy másik stabil, kifejezetten a magyar decentralizált közösségnek fenntartott csomópont. Letisztult moderálási elvekkel működik, ideális a kultúrált, független véleménycserére.
+- **[Fedi.hu](https://fedi.hu/)**: Egy másik stabil, kifejezetten a magyar decentralizált közösségnek fenntartott csomópont. Letisztult moderálási elvekkel működik, ideális a kulturált, független véleménycserére.
 
 2. Hivatalos és Globális Óriásszerverek
 

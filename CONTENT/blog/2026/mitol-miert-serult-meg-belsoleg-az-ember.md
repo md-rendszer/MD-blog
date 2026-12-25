@@ -51,9 +51,4 @@ Közvetlen fogalmi párhuzamok
 
 A modern önismeret és a Biblia diagnózisa ugyanaz: az ember egy **csodálatosan tervezett lény, aki mélyen sérült**. A különbség a terápiás válaszban van. A pszichológia az ember *belső* erőforrásainak mozgósítására és a humanisztikus kapcsolatokra épít, míg a Biblia szerint ez a belső munka csak akkor éri el a teljes és végleges célját, ha az ember összekapcsolódik a *transzcendens* Forrással – Istennel –, akinek a képmását hordozza.
 
-Ha szeretnéd, a következő lépésben megnézhetjük:
-
-- Hogyan segít a **bibliai megbocsátás és önmegbocsátás** fogalma a pszichológiai sebek (pl. a bűntudat) elengedésében?
-- Vagy hozhatunk egy konkrét példát, hogy a **mindfulness (tudatos jelenlét)** és a **bibliai szemlélődő ima** hogyan találkozik a belső béke helyreállításában?
-
 2026.10.03. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

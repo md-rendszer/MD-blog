@@ -20,17 +20,17 @@ Ez a videó egy órán át szól azokhoz, akik a háború után, 1945 és 1965 k
 
 ## Mit mond a videó?
 
-Röviden: ez a nemzedék „hídépítő" nemzedék. Már nem egészen a régi világhoz tartozik, még nem egészen az újhoz – a kettő között áll. Megélte a háború utáni romokat, a hallgatás éveit, a panelt, a fekete-fehér tévét, a rendszerváltást, és most a digitális világ sebességét. A videó szerint ez nem véletlen: aki ekkor született, annak feladata van – összekötni a régit az újjal, az idősebbek tapasztalatát a fiatalok keresésével.
+Röviden: ez a nemzedék „hídépítő” nemzedék. Már nem egészen a régi világhoz tartozik, még nem egészen az újhoz – a kettő között áll. Megélte a háború utáni romokat, a hallgatás éveit, a panelt, a fekete-fehér tévét, a rendszerváltást, és most a digitális világ sebességét. A videó szerint ez nem véletlen: aki ekkor született, annak feladata van – összekötni a régit az újjal, az idősebbek tapasztalatát a fiatalok keresésével.
 
 Három próbát nevez meg az úton: a ragaszkodást az anyaghoz, a spirituális gőgöt, és a lélek fáradtságát. Ad hozzá három kérdést, amivel ki-ki megtalálhatja a saját feladatát, és négy lépést a megvalósításhoz.
 
 ## Egy őszinte megjegyzés a címhez
 
-Mielőtt továbbmegyünk, egyenesnek kell lennem veled. Carl Jung valóban élt, valóban mélyen kutatta az emberi lelket, és 1944-ben, egy súlyos szívroham után valóban átélt egy rendkívüli látomást, amelyről később maga is írt. De Jung ismert írásaiban, leveleiben és visszaemlékezéseiben nincs szó „1945 és 1965 között született lelkekről", „hídépítő nemzedékről", „utolsó reinkarnációról" vagy a születési évhez kötött küldetésről. A videóban elhangzó „Jung-idézetek" nagy része az ő nevével csomagolt mai gondolat.
+Mielőtt továbbmegyünk, egyenesnek kell lennem veled. Carl Jung valóban élt, valóban mélyen kutatta az emberi lelket, és 1944-ben, egy súlyos szívroham után valóban átélt egy rendkívüli látomást, amelyről később maga is írt. De Jung ismert írásaiban, leveleiben és visszaemlékezéseiben nincs szó „1945 és 1965 között született lelkekről”, „hídépítő nemzedékről”, „utolsó reinkarnációról” vagy a születési évhez kötött küldetésről. A videóban elhangzó „Jung-idézetek” nagy része az ő nevével csomagolt mai gondolat.
 
 Ez nem teszi értéktelenné, amit a videó mond. Csak tudd, kinek a szavát hallod. Jung neve tekintélyt ad – de az igazságnak nincs szüksége kölcsönvett tekintélyre. Ami igaz, az a saját lábán is megáll. Ami pedig nem áll meg, azt egy híres név sem tartja meg.
 
-## Amivel nem értek egyet: „Ez az utolsó esélyed"
+## Amivel nem értek egyet: „Ez az utolsó esélyed”
 
 A videó többször is elmondja: ha most nem ébredsz fel, nem lesz több lehetőséged. Ez félelemből épít. A félelem pedig sodor, nem vezet.
 

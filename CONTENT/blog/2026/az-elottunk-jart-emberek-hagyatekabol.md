@@ -12,12 +12,12 @@ kereses: "jó élet pénz nélkül; változással szembeni ellenállás; előtt�
 
 Az előttünk járt emberek hagyatékából,
 
-egyre inkább ismerem, értem, tudom, hogy mai emberként hogyan élhetek az elérhető legjobb életminőséget, ami nem felhalmozott pénzalapu vagyon függvénye,  
-de azt is ismerem, értem tudom, hogy senkit nem "kötelezhetek" arra, hogy ő maga is úgy éljen, esetenként még bennem - magamban is erős ellenkezést tapasztalok a változás ellenében, nem hogy másokban!
+egyre inkább ismerem, értem, tudom, hogy mai emberként hogyan élhetek az elérhető legjobb életminőséget, ami nem felhalmozott pénzalapú vagyon függvénye,  
+de azt is ismerem, értem, tudom, hogy senkit nem "kötelezhetek" arra, hogy ő maga is úgy éljen, esetenként még bennem - magamban is erős ellenkezést tapasztalok a változás ellenében, nem hogy másokban!
 
 Pedig, a "személyes elme" világában semmi nincs, ami nem változás volna.  
 Mindenki és mindenkor pont úgy él, ahogy élni képes, ahogy élni tud, és őket - nélkülük, az ő akaratuk, beleegyezésük nélkül, hogy úgy cselekedjenek, ahogy a cselekedeteik finom gyümölcsöket teremjenek nekik, senki és semmi rossztól nem menthet meg senki mást, bármennyire is meg kíván menteni minden rossztól nagyon sok embert, azt (életet* az élet történéseit külön - külön ahogy felfogni, érteni, tapasztalni képes), senki sem veheti ki annak (az azt tapasztaló elméjéből), mert neki az a megdönthetetlen igazság, amihez foggal - körömmel mindenki ragaszkodik!
 
-[MD Megvalósító Rendszer](https://www.facebook.com/MDMegvalositoRendszer) - Újjászületési és Helyreállitási Program  
+[MD Megvalósító Rendszer](https://www.facebook.com/MDMegvalositoRendszer) - Újjászületési és Helyreállítási Program  
 Személyes honlap: [https://matedomokos.hu/blog/](https://matedomokos.hu/blog/)  
 2026.10.27. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). [Máté Domokos](https://www.facebook.com/mate.domokos)

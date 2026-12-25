@@ -63,6 +63,4 @@ Mindkét történetben pontosan ugyanaz a dinamika működik:
 3. **A Feltétel Nélküli Kezdeményezés:** Nem az ember javítja meg magát, hanem Isten lép (az apa elébe fut, Jézus megáll a fánál).
 4. **Visszahelyezés a pozícióba:** Az ember új státuszt, új identitást kap (ruha, gyűrű, „Ábrahám fia” titulus), ami belsőleg teljesen átformálja a mindennapi viselkedését is.
 
-Ha szeretnéd, a beszélgetést lezárhatjuk vagy folytathatjuk azzal, hogy megnézzük: ez a folyamat miként fordítható le a **mai hétköznapok gyakorlatára**. Hogyan tudja egy mai ember elkezdeni a saját „restaurációját”, ha úgy érzi, sárba tiporták a méltóságát? Érdekelne ez a **gyakorlati megközelítés**?
-
 2026.10.03. Kárpát-medence. Pest Vármegye. Kerepes (Lövéte). Máté Domokos

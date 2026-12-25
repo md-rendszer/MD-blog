@@ -19,7 +19,7 @@ kereses: "sejtek együttműködése; egészség megelőzés; test bölcsessége"
 
 A Kérdés
 
-> **Máté Domokos:***„Google AI Asszisztens, van hozzád egy nagyon fontos kérdésem! Ahhoz, hogy az emberi test, a saját maga teljességében, addig amíg él, hogy egészséges maradhasson, annak minden sejtje, mit szükséges ismerjen – megértsen – tudjon – végre hajtson?*
+> **Máté Domokos:***„Google AI Asszisztens, van hozzád egy nagyon fontos kérdésem! Ahhoz, hogy az emberi test, a saját maga teljességében, addig amíg él, hogy egészséges maradhasson, annak minden sejtje, mit szükséges ismerjen – megértsen – tudjon – végrehajtson?*
 >
 > *Tudod, miért kérdem? Mert ha ezt az ember ismereteire – tudására – cselekedeteire lefordítjuk, akkor már azt is megtudhatjuk, hogy az embernek, hogy emberiségként, minden egyes emberként, hogy az emberiség teljesen egészséges lehessen, mit kell ismernie, tudnia, megértenie, és rendszeresen, minden nap megcsinálnia!*
 >
