@@ -18423,5 +18423,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/ten-kto-sa-stavia-pred-nas-400x225.avif 400w, /images/2026/ten-kto-sa-stavia-pred-nas-768x432.avif 768w, /images/2026/ten-kto-sa-stavia-pred-nas.avif 1024w"
+  },
+  "/images/2026/learning-from-everyone-staying-true-to-ourselves-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/learning-from-everyone-staying-true-to-ourselves-400x225.avif 400w, /images/2026/learning-from-everyone-staying-true-to-ourselves-768x432.avif 768w, /images/2026/learning-from-everyone-staying-true-to-ourselves.avif 1024w"
+  },
+  "/images/2026/learning-from-everyone-staying-true-to-ourselves-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/learning-from-everyone-staying-true-to-ourselves-400x225.avif 400w, /images/2026/learning-from-everyone-staying-true-to-ourselves-768x432.avif 768w, /images/2026/learning-from-everyone-staying-true-to-ourselves.avif 1024w"
+  },
+  "/images/2026/learning-from-everyone-staying-true-to-ourselves.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/learning-from-everyone-staying-true-to-ourselves-400x225.avif 400w, /images/2026/learning-from-everyone-staying-true-to-ourselves-768x432.avif 768w, /images/2026/learning-from-everyone-staying-true-to-ourselves.avif 1024w"
+  },
+  "/images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine-400x225.avif 400w, /images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine-768x432.avif 768w, /images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine.avif 1024w"
+  },
+  "/images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine-400x225.avif 400w, /images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine-768x432.avif 768w, /images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine.avif 1024w"
+  },
+  "/images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine-400x225.avif 400w, /images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine-768x432.avif 768w, /images/2026/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine.avif 1024w"
+  },
+  "/images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-400x225.avif 400w, /images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-768x432.avif 768w, /images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe.avif 1024w"
+  },
+  "/images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-400x225.avif 400w, /images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-768x432.avif 768w, /images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe.avif 1024w"
+  },
+  "/images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-400x225.avif 400w, /images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-768x432.avif 768w, /images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe.avif 1024w"
   }
 }

@@ -82,7 +82,7 @@ Aj prijatie pomoci sa začína tvojím rozhodnutím.
 
 **Od koho a čo sa môžeme učiť tak, aby sme sa pritom nevzdali svojho svedomia, svojho úsudku a zodpovednosti, ktorú nesieme za svoje rozhodnutia?**
 
-[Učiť sa od každého, zostať verní sami sebe](/blog/tanulni-mindenkitol-hu-maradni-onmagunkhoz/) (po maďarsky)   
+[Učiť sa od každého, zostať verní sami sebe!](/blog/ucit-sa-od-kazdeho-zostat-verni-sami-sebe/)   
   
 „Človek vystúpi z nahromadeného neporiadku a vydá sa k jasnosti, zodpovednosti a usporiadanému životu – ešte nie je neskoro, ale nie je na čo čakať.“
 

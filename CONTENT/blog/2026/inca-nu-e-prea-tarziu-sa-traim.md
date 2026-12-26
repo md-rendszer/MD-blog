@@ -82,7 +82,7 @@ Chiar și acceptarea ajutorului începe cu decizia ta.
 
 **De la cine și ce putem învăța fără să renunțăm la conștiința noastră, la discernământul nostru și la responsabilitatea pe care o purtăm pentru deciziile noastre?**
 
-[Să învățăm de la toți, să rămânem fideli nouă înșine](/blog/tanulni-mindenkitol-hu-maradni-onmagunkhoz/) (în limba maghiară)   
+[Să învățăm de la toți, să rămânem fideli nouă înșine!](/blog/sa-invatam-de-la-toti-sa-ramanem-fideli-noua-insine/)   
   
 „Omul iese din dezordinea acumulată și pornește spre limpezime, responsabilitate și o viață rânduită – încă nu e prea târziu, dar nu avem ce aștepta.”
 

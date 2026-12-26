@@ -82,7 +82,7 @@ Even accepting help begins with your decision.
 
 **From whom and what can we learn without giving up our conscience, our judgement and our responsibility for our decisions?**
 
-[Learning from everyone, staying true to ourselves](/blog/tanulni-mindenkitol-hu-maradni-onmagunkhoz/) (in Hungarian)   
+[Learning from everyone, staying true to ourselves!](/blog/learning-from-everyone-staying-true-to-ourselves/)   
   
 “A person steps out of accumulated disorder and sets off towards clarity, responsibility and an ordered life – it is not too late, but there is nothing to wait for.”
 
