@@ -10,6 +10,7 @@ import math
 from pathlib import Path
 
 import filmek_forditas
+import kereso
 import temak_forditas
 
 LISTAK = {"hu": "/blog/", "ro": "/ro/scrieri/", "sk": "/sk/texty/", "en": "/en/writings/"}
@@ -25,6 +26,7 @@ OLDALAK = {
     "/adatkezelesi-tajekoztato/": {
         "hu": "/adatkezelesi-tajekoztato/", "ro": "/ro/date-personale/", "sk": "/sk/ochrana-osobnych-udajov/", "en": "/en/privacy/",
     },
+    "/kereses/": kereso.UTAK,
     **temak_forditas.cimek(),
 }
 UTAM = "ujrakezdes-66-evesen-abbol-amim-van"  # a „Ki vagyok?” rész végén ajánlott írás
@@ -162,7 +164,7 @@ def keret(b, lang: str, title: str, description: str, path: str, valtozatok: dic
 <body class="kezdo">
 <div class="topbar"><a href="{e(sav[0])}"><span>{html.escape(sav[1])}</span> <span class="tb">{html.escape(sav[2])} →</span></a></div>
 <header><div class="fej"><a class="name" href="{b.href(KEZDOLAPOK[lang])}">Máté Domokos</a><span class="sub">{html.escape(t["sub"])}</span><nav class="langs" aria-label="HU RO SK EN">{nyelvek}</nav></div>
-<button class="mb" type="button" aria-expanded="false" aria-controls="menu">{t["m"]}</button><nav class="menu" id="menu" aria-label="{t["m"]}">{menu}{link(b, lang, legfrissebb, html.escape(t["cta"]), "gold")}</nav></header>
+<button class="mb" type="button" aria-expanded="false" aria-controls="menu">{t["m"]}</button><nav class="menu" id="menu" aria-label="{t["m"]}">{menu}{link(b, lang, legfrissebb, html.escape(t["cta"]), "gold")}</nav>{kereso.urlap(b, lang)}</header>
 <main id="content">{main}</main>
 <footer><div class="cols"><div><p class="fn">Máté Domokos</p><p><em>{html.escape(t["foot"])}</em></p></div><div>{lablec}<p>{link(b, lang, sav[0], html.escape(t["prog"]))}</p><p><a href="https://www.facebook.com/mate.domokos/">Facebook</a> · <a href="https://www.youtube.com/@mateshomebasedbusiness1806">YouTube</a></p></div></div><hr><p class="c">© Máté Domokos 2026 – MD. {html.escape(t["rights"])} · {link(b, lang, "/adatkezelesi-tajekoztato/", html.escape(t["priv"]))}</p></footer>
 <script>{{const g=document.querySelector(".mb");g.onclick=()=>g.setAttribute("aria-expanded",g.nextElementSibling.classList.toggle("open"))}}</script>
@@ -197,6 +199,7 @@ def iras_keret(b, lang: str, valtozatok: dict) -> tuple[str, str]:
       {nyelvvalaszto(b, lang, valtozatok)}
     </div>
     <nav aria-label="{t["m"]}">{menu}</nav>
+    {kereso.urlap(b, lang)}
   </header>"""
     footer = f"""<footer class="site-footer">
     <a class="footer-brand" href="{b.href(KEZDOLAPOK[lang])}">Máté Domokos</a>

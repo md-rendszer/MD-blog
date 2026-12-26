@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 import markdown
 from PIL import Image
 
+import kereso
 import kezdolap
 import konyv_doboz
 
@@ -677,6 +678,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
       <a href="{href('/ajanlott/')}">Ajánlott</a>
       <a href="{href('/kapcsolat/')}">Kapcsolat</a>
     </nav>
+    {kereso.urlap(sys.modules[__name__], lang)}
   </header>"""
         footer = f"""<footer class="site-footer">
     <a class="footer-brand" href="{href('/')}">Máté Domokos</a>
@@ -1854,6 +1856,7 @@ def main() -> None:
     # A kezdőoldal négy nyelven, valamint a román, szlovák és angol írások listái.
     home_urls, home_count = kezdolap.write_all(sys.modules[__name__], all_posts)
     write_feed(OUTPUT / "feed.xml", posts[:FEED_SIZE])
+    search_count = kereso.ir(sys.modules[__name__], kezdolap, pages, all_posts)
 
     for page in pages:
         if page.slug == "blog":
@@ -1997,6 +2000,7 @@ def main() -> None:
 
     page_count = (
         home_count
+        + search_count
         + total_pages
         + len(pages)
         - 1
