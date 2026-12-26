@@ -18378,5 +18378,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/ten-koho-nikto-nedrzi-za-ruku-400x225.avif 400w, /images/2026/ten-koho-nikto-nedrzi-za-ruku-768x432.avif 768w, /images/2026/ten-koho-nikto-nedrzi-za-ruku.avif 1024w"
+  },
+  "/images/2026/the-one-who-puts-himself-before-us-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/the-one-who-puts-himself-before-us-400x225.avif 400w, /images/2026/the-one-who-puts-himself-before-us-768x432.avif 768w, /images/2026/the-one-who-puts-himself-before-us.avif 1024w"
+  },
+  "/images/2026/the-one-who-puts-himself-before-us-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/the-one-who-puts-himself-before-us-400x225.avif 400w, /images/2026/the-one-who-puts-himself-before-us-768x432.avif 768w, /images/2026/the-one-who-puts-himself-before-us.avif 1024w"
+  },
+  "/images/2026/the-one-who-puts-himself-before-us.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/the-one-who-puts-himself-before-us-400x225.avif 400w, /images/2026/the-one-who-puts-himself-before-us-768x432.avif 768w, /images/2026/the-one-who-puts-himself-before-us.avif 1024w"
+  },
+  "/images/2026/cel-care-se-pune-in-fata-noastra-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/cel-care-se-pune-in-fata-noastra-400x225.avif 400w, /images/2026/cel-care-se-pune-in-fata-noastra-768x432.avif 768w, /images/2026/cel-care-se-pune-in-fata-noastra.avif 1024w"
+  },
+  "/images/2026/cel-care-se-pune-in-fata-noastra-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/cel-care-se-pune-in-fata-noastra-400x225.avif 400w, /images/2026/cel-care-se-pune-in-fata-noastra-768x432.avif 768w, /images/2026/cel-care-se-pune-in-fata-noastra.avif 1024w"
+  },
+  "/images/2026/cel-care-se-pune-in-fata-noastra.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/cel-care-se-pune-in-fata-noastra-400x225.avif 400w, /images/2026/cel-care-se-pune-in-fata-noastra-768x432.avif 768w, /images/2026/cel-care-se-pune-in-fata-noastra.avif 1024w"
+  },
+  "/images/2026/ten-kto-sa-stavia-pred-nas-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/ten-kto-sa-stavia-pred-nas-400x225.avif 400w, /images/2026/ten-kto-sa-stavia-pred-nas-768x432.avif 768w, /images/2026/ten-kto-sa-stavia-pred-nas.avif 1024w"
+  },
+  "/images/2026/ten-kto-sa-stavia-pred-nas-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/ten-kto-sa-stavia-pred-nas-400x225.avif 400w, /images/2026/ten-kto-sa-stavia-pred-nas-768x432.avif 768w, /images/2026/ten-kto-sa-stavia-pred-nas.avif 1024w"
+  },
+  "/images/2026/ten-kto-sa-stavia-pred-nas.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/ten-kto-sa-stavia-pred-nas-400x225.avif 400w, /images/2026/ten-kto-sa-stavia-pred-nas-768x432.avif 768w, /images/2026/ten-kto-sa-stavia-pred-nas.avif 1024w"
   }
 }
