@@ -7,7 +7,7 @@ image: 2026/pokojny-svet-tych-ludi-ktori-maju-neustaly-pristup-k-sile.avif
 image_alt: "Bordový nápis na krémovobielom pozadí v dvojitom zlatom ráme: Pokojný svet tých ľudí, ktorí majú neustály prístup k sile"
 lead: "Aký by bol jediný všedný deň tam, kde nikto nemusí nič vyzvedať, brať ani si vynucovať? Prejdeme si taký deň doma, v práci aj medzi susedmi a zistíme, ktorú jeho časť môžeš prežiť už dnes."
 kerdes: "Na čo by si sa dnes mohol opýtať alebo o čo požiadať namiesto toho, aby si to vyzvedal, vybojoval alebo si to vzal?"
-kinek: "unavuje ťa podozrievanie, boj o postavenie a malé hry a zaujíma ťa, ako by sa dalo žiť bez nich"
+kinek: "ťa unavuje podozrievanie, boj o postavenie a malé hry a zaujíma ťa, ako by sa dalo žiť bez nich"
 tema: kapcsolatok-es-konfliktusok
 kereses: "ako žiť spolu v pokoji; dôvera v partnerskom vzťahu; život bez psychologických hier; nenásilná komunikácia v každodennom živote"
 ---
