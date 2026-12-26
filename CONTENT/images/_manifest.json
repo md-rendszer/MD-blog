@@ -18468,5 +18468,65 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-400x225.avif 400w, /images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe-768x432.avif 768w, /images/2026/ucit-sa-od-kazdeho-zostat-verni-sami-sebe.avif 1024w"
+  },
+  "/images/2026/megtartas-avagy-szetszoratas-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/megtartas-avagy-szetszoratas-400x225.avif 400w, /images/2026/megtartas-avagy-szetszoratas-768x432.avif 768w, /images/2026/megtartas-avagy-szetszoratas.avif 1024w"
+  },
+  "/images/2026/megtartas-avagy-szetszoratas-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/megtartas-avagy-szetszoratas-400x225.avif 400w, /images/2026/megtartas-avagy-szetszoratas-768x432.avif 768w, /images/2026/megtartas-avagy-szetszoratas.avif 1024w"
+  },
+  "/images/2026/megtartas-avagy-szetszoratas.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/megtartas-avagy-szetszoratas-400x225.avif 400w, /images/2026/megtartas-avagy-szetszoratas-768x432.avif 768w, /images/2026/megtartas-avagy-szetszoratas.avif 1024w"
+  },
+  "/images/2026/held-together-or-scattered-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/held-together-or-scattered-400x225.avif 400w, /images/2026/held-together-or-scattered-768x432.avif 768w, /images/2026/held-together-or-scattered.avif 1024w"
+  },
+  "/images/2026/held-together-or-scattered-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/held-together-or-scattered-400x225.avif 400w, /images/2026/held-together-or-scattered-768x432.avif 768w, /images/2026/held-together-or-scattered.avif 1024w"
+  },
+  "/images/2026/held-together-or-scattered.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/held-together-or-scattered-400x225.avif 400w, /images/2026/held-together-or-scattered-768x432.avif 768w, /images/2026/held-together-or-scattered.avif 1024w"
+  },
+  "/images/2026/tinuti-laolalta-sau-imprastiati-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/tinuti-laolalta-sau-imprastiati-400x225.avif 400w, /images/2026/tinuti-laolalta-sau-imprastiati-768x432.avif 768w, /images/2026/tinuti-laolalta-sau-imprastiati.avif 1024w"
+  },
+  "/images/2026/tinuti-laolalta-sau-imprastiati-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/tinuti-laolalta-sau-imprastiati-400x225.avif 400w, /images/2026/tinuti-laolalta-sau-imprastiati-768x432.avif 768w, /images/2026/tinuti-laolalta-sau-imprastiati.avif 1024w"
+  },
+  "/images/2026/tinuti-laolalta-sau-imprastiati.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/tinuti-laolalta-sau-imprastiati-400x225.avif 400w, /images/2026/tinuti-laolalta-sau-imprastiati-768x432.avif 768w, /images/2026/tinuti-laolalta-sau-imprastiati.avif 1024w"
+  },
+  "/images/2026/drzat-pokope-alebo-rozptylit-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/drzat-pokope-alebo-rozptylit-400x225.avif 400w, /images/2026/drzat-pokope-alebo-rozptylit-768x432.avif 768w, /images/2026/drzat-pokope-alebo-rozptylit.avif 1024w"
+  },
+  "/images/2026/drzat-pokope-alebo-rozptylit-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/drzat-pokope-alebo-rozptylit-400x225.avif 400w, /images/2026/drzat-pokope-alebo-rozptylit-768x432.avif 768w, /images/2026/drzat-pokope-alebo-rozptylit.avif 1024w"
+  },
+  "/images/2026/drzat-pokope-alebo-rozptylit.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/drzat-pokope-alebo-rozptylit-400x225.avif 400w, /images/2026/drzat-pokope-alebo-rozptylit-768x432.avif 768w, /images/2026/drzat-pokope-alebo-rozptylit.avif 1024w"
   }
 }
