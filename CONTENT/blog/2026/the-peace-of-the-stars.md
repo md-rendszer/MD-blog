@@ -122,6 +122,8 @@ This is not choosing a side. It is not the victory of one camp over another. It 
 
 If you would like to think more deeply about why it is not our strength but only our access to it that we lose, read this piece too (in Hungarian): [Nincs erősebb, egészségesebb, boldogabb ember annál…(?)…](/blog/nincs-erosebb-egeszsegesebb-boldogabb-ember-annal/) And on sustaining and sweeping-away behaviour, you can read here (in Hungarian): [Mi tartja meg az embert, és mi sodorja el, szórja szét, semmisíti meg?](/blog/mi-tartja-meg-az-embert-es-mi-sodorja-el-szorja-szet-semmisiti-meg/)
 
+What an ordinary day is like in this peaceful world, you can read here: [The peaceful world of those people who have constant access to strength…(?)…](/blog/the-peaceful-world-of-those-people-who-have-constant-access-to-strength/)
+
 ---
 
 ## In short

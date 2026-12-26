@@ -120,6 +120,8 @@ Ez nem oldalválasztás. Nem az egyik tábor győzelme a másik fölött. Ez **i
 
 Ha mélyebben is szeretnéd végiggondolni, miért nem az erőt, hanem csak a hozzáférést veszítjük el, olvasd el ezt az írást is: [Nincs erősebb, egészségesebb, boldogabb ember annál…(?)…](/blog/nincs-erosebb-egeszsegesebb-boldogabb-ember-annal/) A megtartó és az elsodró viselkedésről pedig itt olvashatsz: [Mi tartja meg az embert, és mi sodorja el, szórja szét, semmisíti meg?](/blog/mi-tartja-meg-az-embert-es-mi-sodorja-el-szorja-szet-semmisiti-meg/)
 
+Hogy milyen egy hétköznap ebben a békés világban, arról itt olvashatsz: [Azoknak az embereknek a békés világa, akiknek állandó hozzáférésük van az erőhöz…(?)…](/blog/azoknak-az-embereknek-a-bekes-vilaga-akiknek-allando-hozzaferesuk-van-az-erohoz/)
+
 ---
 
 ## Röviden

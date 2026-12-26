@@ -122,6 +122,8 @@ Nu este alegerea unei tabere. Nu este victoria unei tabere asupra alteia. Este o
 
 Dacă vrei să te gândești mai adânc la faptul că nu forța, ci doar accesul la ea îl pierdem, citește și acest articol (în maghiară): [Nincs erősebb, egészségesebb, boldogabb ember annál…(?)…](/blog/nincs-erosebb-egeszsegesebb-boldogabb-ember-annal/) Despre comportamentul care susține și cel care ia pe sus poți citi aici (în maghiară): [Mi tartja meg az embert, és mi sodorja el, szórja szét, semmisíti meg?](/blog/mi-tartja-meg-az-embert-es-mi-sodorja-el-szorja-szet-semmisiti-meg/)
 
+Cum arată o zi obișnuită în această lume pașnică poți citi aici: [Lumea pașnică a acelor oameni care au acces permanent la forță…(?)…](/blog/lumea-pasnica-a-acelor-oameni-care-au-acces-permanent-la-forta/)
+
 ---
 
 ## Pe scurt

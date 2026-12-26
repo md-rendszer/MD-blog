@@ -122,6 +122,8 @@ Nie je to voľba strany. Nie je to víťazstvo jedného tábora nad druhým. Je 
 
 Ak by si chcel hlbšie premyslieť, prečo nestrácame silu, ale len prístup k nej, prečítaj si aj tento text (po maďarsky): [Nincs erősebb, egészségesebb, boldogabb ember annál…(?)…](/blog/nincs-erosebb-egeszsegesebb-boldogabb-ember-annal/) O udržujúcom a unášajúcom správaní si môžeš prečítať tu (po maďarsky): [Mi tartja meg az embert, és mi sodorja el, szórja szét, semmisíti meg?](/blog/mi-tartja-meg-az-embert-es-mi-sodorja-el-szorja-szet-semmisiti-meg/)
 
+Aký je všedný deň v tomto pokojnom svete, si môžeš prečítať tu: [Pokojný svet tých ľudí, ktorí majú neustály prístup k sile…(?)…](/blog/pokojny-svet-tych-ludi-ktori-maju-neustaly-pristup-k-sile/)
+
 ---
 
 ## Stručne
