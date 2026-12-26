@@ -262,7 +262,7 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
 .clarify-note { margin: 36px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); color: var(--muted, #6b6257); font-size: 16px; font-style: italic; }
 .clarify-note a { font-style: normal; white-space: nowrap; }
 
-/* A lefordított írások fejlécének nyelvválasztója */
+/* A fejléc nyelvválasztója (minden oldalon) */
 .site-header .header-langs { gap: 4px; margin: 4px 0 0 -8px; }
 .site-header .header-langs a { padding: 6px 8px; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; border-bottom: 0; }
 .site-header .header-langs a[aria-current] { color: var(--gold-glow); font-weight: 700; }

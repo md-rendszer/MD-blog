@@ -2,6 +2,7 @@
 
 ## Tartalom
 
+- A nyelvválasztó (HU, RO, SK, EN) minden oldal fejlécében ott van, a magyar oldalakon is: az adott oldal fordítására visz, ha pedig az még nem készült el, a választott nyelv kezdőoldalára.
 - Új kezdőoldal négy nyelven (/, /ro/, /sk/, /en/), az mdmegvalositorendszer.hu kezdőoldalának kinézetével: nyelvválasztó, nyelvi tájékoztató, bemutatkozás, a hat legfrissebb írás, témák, filmek és az MD Rendszer. A román, szlovák és angol írásoknak saját listájuk van (/ro/scrieri/, /sk/texty/, /en/writings/), a magyar lista a /blog/ címen marad.
 - A román, szlovák és angol írások fejléce és lábléce is az írás nyelvén szól; a fejléc nyelvválasztója ugyanannak az írásnak a másik nyelvű változatára visz.
 - A román, szlovák és angol írások végén a Fogalomtár és a Program hivatkozása a központi oldal azonos nyelvű részére visz.

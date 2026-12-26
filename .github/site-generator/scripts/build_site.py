@@ -657,16 +657,17 @@ def meta_description(text: str, limit: int = 155) -> str:
     return share_excerpt(text, limit)
 
 
-def layout(title: str, content: str, description: str = "", meta: dict | None = None, head_extra: str = "", lang: str = "hu") -> str:
+def layout(title: str, content: str, description: str = "", meta: dict | None = None, head_extra: str = "", lang: str = "hu", versions: dict | None = None) -> str:
+    versions = versions or (meta or {}).get("versions", {})
     if lang != "hu" and lang in kezdolap.KEZDOLAPOK:
         # Román, szlovák és angol írások: a fejléc és a lábléc is az írás nyelvén (2026. december).
-        header, footer = kezdolap.iras_keret(sys.modules[__name__], lang, (meta or {}).get("versions", {}))
+        header, footer = kezdolap.iras_keret(sys.modules[__name__], lang, versions)
     else:
         header = f"""<header class="site-header">
-    <a class="brand" href="{href('/')}">
-      <span class="brand-name">Máté Domokos</span>
-      <span class="brand-sub">Személyes oldal · Írások</span>
-    </a>
+    <div class="brand-wrap">
+      <a class="brand" href="{href('/')}"><span class="brand-name">Máté Domokos</span><span class="brand-sub">Személyes oldal · Írások</span></a>
+      {kezdolap.nyelvvalaszto(sys.modules[__name__], lang, versions)}
+    </div>
     <nav aria-label="Fő navigáció">
       <a href="{href('/blog/')}">Írások</a>
       <a href="{href('/temak/')}">Témák</a>
@@ -1617,9 +1618,13 @@ def write_page(
     head_extra: str = "",
     lang: str = "hu",
 ) -> None:
+    versions = None
+    if not (meta or {}).get("versions"):
+        route = f"/{path.parent.relative_to(OUTPUT).as_posix()}/"
+        versions = kezdolap.oldal_valtozatok(sys.modules[__name__], route)
     path = filesystem_path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(layout(title, content, description, meta, head_extra, lang), encoding="utf-8")
+    path.write_text(layout(title, content, description, meta, head_extra, lang, versions), encoding="utf-8")
 
 
 def write_redirect(path: Path, title: str, target: str) -> None:

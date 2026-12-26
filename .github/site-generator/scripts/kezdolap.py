@@ -171,19 +171,30 @@ def keret(b, lang: str, title: str, description: str, path: str, valtozatok: dic
 """
 
 
-def iras_keret(b, lang: str, valtozatok: dict) -> tuple[str, str]:
-    """Egy lefordított írás fejléce és lábléce a saját nyelvén; a nyelvválasztó ugyanarra az írásra visz."""
-    t = SZOVEGEK[lang]
+def oldal_valtozatok(b, path: str) -> dict:
+    """Egy magyar oldal címei nyelvenként."""
+    cimek = LISTAK if path.startswith("/blog/") else OLDALAK.get(path, {})
+    return {l: b.href(p) for l, p in {**cimek, "hu": path}.items()}
+
+
+def nyelvvalaszto(b, lang: str, valtozatok: dict) -> str:
+    """A fejléc nyelvválasztója: az oldal fordítására visz, ha az még nincs, a nyelv kezdőoldalára."""
     nyelvek = "".join(
         f'<a href="{valtozatok.get(l) or b.href(p)}" hreflang="{l}" lang="{l}"{" aria-current=true" if l == lang else ""}>{l.upper()}</a>'
         for l, p in KEZDOLAPOK.items()
     )
+    return f'<nav class="header-langs" aria-label="HU RO SK EN">{nyelvek}</nav>'
+
+
+def iras_keret(b, lang: str, valtozatok: dict) -> tuple[str, str]:
+    """Egy lefordított írás fejléce és lábléce a saját nyelvén; a nyelvválasztó ugyanarra az írásra visz."""
+    t = SZOVEGEK[lang]
     menu = "".join(link(b, lang, u, html.escape(n) + ("" if u == "*" or u in OLDALAK else t["hu"])) for n, u in t["menu"])
     lablec = "".join(link(b, lang, u, html.escape(n)) for n, u in t["fl"])
     header = f"""<header class="site-header">
     <div class="brand-wrap">
       <a class="brand" href="{b.href(KEZDOLAPOK[lang])}"><span class="brand-name">Máté Domokos</span><span class="brand-sub">{html.escape(t["sub"])}</span></a>
-      <nav class="header-langs" aria-label="HU RO SK EN">{nyelvek}</nav>
+      {nyelvvalaszto(b, lang, valtozatok)}
     </div>
     <nav aria-label="{t["m"]}">{menu}</nav>
   </header>"""
