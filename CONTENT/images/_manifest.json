@@ -18648,5 +18648,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/pokojny-svet-tych-ludi-ktori-maju-neustaly-pristup-k-sile-400x225.avif 400w, /images/2026/pokojny-svet-tych-ludi-ktori-maju-neustaly-pristup-k-sile-768x432.avif 768w, /images/2026/pokojny-svet-tych-ludi-ktori-maju-neustaly-pristup-k-sile.avif 1024w"
+  },
+  "/images/2026/no-one-person-is-the-way-md-implementation-system-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/no-one-person-is-the-way-md-implementation-system-400x225.avif 400w, /images/2026/no-one-person-is-the-way-md-implementation-system-768x432.avif 768w, /images/2026/no-one-person-is-the-way-md-implementation-system.avif 1024w"
+  },
+  "/images/2026/no-one-person-is-the-way-md-implementation-system-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/no-one-person-is-the-way-md-implementation-system-400x225.avif 400w, /images/2026/no-one-person-is-the-way-md-implementation-system-768x432.avif 768w, /images/2026/no-one-person-is-the-way-md-implementation-system.avif 1024w"
+  },
+  "/images/2026/no-one-person-is-the-way-md-implementation-system.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/no-one-person-is-the-way-md-implementation-system-400x225.avif 400w, /images/2026/no-one-person-is-the-way-md-implementation-system-768x432.avif 768w, /images/2026/no-one-person-is-the-way-md-implementation-system.avif 1024w"
+  },
+  "/images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md-400x225.avif 400w, /images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md-768x432.avif 768w, /images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md.avif 1024w"
+  },
+  "/images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md-400x225.avif 400w, /images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md-768x432.avif 768w, /images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md.avif 1024w"
+  },
+  "/images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md-400x225.avif 400w, /images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md-768x432.avif 768w, /images/2026/nu-un-singur-om-este-calea-sistemul-de-realizare-md.avif 1024w"
+  },
+  "/images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md-400x225.avif 400w, /images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md-768x432.avif 768w, /images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md.avif 1024w"
+  },
+  "/images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md-400x225.avif 400w, /images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md-768x432.avif 768w, /images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md.avif 1024w"
+  },
+  "/images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md-400x225.avif 400w, /images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md-768x432.avif 768w, /images/2026/cestou-nie-je-jeden-clovek-realizacny-system-md.avif 1024w"
   }
 }
