@@ -11,7 +11,8 @@ Amióta van Facebook, körülbelül az óta vagyok én is aktív online térben.
 
 - **Facebook:** [MD Megvalósító Rendszer](https://www.facebook.com/MDMegvalositoRendszer/)
 - **YouTube:** [MD Megvalósító Rendszer](https://www.youtube.com/@MD_Megvalosito_Rendszer)
-- **LinkedIn:** [Máté Domokos](https://www.linkedin.com/in/m%C3%A1t%C3%A9-domokos-012a8b2b5/)
+- **LinkedIn:** [MD Megvalósító Rendszer](https://www.linkedin.com/company/145388523/)
+- **LinkedIn, személyes profilom:** [Máté Domokos](https://www.linkedin.com/in/mate-domokos-31204060/)
 
 ---
 
