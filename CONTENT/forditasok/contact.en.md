@@ -13,7 +13,8 @@ Mobile: [+36 70 8022843](tel:+36708022843)
 
 ## LinkedIn
 
-<https://uk.linkedin.com/in/mate-domokos-31204060>
+- [MD Implementation System](https://www.linkedin.com/company/145388523/)
+- [My personal profile, Máté Domokos](https://www.linkedin.com/in/mate-domokos-31204060/)
 
 ## Facebook
 

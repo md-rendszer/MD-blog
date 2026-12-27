@@ -9,7 +9,8 @@ Mobil: [+36 70 8022843](tel:+36708022843)
 
 ## Linkedin
 
-<https://uk.linkedin.com/in/mate-domokos-31204060>
+- [MD Megvalósító Rendszer](https://www.linkedin.com/company/145388523/)
+- [Máté Domokos, személyes profilom](https://www.linkedin.com/in/mate-domokos-31204060/)
 
 ## **Facebook linkek**
 

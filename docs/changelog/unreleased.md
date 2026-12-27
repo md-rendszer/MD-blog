@@ -2,6 +2,7 @@
 
 ## Tartalom
 
+- Az MD Megvalósító Rendszer LinkedIn-oldala a Kapcsolat oldalon (négy nyelven) és az írások végén, a „Kövesd” gombok között is elérhető; a láblécekbe Máté Domokos személyes LinkedIn-profilja került.
 - Az Online Közösségeim oldalon a LinkedIn-link az MD Megvalósító Rendszer LinkedIn-oldalára és Máté Domokos megmaradó személyes profiljára visz.
 - A láblécek YouTube-linkje minden oldalon és mind a négy nyelven az MD Megvalósító Rendszer hivatalos csatornájára visz; a Kapcsolat oldalon is ez szerepel a két régi link helyett, az Online Közösségeim oldalon a Damaszkusz „korábbi csatornám” megjelölést kapott, a Sophoniás-írásból kikerült a már nem elérhető videó linkje.
 - Kereső minden oldal fejlécében, magyarul, románul, szlovákul és angolul: a teljes szövegben keres, ragozott és ékezet nélküli szavakra is talál. Az olvasó böngészőjében fut, a keresett szó nem kerül külső szolgáltatóhoz; az új írások maguktól bekerülnek.

@@ -179,7 +179,7 @@ HU_LABELS = {
     "fb": "Megosztom a Facebookon", "more": "További megosztás ↓",
     "share_title": "Ha ez az írás megszólított benned valamit…",
     "follow": "Kövesd:", "share": "Oszd meg:", "copy": "Link másolása", "copied": "Kimásolva ✓",
-    "fb_page": "Facebook-oldal", "yt": "YouTube-csatorna",
+    "fb_page": "Facebook-oldal", "yt": "YouTube-csatorna", "li_page": "LinkedIn-oldal",
     "others": "Olvasd el más nyelven is:",
     "notice": "",
 }
@@ -192,7 +192,7 @@ LANGS: dict[str, dict[str, str]] = {
         "fb": "Distribui pe Facebook", "more": "Alte opțiuni de distribuire ↓",
         "share_title": "Dacă acest articol a atins ceva în tine…",
         "follow": "Urmărește:", "share": "Distribuie:", "copy": "Copiază linkul", "copied": "Copiat ✓",
-        "fb_page": "Pagina de Facebook", "yt": "Canalul YouTube",
+        "fb_page": "Pagina de Facebook", "yt": "Canalul YouTube", "li_page": "Pagina de LinkedIn",
         "others": "Citește și în alte limbi:",
         "notice": "Traducere realizată de Claude (Anthropic) după originalul maghiar. Corecturile vorbitorilor nativi sunt binevenite.",
     },
@@ -203,7 +203,7 @@ LANGS: dict[str, dict[str, str]] = {
         "fb": "Zdieľať na Facebooku", "more": "Ďalšie zdieľanie ↓",
         "share_title": "Ak ťa tento článok v niečom oslovil…",
         "follow": "Sleduj:", "share": "Zdieľaj:", "copy": "Kopírovať odkaz", "copied": "Skopírované ✓",
-        "fb_page": "Stránka na Facebooku", "yt": "Kanál YouTube",
+        "fb_page": "Stránka na Facebooku", "yt": "Kanál YouTube", "li_page": "Stránka na LinkedIne",
         "others": "Čítaj aj v iných jazykoch:",
         "notice": "Preklad vytvoril Claude (Anthropic) z maďarského originálu. Opravy od rodených hovoriacich sú vítané.",
     },
@@ -401,7 +401,7 @@ LANGS: dict[str, dict[str, str]] = {
         "fb": "Share on Facebook", "more": "More ways to share ↓",
         "share_title": "If this article touched something in you…",
         "follow": "Follow:", "share": "Share:", "copy": "Copy link", "copied": "Copied ✓",
-        "fb_page": "Facebook page", "yt": "YouTube channel",
+        "fb_page": "Facebook page", "yt": "YouTube channel", "li_page": "LinkedIn page",
         "others": "Read it in other languages too:",
         "notice": "Translated by Claude (Anthropic) from the Hungarian original. Corrections are welcome.",
     },
@@ -690,6 +690,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
       <a href="{href('/adatkezelesi-tajekoztato/')}">Adatkezelési tájékoztató</a>
       <a href="https://www.facebook.com/mate.domokos/">Facebook</a>
       <a href="https://www.youtube.com/@MD_Megvalosito_Rendszer">YouTube</a>
+      <a href="https://www.linkedin.com/in/mate-domokos-31204060/">LinkedIn</a>
     </nav>
     <span>© Máté Domokos 2026 – MD. Minden jog fenntartva.</span>
   </footer>"""
@@ -944,7 +945,7 @@ def share_bar(url: str, title: str, lang: str = "hu") -> str:
   <p class="share-title">{html.escape(lab["share_title"])}</p>
   {invite}
   <p class="share-label">{html.escape(lab["follow"])}</p>
-  <div class="share-buttons follow-buttons"><a class="share-btn share-facebook" href="https://www.facebook.com/MDMegvalositoRendszer/" target="_blank" rel="noopener">{html.escape(lab["fb_page"])}</a><a class="share-btn share-youtube" href="https://www.youtube.com/@MD_Megvalosito_Rendszer?sub_confirmation=1" target="_blank" rel="noopener">{html.escape(lab["yt"])}</a></div>
+  <div class="share-buttons follow-buttons"><a class="share-btn share-facebook" href="https://www.facebook.com/MDMegvalositoRendszer/" target="_blank" rel="noopener">{html.escape(lab["fb_page"])}</a><a class="share-btn share-youtube" href="https://www.youtube.com/@MD_Megvalosito_Rendszer?sub_confirmation=1" target="_blank" rel="noopener">{html.escape(lab["yt"])}</a><a class="share-btn share-linkedin" href="https://www.linkedin.com/company/145388523/" target="_blank" rel="noopener">{html.escape(lab.get("li_page", "LinkedIn"))}</a></div>
   <p class="share-label">{html.escape(lab["share"])}</p>
   <div class="share-buttons">{buttons}<button type="button" class="share-btn share-copy" data-url="{safe_url}" data-done="{html.escape(lab["copied"], quote=True)}">{html.escape(lab["copy"])}</button><button type="button" class="share-btn share-native" data-url="{safe_url}" data-title="{safe_title}" hidden>Továbbiak (Messenger, Instagram…)</button></div>
 </section>
