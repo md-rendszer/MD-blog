@@ -77,5 +77,4 @@ Mobil: [+36 70 8022843](tel:+36708022843)
 
 ## **YouTube linkek**
 
-- [GONDOLKOZZ és GAZDAGODJ!](https://www.youtube.com/playlist?list=PLPZqmuT-AHlqNppJ-CHJXNIBtJRwHo_sA)
-- [A pótcselekvések ideje lejárt, becsengettünk!](https://www.youtube.com/watch?v=U3-lW5tW9RA)
+- [MD Megvalósító Rendszer](https://www.youtube.com/@MD_Megvalosito_Rendszer)

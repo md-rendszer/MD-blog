@@ -689,7 +689,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
       <a href="{href('/kapcsolat/')}">Kapcsolat</a>
       <a href="{href('/adatkezelesi-tajekoztato/')}">Adatkezelési tájékoztató</a>
       <a href="https://www.facebook.com/mate.domokos/">Facebook</a>
-      <a href="https://www.youtube.com/@mateshomebasedbusiness1806">YouTube</a>
+      <a href="https://www.youtube.com/@MD_Megvalosito_Rendszer">YouTube</a>
     </nav>
     <span>© Máté Domokos 2026 – MD. Minden jog fenntartva.</span>
   </footer>"""

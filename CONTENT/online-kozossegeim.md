@@ -96,5 +96,5 @@ Webnode
 
 YouTube oldalak:  
   
-**Damaszkusz**  
+**Damaszkusz** (korábbi csatornám)  
 https://www.youtube.com/@Damaszkusz1

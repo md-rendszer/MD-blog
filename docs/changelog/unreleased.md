@@ -2,6 +2,7 @@
 
 ## Tartalom
 
+- A láblécek YouTube-linkje minden oldalon és mind a négy nyelven az MD Megvalósító Rendszer hivatalos csatornájára visz; a Kapcsolat oldalon is ez szerepel a két régi link helyett, az Online Közösségeim oldalon a Damaszkusz „korábbi csatornám” megjelölést kapott, a Sophoniás-írásból kikerült a már nem elérhető videó linkje.
 - Kereső minden oldal fejlécében, magyarul, románul, szlovákul és angolul: a teljes szövegben keres, ragozott és ékezet nélküli szavakra is talál. Az olvasó böngészőjében fut, a keresett szó nem kerül külső szolgáltatóhoz; az új írások maguktól bekerülnek.
 - A nyelvválasztó (HU, RO, SK, EN) minden oldal fejlécében ott van, a magyar oldalakon is: az adott oldal fordítására visz, ha pedig az még nem készült el, a választott nyelv kezdőoldalára.
 - Új kezdőoldal négy nyelven (/, /ro/, /sk/, /en/), az mdmegvalositorendszer.hu kezdőoldalának kinézetével: nyelvválasztó, nyelvi tájékoztató, bemutatkozás, a hat legfrissebb írás, témák, filmek és az MD Rendszer. A román, szlovák és angol írásoknak saját listájuk van (/ro/scrieri/, /sk/texty/, /en/writings/), a magyar lista a /blog/ címen marad.
