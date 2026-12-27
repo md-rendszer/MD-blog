@@ -12,7 +12,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "de ce nu împărtășesc colegii ce știu; ascunderea informațiilor la serviciu; blestemul cunoașterii; de ce sunt oamenii supărați pe cei care știu mai mult"
 ---
 
-**Gândul lui Máté Domokos:** De ce nu are rost să ascundem unii de alții ceea ce știm că știm…(?)… Dacă vreo câțiva oameni știu că știu „csízió”, sunt pricepuți, descurcăreți, se orientează bine în toate, dar majoritatea nu, atunci între ei și majoritate nu se poate naște înțelegerea, iar rezultatul este dușmănia.
+**Gândul lui Máté Domokos:** De ce nu are rost să ascundem unii de alții ceea ce știm că știm…(?)… Dacă vreo câțiva oameni știu că știu „csízió”, sunt pricepuți, descurcăreți, se orientează bine în toate, dar majoritatea nu, atunci între ei și majoritate nu se poate naște înțelegerea, iar rezultatul este dușmănia, LIPSA DE RESPECT UNII FAȚĂ DE ALȚII - VIOLENȚA.
 
 **Răspunsul lui Claude (Anthropic):**
 

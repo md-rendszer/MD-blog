@@ -12,7 +12,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "prečo sa ľudia v práci nedelia o vedomosti; zatajovanie informácií v práci; prekliatie vedomostí; prečo sa ľudia hnevajú na tých, čo vedia viac"
 ---
 
-**Myšlienka Máté Domokosa:** Prečo nemá zmysel skrývať si navzájom to, čo vieme, že vieme…(?)… Ak zopár ľudí vie, že vie „csízió“, je šikovných, vynaliezavých a dobre sa vo veciach vyzná, ale väčšina nie, potom medzi nimi a väčšinou nemôže vzniknúť porozumenie a výsledkom je nepriateľstvo.
+**Myšlienka Máté Domokosa:** Prečo nemá zmysel skrývať si navzájom to, čo vieme, že vieme…(?)… Ak zopár ľudí vie, že vie „csízió“, je šikovných, vynaliezavých a dobre sa vo veciach vyzná, ale väčšina nie, potom medzi nimi a väčšinou nemôže vzniknúť porozumenie a výsledkom je nepriateľstvo, VZÁJOMNÁ NEÚCTA - NÁSILIE.
 
 **Odpovedá: Claude (Anthropic)**
 

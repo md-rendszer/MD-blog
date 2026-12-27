@@ -10,7 +10,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "miért nem osztják meg a tudást a munkahelyen; tudás visszatartása; mit jelent, hogy érti a csíziót; miért haragszanak az okosabbra"
 ---
 
-**Máté Domokos gondolata:** Miért értelmetlen dolog eltitkolni egymás elől a tudva tudást…(?)… Ha néhány ember tudva tudja a csíziót, ügyes, talpraesett, jól kiismeri magát a dolgokban, de a többség nem, úgy közte és a többség között nem tud létrejönni az egyetértés, aminek az ellenségeskedés az eredménye.
+**Máté Domokos gondolata:** Miért értelmetlen dolog eltitkolni egymás elől a tudva tudást…(?)… Ha néhány ember tudva tudja a csíziót, ügyes, talpraesett, jól kiismeri magát a dolgokban, de a többség nem, úgy közte és a többség között nem tud létrejönni az egyetértés, aminek ellenségeskedés, EGYMÁS KÖZÖTTI TISZTELETLENSÉG - ERŐSZAK az eredménye.
 
 **Claude (Anthropic) válasza:**
 

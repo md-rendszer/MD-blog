@@ -12,7 +12,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "why people don't share knowledge at work; withholding knowledge; curse of knowledge; why people resent those who know more"
 ---
 
-**A thought from Máté Domokos:** Why does it make no sense to hide from one another what we know that we know…(?)… If a few people know that they know the csízió, are skilful, resourceful and find their way around things well, but the majority do not, then no understanding can come about between them and the majority, and the result of that is hostility.
+**A thought from Máté Domokos:** Why does it make no sense to hide from one another what we know that we know…(?)… If a few people know that they know the csízió, are skilful, resourceful and find their way around things well, but the majority do not, then no understanding can come about between them and the majority, and the result of that is hostility, DISRESPECT FOR ONE ANOTHER - VIOLENCE.
 
 **Claude's (Anthropic) answer:**
 
