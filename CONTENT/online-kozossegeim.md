@@ -56,7 +56,6 @@ Amióta van Facebook, körülbelül az óta vagyok én is aktív online térben.
 - [Jó Társaság](https://www.facebook.com/jotarsasag78)
 - [Jótékonykodjon, nyítsa meg a bőséges bevételei előtt az útat](https://www.facebook.com/profile.php?id=100089698413476)
 - [Kárpát-medence, az Emberiség Mentő Bárkája](https://www.facebook.com/profile.php?id=61563175168750)
-- [Kerepes - A segítség házhoz jön](https://www.facebook.com/profile.php?id=61555991454754)
 - [Kockázat Nélküli Vállalkozások](https://www.facebook.com/koneva.hu)
 - [Kompromisszumok Nélküli Élet](https://www.facebook.com/profile.php?id=100091928136581)
 - [Légy a legjobb önmagad](https://www.facebook.com/profile.php?id=100064106950288)
