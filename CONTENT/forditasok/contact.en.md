@@ -16,6 +16,10 @@ Mobile: [+36 70 8022843](tel:+36708022843)
 - [MD Implementation System](https://www.linkedin.com/company/145388523/)
 - [My personal profile, Máté Domokos](https://www.linkedin.com/in/mate-domokos-31204060/)
 
+## Instagram
+
+- [My personal profile, Máté Domokos](https://www.instagram.com/domokos.mate/)
+
 ## Facebook
 
 - [MD Implementation System](https://www.facebook.com/MDMegvalositoRendszer)

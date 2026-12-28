@@ -16,6 +16,10 @@ Mobil: [+36 70 8022843](tel:+36708022843)
 - [Realizačný systém MD](https://www.linkedin.com/company/145388523/)
 - [Môj osobný profil, Máté Domokos](https://www.linkedin.com/in/mate-domokos-31204060/)
 
+## Instagram
+
+- [Môj osobný profil, Máté Domokos](https://www.instagram.com/domokos.mate/)
+
 ## Facebook
 
 - [Realizačný systém MD](https://www.facebook.com/MDMegvalositoRendszer)

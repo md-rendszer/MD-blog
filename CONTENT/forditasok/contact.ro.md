@@ -16,6 +16,10 @@ Mobil: [+36 70 8022843](tel:+36708022843)
 - [Sistemul de Realizare MD](https://www.linkedin.com/company/145388523/)
 - [Profilul meu personal, Máté Domokos](https://www.linkedin.com/in/mate-domokos-31204060/)
 
+## Instagram
+
+- [Profilul meu personal, Máté Domokos](https://www.instagram.com/domokos.mate/)
+
 ## Facebook
 
 - [Sistemul de Realizare MD](https://www.facebook.com/MDMegvalositoRendszer)
