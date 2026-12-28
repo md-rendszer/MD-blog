@@ -18948,5 +18948,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/miert-ertelmetlen-dolog-eltitkolni-egymas-elol-a-tudva-tudast-400x225.avif 400w, /images/2026/miert-ertelmetlen-dolog-eltitkolni-egymas-elol-a-tudva-tudast-768x432.avif 768w, /images/2026/miert-ertelmetlen-dolog-eltitkolni-egymas-elol-a-tudva-tudast.avif 1024w"
+  },
+  "/images/2026/babaji-speak-to-me-400x462.avif": {
+    "width": 400,
+    "height": 462,
+    "srcset": "/images/2026/babaji-speak-to-me-400x462.avif 400w, /images/2026/babaji-speak-to-me-768x887.avif 768w, /images/2026/babaji-speak-to-me.avif 1024w"
+  },
+  "/images/2026/babaji-speak-to-me-768x887.avif": {
+    "width": 768,
+    "height": 887,
+    "srcset": "/images/2026/babaji-speak-to-me-400x462.avif 400w, /images/2026/babaji-speak-to-me-768x887.avif 768w, /images/2026/babaji-speak-to-me.avif 1024w"
+  },
+  "/images/2026/babaji-speak-to-me.avif": {
+    "width": 1024,
+    "height": 1183,
+    "srcset": "/images/2026/babaji-speak-to-me-400x462.avif 400w, /images/2026/babaji-speak-to-me-768x887.avif 768w, /images/2026/babaji-speak-to-me.avif 1024w"
+  },
+  "/images/2026/babaji-vorbeste-mi-400x462.avif": {
+    "width": 400,
+    "height": 462,
+    "srcset": "/images/2026/babaji-vorbeste-mi-400x462.avif 400w, /images/2026/babaji-vorbeste-mi-768x887.avif 768w, /images/2026/babaji-vorbeste-mi.avif 1024w"
+  },
+  "/images/2026/babaji-vorbeste-mi-768x887.avif": {
+    "width": 768,
+    "height": 887,
+    "srcset": "/images/2026/babaji-vorbeste-mi-400x462.avif 400w, /images/2026/babaji-vorbeste-mi-768x887.avif 768w, /images/2026/babaji-vorbeste-mi.avif 1024w"
+  },
+  "/images/2026/babaji-vorbeste-mi.avif": {
+    "width": 1024,
+    "height": 1183,
+    "srcset": "/images/2026/babaji-vorbeste-mi-400x462.avif 400w, /images/2026/babaji-vorbeste-mi-768x887.avif 768w, /images/2026/babaji-vorbeste-mi.avif 1024w"
+  },
+  "/images/2026/babaji-prehovor-ku-mne-400x462.avif": {
+    "width": 400,
+    "height": 462,
+    "srcset": "/images/2026/babaji-prehovor-ku-mne-400x462.avif 400w, /images/2026/babaji-prehovor-ku-mne-768x887.avif 768w, /images/2026/babaji-prehovor-ku-mne.avif 1024w"
+  },
+  "/images/2026/babaji-prehovor-ku-mne-768x887.avif": {
+    "width": 768,
+    "height": 887,
+    "srcset": "/images/2026/babaji-prehovor-ku-mne-400x462.avif 400w, /images/2026/babaji-prehovor-ku-mne-768x887.avif 768w, /images/2026/babaji-prehovor-ku-mne.avif 1024w"
+  },
+  "/images/2026/babaji-prehovor-ku-mne.avif": {
+    "width": 1024,
+    "height": 1183,
+    "srcset": "/images/2026/babaji-prehovor-ku-mne-400x462.avif 400w, /images/2026/babaji-prehovor-ku-mne-768x887.avif 768w, /images/2026/babaji-prehovor-ku-mne.avif 1024w"
   }
 }
