@@ -19233,5 +19233,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/len-malilinka-smuha-na-nej-sa-nam-posmykne-stastny-zivot-400x225.avif 400w, /images/2026/len-malilinka-smuha-na-nej-sa-nam-posmykne-stastny-zivot-768x432.avif 768w, /images/2026/len-malilinka-smuha-na-nej-sa-nam-posmykne-stastny-zivot.avif 1024w"
+  },
+  "/images/2026/md-truth-and-life-protection-protocol-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/md-truth-and-life-protection-protocol-400x300.avif 400w, /images/2026/md-truth-and-life-protection-protocol-768x576.avif 768w, /images/2026/md-truth-and-life-protection-protocol.avif 1024w"
+  },
+  "/images/2026/md-truth-and-life-protection-protocol-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/md-truth-and-life-protection-protocol-400x300.avif 400w, /images/2026/md-truth-and-life-protection-protocol-768x576.avif 768w, /images/2026/md-truth-and-life-protection-protocol.avif 1024w"
+  },
+  "/images/2026/md-truth-and-life-protection-protocol.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/md-truth-and-life-protection-protocol-400x300.avif 400w, /images/2026/md-truth-and-life-protection-protocol-768x576.avif 768w, /images/2026/md-truth-and-life-protection-protocol.avif 1024w"
+  },
+  "/images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii-400x300.avif 400w, /images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii-768x576.avif 768w, /images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii.avif 1024w"
+  },
+  "/images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii-400x300.avif 400w, /images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii-768x576.avif 768w, /images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii.avif 1024w"
+  },
+  "/images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii-400x300.avif 400w, /images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii-768x576.avif 768w, /images/2026/protocolul-md-de-protectie-a-adevarului-si-a-vietii.avif 1024w"
+  },
+  "/images/2026/protokol-md-na-ochranu-pravdy-a-zivota-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/protokol-md-na-ochranu-pravdy-a-zivota-400x300.avif 400w, /images/2026/protokol-md-na-ochranu-pravdy-a-zivota-768x576.avif 768w, /images/2026/protokol-md-na-ochranu-pravdy-a-zivota.avif 1024w"
+  },
+  "/images/2026/protokol-md-na-ochranu-pravdy-a-zivota-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/protokol-md-na-ochranu-pravdy-a-zivota-400x300.avif 400w, /images/2026/protokol-md-na-ochranu-pravdy-a-zivota-768x576.avif 768w, /images/2026/protokol-md-na-ochranu-pravdy-a-zivota.avif 1024w"
+  },
+  "/images/2026/protokol-md-na-ochranu-pravdy-a-zivota.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/protokol-md-na-ochranu-pravdy-a-zivota-400x300.avif 400w, /images/2026/protokol-md-na-ochranu-pravdy-a-zivota-768x576.avif 768w, /images/2026/protokol-md-na-ochranu-pravdy-a-zivota.avif 1024w"
   }
 }
