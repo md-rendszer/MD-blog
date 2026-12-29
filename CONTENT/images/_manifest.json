@@ -19323,5 +19323,50 @@
     "width": 1024,
     "height": 768,
     "srcset": "/images/2026/filmy-blizke-idealom-md-a-alebo-ich-skusajuce-ci-stojace-proti-nim-400x300.avif 400w, /images/2026/filmy-blizke-idealom-md-a-alebo-ich-skusajuce-ci-stojace-proti-nim-768x576.avif 768w, /images/2026/filmy-blizke-idealom-md-a-alebo-ich-skusajuce-ci-stojace-proti-nim.avif 1024w"
+  },
+  "/images/2026/md-implementation-system-2-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/md-implementation-system-2-400x300.avif 400w, /images/2026/md-implementation-system-2-768x576.avif 768w, /images/2026/md-implementation-system-2.avif 1024w"
+  },
+  "/images/2026/md-implementation-system-2-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/md-implementation-system-2-400x300.avif 400w, /images/2026/md-implementation-system-2-768x576.avif 768w, /images/2026/md-implementation-system-2.avif 1024w"
+  },
+  "/images/2026/md-implementation-system-2.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/md-implementation-system-2-400x300.avif 400w, /images/2026/md-implementation-system-2-768x576.avif 768w, /images/2026/md-implementation-system-2.avif 1024w"
+  },
+  "/images/2026/sistemul-de-realizare-md-2-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/sistemul-de-realizare-md-2-400x300.avif 400w, /images/2026/sistemul-de-realizare-md-2-768x576.avif 768w, /images/2026/sistemul-de-realizare-md-2.avif 1024w"
+  },
+  "/images/2026/sistemul-de-realizare-md-2-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/sistemul-de-realizare-md-2-400x300.avif 400w, /images/2026/sistemul-de-realizare-md-2-768x576.avif 768w, /images/2026/sistemul-de-realizare-md-2.avif 1024w"
+  },
+  "/images/2026/sistemul-de-realizare-md-2.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/sistemul-de-realizare-md-2-400x300.avif 400w, /images/2026/sistemul-de-realizare-md-2-768x576.avif 768w, /images/2026/sistemul-de-realizare-md-2.avif 1024w"
+  },
+  "/images/2026/realizacny-system-md-2-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/realizacny-system-md-2-400x300.avif 400w, /images/2026/realizacny-system-md-2-768x576.avif 768w, /images/2026/realizacny-system-md-2.avif 1024w"
+  },
+  "/images/2026/realizacny-system-md-2-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/realizacny-system-md-2-400x300.avif 400w, /images/2026/realizacny-system-md-2-768x576.avif 768w, /images/2026/realizacny-system-md-2.avif 1024w"
+  },
+  "/images/2026/realizacny-system-md-2.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/realizacny-system-md-2-400x300.avif 400w, /images/2026/realizacny-system-md-2-768x576.avif 768w, /images/2026/realizacny-system-md-2.avif 1024w"
   }
 }
