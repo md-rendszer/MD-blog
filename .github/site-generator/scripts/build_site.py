@@ -692,6 +692,7 @@ def layout(title: str, content: str, description: str = "", meta: dict | None = 
       <a href="https://www.youtube.com/@MD_Megvalosito_Rendszer">YouTube</a>
       <a href="https://www.linkedin.com/in/mate-domokos-31204060/">LinkedIn</a>
       <a href="https://www.instagram.com/domokos.mate/">Instagram</a>
+      <a href="https://www.tiktok.com/@133matedomokos">TikTok</a>
     </nav>
     <span>© Máté Domokos 2026 – MD. Minden jog fenntartva.</span>
   </footer>"""

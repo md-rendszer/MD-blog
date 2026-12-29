@@ -14,6 +14,7 @@ Amióta van Facebook, körülbelül az óta vagyok én is aktív online térben.
 - **LinkedIn:** [MD Megvalósító Rendszer](https://www.linkedin.com/company/145388523/)
 - **LinkedIn, személyes profilom:** [Máté Domokos](https://www.linkedin.com/in/mate-domokos-31204060/)
 - **Instagram, személyes profilom:** [Máté Domokos](https://www.instagram.com/domokos.mate/)
+- **TikTok, személyes profilom:** [Máté Domokos](https://www.tiktok.com/@133matedomokos)
 
 ---
 

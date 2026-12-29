@@ -2,6 +2,7 @@
 
 ## Tartalom
 
+- Máté Domokos TikTok-profilja elérhető a láblécekben, a Kapcsolat oldalon (négy nyelven) és az Online Közösségeim oldalon.
 - Új bejegyzés négy nyelven: „Csak egy iciri-piciri maszatolás…(?)… Ezen csúszik el a boldog életünk”, saját illusztrált borítóképpel.
 - A „Kerepes - A segítség házhoz jön” Facebook-oldal linkje kikerült a Kapcsolat és az Online Közösségeim oldalról.
 - Máté Domokos Instagram-profilja elérhető a láblécekben, a Kapcsolat oldalon (négy nyelven) és az Online Közösségeim oldalon.

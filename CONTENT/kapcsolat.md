@@ -16,6 +16,10 @@ Mobil: [+36 70 8022843](tel:+36708022843)
 
 - [Máté Domokos, személyes profilom](https://www.instagram.com/domokos.mate/)
 
+## TikTok
+
+- [Máté Domokos, személyes profilom](https://www.tiktok.com/@133matedomokos)
+
 ## **Facebook linkek**
 
 - [MD Megvalósító Rendszer](https://www.facebook.com/MDMegvalositoRendszer)
