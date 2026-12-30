@@ -2,7 +2,7 @@
 title: Az ember nem bűnös, csupán újra és újra elvéti a célt…(?)…
 date: 2026-12-30 17:40:00
 image: 2026/az-ember-nem-bunos-csupan-ujra-es-ujra-elveti-a-celt.avif
-image_alt: "Céltábla, körülötte több mellétalált nyílvessző, egy pedig a közepében áll. Felirat: Újra és újra elvéti a célt…(?)…"
+image_alt: "Céltábla, körülötte több mellétalált nyílvessző, egy pedig a közepében áll. Felirat: Újra és újra elvétjük a célt…(?)…"
 lead: "Az Újszövetség görög szava, amelyet bűnnek fordítunk, eredetileg azt jelentette: célt téveszteni. Mi az a cél, amelyet elvétünk, miért vétjük el újra és újra, és hogyan célozhatunk ma este egy kicsit pontosabban?"
 kerdes: "Hol vétetted el ma a célt, és mi lenne a következő, pontosabb lövésed?"
 kinek: "régóta bűnösnek érzed magad, és szeretnéd tudni, mit kezdhetsz azzal, amit elrontottál"
