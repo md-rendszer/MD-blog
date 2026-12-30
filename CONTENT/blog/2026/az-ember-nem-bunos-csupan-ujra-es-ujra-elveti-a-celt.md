@@ -1,5 +1,5 @@
 ---
-title: Az ember nem bűnös, csupán újra és újra elvéti a célt…(?)…
+title: Az ember nem bűnös, csupán újra és újra elvétjük a célt…(?)…
 date: 2026-12-30 17:40:00
 image: 2026/az-ember-nem-bunos-csupan-ujra-es-ujra-elveti-a-celt.avif
 image_alt: "Céltábla, körülötte több mellétalált nyílvessző, egy pedig a közepében áll. Felirat: Újra és újra elvétjük a célt…(?)…"
@@ -10,7 +10,7 @@ tema: hit-es-biblia
 kereses: "mit jelent a bűn szó eredetileg; hamartia jelentése; bűn görögül célt téveszteni; bűntudat feldolgozása; mi az ember célja a Földön"
 ---
 
-**Máté Domokos gondolata:** Az ember nem bűnös, csupán újra és újra elvéti a célt…(?)…
+**Máté Domokos gondolata:** Az ember nem bűnös, csupán újra és újra elvétjük a célt…(?)…
 
 A „cél” a Földön az, hogy az ember formájú lény, miután leszületik, kibontsa, megmutassa, nyilvánvalóvá tegye a teljes értékű emberiségét, Rendeltetett Méltóságát. Ezt ösztönlényként újra és újra elvéti, mert majdhogynem mindig ösztönök által uralt emberi lények közé születik. A szemei előtt járó példákat, mintákat követve többnyire ő maga is azokhoz hasonlatos ösztönlényként fog „működni”.
 
