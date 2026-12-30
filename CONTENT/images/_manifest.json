@@ -19458,5 +19458,50 @@
     "width": 1024,
     "height": 768,
     "srcset": "/images/2026/milosrdenstvo-milost-nie-je-odmena-400x300.avif 400w, /images/2026/milosrdenstvo-milost-nie-je-odmena-768x576.avif 768w, /images/2026/milosrdenstvo-milost-nie-je-odmena.avif 1024w"
+  },
+  "/images/2026/in-the-captivity-of-illusion-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/in-the-captivity-of-illusion-400x300.avif 400w, /images/2026/in-the-captivity-of-illusion-768x576.avif 768w, /images/2026/in-the-captivity-of-illusion.avif 1024w"
+  },
+  "/images/2026/in-the-captivity-of-illusion-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/in-the-captivity-of-illusion-400x300.avif 400w, /images/2026/in-the-captivity-of-illusion-768x576.avif 768w, /images/2026/in-the-captivity-of-illusion.avif 1024w"
+  },
+  "/images/2026/in-the-captivity-of-illusion.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/in-the-captivity-of-illusion-400x300.avif 400w, /images/2026/in-the-captivity-of-illusion-768x576.avif 768w, /images/2026/in-the-captivity-of-illusion.avif 1024w"
+  },
+  "/images/2026/in-captivitatea-iluziei-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/in-captivitatea-iluziei-400x300.avif 400w, /images/2026/in-captivitatea-iluziei-768x576.avif 768w, /images/2026/in-captivitatea-iluziei.avif 1024w"
+  },
+  "/images/2026/in-captivitatea-iluziei-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/in-captivitatea-iluziei-400x300.avif 400w, /images/2026/in-captivitatea-iluziei-768x576.avif 768w, /images/2026/in-captivitatea-iluziei.avif 1024w"
+  },
+  "/images/2026/in-captivitatea-iluziei.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/in-captivitatea-iluziei-400x300.avif 400w, /images/2026/in-captivitatea-iluziei-768x576.avif 768w, /images/2026/in-captivitatea-iluziei.avif 1024w"
+  },
+  "/images/2026/v-zajati-iluzie-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/v-zajati-iluzie-400x300.avif 400w, /images/2026/v-zajati-iluzie-768x576.avif 768w, /images/2026/v-zajati-iluzie.avif 1024w"
+  },
+  "/images/2026/v-zajati-iluzie-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/v-zajati-iluzie-400x300.avif 400w, /images/2026/v-zajati-iluzie-768x576.avif 768w, /images/2026/v-zajati-iluzie.avif 1024w"
+  },
+  "/images/2026/v-zajati-iluzie.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/v-zajati-iluzie-400x300.avif 400w, /images/2026/v-zajati-iluzie-768x576.avif 768w, /images/2026/v-zajati-iluzie.avif 1024w"
   }
 }
