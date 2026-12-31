@@ -19893,5 +19893,50 @@
     "width": 1024,
     "height": 768,
     "srcset": "/images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-400x300.avif 400w, /images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-768x576.avif 768w, /images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes.avif 1024w"
+  },
+  "/images/2026/when-the-servant-becomes-the-ruler-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/when-the-servant-becomes-the-ruler-400x300.avif 400w, /images/2026/when-the-servant-becomes-the-ruler-768x576.avif 768w, /images/2026/when-the-servant-becomes-the-ruler.avif 1024w"
+  },
+  "/images/2026/when-the-servant-becomes-the-ruler-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/when-the-servant-becomes-the-ruler-400x300.avif 400w, /images/2026/when-the-servant-becomes-the-ruler-768x576.avif 768w, /images/2026/when-the-servant-becomes-the-ruler.avif 1024w"
+  },
+  "/images/2026/when-the-servant-becomes-the-ruler.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/when-the-servant-becomes-the-ruler-400x300.avif 400w, /images/2026/when-the-servant-becomes-the-ruler-768x576.avif 768w, /images/2026/when-the-servant-becomes-the-ruler.avif 1024w"
+  },
+  "/images/2026/cand-slujitorul-devine-stapan-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/cand-slujitorul-devine-stapan-400x300.avif 400w, /images/2026/cand-slujitorul-devine-stapan-768x576.avif 768w, /images/2026/cand-slujitorul-devine-stapan.avif 1024w"
+  },
+  "/images/2026/cand-slujitorul-devine-stapan-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/cand-slujitorul-devine-stapan-400x300.avif 400w, /images/2026/cand-slujitorul-devine-stapan-768x576.avif 768w, /images/2026/cand-slujitorul-devine-stapan.avif 1024w"
+  },
+  "/images/2026/cand-slujitorul-devine-stapan.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/cand-slujitorul-devine-stapan-400x300.avif 400w, /images/2026/cand-slujitorul-devine-stapan-768x576.avif 768w, /images/2026/cand-slujitorul-devine-stapan.avif 1024w"
+  },
+  "/images/2026/ked-sa-zo-sluhu-stane-vladca-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/ked-sa-zo-sluhu-stane-vladca-400x300.avif 400w, /images/2026/ked-sa-zo-sluhu-stane-vladca-768x576.avif 768w, /images/2026/ked-sa-zo-sluhu-stane-vladca.avif 1024w"
+  },
+  "/images/2026/ked-sa-zo-sluhu-stane-vladca-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/ked-sa-zo-sluhu-stane-vladca-400x300.avif 400w, /images/2026/ked-sa-zo-sluhu-stane-vladca-768x576.avif 768w, /images/2026/ked-sa-zo-sluhu-stane-vladca.avif 1024w"
+  },
+  "/images/2026/ked-sa-zo-sluhu-stane-vladca.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/ked-sa-zo-sluhu-stane-vladca-400x300.avif 400w, /images/2026/ked-sa-zo-sluhu-stane-vladca-768x576.avif 768w, /images/2026/ked-sa-zo-sluhu-stane-vladca.avif 1024w"
   }
 }
