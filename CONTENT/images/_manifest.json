@@ -19803,5 +19803,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/aj-my-sme-sa-stali-indianmi-kam-sa-stratilo-co-vedeli-pradedovia-400x225.avif 400w, /images/2026/aj-my-sme-sa-stali-indianmi-kam-sa-stratilo-co-vedeli-pradedovia-768x432.avif 768w, /images/2026/aj-my-sme-sa-stali-indianmi-kam-sa-stratilo-co-vedeli-pradedovia.avif 1024w"
+  },
+  "/images/2026/cassandras-warning-and-noahs-ark-400x120.avif": {
+    "width": 400,
+    "height": 120,
+    "srcset": "/images/2026/cassandras-warning-and-noahs-ark-400x120.avif 400w, /images/2026/cassandras-warning-and-noahs-ark-768x231.avif 768w, /images/2026/cassandras-warning-and-noahs-ark.avif 1024w"
+  },
+  "/images/2026/cassandras-warning-and-noahs-ark-768x231.avif": {
+    "width": 768,
+    "height": 231,
+    "srcset": "/images/2026/cassandras-warning-and-noahs-ark-400x120.avif 400w, /images/2026/cassandras-warning-and-noahs-ark-768x231.avif 768w, /images/2026/cassandras-warning-and-noahs-ark.avif 1024w"
+  },
+  "/images/2026/cassandras-warning-and-noahs-ark.avif": {
+    "width": 1024,
+    "height": 308,
+    "srcset": "/images/2026/cassandras-warning-and-noahs-ark-400x120.avif 400w, /images/2026/cassandras-warning-and-noahs-ark-768x231.avif 768w, /images/2026/cassandras-warning-and-noahs-ark.avif 1024w"
+  },
+  "/images/2026/avertismentul-casandrei-si-arca-lui-noe-400x120.avif": {
+    "width": 400,
+    "height": 120,
+    "srcset": "/images/2026/avertismentul-casandrei-si-arca-lui-noe-400x120.avif 400w, /images/2026/avertismentul-casandrei-si-arca-lui-noe-768x231.avif 768w, /images/2026/avertismentul-casandrei-si-arca-lui-noe.avif 1024w"
+  },
+  "/images/2026/avertismentul-casandrei-si-arca-lui-noe-768x231.avif": {
+    "width": 768,
+    "height": 231,
+    "srcset": "/images/2026/avertismentul-casandrei-si-arca-lui-noe-400x120.avif 400w, /images/2026/avertismentul-casandrei-si-arca-lui-noe-768x231.avif 768w, /images/2026/avertismentul-casandrei-si-arca-lui-noe.avif 1024w"
+  },
+  "/images/2026/avertismentul-casandrei-si-arca-lui-noe.avif": {
+    "width": 1024,
+    "height": 308,
+    "srcset": "/images/2026/avertismentul-casandrei-si-arca-lui-noe-400x120.avif 400w, /images/2026/avertismentul-casandrei-si-arca-lui-noe-768x231.avif 768w, /images/2026/avertismentul-casandrei-si-arca-lui-noe.avif 1024w"
+  },
+  "/images/2026/varovanie-kasandry-a-noemova-archa-400x120.avif": {
+    "width": 400,
+    "height": 120,
+    "srcset": "/images/2026/varovanie-kasandry-a-noemova-archa-400x120.avif 400w, /images/2026/varovanie-kasandry-a-noemova-archa-768x231.avif 768w, /images/2026/varovanie-kasandry-a-noemova-archa.avif 1024w"
+  },
+  "/images/2026/varovanie-kasandry-a-noemova-archa-768x231.avif": {
+    "width": 768,
+    "height": 231,
+    "srcset": "/images/2026/varovanie-kasandry-a-noemova-archa-400x120.avif 400w, /images/2026/varovanie-kasandry-a-noemova-archa-768x231.avif 768w, /images/2026/varovanie-kasandry-a-noemova-archa.avif 1024w"
+  },
+  "/images/2026/varovanie-kasandry-a-noemova-archa.avif": {
+    "width": 1024,
+    "height": 308,
+    "srcset": "/images/2026/varovanie-kasandry-a-noemova-archa-400x120.avif 400w, /images/2026/varovanie-kasandry-a-noemova-archa-768x231.avif 768w, /images/2026/varovanie-kasandry-a-noemova-archa.avif 1024w"
   }
 }
