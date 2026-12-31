@@ -19848,5 +19848,50 @@
     "width": 1024,
     "height": 308,
     "srcset": "/images/2026/varovanie-kasandry-a-noemova-archa-400x120.avif 400w, /images/2026/varovanie-kasandry-a-noemova-archa-768x231.avif 768w, /images/2026/varovanie-kasandry-a-noemova-archa.avif 1024w"
+  },
+  "/images/2026/will-tomorrow-be-ours-but-we-need-today-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/will-tomorrow-be-ours-but-we-need-today-400x300.avif 400w, /images/2026/will-tomorrow-be-ours-but-we-need-today-768x576.avif 768w, /images/2026/will-tomorrow-be-ours-but-we-need-today.avif 1024w"
+  },
+  "/images/2026/will-tomorrow-be-ours-but-we-need-today-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/will-tomorrow-be-ours-but-we-need-today-400x300.avif 400w, /images/2026/will-tomorrow-be-ours-but-we-need-today-768x576.avif 768w, /images/2026/will-tomorrow-be-ours-but-we-need-today.avif 1024w"
+  },
+  "/images/2026/will-tomorrow-be-ours-but-we-need-today.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/will-tomorrow-be-ours-but-we-need-today-400x300.avif 400w, /images/2026/will-tomorrow-be-ours-but-we-need-today-768x576.avif 768w, /images/2026/will-tomorrow-be-ours-but-we-need-today.avif 1024w"
+  },
+  "/images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi-400x300.avif 400w, /images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi-768x576.avif 768w, /images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi.avif 1024w"
+  },
+  "/images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi-400x300.avif 400w, /images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi-768x576.avif 768w, /images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi.avif 1024w"
+  },
+  "/images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi-400x300.avif 400w, /images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi-768x576.avif 768w, /images/2026/maine-va-fi-al-nostru-dar-noua-ne-trebuie-azi.avif 1024w"
+  },
+  "/images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-400x300.avif 400w, /images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-768x576.avif 768w, /images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes.avif 1024w"
+  },
+  "/images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-400x300.avif 400w, /images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-768x576.avif 768w, /images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes.avif 1024w"
+  },
+  "/images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-400x300.avif 400w, /images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes-768x576.avif 768w, /images/2026/zajtrajsok-bude-nas-ale-my-potrebujeme-dnes.avif 1024w"
   }
 }
