@@ -20043,5 +20043,50 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2026/po-2180-prispevkoch-co-si-spatne-zmerat-na-konci-roka-400x225.avif 400w, /images/2026/po-2180-prispevkoch-co-si-spatne-zmerat-na-konci-roka-768x432.avif 768w, /images/2026/po-2180-prispevkoch-co-si-spatne-zmerat-na-konci-roka.avif 1024w"
+  },
+  "/images/2026/because-of-my-personal-involvement-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/because-of-my-personal-involvement-400x300.avif 400w, /images/2026/because-of-my-personal-involvement-768x576.avif 768w, /images/2026/because-of-my-personal-involvement.avif 1024w"
+  },
+  "/images/2026/because-of-my-personal-involvement-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/because-of-my-personal-involvement-400x300.avif 400w, /images/2026/because-of-my-personal-involvement-768x576.avif 768w, /images/2026/because-of-my-personal-involvement.avif 1024w"
+  },
+  "/images/2026/because-of-my-personal-involvement.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/because-of-my-personal-involvement-400x300.avif 400w, /images/2026/because-of-my-personal-involvement-768x576.avif 768w, /images/2026/because-of-my-personal-involvement.avif 1024w"
+  },
+  "/images/2026/din-cauza-implicarii-mele-personale-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/din-cauza-implicarii-mele-personale-400x300.avif 400w, /images/2026/din-cauza-implicarii-mele-personale-768x576.avif 768w, /images/2026/din-cauza-implicarii-mele-personale.avif 1024w"
+  },
+  "/images/2026/din-cauza-implicarii-mele-personale-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/din-cauza-implicarii-mele-personale-400x300.avif 400w, /images/2026/din-cauza-implicarii-mele-personale-768x576.avif 768w, /images/2026/din-cauza-implicarii-mele-personale.avif 1024w"
+  },
+  "/images/2026/din-cauza-implicarii-mele-personale.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/din-cauza-implicarii-mele-personale-400x300.avif 400w, /images/2026/din-cauza-implicarii-mele-personale-768x576.avif 768w, /images/2026/din-cauza-implicarii-mele-personale.avif 1024w"
+  },
+  "/images/2026/pre-moju-osobnu-zainteresovanost-400x300.avif": {
+    "width": 400,
+    "height": 300,
+    "srcset": "/images/2026/pre-moju-osobnu-zainteresovanost-400x300.avif 400w, /images/2026/pre-moju-osobnu-zainteresovanost-768x576.avif 768w, /images/2026/pre-moju-osobnu-zainteresovanost.avif 1024w"
+  },
+  "/images/2026/pre-moju-osobnu-zainteresovanost-768x576.avif": {
+    "width": 768,
+    "height": 576,
+    "srcset": "/images/2026/pre-moju-osobnu-zainteresovanost-400x300.avif 400w, /images/2026/pre-moju-osobnu-zainteresovanost-768x576.avif 768w, /images/2026/pre-moju-osobnu-zainteresovanost.avif 1024w"
+  },
+  "/images/2026/pre-moju-osobnu-zainteresovanost.avif": {
+    "width": 1024,
+    "height": 768,
+    "srcset": "/images/2026/pre-moju-osobnu-zainteresovanost-400x300.avif 400w, /images/2026/pre-moju-osobnu-zainteresovanost-768x576.avif 768w, /images/2026/pre-moju-osobnu-zainteresovanost.avif 1024w"
   }
 }
