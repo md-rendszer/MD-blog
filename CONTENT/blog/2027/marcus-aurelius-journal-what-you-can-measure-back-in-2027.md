@@ -20,7 +20,7 @@ Beside one of the books of Marcus Aurelius's notes, a short remark has survived:
 
 Domi's first sentence holds up. The video has a good feel for the essence, but it has made up several of the details.
 
-**The essence in one sentence:** Marcus Aurelius reminded himself of the same things again and again because he needed it again and again, and in this he was just like you and me.
+**The essence in one sentence:** Marcus Aurelius reminded himself of the same things again and again because he needed it again and again, and in this he was as human as you are.
 
 ## How much of the video is true?
 

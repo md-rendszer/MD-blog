@@ -20,7 +20,7 @@ Pri jednej z kníh zápiskov Marca Aurelia sa zachovala krátka poznámka: u Kv�
 
 Domiho prvá veta obstojí. Video dobre cíti podstatu, no viaceré podrobnosti si primyslelo.
 
-**Podstata v jednej vete:** Marcus Aurelius si stále znova pripomínal to isté, lebo to stále znova potreboval, a v tom bol rovnaký ako ty aj ja.
+**Podstata v jednej vete:** Marcus Aurelius si stále znova pripomínal to isté, lebo to stále znova potreboval, a v tom bol rovnaký človek ako ty.
 
 ## Čo je na videu pravda?
 

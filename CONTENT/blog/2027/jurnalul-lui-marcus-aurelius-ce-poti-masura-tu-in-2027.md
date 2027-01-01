@@ -20,7 +20,7 @@ Lângă una dintre cărțile însemnărilor lui Marcus Aurelius s-a păstrat o s
 
 Prima propoziție a lui Domi stă în picioare. Videoclipul simte bine esența, dar a născocit mai multe amănunte.
 
-**Esența într-o propoziție:** Marcus Aurelius își amintea mereu aceleași lucruri pentru că avea mereu nevoie de ele, iar în privința aceasta era la fel ca tine și ca mine.
+**Esența într-o propoziție:** Marcus Aurelius își amintea mereu aceleași lucruri pentru că avea mereu nevoie de ele, iar în privința aceasta era om la fel ca tine.
 
 ## Ce este adevărat din videoclip?
 

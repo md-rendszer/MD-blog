@@ -18,7 +18,7 @@ Marcus Aurelius feljegyzéseinek egyik könyve mellett ez a rövid megjegyzés m
 
 Domi első mondata megállja a helyét. A videó a lényeget jól érzi, de több részletet hozzáköltött.
 
-**A lényeg egy mondatban:** Marcus Aurelius újra meg újra ugyanarra emlékeztette magát, mert újra meg újra szüksége volt rá, és ebben ugyanolyan volt, mint te meg én.
+**A lényeg egy mondatban:** Marcus Aurelius újra meg újra ugyanarra emlékeztette magát, mert újra meg újra szüksége volt rá, és ebben ugyanolyan ember volt, mint te.
 
 ## Mi igaz a videóból?
 
@@ -36,7 +36,7 @@ A legfontosabb mondata szerintem az, amelyik a videó állítását is helyre te
 
 ## Akkor ki írta le az esti önvizsgálatot?
 
-Az esti számadásról Seneca hagyott ránk részletes leírást, bő száz évvel korábban. A szokást Sextius nevű filozófustól vette át, aki lefekvéskor megkérdezte magától: melyik rossz szokásodat gyógyítottad ma, melyik hibádnak álltál ellent, miben lettél jobb?
+Az esti számadásról Seneca hagyott ránk részletes leírást, bő száz évvel korábban. A szokást egy Sextius nevű filozófustól vette át, aki lefekvéskor megkérdezte magától: melyik rossz szokásodat gyógyítottad ma, melyik hibádnak álltál ellent, miben lettél jobb?
 
 Seneca megvárta, amíg kiviszik a lámpát és a felesége elhallgat. Aztán végigment az egész napján, és semmit nem titkolt el maga előtt. Amikor hibát talált, azt mondta magának: most megbocsátok, de többször ne tedd.
 
