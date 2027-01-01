@@ -1627,6 +1627,11 @@ def write_page(
     if not (meta or {}).get("versions"):
         route = f"/{path.parent.relative_to(OUTPUT).as_posix()}/"
         versions = kezdolap.oldal_valtozatok(sys.modules[__name__], route)
+        if not meta and "noindex" not in head_extra and 'rel="canonical"' not in head_extra:
+            # Minden önálló, téma- és lapozóoldal megnevezi a saját hivatalos címét (2027. január):
+            # enélkül a Google „párhuzamos oldal” hibát jelez, és maga választ címet.
+            url = html.escape(f"{SITE_URL}{BASE_PATH}{urllib.parse.quote(route, safe='/-_.~')}", quote=True)
+            head_extra = f'<link rel="canonical" href="{url}">\n  {head_extra}'.rstrip()
     path = filesystem_path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(layout(title, content, description, meta, head_extra, lang, versions), encoding="utf-8")
