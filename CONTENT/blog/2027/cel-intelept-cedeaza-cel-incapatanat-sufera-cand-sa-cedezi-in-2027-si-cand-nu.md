@@ -77,6 +77,8 @@ Zicala îți ia și ție o povară de pe umeri. Ajunge să spui limpede ceea ce 
 
 După Domi, drumul nu se termină aici: cine știe că știe înțelege lucrurile și este în stare să se și poarte după ele. Să auzi, să vezi, să înțelegi, apoi să trăiești așa. Mulți spun pe de rost zicala despre cedare. Dacă [știu că o știu](/blog/crezi-ca-stii-sau-stii-ca-stii/) se vede la următoarea lor ceartă.
 
+*Cine doar crede că are dreptate trebuie să-și apere dreptatea. Cine știe că știe poate slăbi frânghia, pentru că adevărul rămâne și așa adevăr.*
+
 ## LAMPA: de ce frânghie trag acum?
 
 Gândește-te la o ceartă care încă e vie în tine. După [principiul LĂMPII](https://mdmegvalositorendszer.hu/ro/glosar/), doar privește-o, fără să judeci:

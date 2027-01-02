@@ -77,6 +77,8 @@ Porekadlo aj z teba sníma bremeno. Stačí, keď zrozumiteľne povieš, čo vid
 
 Podľa Domiho sa cesta tu ešte nekončí: kto vie, že vie, ten veciam aj rozumie a je schopný sa podľa nich aj správať. Počuť, vidieť, porozumieť a potom tak žiť. Porekadlo o ustupovaní vedia mnohí naspamäť. Či naozaj [vedia, že ho vedia](/blog/myslis-si-ze-vies-alebo-vies-ze-vies/), sa ukáže v ich najbližšom spore.
 
+*Kto si len myslí, že má pravdu, musí si ju brániť. Kto vie, že vie, môže povoliť lano, lebo pravda aj tak zostane pravdou.*
+
 ## LAMPA: za čo práve ťahám?
 
 Spomeň si na spor, ktorý v tebe stále žije. Podľa [princípu LAMPY](https://mdmegvalositorendszer.hu/sk/slovnik-pojmov/) sa naň iba pozri, bez odsudzovania:

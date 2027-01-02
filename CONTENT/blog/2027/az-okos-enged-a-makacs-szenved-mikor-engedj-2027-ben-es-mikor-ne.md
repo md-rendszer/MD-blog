@@ -75,6 +75,8 @@ A mondás téged is felment egy teher alól. Amit igaznak látsz, azt elég ért
 
 Domi szerint az út itt még nem ér véget: aki tudva tudja, az érti is a dolgokat, és képes is azok szerint viselkedni. Hallani, látni, érteni, aztán úgy élni. Az engedésről szóló mondást sokan kívülről fújják. Hogy [tudva tudják-e](/blog/azt-hiszed-hogy-tudod-vagy-tudva-tudod/), az a következő vitájukban derül ki.
 
+*Aki csak hiszi az igazát, annak meg kell védenie. Aki tudva tudja, az engedhet a húzáson, mert az igaz attól még igaz marad.*
+
 ## LÁMPA: mit húzok éppen?
 
 Gondolj egy vitára, amelyik most is benned van. A [LÁMPA-elv](https://mdmegvalositorendszer.hu/fogalomtar/) szerint csak nézd meg, ítélkezés nélkül:

@@ -77,6 +77,8 @@ The saying also lifts a burden from you. It is enough to say clearly what you se
 
 For Domi the path does not end here: whoever knows that they know also understands things, and is able to behave accordingly. To hear, to see, to understand, and then to live that way. Many people can recite the saying about yielding by heart. Whether they [know that they know it](/blog/do-you-think-you-know-or-do-you-know-that-you-know/) will show in their next argument.
 
+*Those who only believe they are right have to defend it. Those who know that they know can ease the pull, because what is true remains true all the same.*
+
 ## LAMP: what am I pulling right now?
 
 Think of an argument that is still alive in you. Following the [LAMP principle](https://mdmegvalositorendszer.hu/en/glossary/), simply look at it, without judging:
