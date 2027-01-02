@@ -12,7 +12,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "when to give in in an argument; stubborn or consistent; how to end an argument; how to deal with stubborn people; the wiser one yields meaning"
 ---
 
-**The thought of Máté Domokos:** The wise yield, the stubborn suffer…(?)… And on the other hand: whoever has ears, let them hear, and whoever has eyes, let them see as well!
+**The thought of Máté Domokos:** The wise yield, the stubborn suffer…(?)… And on the other hand: whoever has ears, let them hear, and whoever has eyes, let them see as well! And whoever knows that they know also understands things, can make use of them, and is able to behave accordingly!
 
 **Claude's (Anthropic) answer:**
 
@@ -74,6 +74,8 @@ Domi added this to the saying too. Its first half comes from the Bible: Jesus en
 Yielding begins here as well. People who are pulling the rope are busy wording their own answer and hear hardly anything of the other person. Those who stop for a moment hear the sentence, and see behind it a human being who may be afraid, tired or hurt.
 
 The saying also lifts a burden from you. It is enough to say clearly what you see as true. Hearing it is up to the other person, in their own time.
+
+For Domi the path does not end here: whoever knows that they know also understands things, and is able to behave accordingly. To hear, to see, to understand, and then to live that way. Many people can recite the saying about yielding by heart. Whether they [know that they know it](/blog/do-you-think-you-know-or-do-you-know-that-you-know/) will show in their next argument.
 
 ## LAMP: what am I pulling right now?
 

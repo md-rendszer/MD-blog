@@ -10,7 +10,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "okos enged szamár szenved jelentése; mikor engedjek egy vitában; makacsság vagy következetesség; hogyan zárjak le egy vitát; makacs emberrel hogyan bánjak"
 ---
 
-**Máté Domokos gondolata:** Az okos enged, a makacs szenved…(?)… Más részről: akinek van füle, hallja, akinek van szeme, látja is!
+**Máté Domokos gondolata:** Az okos enged, a makacs szenved…(?)… Más részről: akinek van füle, hallja, akinek van szeme, látja is! És aki tudva tudja, az érti is a dolgokat, és élni is tud azokkal, meg is tudja, képes is azok szerint viselkedni!
 
 **Claude (Anthropic) válasza:**
 
@@ -72,6 +72,8 @@ Domi ezt is hozzátette a mondáshoz. Az első fele bibliai eredetű: Jézus tö
 Az engedés is itt kezdődik. Aki húzza a kötelet, az közben a saját válaszát fogalmazza, és a másikból alig hall valamit. Aki egy pillanatra abbahagyja, az meghallja a mondatot, és meglátja mögötte az embert, aki talán fél, fáradt vagy megbántott.
 
 A mondás téged is felment egy teher alól. Amit igaznak látsz, azt elég érthetően elmondanod. Meghallani a másiknak kell, a saját idejében.
+
+Domi szerint az út itt még nem ér véget: aki tudva tudja, az érti is a dolgokat, és képes is azok szerint viselkedni. Hallani, látni, érteni, aztán úgy élni. Az engedésről szóló mondást sokan kívülről fújják. Hogy [tudva tudják-e](/blog/azt-hiszed-hogy-tudod-vagy-tudva-tudod/), az a következő vitájukban derül ki.
 
 ## LÁMPA: mit húzok éppen?
 

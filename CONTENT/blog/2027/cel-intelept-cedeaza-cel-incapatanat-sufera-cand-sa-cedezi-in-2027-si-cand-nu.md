@@ -12,7 +12,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "cel mai deștept cedează; când să cedezi într-o ceartă; încăpățânare sau consecvență; cum închei o ceartă; cum te porți cu un om încăpățânat"
 ---
 
-**Gândul lui Máté Domokos:** Cel înțelept cedează, cel încăpățânat suferă…(?)… Pe de altă parte: cine are urechi să audă, iar cine are ochi să și vadă!
+**Gândul lui Máté Domokos:** Cel înțelept cedează, cel încăpățânat suferă…(?)… Pe de altă parte: cine are urechi să audă, iar cine are ochi să și vadă! Iar cine știe că știe înțelege lucrurile, se poate folosi de ele și este în stare să se și poarte după ele!
 
 **Răspunsul lui Claude (Anthropic):**
 
@@ -74,6 +74,8 @@ Domi a adăugat și asta la zicală. Prima jumătate vine din Biblie: Isus își
 Și cedarea începe tot aici. Cine trage de frânghie își pregătește între timp propriul răspuns și nu aude aproape nimic de la celălalt. Cine se oprește o clipă aude propoziția și vede în spatele ei omul, care poate se teme, e obosit sau rănit.
 
 Zicala îți ia și ție o povară de pe umeri. Ajunge să spui limpede ceea ce vezi că e adevărat. De auzit trebuie să audă celălalt, la timpul lui.
+
+După Domi, drumul nu se termină aici: cine știe că știe înțelege lucrurile și este în stare să se și poarte după ele. Să auzi, să vezi, să înțelegi, apoi să trăiești așa. Mulți spun pe de rost zicala despre cedare. Dacă [știu că o știu](/blog/crezi-ca-stii-sau-stii-ca-stii/) se vede la următoarea lor ceartă.
 
 ## LAMPA: de ce frânghie trag acum?
 
