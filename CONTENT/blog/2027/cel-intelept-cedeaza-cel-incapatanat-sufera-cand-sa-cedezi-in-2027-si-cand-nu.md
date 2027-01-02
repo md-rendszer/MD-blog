@@ -46,7 +46,7 @@ De aceea merită să deosebești ce lași jos de ce păstrezi:
 |---|---|
 | Ultimul cuvânt. | Adevărul pe care l-ai spus liniștit. |
 | Dorința ca celălalt să înțeleagă chiar acum. | Limita ta care a fost încălcată. |
-| Tonul ridicat și replica tăioasă. | Cuvântul pe care ți l-ai dat. |
+| Tonul ridicat și replica tăioasă. | Cuvântul dat celuilalt. |
 | Propria idee, când auzi un argument mai bun. | Cinstea elementară, fiindcă ea nu se negociază. |
 
 Dacă cineva te lovește, te amenință sau te ține în frică, zicala aceasta nu se aplică. Acolo pasul înțelept este siguranța: pleacă, dacă poți, și cere ajutor.
