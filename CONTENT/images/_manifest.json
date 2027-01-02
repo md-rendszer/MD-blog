@@ -20748,5 +20748,65 @@
     "width": 1024,
     "height": 576,
     "srcset": "/images/2027/v-roku-2027-mozes-vymaxovat-vlastnu-postavu-400x225.avif 400w, /images/2027/v-roku-2027-mozes-vymaxovat-vlastnu-postavu-768x432.avif 768w, /images/2027/v-roku-2027-mozes-vymaxovat-vlastnu-postavu.avif 1024w"
+  },
+  "/images/2027/do-what-you-can-with-what-you-have-where-you-are-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2027/do-what-you-can-with-what-you-have-where-you-are-400x225.avif 400w, /images/2027/do-what-you-can-with-what-you-have-where-you-are-768x432.avif 768w, /images/2027/do-what-you-can-with-what-you-have-where-you-are.avif 1024w"
+  },
+  "/images/2027/do-what-you-can-with-what-you-have-where-you-are-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2027/do-what-you-can-with-what-you-have-where-you-are-400x225.avif 400w, /images/2027/do-what-you-can-with-what-you-have-where-you-are-768x432.avif 768w, /images/2027/do-what-you-can-with-what-you-have-where-you-are.avif 1024w"
+  },
+  "/images/2027/do-what-you-can-with-what-you-have-where-you-are.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2027/do-what-you-can-with-what-you-have-where-you-are-400x225.avif 400w, /images/2027/do-what-you-can-with-what-you-have-where-you-are-768x432.avif 768w, /images/2027/do-what-you-can-with-what-you-have-where-you-are.avif 1024w"
+  },
+  "/images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti-400x225.avif 400w, /images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti-768x432.avif 768w, /images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti.avif 1024w"
+  },
+  "/images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti-400x225.avif 400w, /images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti-768x432.avif 768w, /images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti.avif 1024w"
+  },
+  "/images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti-400x225.avif 400w, /images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti-768x432.avif 768w, /images/2027/fa-ce-poti-cu-ce-ai-acolo-unde-esti.avif 1024w"
+  },
+  "/images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy-400x225.avif 400w, /images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy-768x432.avif 768w, /images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy.avif 1024w"
+  },
+  "/images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy-400x225.avif 400w, /images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy-768x432.avif 768w, /images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy.avif 1024w"
+  },
+  "/images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy-400x225.avif 400w, /images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy-768x432.avif 768w, /images/2027/tedd-meg-azt-amit-tudsz-azzal-amid-van-ott-ahol-vagy.avif 1024w"
+  },
+  "/images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si-400x225.avif": {
+    "width": 400,
+    "height": 225,
+    "srcset": "/images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si-400x225.avif 400w, /images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si-768x432.avif 768w, /images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si.avif 1024w"
+  },
+  "/images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si-768x432.avif": {
+    "width": 768,
+    "height": 432,
+    "srcset": "/images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si-400x225.avif 400w, /images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si-768x432.avif 768w, /images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si.avif 1024w"
+  },
+  "/images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si.avif": {
+    "width": 1024,
+    "height": 576,
+    "srcset": "/images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si-400x225.avif 400w, /images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si-768x432.avif 768w, /images/2027/urob-co-mozes-s-tym-co-mas-tam-kde-si.avif 1024w"
   }
 }
