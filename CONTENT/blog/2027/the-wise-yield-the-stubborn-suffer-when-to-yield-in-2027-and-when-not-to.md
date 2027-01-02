@@ -12,7 +12,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "when to give in in an argument; stubborn or consistent; how to end an argument; how to deal with stubborn people; the wiser one yields meaning"
 ---
 
-**The thought of Máté Domokos:** The wise yield, the stubborn suffer…(?)…
+**The thought of Máté Domokos:** The wise yield, the stubborn suffer…(?)… And on the other hand: whoever has ears, let them hear, and whoever has eyes, let them see as well!
 
 **Claude's (Anthropic) answer:**
 
@@ -66,6 +66,14 @@ In the old days a quarrel between neighbours ended when it grew dark and everyon
 This year too there will be people who want to pull a rope with you over politics, money or faith. You do not have to pick up every rope end thrown in front of you.
 
 The hardest knot is often one we pull alone. Think of a plan you already know is a bad one, but you put so much into it last year that you carry on this year as well. Yielding there is wise too.
+
+## Whoever has ears, let them hear, and whoever has eyes, let them see as well!
+
+Domi added this to the saying too. Its first half comes from the Bible: Jesus ends several of his parables with the call that whoever has ears should hear. It means that the word has been spoken, and it is up to the listener whether to let it in.
+
+Yielding begins here as well. People who are pulling the rope are busy wording their own answer and hear hardly anything of the other person. Those who stop for a moment hear the sentence, and see behind it a human being who may be afraid, tired or hurt.
+
+The saying also lifts a burden from you. It is enough to say clearly what you see as true. Hearing it is up to the other person, in their own time.
 
 ## LAMP: what am I pulling right now?
 

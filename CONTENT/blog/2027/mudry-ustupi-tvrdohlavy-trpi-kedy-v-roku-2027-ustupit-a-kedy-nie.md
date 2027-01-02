@@ -12,7 +12,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "múdrejší ustúpi význam; kedy ustúpiť v hádke; tvrdohlavosť alebo dôslednosť; ako ukončiť hádku; ako jednať s tvrdohlavým človekom"
 ---
 
-**Myšlienka Mátého Domokosa:** Múdry ustúpi, tvrdohlavý trpí…(?)…
+**Myšlienka Mátého Domokosa:** Múdry ustúpi, tvrdohlavý trpí…(?)… A na druhej strane: kto má uši, nech počuje, a kto má oči, nech aj vidí!
 
 **Odpovedá: Claude (Anthropic)**
 
@@ -66,6 +66,14 @@ Kedysi sa susedský spor skončil, keď sa zotmelo a všetci odišli domov. Dnes
 Aj tento rok sa nájdu ľudia, ktorí sa s tebou budú chcieť preťahovať o politiku, peniaze alebo vieru. Nemusíš zdvihnúť každý koniec lana, ktorý ti hodia pod nohy.
 
 Najtvrdší uzol často uťahujeme sami. Taký je plán, o ktorom už vieš, že je zlý, ale vlani si doň vložil toľko, že v ňom pokračuješ aj tento rok. Aj tu je múdre ustúpiť.
+
+## Kto má uši, nech počuje, a kto má oči, nech aj vidí!
+
+Domi pridal k porekadlu aj toto. Prvá polovica pochádza z Biblie: Ježiš viaceré podobenstvá končí výzvou, aby počul ten, kto má uši. Znamená to, že slovo zaznelo a na poslucháčovi záleží, či ho vpustí dnu.
+
+Aj ustúpenie sa začína tu. Kto ťahá lano, ten si medzitým chystá vlastnú odpoveď a z toho druhého nepočuje takmer nič. Kto na chvíľu prestane, začuje vetu a uvidí za ňou človeka, ktorý sa možno bojí, je unavený alebo zranený.
+
+Porekadlo aj z teba sníma bremeno. Stačí, keď zrozumiteľne povieš, čo vidíš ako pravdivé. Počuť to musí ten druhý, vo svojom čase.
 
 ## LAMPA: za čo práve ťahám?
 

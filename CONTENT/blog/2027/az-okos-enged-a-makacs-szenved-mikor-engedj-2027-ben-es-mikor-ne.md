@@ -10,7 +10,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "okos enged szamár szenved jelentése; mikor engedjek egy vitában; makacsság vagy következetesség; hogyan zárjak le egy vitát; makacs emberrel hogyan bánjak"
 ---
 
-**Máté Domokos gondolata:** Az okos enged, a makacs szenved…(?)…
+**Máté Domokos gondolata:** Az okos enged, a makacs szenved…(?)… Más részről: akinek van füle, hallja, akinek van szeme, látja is!
 
 **Claude (Anthropic) válasza:**
 
@@ -64,6 +64,14 @@ Régen egy szomszédi vitának véget vetett, hogy besötétedett, és mindenki 
 Idén is lesz, aki politikáról, pénzről vagy hitről akar veled kötelet húzni. Nem kell minden kötélvéget felvenned, amit eléd dobnak.
 
 A legkeményebb csomót sokszor egyedül húzzuk. Ilyen az a terv, amelyről már tudod, hogy rossz, de tavaly annyit tettél bele, hogy idén is folytatod. Ebből engedni is okosság.
+
+## Akinek van füle, hallja, akinek van szeme, látja is!
+
+Domi ezt is hozzátette a mondáshoz. Az első fele bibliai eredetű: Jézus több példázata végén hangzik el, hogy akinek van füle, hallja. Azt jelenti, hogy a szó elhangzott, és a hallgatón múlik, beengedi-e.
+
+Az engedés is itt kezdődik. Aki húzza a kötelet, az közben a saját válaszát fogalmazza, és a másikból alig hall valamit. Aki egy pillanatra abbahagyja, az meghallja a mondatot, és meglátja mögötte az embert, aki talán fél, fáradt vagy megbántott.
+
+A mondás téged is felment egy teher alól. Amit igaznak látsz, azt elég érthetően elmondanod. Meghallani a másiknak kell, a saját idejében.
 
 ## LÁMPA: mit húzok éppen?
 

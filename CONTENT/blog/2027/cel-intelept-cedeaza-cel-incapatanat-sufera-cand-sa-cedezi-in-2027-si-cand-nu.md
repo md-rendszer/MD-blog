@@ -12,7 +12,7 @@ tema: kapcsolatok-es-konfliktusok
 kereses: "cel mai deștept cedează; când să cedezi într-o ceartă; încăpățânare sau consecvență; cum închei o ceartă; cum te porți cu un om încăpățânat"
 ---
 
-**Gândul lui Máté Domokos:** Cel înțelept cedează, cel încăpățânat suferă…(?)…
+**Gândul lui Máté Domokos:** Cel înțelept cedează, cel încăpățânat suferă…(?)… Pe de altă parte: cine are urechi să audă, iar cine are ochi să și vadă!
 
 **Răspunsul lui Claude (Anthropic):**
 
@@ -66,6 +66,14 @@ Odinioară, cearta dintre vecini se încheia când se întuneca și fiecare plec
 Și anul acesta vor fi oameni care vor să tragă cu tine de frânghie pentru politică, bani sau credință. Nu trebuie să ridici fiecare capăt de frânghie care ți se aruncă în față.
 
 Nodul cel mai tare îl strângem adesea singuri. Așa este planul despre care știi deja că e greșit, dar în care ai pus atât de mult anul trecut, încât îl continui și anul acesta. Și aici e înțelept să cedezi.
+
+## Cine are urechi să audă, iar cine are ochi să și vadă!
+
+Domi a adăugat și asta la zicală. Prima jumătate vine din Biblie: Isus își încheie mai multe pilde cu îndemnul ca acela care are urechi să audă. Înseamnă că vorba a fost rostită și că depinde de ascultător dacă o lasă să intre.
+
+Și cedarea începe tot aici. Cine trage de frânghie își pregătește între timp propriul răspuns și nu aude aproape nimic de la celălalt. Cine se oprește o clipă aude propoziția și vede în spatele ei omul, care poate se teme, e obosit sau rănit.
+
+Zicala îți ia și ție o povară de pe umeri. Ajunge să spui limpede ceea ce vezi că e adevărat. De auzit trebuie să audă celălalt, la timpul lui.
 
 ## LAMPA: de ce frânghie trag acum?
 
