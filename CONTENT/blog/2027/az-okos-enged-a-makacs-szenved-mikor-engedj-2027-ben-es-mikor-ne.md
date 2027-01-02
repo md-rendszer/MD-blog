@@ -57,6 +57,27 @@ A következetes ember tud rá felelni. Megnevez egy tényt, egy érvet, egy tapa
 
 Az engedéssel is lehet baj. Aki félelemből enged, az kívülről bölcsnek látszik, belül viszont gyűlik benne a harag. Arról ismered meg, hogy az engedés után nehezebb lettél, és másnap is magadban vitatkozol tovább.
 
+## Mire megy ki a játék: uralkodni akar, vagy szolgálni…(?)…
+
+Domi megfigyelése így szól: amit a makacs ember a leginkább hangsúlyoz, amire a legtöbbet hivatkozik, azt akarja makacsul megvalósítani. Figyeld meg hát, melyik szó tér vissza nála újra meg újra.
+
+A szó jó nyom, de még nem bizonyíték. Azt, hogy „én csak a te javadat akarom”, az is mondja, aki szolgál, és az is, aki uralkodni akar. A viselkedés választja szét őket:
+
+| Ha uralkodni akar | Ha szolgálni akar |
+|---|---|
+| Azon dolgozik, hogy neki legyen igaza. | Azon dolgozik, hogy megoldódjon a baj. |
+| A kérdést támadásnak veszi. | A kérdésre válaszol. |
+| Megsértődik, ha más talál jobb megoldást. | Örül, ha más talál jobb megoldást. |
+| Megbüntet a nemért. | Elfogadja a nemet. |
+
+És mi hajtja? Jack Brehm amerikai pszichológus 1966-ban írta le, hogy akitől el akarnak venni egy választási lehetőséget, abban feszültség támad, és vissza akarja szerezni. A makacsság mögött ezért sokszor félelem áll: ha most engedek, többé nem én döntök a saját életemről. Az ilyen embert a nyomás csak még makacsabbá teszi.
+
+Az uralkodni akarás akkor látszik a legtisztábban, amikor inogni kezd a szék. Jon Maner és Nicole Mead öt kísérletben vizsgálta, mit tesznek a vezetők a hatalmukkal. Többnyire a csoport javát szolgálták. Amikor azonban bizonytalanná vált a helyük, az erősen uralkodni vágyók a saját hatalmukat tették az első helyre: fontos adatokat hallgattak el, és félreállították a legügyesebb társukat.
+
+Makacsul szolgálni is lehet. Ilyen a nővér, aki harmadszor is szól, hogy a lapon rossz adag áll. Vigyázni itt is kell, mert aki erővel akar segíteni, az már uralkodik.
+
+A másik fejébe nem látunk bele, a sajátunkba igen. Kezdd ott: melyik szót mondod te a legtöbbször, amikor vitázol? A két irányról bővebben itt írtunk: [Uralkodni vagy szolgálni](/blog/uralkodni-vagy-szolgalni/) és [Honnan tudhatod, hogy mi mozgat egy embert…(?)…](/blog/honnan-tudhatod-hogy-mi-mozgat-egy-embert/)
+
 ## Miért érvényes ez 2027-ben is?
 
 Régen egy szomszédi vitának véget vetett, hogy besötétedett, és mindenki hazament. Ma éjjel fél egykor is folytathatod a telefonodon, olyasvalakivel, akivel soha nem találkoztál. A hozzászólásmező nem fárad el, te igen.

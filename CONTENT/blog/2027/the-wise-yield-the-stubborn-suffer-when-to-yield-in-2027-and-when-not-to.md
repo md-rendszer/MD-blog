@@ -59,6 +59,27 @@ Consistent people can answer it. They name a fact, an argument or an experience,
 
 Yielding can go wrong too. Someone who yields out of fear looks wise from the outside while anger gathers within. You can recognise it by this: after yielding you feel heavier, and the next day you are still arguing in your head.
 
+## What is the game about: to rule, or to serve…(?)…
+
+Domi's observation is this: what stubborn people stress the most, what they refer to most often, is what they stubbornly want to bring about. So notice which word keeps coming back.
+
+The word is a good clue, but it is not yet proof. “I only want what is good for you” is said by those who serve and also by those who want to rule. Behaviour tells them apart:
+
+| If they want to rule | If they want to serve |
+|---|---|
+| They work at being right. | They work at solving the trouble. |
+| They take a question as an attack. | They answer the question. |
+| They are offended if someone else finds a better solution. | They are glad if someone else finds a better solution. |
+| They punish a no. | They accept a no. |
+
+And what drives them? In 1966 the American psychologist Jack Brehm described how tension arises in people when someone wants to take a choice away from them, and how they want to win it back. That is why there is often fear behind stubbornness: if I yield now, I will no longer be the one who decides about my own life. Pressure only makes such a person more stubborn.
+
+The will to rule shows most clearly when the chair begins to wobble. In five experiments Jon Maner and Nicole Mead studied what leaders do with their power. Mostly they served the good of the group. But when their position became uncertain, those with a strong desire to dominate put their own power first: they kept back important information and pushed aside their most able companion.
+
+It is possible to serve stubbornly too. Think of the nurse who points out for the third time that the dose on the chart is wrong. Care is needed here as well, because whoever wants to help by force is already ruling.
+
+We cannot see into another person's head, but we can see into our own. Begin there: which word do you say most often when you argue? We have written more about the two directions here: [To rule or to serve](/blog/to-rule-or-to-serve/) and [How can you tell what moves a person…(?)…](/blog/how-can-you-tell-what-moves-a-person/)
+
 ## Why does this still hold in 2027?
 
 In the old days a quarrel between neighbours ended when it grew dark and everyone went home. Today you can carry it on at half past midnight on your phone, with someone you have never met. The comment box does not get tired. You do.

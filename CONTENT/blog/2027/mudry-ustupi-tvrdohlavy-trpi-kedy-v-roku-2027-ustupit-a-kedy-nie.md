@@ -59,6 +59,27 @@ Dôsledný človek na ňu vie odpovedať. Pomenuje fakt, argument alebo skúseno
 
 Aj ustupovanie môže byť chybou. Kto ustupuje zo strachu, zvonka vyzerá múdro, no vnútri sa v ňom hromadí hnev. Spoznáš to podľa toho, že po ústupe je ti ťažšie a na druhý deň sa v duchu hádaš ďalej.
 
+## O čo v tej hre ide: chce vládnuť, alebo slúžiť…(?)…
+
+Domiho postreh znie takto: čo tvrdohlavý človek najviac zdôrazňuje, na čo sa najčastejšie odvoláva, to chce tvrdohlavo uskutočniť. Všímaj si teda, ktoré slovo sa uňho stále vracia.
+
+Slovo je dobrá stopa, ale ešte nie je dôkazom. „Ja chcem len tvoje dobro“ hovorí ten, kto slúži, aj ten, kto chce vládnuť. Rozlíši ich správanie:
+
+| Ak chce vládnuť | Ak chce slúžiť |
+|---|---|
+| Usiluje sa o to, aby mal pravdu. | Usiluje sa o to, aby sa problém vyriešil. |
+| Otázku berie ako útok. | Na otázku odpovie. |
+| Urazí sa, keď lepšie riešenie nájde niekto iný. | Poteší sa, keď lepšie riešenie nájde niekto iný. |
+| Za „nie“ trestá. | „Nie“ prijme. |
+
+A čo ho poháňa? Americký psychológ Jack Brehm v roku 1966 opísal, že keď chce niekto človeku vziať možnosť voľby, vznikne v ňom napätie a chce ju získať späť. Za tvrdohlavosťou preto často stojí strach: ak teraz ustúpim, o svojom živote už nebudem rozhodovať ja. Nátlak robí takého človeka ešte tvrdohlavejším.
+
+Túžbu vládnuť vidno najjasnejšie vtedy, keď sa stolička začne kývať. Jon Maner a Nicole Meadová v piatich experimentoch skúmali, čo robia vedúci so svojou mocou. Väčšinou slúžili dobru skupiny. Keď sa však ich miesto stalo neistým, tí so silnou túžbou ovládať dali na prvé miesto vlastnú moc: zamlčali dôležité informácie a odsunuli najšikovnejšieho spomedzi svojich.
+
+Aj slúžiť sa dá tvrdohlavo. Taká je zdravotná sestra, ktorá aj tretí raz upozorní, že dávka v karte je nesprávna. Aj tu je však potrebná opatrnosť, lebo kto chce pomáhať nasilu, ten už vládne.
+
+Do hlavy toho druhého nevidíme, do vlastnej áno. Začni tam: ktoré slovo hovoríš najčastejšie ty, keď sa hádaš? O oboch smeroch sme viac napísali tu: [Vládnuť alebo slúžiť](/blog/vladnut-alebo-sluzit/) a [Ako spoznáš, čo poháňa človeka…(?)…](/blog/ako-spoznas-co-pohana-cloveka/)
+
 ## Prečo to platí aj v roku 2027?
 
 Kedysi sa susedský spor skončil, keď sa zotmelo a všetci odišli domov. Dnes v ňom môžeš pokračovať v telefóne aj o pol jednej v noci s niekým, koho si nikdy nestretol. Pole na komentáre sa neunaví, ty áno.

@@ -59,6 +59,27 @@ Omul consecvent știe să răspundă. Numește un fapt, un argument, o experien�
 
 Și cedarea poate fi greșită. Cine cedează de frică pare înțelept din afară, dar înăuntru i se adună mânia. O recunoști după asta: după ce ai cedat te simți mai greu, iar a doua zi încă te cerți în gând.
 
+## Care e miza jocului: vrea să stăpânească sau să slujească…(?)…
+
+Observația lui Domi este aceasta: ceea ce omul încăpățânat subliniază cel mai mult, lucrul la care se referă cel mai des, aceea vrea cu încăpățânare să înfăptuiască. Fii atent, așadar, ce cuvânt se întoarce la el mereu.
+
+Cuvântul este un indiciu bun, dar încă nu e o dovadă. „Eu îți vreau doar binele” spune și cel care slujește, și cel care vrea să stăpânească. Purtarea îi deosebește:
+
+| Dacă vrea să stăpânească | Dacă vrea să slujească |
+|---|---|
+| Se străduiește să aibă dreptate. | Se străduiește să se rezolve necazul. |
+| Ia întrebarea drept atac. | Răspunde la întrebare. |
+| Se supără dacă altul găsește o soluție mai bună. | Se bucură dacă altul găsește o soluție mai bună. |
+| Te pedepsește pentru un „nu”. | Acceptă un „nu”. |
+
+Și ce îl mână? În 1966, psihologul american Jack Brehm a descris cum, atunci când cineva vrea să-i ia omului o posibilitate de alegere, în el se naște o tensiune și vrea să o recapete. De aceea, în spatele încăpățânării stă adesea frica: dacă cedez acum, nu voi mai hotărî eu asupra propriei vieți. Pe un asemenea om, presiunea îl face și mai încăpățânat.
+
+Dorința de a stăpâni se vede cel mai limpede când începe să se clatine scaunul. Jon Maner și Nicole Mead au cercetat în cinci experimente ce fac conducătorii cu puterea lor. De cele mai multe ori au slujit binele grupului. Când însă locul lor a devenit nesigur, cei cu o puternică dorință de a domina și-au pus pe primul loc propria putere: au ascuns informații importante și l-au dat la o parte pe cel mai priceput dintre ai lor.
+
+Se poate și sluji cu încăpățânare. Așa este asistenta care spune și a treia oară că doza de pe fișă e greșită. Și aici e nevoie de grijă, fiindcă cine vrea să ajute cu forța deja stăpânește.
+
+În mintea altuia nu putem vedea, în a noastră, da. Începe acolo: ce cuvânt spui tu cel mai des când te cerți? Despre cele două direcții am scris mai pe larg aici: [A stăpâni sau a sluji](/blog/a-stapani-sau-a-sluji/) și [De unde poți ști ce mișcă un om…(?)…](/blog/de-unde-poti-sti-ce-misca-un-om/)
+
 ## De ce este valabil și în 2027?
 
 Odinioară, cearta dintre vecini se încheia când se întuneca și fiecare pleca acasă. Astăzi o poți continua pe telefon la douăsprezece și jumătate noaptea, cu cineva pe care nu l-ai întâlnit niciodată. Câmpul de comentarii nu obosește, tu da.
