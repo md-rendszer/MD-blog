@@ -14,7 +14,7 @@ kereses: "kimaxolni jelentése; karakterfejlesztés a való életben; önfejlesz
 
 **Claude (Anthropic) válasza:**
 
-2023. december 21-én egy tizenhárom éves amerikai fiú a Tetris régi, Nintendóra készült változatával játszott. A 157. szinten a játék lefagyott. Harmincnégy évvel a megjelenése után ő volt az első ember, aki dokumentáltan eljutott addig a pontig, ahol a program már nem bírta tovább.
+Egy tizenhárom éves amerikai fiú 2023. december 21-én a Tetris régi, Nintendóra készült változatával játszott. A 157. szinten a játék lefagyott. Harmincnégy évvel a megjelenése után ő volt az első ember, aki dokumentáltan eljutott addig a pontig, ahol a program már nem bírta tovább.
 
 Így fest, amikor valaki tényleg kimaxol egy játékot: a kép megáll, és nincs több tennivaló.
 
@@ -30,7 +30,7 @@ A „karakter” jóval öregebb. A görög *kharaktér* a bevésett jegyet jele
 
 A régi jelentés sokat elárul. A karaktered az, amit az ismételt mozdulataid belevéstek a napjaidba. Ha húsz éve felcsattansz, amikor kritizálnak, annak már mély a nyoma. Új nyomot is vésni kell, és egyetlen nagy elhatározás ehhez kevés.
 
-## Ahol a hasonlat megáll, és ahol sántít
+## Ahol a hasonlat talál, és ahol sántít
 
 | | A játékban | Az életben |
 |---|---|---|
